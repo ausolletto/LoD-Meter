@@ -1,0 +1,58 @@
+param(
+    [string]$OutputDirectory,
+    [string]$NodeExecutable = (Get-Command node -ErrorAction Stop).Source,
+    [switch]$NoArchive
+)
+$ErrorActionPreference = 'Stop'
+$projectRoot = Split-Path $PSScriptRoot -Parent
+$version = '0.4.0'
+if (-not $OutputDirectory) { $OutputDirectory = Join-Path $projectRoot "dist\LoD-Meter-$version-win-x64" }
+$destination = [System.IO.Path]::GetFullPath($OutputDirectory)
+if (Test-Path -LiteralPath $destination) { throw 'Output already exists. Choose a new -OutputDirectory; existing recordings will never be erased by a build.' }
+$nodeVersion = (& $NodeExecutable --version).Trim()
+if ($LASTEXITCODE -ne 0 -or [int]($nodeVersion.Split('.')[0].TrimStart('v')) -lt 22) { throw 'Build requires Node >=22.' }
+$platform = & $NodeExecutable -p 'process.platform+String.fromCharCode(47)+process.arch'
+if ($platform -ne 'win32/x64') { throw 'Build requires the Windows x64 Node runtime.' }
+$csc = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
+if (-not (Test-Path -LiteralPath $csc)) { throw 'Windows .NET Framework compiler was not found.' }
+$binding = Join-Path $projectRoot 'node_modules\frida\build\frida_binding.node'
+if (-not (Test-Path -LiteralPath $binding)) { throw 'Run npm ci with install scripts enabled to obtain the Windows Frida native binding.' }
+$cache = Join-Path $projectRoot '.build-cache'
+New-Item -ItemType Directory -Path $cache -Force | Out-Null
+$nodeLicense = Join-Path $cache "node-$nodeVersion-LICENSE.txt"
+if (-not (Test-Path -LiteralPath $nodeLicense)) {
+    Invoke-WebRequest -Uri "https://raw.githubusercontent.com/nodejs/node/$nodeVersion/LICENSE" -OutFile $nodeLicense
+}
+if ((Get-Item -LiteralPath $nodeLicense).Length -lt 10000) { throw 'Node license download is incomplete.' }
+New-Item -ItemType Directory -Path $destination | Out-Null
+$app = New-Item -ItemType Directory -Path (Join-Path $destination 'app')
+$runtime = New-Item -ItemType Directory -Path (Join-Path $destination 'runtime')
+$notices = New-Item -ItemType Directory -Path (Join-Path $destination 'licenses')
+$assets = @(
+ 'attribution-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
+ 'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs',
+ 'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
+ 'simulator.mjs','predict.mjs','prepare-model.mjs','desktop-check.mjs',
+ 'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
+)
+foreach ($asset in $assets) { Copy-Item -LiteralPath (Join-Path $projectRoot $asset) -Destination $app.FullName }
+Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
+New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null
+Copy-Item -LiteralPath (Join-Path $projectRoot 'samples\combat-first-200-events.ndjson') -Destination (Join-Path $app.FullName 'samples')
+Copy-Item -LiteralPath $NodeExecutable -Destination (Join-Path $runtime.FullName 'node.exe')
+Copy-Item -LiteralPath $nodeLicense -Destination (Join-Path $notices.FullName 'node-LICENSE.txt')
+Copy-Item -LiteralPath (Join-Path $projectRoot 'licenses\frida-LGPL-2.0.txt'),(Join-Path $projectRoot 'licenses\frida-WxWindows-exception.txt') -Destination $notices.FullName
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'THIRD_PARTY_NOTICES.md'),(Join-Path $PSScriptRoot 'PORTABLE_README.txt') -Destination $destination
+$executable = Join-Path $destination 'LoD Meter.exe'
+& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs')
+if ($LASTEXITCODE -ne 0) { throw 'Desktop compilation failed.' }
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LoD Meter.exe.config') -Destination $destination
+# Run with PATH stripped to prove the bundled runtime resolves independently.
+$smoke = Start-Process -FilePath $executable -ArgumentList @('--self-test',('"'+(Join-Path $destination 'validation.json')+'"')) -WindowStyle Hidden -Wait -PassThru
+if ($smoke.ExitCode -ne 0) { throw 'Packaged application self-test failed; inspect validation.json.' }
+$frida = Get-Content -LiteralPath (Join-Path $projectRoot 'node_modules\frida\package.json') -Raw | ConvertFrom-Json
+$build = @{version=$version;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
+$build | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $destination 'build-info.json') -Encoding utf8
+if (-not $NoArchive) { Compress-Archive -LiteralPath $destination -DestinationPath ($destination+'.zip') -CompressionLevel Optimal }
+Write-Output "Portable application: $executable"
+if (-not $NoArchive) { Write-Output "ZIP: $destination.zip" }

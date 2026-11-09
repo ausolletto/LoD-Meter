@@ -25,3 +25,6 @@ benchmarks/*.ndjson
 benchmarks/tests.tap
 benchmarks/save-comparison.json
 .github-sync.json
+dist/
+.build-cache/
+Desktop/Data/

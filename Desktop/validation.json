@@ -1,9 +1,26 @@
 {
-  "sourceDelimiters": "passed",
-  "sourceStringLiterals": "passed",
-  "frameworkReferences": "all present",
-  "liveAPI": "reachable",
-  "captureStopControl": "added for future collector starts",
-  "compile": "not run; command runner unavailable",
-  "visualLaunch": "not run"
+  "version": "0.4.0",
+  "validatedOn": "2026-11-10",
+  "compilation": "passed",
+  "bundledNodeAndFrida": "passed with system Node removed from PATH",
+  "nativeReplay": {
+    "damage": 211815796,
+    "unitRows": 11
+  },
+  "liveCapture": {
+    "events": 7158,
+    "duration": 3.3120000001508743,
+    "totalDamage": 12103206761,
+    "unattributedDamage": 147075686.75,
+    "lostEvents": 0,
+    "exitCode": 0,
+    "manifestStatus": "stopped",
+    "undeliveredEvents": 0,
+    "sha256": "2c6228ab995cc674b498fdc17cf5eaabe593bae4e85afa1525e58ea5c491c879"
+  },
+  "ui": "Window launched and accessibility controls observed; screenshot capture timed out, visual layout QA incomplete",
+  "limitations": [
+    "Active capture test is short and does not prove complete attribution accuracy.",
+    "Crit, recovery and rewards are not proven by the packaging checks."
+  ]
 }

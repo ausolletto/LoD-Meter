@@ -1,5 +1,7 @@
 # Current development update (2026-11-10)
 
+Portable Windows app: build with `powershell -NoProfile -ExecutionPolicy Bypass -File Desktop/build-desktop.ps1`, or download the ZIP artifact from the Windows desktop package workflow. Extract the complete ZIP and open `LoD Meter.exe`. Node/Frida are bundled; recordings and settings stay under `Data/` beside the EXE. The existing desktop source is extended with game-folder selection, isolated start/stop, recording access and replay. See [Desktop/README.txt](Desktop/README.txt).
+
 This working copy preserves the supplied application and captures. See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) for the repository audit and staged plan, [SIMULATOR.md](SIMULATOR.md) for the partial prediction model, and [EVENT_SCHEMA.md](EVENT_SCHEMA.md) for evidence requirements.
 
 - Run `npm test` for executable regression tests, including the versioned real-event excerpt. The original baseline discovered zero tests. GitHub Actions runs the suite on Node 22 and 24 without attaching to the game.
