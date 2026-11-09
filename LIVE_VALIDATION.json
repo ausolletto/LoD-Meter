@@ -1,0 +1,12 @@
+{
+  "runtimeCatalog": "read successfully",
+  "fridaVersion": "17.26.2",
+  "agentSyntax": "passed",
+  "browserScriptSyntax": "passed",
+  "batchedProcCounting": "passed",
+  "viewerHTTP": "passed",
+  "liveHooks": "written, not yet executed",
+  "comparisonAgainstGame": "pending",
+  "recoveryCapture": "not implemented",
+  "killGoldRewardOwnership": "unverified"
+}

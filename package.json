@@ -1,0 +1,17 @@
+{
+  "name": "lod-combat-meter",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "replay": "node replay.mjs",
+    "discover": "node discover.mjs --discover"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "frida": "^17.26.2"
+  }
+}

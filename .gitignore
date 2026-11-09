@@ -1,0 +1,16 @@
+node_modules/
+capture-config.json
+live-status.json
+capture-stop.request
+desktop-capture.log
+*.log
+Desktop/*.exe
+Desktop/*.pdb
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Full captures require a deliberate Git LFS import. Samples are versioned.
+capture-*.ndjson
+events.ndjson

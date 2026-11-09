@@ -1,0 +1,2119 @@
+{
+  "source": "Local save snapshot; not live",
+  "battles": [
+    {
+      "battleKind": 1,
+      "waveIndex": 0,
+      "displayTitle": "Prime Demon",
+      "savedAtUtcTicks": 639298571034014600,
+      "heroes": [
+        {
+          "heroId": "1014",
+          "heroName": "Hero_Dragon Mom",
+          "heroInstanceId": -18900,
+          "totalDamage": 29682473000,
+          "dps": 239209536,
+          "buffAttributedDamage": 1494586370,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 28187910000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1478585090
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 16001246
+            }
+          ]
+        },
+        {
+          "heroId": "1010",
+          "heroName": "Hero_Cryomancer",
+          "heroInstanceId": -18088,
+          "totalDamage": 20164995100,
+          "dps": 162508656,
+          "buffAttributedDamage": 8496889000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 11668217900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 7839450000
+            },
+            {
+              "buffId": "100003",
+              "buffLabel": "??",
+              "damage": 657435456
+            }
+          ]
+        },
+        {
+          "heroId": "1031",
+          "heroName": "Hero_War Giant",
+          "heroInstanceId": -18246,
+          "totalDamage": 17408514000,
+          "dps": 140294320,
+          "buffAttributedDamage": 5721656000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 11686870000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 3437459000
+            },
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 2284195580
+            }
+          ]
+        },
+        {
+          "heroId": "1024",
+          "heroName": "Hero_Red Rose",
+          "heroInstanceId": -19058,
+          "totalDamage": 9659143000,
+          "dps": 77842536,
+          "buffAttributedDamage": 4495884000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 5163257340
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 4495884000
+            }
+          ]
+        },
+        {
+          "heroId": "6002",
+          "heroName": "Hero_Dragon Gun",
+          "heroInstanceId": -17640,
+          "totalDamage": 8237588000,
+          "dps": 66386300,
+          "buffAttributedDamage": 3024136000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 5213526530
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 3024136000
+            }
+          ]
+        },
+        {
+          "heroId": "6003",
+          "heroName": "Hero_Annih Beam",
+          "heroInstanceId": -17864,
+          "totalDamage": 6400998000,
+          "dps": 51585316,
+          "buffAttributedDamage": 2455562240,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 3945366270
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 2455562240
+            }
+          ]
+        },
+        {
+          "heroId": "3005",
+          "heroName": "Hero_Archangel",
+          "heroInstanceId": -17394,
+          "totalDamage": 6344023000,
+          "dps": 51126156,
+          "buffAttributedDamage": 635468160,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 5708565500
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 635468160
+            }
+          ]
+        },
+        {
+          "heroId": "1012",
+          "heroName": "Hero_Frostbone",
+          "heroInstanceId": -19396,
+          "totalDamage": 968577500,
+          "dps": 7805716,
+          "buffAttributedDamage": 35855420,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 932722048
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 35855420
+            }
+          ]
+        },
+        {
+          "heroId": "2002",
+          "heroName": "Hero_Glacier",
+          "heroInstanceId": -16898,
+          "totalDamage": 888327936,
+          "dps": 7158989.5,
+          "buffAttributedDamage": 362440160,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 525888064
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 362440160
+            }
+          ]
+        },
+        {
+          "heroId": "1007",
+          "heroName": "Hero_Drum Cats",
+          "heroInstanceId": -18742,
+          "totalDamage": 733357000,
+          "dps": 5910086.5,
+          "buffAttributedDamage": 233712064,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 499644864
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 179967216
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 53744828
+            }
+          ]
+        },
+        {
+          "heroId": "1006",
+          "heroName": "Hero_Time Bard",
+          "heroInstanceId": -19238,
+          "totalDamage": 723642700,
+          "dps": 5831799.5,
+          "buffAttributedDamage": 199440256,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 524202336
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 143054320
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 56385950
+            }
+          ]
+        },
+        {
+          "heroId": "2010",
+          "heroName": "Hero_Mirror",
+          "heroInstanceId": -17236,
+          "totalDamage": 550897700,
+          "dps": 4439656.5,
+          "buffAttributedDamage": 163936592,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 386961376
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 163936592
+            }
+          ]
+        },
+        {
+          "heroId": "1008",
+          "heroName": "Hero_Cat Caster",
+          "heroInstanceId": -18426,
+          "totalDamage": 540034944,
+          "dps": 4352114,
+          "buffAttributedDamage": 122454184,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 417580864
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 97575110
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 24879038
+            }
+          ]
+        },
+        {
+          "heroId": "2013",
+          "heroName": "Hero_Solar",
+          "heroInstanceId": -17078,
+          "totalDamage": 477617728,
+          "dps": 3849096.75,
+          "buffAttributedDamage": 87425800,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 390191744
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 87425800
+            }
+          ]
+        },
+        {
+          "heroId": "1009",
+          "heroName": "Hero_Cat DJ",
+          "heroInstanceId": -18584,
+          "totalDamage": 214391280,
+          "dps": 1727768.38,
+          "buffAttributedDamage": 36812916,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 177578368
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 26644820
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 10168093
+            }
+          ]
+        }
+      ],
+      "castle": {
+        "totalTaken": 8722123,
+        "rangedTaken": 0,
+        "meleeTaken": 0,
+        "eliteTaken": 8722123,
+        "hpRestored": 2270001,
+        "mpRestored": 2711115.75,
+        "hpByActor": [
+          {
+            "actorKey": "s:blazingDefense",
+            "displayName": "????",
+            "amount": 2248242,
+            "isUnit": false,
+            "note": "??"
+          },
+          {
+            "actorKey": "s:other",
+            "displayName": "??",
+            "amount": 19759,
+            "isUnit": false,
+            "note": ""
+          },
+          {
+            "actorKey": "s:shatterGuard",
+            "displayName": "????",
+            "amount": 2000,
+            "isUnit": false,
+            "note": "??"
+          }
+        ],
+        "mpByActor": [
+          {
+            "actorKey": "u:1006",
+            "displayName": "1006",
+            "amount": 513958.9,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "u:1024",
+            "displayName": "1024",
+            "amount": 315304.156,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "s:castleRegen",
+            "displayName": "??",
+            "amount": 1881854.25,
+            "isUnit": false,
+            "note": "????"
+          }
+        ]
+      }
+    },
+    {
+      "battleKind": 1,
+      "waveIndex": 0,
+      "displayTitle": "Prime Demon",
+      "savedAtUtcTicks": 639298570389933300,
+      "heroes": [
+        {
+          "heroId": "1014",
+          "heroName": "Hero_Dragon Mom",
+          "heroInstanceId": -18900,
+          "totalDamage": 42057506800,
+          "dps": 323953500,
+          "buffAttributedDamage": 977605900,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 41079844900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 955228544
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 22377408
+            }
+          ]
+        },
+        {
+          "heroId": "1031",
+          "heroName": "Hero_War Giant",
+          "heroInstanceId": -18246,
+          "totalDamage": 24317251600,
+          "dps": 187306848,
+          "buffAttributedDamage": 8603967000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 15713577000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 6848401000
+            },
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1755570690
+            }
+          ]
+        },
+        {
+          "heroId": "1010",
+          "heroName": "Hero_Cryomancer",
+          "heroInstanceId": -18088,
+          "totalDamage": 23577057300,
+          "dps": 181605400,
+          "buffAttributedDamage": 7159962620,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 16416950000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 6676854000
+            },
+            {
+              "buffId": "100003",
+              "buffLabel": "??",
+              "damage": 483110200
+            }
+          ]
+        },
+        {
+          "heroId": "1024",
+          "heroName": "Hero_Red Rose",
+          "heroInstanceId": -19058,
+          "totalDamage": 12081530900,
+          "dps": 93059590,
+          "buffAttributedDamage": 3668128770,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 8413177000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 3668128770
+            }
+          ]
+        },
+        {
+          "heroId": "6002",
+          "heroName": "Hero_Dragon Gun",
+          "heroInstanceId": -17640,
+          "totalDamage": 8883000000,
+          "dps": 68422490,
+          "buffAttributedDamage": 1976079870,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 6906874000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1976079870
+            }
+          ]
+        },
+        {
+          "heroId": "3005",
+          "heroName": "Hero_Archangel",
+          "heroInstanceId": -17394,
+          "totalDamage": 8835797000,
+          "dps": 68058900,
+          "buffAttributedDamage": 780465800,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 8055354000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 780465800
+            }
+          ]
+        },
+        {
+          "heroId": "6003",
+          "heroName": "Hero_Annih Beam",
+          "heroInstanceId": -17864,
+          "totalDamage": 8347074560,
+          "dps": 64294450,
+          "buffAttributedDamage": 2040133630,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 6306904000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 2040133630
+            }
+          ]
+        },
+        {
+          "heroId": "1012",
+          "heroName": "Hero_Frostbone",
+          "heroInstanceId": -19396,
+          "totalDamage": 999122944,
+          "dps": 7695877,
+          "buffAttributedDamage": 20947084,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 978175900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 20947084
+            }
+          ]
+        },
+        {
+          "heroId": "2002",
+          "heroName": "Hero_Glacier",
+          "heroInstanceId": -16898,
+          "totalDamage": 969375000,
+          "dps": 7466739,
+          "buffAttributedDamage": 345920800,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 623454336
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 345920800
+            }
+          ]
+        },
+        {
+          "heroId": "1006",
+          "heroName": "Hero_Time Bard",
+          "heroInstanceId": -19238,
+          "totalDamage": 936973952,
+          "dps": 7217166,
+          "buffAttributedDamage": 112155704,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 824818100
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 96151140
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 16004577
+            }
+          ]
+        },
+        {
+          "heroId": "1007",
+          "heroName": "Hero_Drum Cats",
+          "heroInstanceId": -18742,
+          "totalDamage": 871083456,
+          "dps": 6709635.5,
+          "buffAttributedDamage": 126650088,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 744433152
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 106904152
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 19745964
+            }
+          ]
+        },
+        {
+          "heroId": "2010",
+          "heroName": "Hero_Mirror",
+          "heroInstanceId": -17236,
+          "totalDamage": 711171100,
+          "dps": 5477889.5,
+          "buffAttributedDamage": 137614272,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 573556864
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 137614272
+            }
+          ]
+        },
+        {
+          "heroId": "2013",
+          "heroName": "Hero_Solar",
+          "heroInstanceId": -17078,
+          "totalDamage": 656422000,
+          "dps": 5056177.5,
+          "buffAttributedDamage": 52294930,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 604127168
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 52294930
+            }
+          ]
+        },
+        {
+          "heroId": "1008",
+          "heroName": "Hero_Cat Caster",
+          "heroInstanceId": -18426,
+          "totalDamage": 578105344,
+          "dps": 4452933,
+          "buffAttributedDamage": 39201304,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 538904000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 33638532
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 5562777.5
+            }
+          ]
+        },
+        {
+          "heroId": "1009",
+          "heroName": "Hero_Cat DJ",
+          "heroInstanceId": -18584,
+          "totalDamage": 170461376,
+          "dps": 1313001.38,
+          "buffAttributedDamage": 20226506,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 150234900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 14152313
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 6074192.5
+            }
+          ]
+        }
+      ],
+      "castle": {
+        "totalTaken": 8439842,
+        "rangedTaken": 0,
+        "meleeTaken": 0,
+        "eliteTaken": 8439842,
+        "hpRestored": 5264884.5,
+        "mpRestored": 2928353.5,
+        "hpByActor": [
+          {
+            "actorKey": "s:blazingDefense",
+            "displayName": "????",
+            "amount": 5245897.5,
+            "isUnit": false,
+            "note": "??"
+          },
+          {
+            "actorKey": "s:other",
+            "displayName": "??",
+            "amount": 16687,
+            "isUnit": false,
+            "note": ""
+          },
+          {
+            "actorKey": "s:shatterGuard",
+            "displayName": "????",
+            "amount": 2300,
+            "isUnit": false,
+            "note": "??"
+          }
+        ],
+        "mpByActor": [
+          {
+            "actorKey": "u:1006",
+            "displayName": "1006",
+            "amount": 547848.5,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "u:1024",
+            "displayName": "1024",
+            "amount": 325291.531,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "s:castleRegen",
+            "displayName": "??",
+            "amount": 2055218.75,
+            "isUnit": false,
+            "note": "????"
+          }
+        ]
+      }
+    },
+    {
+      "battleKind": 1,
+      "waveIndex": 0,
+      "displayTitle": "Prime Demon",
+      "savedAtUtcTicks": 639298556241844000,
+      "heroes": [
+        {
+          "heroId": "1014",
+          "heroName": "Hero_Dragon Mom",
+          "heroInstanceId": -16192,
+          "totalDamage": 57335120000,
+          "dps": 448615168,
+          "buffAttributedDamage": 972626600,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 56362467300
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 707151100
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 265475248
+            }
+          ]
+        },
+        {
+          "heroId": "1010",
+          "heroName": "Hero_Cryomancer",
+          "heroInstanceId": -15380,
+          "totalDamage": 22022006800,
+          "dps": 172309856,
+          "buffAttributedDamage": 6472334000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 15549380000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 5990341000
+            },
+            {
+              "buffId": "100003",
+              "buffLabel": "??",
+              "damage": 481994100
+            }
+          ]
+        },
+        {
+          "heroId": "1024",
+          "heroName": "Hero_Red Rose",
+          "heroInstanceId": -16350,
+          "totalDamage": 15241115600,
+          "dps": 119253184,
+          "buffAttributedDamage": 4332165000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 10908855300
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 4332165000
+            }
+          ]
+        },
+        {
+          "heroId": "3005",
+          "heroName": "Hero_Archangel",
+          "heroInstanceId": -14686,
+          "totalDamage": 13681231900,
+          "dps": 107047968,
+          "buffAttributedDamage": 506212700,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 13175036900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 506212700
+            }
+          ]
+        },
+        {
+          "heroId": "1031",
+          "heroName": "Hero_War Giant",
+          "heroInstanceId": -15538,
+          "totalDamage": 13655048200,
+          "dps": 106843096,
+          "buffAttributedDamage": 3034778370,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 10620270000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 1795255550
+            },
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1239523580
+            }
+          ]
+        },
+        {
+          "heroId": "6002",
+          "heroName": "Hero_Dragon Gun",
+          "heroInstanceId": -14932,
+          "totalDamage": 6719281660,
+          "dps": 52574612,
+          "buffAttributedDamage": 1283014270,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 5436251650
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1283014270
+            }
+          ]
+        },
+        {
+          "heroId": "6003",
+          "heroName": "Hero_Annih Beam",
+          "heroInstanceId": -15156,
+          "totalDamage": 6416571390,
+          "dps": 50206070,
+          "buffAttributedDamage": 1181551620,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 5235003000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1181551620
+            }
+          ]
+        },
+        {
+          "heroId": "2002",
+          "heroName": "Hero_Glacier",
+          "heroInstanceId": -14190,
+          "totalDamage": 1499688700,
+          "dps": 11734223,
+          "buffAttributedDamage": 936913664,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 562774900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 936913664
+            }
+          ]
+        },
+        {
+          "heroId": "1012",
+          "heroName": "Hero_Frostbone",
+          "heroInstanceId": -16688,
+          "totalDamage": 1083606530,
+          "dps": 8478613,
+          "buffAttributedDamage": 14552474,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 1069054140
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 14552474
+            }
+          ]
+        },
+        {
+          "heroId": "1006",
+          "heroName": "Hero_Time Bard",
+          "heroInstanceId": -16530,
+          "totalDamage": 888643600,
+          "dps": 6953137.5,
+          "buffAttributedDamage": 82382810,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 806260544
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 67131784
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 15251010
+            }
+          ]
+        },
+        {
+          "heroId": "1007",
+          "heroName": "Hero_Drum Cats",
+          "heroInstanceId": -16034,
+          "totalDamage": 743415600,
+          "dps": 5816810,
+          "buffAttributedDamage": 100860800,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 642555000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 74558650
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 26302168
+            }
+          ]
+        },
+        {
+          "heroId": "2010",
+          "heroName": "Hero_Mirror",
+          "heroInstanceId": -14528,
+          "totalDamage": 625903744,
+          "dps": 4897346,
+          "buffAttributedDamage": 39371110,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 586532400
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 39371110
+            }
+          ]
+        },
+        {
+          "heroId": "2013",
+          "heroName": "Hero_Solar",
+          "heroInstanceId": -14370,
+          "totalDamage": 606693568,
+          "dps": 4747037,
+          "buffAttributedDamage": 23518412,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 583175100
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 23518412
+            }
+          ]
+        },
+        {
+          "heroId": "1008",
+          "heroName": "Hero_Cat Caster",
+          "heroInstanceId": -15718,
+          "totalDamage": 455263968,
+          "dps": 3562185.25,
+          "buffAttributedDamage": 30126394,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 425137500
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 23739862
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 6386535
+            }
+          ]
+        },
+        {
+          "heroId": "1009",
+          "heroName": "Hero_Cat DJ",
+          "heroInstanceId": -15876,
+          "totalDamage": 227517184,
+          "dps": 1780194.38,
+          "buffAttributedDamage": 32416036,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 195101152
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 25581934
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 6834102
+            }
+          ]
+        }
+      ],
+      "castle": {
+        "totalTaken": 12472933,
+        "rangedTaken": 288895.5,
+        "meleeTaken": 0,
+        "eliteTaken": 12184037,
+        "hpRestored": 3885811.5,
+        "mpRestored": 2794962.5,
+        "hpByActor": [
+          {
+            "actorKey": "s:blazingDefense",
+            "displayName": "????",
+            "amount": 3864204.5,
+            "isUnit": false,
+            "note": "??"
+          },
+          {
+            "actorKey": "s:other",
+            "displayName": "??",
+            "amount": 11908.6084,
+            "isUnit": false,
+            "note": ""
+          },
+          {
+            "actorKey": "s:shatterGuard",
+            "displayName": "????",
+            "amount": 9700,
+            "isUnit": false,
+            "note": "??"
+          }
+        ],
+        "mpByActor": [
+          {
+            "actorKey": "u:1006",
+            "displayName": "1006",
+            "amount": 606078,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "s:castleRegen",
+            "displayName": "??",
+            "amount": 2188887.5,
+            "isUnit": false,
+            "note": "????"
+          }
+        ]
+      }
+    },
+    {
+      "battleKind": 1,
+      "waveIndex": 0,
+      "displayTitle": "Prime Demon",
+      "savedAtUtcTicks": 639298555551463800,
+      "heroes": [
+        {
+          "heroId": "1014",
+          "heroName": "Hero_Dragon Mom",
+          "heroInstanceId": -16192,
+          "totalDamage": 22260844500,
+          "dps": 222655200,
+          "buffAttributedDamage": 830637300,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 21430253600
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 816422100
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 14215220
+            }
+          ]
+        },
+        {
+          "heroId": "1010",
+          "heroName": "Hero_Cryomancer",
+          "heroInstanceId": -15380,
+          "totalDamage": 11958102000,
+          "dps": 119606136,
+          "buffAttributedDamage": 4321443000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 7636685310
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 4006278000
+            },
+            {
+              "buffId": "100003",
+              "buffLabel": "??",
+              "damage": 315170144
+            }
+          ]
+        },
+        {
+          "heroId": "1031",
+          "heroName": "Hero_War Giant",
+          "heroInstanceId": -15538,
+          "totalDamage": 8034023420,
+          "dps": 80357100,
+          "buffAttributedDamage": 3547474180,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 4486580000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 2415573250
+            },
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1131902460
+            }
+          ]
+        },
+        {
+          "heroId": "1024",
+          "heroName": "Hero_Red Rose",
+          "heroInstanceId": -16350,
+          "totalDamage": 7657324000,
+          "dps": 76589320,
+          "buffAttributedDamage": 2843024640,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 4814238720
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 2843024640
+            }
+          ]
+        },
+        {
+          "heroId": "6002",
+          "heroName": "Hero_Dragon Gun",
+          "heroInstanceId": -14932,
+          "totalDamage": 4413991000,
+          "dps": 44149180,
+          "buffAttributedDamage": 1638928900,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 2775071490
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1638928900
+            }
+          ]
+        },
+        {
+          "heroId": "6003",
+          "heroName": "Hero_Annih Beam",
+          "heroInstanceId": -15156,
+          "totalDamage": 4354382340,
+          "dps": 43552970,
+          "buffAttributedDamage": 1626361730,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 2728021500
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 1626361730
+            }
+          ]
+        },
+        {
+          "heroId": "3005",
+          "heroName": "Hero_Archangel",
+          "heroInstanceId": -14686,
+          "totalDamage": 3316883000,
+          "dps": 33175796,
+          "buffAttributedDamage": 409286240,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 2907596800
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 409286240
+            }
+          ]
+        },
+        {
+          "heroId": "2002",
+          "heroName": "Hero_Glacier",
+          "heroInstanceId": -14190,
+          "totalDamage": 624239168,
+          "dps": 6243702.5,
+          "buffAttributedDamage": 223575744,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 400663360
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 223575744
+            }
+          ]
+        },
+        {
+          "heroId": "1012",
+          "heroName": "Hero_Frostbone",
+          "heroInstanceId": -16688,
+          "totalDamage": 609482800,
+          "dps": 6096108,
+          "buffAttributedDamage": 18060452,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 591422400
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 18060452
+            }
+          ]
+        },
+        {
+          "heroId": "1006",
+          "heroName": "Hero_Time Bard",
+          "heroInstanceId": -16530,
+          "totalDamage": 522439424,
+          "dps": 5225491.5,
+          "buffAttributedDamage": 93252616,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 429186880
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 74740296
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 18512320
+            }
+          ]
+        },
+        {
+          "heroId": "1007",
+          "heroName": "Hero_Drum Cats",
+          "heroInstanceId": -16034,
+          "totalDamage": 421485376,
+          "dps": 4215739,
+          "buffAttributedDamage": 93548660,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 327936600
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 73682696
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 19865978
+            }
+          ]
+        },
+        {
+          "heroId": "2010",
+          "heroName": "Hero_Mirror",
+          "heroInstanceId": -14528,
+          "totalDamage": 370349800,
+          "dps": 3704275.75,
+          "buffAttributedDamage": 75029160,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 295320640
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 75029160
+            }
+          ]
+        },
+        {
+          "heroId": "2013",
+          "heroName": "Hero_Solar",
+          "heroInstanceId": -14370,
+          "totalDamage": 306666100,
+          "dps": 3067305.25,
+          "buffAttributedDamage": 40331180,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 266334900
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 40331180
+            }
+          ]
+        },
+        {
+          "heroId": "1008",
+          "heroName": "Hero_Cat Caster",
+          "heroInstanceId": -15718,
+          "totalDamage": 230221584,
+          "dps": 2302699.25,
+          "buffAttributedDamage": 29799264,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 200422352
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 23409002
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 6390266
+            }
+          ]
+        },
+        {
+          "heroId": "1009",
+          "heroName": "Hero_Cat DJ",
+          "heroInstanceId": -15876,
+          "totalDamage": 148942544,
+          "dps": 1489738.25,
+          "buffAttributedDamage": 13765961,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 135176592
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 11818740
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 1947220.38
+            }
+          ]
+        }
+      ],
+      "castle": {
+        "totalTaken": 12458740,
+        "rangedTaken": 240,
+        "meleeTaken": 0,
+        "eliteTaken": 12458500,
+        "hpRestored": 3871619.75,
+        "mpRestored": 2168038,
+        "hpByActor": [
+          {
+            "actorKey": "s:blazingDefense",
+            "displayName": "????",
+            "amount": 3864204.5,
+            "isUnit": false,
+            "note": "??"
+          },
+          {
+            "actorKey": "s:other",
+            "displayName": "??",
+            "amount": 6076.453,
+            "isUnit": false,
+            "note": ""
+          },
+          {
+            "actorKey": "s:shatterGuard",
+            "displayName": "????",
+            "amount": 1340,
+            "isUnit": false,
+            "note": "??"
+          }
+        ],
+        "mpByActor": [
+          {
+            "actorKey": "u:1006",
+            "displayName": "1006",
+            "amount": 492708.2,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "s:castleRegen",
+            "displayName": "??",
+            "amount": 1675325,
+            "isUnit": false,
+            "note": "????"
+          }
+        ]
+      }
+    },
+    {
+      "battleKind": 1,
+      "waveIndex": 0,
+      "displayTitle": "Prime Demon",
+      "savedAtUtcTicks": 639298555022076300,
+      "heroes": [
+        {
+          "heroId": "1014",
+          "heroName": "Hero_Dragon Mom",
+          "heroInstanceId": -16192,
+          "totalDamage": 36867153900,
+          "dps": 363741152,
+          "buffAttributedDamage": 450147168,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 36417030000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 348187616
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 101959672
+            }
+          ]
+        },
+        {
+          "heroId": "1010",
+          "heroName": "Hero_Cryomancer",
+          "heroInstanceId": -15380,
+          "totalDamage": 18256248800,
+          "dps": 180121008,
+          "buffAttributedDamage": 5107089000,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 13148911600
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 4678296000
+            },
+            {
+              "buffId": "100003",
+              "buffLabel": "??",
+              "damage": 428789300
+            }
+          ]
+        },
+        {
+          "heroId": "3005",
+          "heroName": "Hero_Archangel",
+          "heroInstanceId": -14686,
+          "totalDamage": 12584280000,
+          "dps": 124159856,
+          "buffAttributedDamage": 216706464,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 12367566800
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 216706464
+            }
+          ]
+        },
+        {
+          "heroId": "1024",
+          "heroName": "Hero_Red Rose",
+          "heroInstanceId": -16350,
+          "totalDamage": 10910971900,
+          "dps": 107650552,
+          "buffAttributedDamage": 3305373440,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 7605054000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 3305373440
+            }
+          ]
+        },
+        {
+          "heroId": "1031",
+          "heroName": "Hero_War Giant",
+          "heroInstanceId": -15538,
+          "totalDamage": 9260301000,
+          "dps": 91364590,
+          "buffAttributedDamage": 2186851840,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 7073427460
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 1499360510
+            },
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 687491200
+            }
+          ]
+        },
+        {
+          "heroId": "6003",
+          "heroName": "Hero_Annih Beam",
+          "heroInstanceId": -15156,
+          "totalDamage": 5400096000,
+          "dps": 53278780,
+          "buffAttributedDamage": 864723840,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 4535355000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 864723840
+            }
+          ]
+        },
+        {
+          "heroId": "6002",
+          "heroName": "Hero_Dragon Gun",
+          "heroInstanceId": -14932,
+          "totalDamage": 4941475000,
+          "dps": 48753904,
+          "buffAttributedDamage": 990477500,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 3950981000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 990477500
+            }
+          ]
+        },
+        {
+          "heroId": "1012",
+          "heroName": "Hero_Frostbone",
+          "heroInstanceId": -16688,
+          "totalDamage": 1021370300,
+          "dps": 10077111,
+          "buffAttributedDamage": 15468327,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 1005902000
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 15468327
+            }
+          ]
+        },
+        {
+          "heroId": "2002",
+          "heroName": "Hero_Glacier",
+          "heroInstanceId": -14190,
+          "totalDamage": 757559040,
+          "dps": 7474279,
+          "buffAttributedDamage": 362446464,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "?",
+              "damage": 395112700
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 362446464
+            }
+          ]
+        },
+        {
+          "heroId": "1006",
+          "heroName": "Hero_Time Bard",
+          "heroInstanceId": -16530,
+          "totalDamage": 698446600,
+          "dps": 6891060,
+          "buffAttributedDamage": 63503170,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 634943500
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 49822396
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 13680768
+            }
+          ]
+        },
+        {
+          "heroId": "1007",
+          "heroName": "Hero_Drum Cats",
+          "heroInstanceId": -16034,
+          "totalDamage": 569373500,
+          "dps": 5617590.5,
+          "buffAttributedDamage": 67187790,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 502185920
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 52716452
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 14471346
+            }
+          ]
+        },
+        {
+          "heroId": "2013",
+          "heroName": "Hero_Solar",
+          "heroInstanceId": -14370,
+          "totalDamage": 433531072,
+          "dps": 4277333,
+          "buffAttributedDamage": 16891528,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 416639500
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 16891528
+            }
+          ]
+        },
+        {
+          "heroId": "2010",
+          "heroName": "Hero_Mirror",
+          "heroInstanceId": -14528,
+          "totalDamage": 415906400,
+          "dps": 4103443,
+          "buffAttributedDamage": 56829296,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 359077056
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 56829296
+            }
+          ]
+        },
+        {
+          "heroId": "1008",
+          "heroName": "Hero_Cat Caster",
+          "heroInstanceId": -15718,
+          "totalDamage": 272544768,
+          "dps": 2688999.25,
+          "buffAttributedDamage": 19238582,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 253306144
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 15883244
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 3355337.5
+            }
+          ]
+        },
+        {
+          "heroId": "1009",
+          "heroName": "Hero_Cat DJ",
+          "heroInstanceId": -15876,
+          "totalDamage": 215724784,
+          "dps": 2128398,
+          "buffAttributedDamage": 20250130,
+          "independentTrueDamage": 0,
+          "damageByElement": [
+            {
+              "element": "??",
+              "damage": 195474600
+            }
+          ],
+          "damageByBuff": [
+            {
+              "buffId": "100007",
+              "buffLabel": "??",
+              "damage": 16405389
+            },
+            {
+              "buffId": "100008",
+              "buffLabel": "??",
+              "damage": 3844738.25
+            }
+          ]
+        }
+      ],
+      "castle": {
+        "totalTaken": 12406968,
+        "rangedTaken": 0,
+        "meleeTaken": 0,
+        "eliteTaken": 12406968,
+        "hpRestored": 3819847.75,
+        "mpRestored": 1855608.25,
+        "hpByActor": [
+          {
+            "actorKey": "s:blazingDefense",
+            "displayName": "????",
+            "amount": 3812682,
+            "isUnit": false,
+            "note": "??"
+          },
+          {
+            "actorKey": "s:other",
+            "displayName": "??",
+            "amount": 6067.03125,
+            "isUnit": false,
+            "note": ""
+          },
+          {
+            "actorKey": "s:shatterGuard",
+            "displayName": "????",
+            "amount": 1100,
+            "isUnit": false,
+            "note": "??"
+          }
+        ],
+        "mpByActor": [
+          {
+            "actorKey": "u:1006",
+            "displayName": "1006",
+            "amount": 425988.719,
+            "isUnit": true,
+            "note": "??_20000445_Name"
+          },
+          {
+            "actorKey": "s:castleRegen",
+            "displayName": "??",
+            "amount": 1429614.38,
+            "isUnit": false,
+            "note": "????"
+          }
+        ]
+      }
+    }
+  ]
+}

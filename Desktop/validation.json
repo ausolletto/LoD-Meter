@@ -1,0 +1,9 @@
+{
+  "sourceDelimiters": "passed",
+  "sourceStringLiterals": "passed",
+  "frameworkReferences": "all present",
+  "liveAPI": "reachable",
+  "captureStopControl": "added for future collector starts",
+  "compile": "not run; command runner unavailable",
+  "visualLaunch": "not run"
+}

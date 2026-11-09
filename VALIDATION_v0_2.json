@@ -1,0 +1,11 @@
+{
+  "rollingTests": "passed",
+  "cases": [
+    "Session and 900-second windows use correct denominators",
+    "Unknown owner retains separate kill count",
+    "Duplicate death does not extend session time",
+    "Session versus recent share differ correctly"
+  ],
+  "browserScript": "syntax passed",
+  "capture": "not connected"
+}

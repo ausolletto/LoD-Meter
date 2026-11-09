@@ -1,0 +1,14 @@
+{
+  "accountingTests": "passed",
+  "serverSmoke": "passed",
+  "checks": [
+    "Viewer route",
+    "History route",
+    "Initially disconnected",
+    "Unknown kills remain null",
+    "Unauthorized event ingestion rejected",
+    "Authenticated event ingestion counted"
+  ],
+  "javascriptSyntax": "agent and browser script parse",
+  "liveGameCapture": "not installed or tested"
+}
