@@ -14,3 +14,14 @@ Desktop/*.pdb
 # Full captures require a deliberate Git LFS import. Samples are versioned.
 capture-*.ndjson
 events.ndjson
+
+# Local save snapshots, extracted game data, and scenario inputs.
+data/
+*.sqlite
+*.sqlite-*
+*.session.json
+# Raw smoke captures and machine-specific generated reports.
+benchmarks/*.ndjson
+benchmarks/tests.tap
+benchmarks/save-comparison.json
+.github-sync.json

@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+import {loadGameData,loadSave} from './simulator.mjs';
+const [saveFile,wikiFile]=process.argv.slice(2);
+if(!wikiFile)throw Error('Usage: node prepare-model.mjs save.sqlite installed-wiki.html');
+const data=loadGameData(wikiFile),save=loadSave(saveFile);
+fs.mkdirSync('data',{recursive:true});
+fs.writeFileSync('data/game-data.json',JSON.stringify(data,null,2));
+fs.writeFileSync('data/save-context.json',JSON.stringify(save,null,2));
+if(!fs.existsSync('data/scenario.json'))fs.writeFileSync('data/scenario.json',JSON.stringify({duration:60,encounterId:'unspecified',units:{},notes:'Populate units with independently verified effective stats and the matching encounter duration. See SIMULATOR.md. No level-to-attack formula is assumed.'},null,2));
+console.log(JSON.stringify({roster:save.roster.map(u=>({id:u.id,slot:u.slot,level:u.level,equipment:u.equipment.length})),gameData:data.provenance,saveHash:save.sha256},null,2));

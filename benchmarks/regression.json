@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "sha256": "4e3d90c53cf7fa0654fc91db391c4c85353bc9a1dbdf063f497e3adb28a8ff25",
+  "events": 1373708,
+  "accepted": 1373708,
+  "duration": 795.4069999998901,
+  "totalDamage": 1213510194349.0186,
+  "unattributedDamage": 51442276609.916016,
+  "critKnownHits": 0,
+  "hpRestored": null,
+  "mpRestored": null,
+  "userBenchmark": {
+    "duration": 325.29699999978766,
+    "totalDamage": 491147831540.7344,
+    "unattributedDamage": 18741934691.6875
+  }
+}

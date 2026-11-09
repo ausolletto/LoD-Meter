@@ -1,0 +1,81 @@
+{
+  "status": {
+    "attached": 22,
+    "attributionHooks": {
+      "installed": [
+        "SummonTreasureDamageRuntime.ApplyHit",
+        "WeaponSkillLightningChainCombat.ApplyLightningDamage",
+        "ElementDebuffDamageRuntime.ApplyDamageAndNotify"
+      ],
+      "unavailable": []
+    },
+    "mode": "HP loss and game lethal-attacker capture",
+    "limitations": [
+      "Kill Gold reward ownership is not verified",
+      "Delayed proc damage may remain unattributed to its originating proc",
+      "Proc checks are not proc activations",
+      "No recovery capture yet"
+    ]
+  },
+  "events": 12,
+  "errors": [],
+  "file": "live-smoke-1794265896754.ndjson",
+  "snapshot": {
+    "killWindowSeconds": 900,
+    "killsPerMinute": 0,
+    "last15MinutesKills": 0,
+    "last15MinutesUnattributedKills": 0,
+    "duration": 5,
+    "totalDamage": 0,
+    "dps": 0,
+    "totalKills": 0,
+    "unattributedKills": 0,
+    "hpRestored": null,
+    "mpRestored": null,
+    "rewards": {
+      "gold": 0,
+      "diamonds": 0,
+      "exp": 0
+    },
+    "rewardPerHour": {
+      "gold": null,
+      "diamonds": null,
+      "exp": null
+    },
+    "lostEvents": 0,
+    "capabilities": [
+      "damage",
+      "kills",
+      "kill_credit",
+      "proc_checks",
+      "synchronous_proc_damage"
+    ],
+    "units": [],
+    "procs": [],
+    "wallDuration": 5,
+    "pausedSeconds": 0,
+    "paused": false,
+    "diamondsPerMinute": null,
+    "damageBreakdown": [],
+    "unattributedDamage": 0,
+    "unattributedDamageReasons": {},
+    "encounters": [],
+    "vitals": {
+      "boss": null,
+      "castle": null
+    },
+    "rift": {
+      "diamondsPerMinute": null,
+      "bossHp": null,
+      "castleHp": null,
+      "survivalDuration": null,
+      "bossKillRisk": null
+    },
+    "quality": {
+      "droppedEvents": 0,
+      "complete": true,
+      "critKnownHits": 0,
+      "predictionReady": false
+    }
+  }
+}

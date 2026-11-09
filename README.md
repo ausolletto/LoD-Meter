@@ -1,3 +1,21 @@
+# Current development update (2026-11-10)
+
+This working copy preserves the supplied application and captures. See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) for the repository audit and staged plan, [SIMULATOR.md](SIMULATOR.md) for the partial prediction model, and [EVENT_SCHEMA.md](EVENT_SCHEMA.md) for evidence requirements.
+
+- Run `npm test` for executable regression tests, including the versioned real-event excerpt. The original baseline discovered zero tests. GitHub Actions runs the suite on Node 22 and 24 without attaching to the game.
+- Run `npm run benchmark -- "path/to/capture-2026-11-09T22-33-36-152Z.ndjson"` to verify the full historical capture and the supplied 325.3-second benchmark. The full journals remain local; their hashes are recorded in `captures/manifest.json`. Without a path, the command looks in the current directory.
+- Run `npm start` for the existing browser viewer, or use the existing launcher under Desktop. Restart from this working copy to use these changes; an already-running service is not replaced.
+- Run `node capture.mjs` for the existing build-guarded live pipeline. New optional attribution scopes are installed only when their runtime signatures match. Each new capture receives a `.session.json` metadata file. Raw captures stay append-only.
+- Run `node replay.mjs capture-file.ndjson` for streaming replay; snapshot fields remain at the output root, with recording metadata alongside them.
+- `benchmarks/regression.json` records reproducible live/replay totals. `benchmarks/preservation.json` verifies both historical journals against the original checkout.
+- `benchmarks/live-smoke.json` records a five-second native attach/stop smoke test: all optional hooks installed, no agent errors or dropped events, **no damage occurred**. Active-combat attribution validation remains pending.
+- Original capture: no crit flags, restoration, rewards, pauses or encounter boundaries were emitted. Missing observations remain null. Historical unknown ownership is not retroactively assigned.
+- Local, untracked `data/save.sqlite` is a consistent snapshot of the current save; `data/game-data.json` contains actual installed wiki rows. These files and `benchmarks/save-comparison.json` are excluded from GitHub. Follow SIMULATOR.md to prepare your own inputs. Existing scenario files are preserved when preparing model data. The complete equipped-team simulator is still pending formula verification.
+
+The original notes below are retained as historical documentation; their disconnected-capture descriptions predate the live bridge.
+
+---
+
 # Legend of Defenders Combat Meter v0.1
 
 Local companion prototype. It does not edit saves, gear, targeting or game files.

@@ -1,0 +1,1291 @@
+{
+  "file": "capture-2026-11-09T22-33-36-152Z.ndjson",
+  "sha256": "4e3d90c53cf7fa0654fc91db391c4c85353bc9a1dbdf063f497e3adb28a8ff25",
+  "events": 1373708,
+  "counts": {
+    "damage": 1035275,
+    "capability": 801,
+    "proc": 318423,
+    "death": 19209
+  },
+  "critEvents": 0,
+  "unknown": {
+    "unknown/毒": 8547700634.275391,
+    "unknown/unknown": 42894575975.640625
+  },
+  "snapshot": {
+    "killWindowSeconds": 900,
+    "killsPerMinute": 1448.9940370152126,
+    "last15MinutesKills": 19209,
+    "last15MinutesUnattributedKills": 1100,
+    "duration": 795.4069999998901,
+    "totalDamage": 1213510194349.0186,
+    "dps": 1525646862.9886162,
+    "totalKills": 19209,
+    "unattributedKills": 1100,
+    "hpRestored": 0,
+    "mpRestored": 0,
+    "rewards": {
+      "gold": 0,
+      "diamonds": 0,
+      "exp": 0
+    },
+    "rewardPerHour": {
+      "gold": 0,
+      "diamonds": 0,
+      "exp": 0
+    },
+    "lostEvents": 0,
+    "capabilities": [
+      "damage",
+      "kills",
+      "kill_credit",
+      "proc_checks",
+      "synchronous_proc_damage"
+    ],
+    "units": [
+      {
+        "id": "1014",
+        "damage": 276804372759.7539,
+        "hits": 69147,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 3711,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "冰": 272244572228.34766,
+          "毒": 4559800531.40625
+        },
+        "bySource": {
+          "normal": 58073333858.3125,
+          "unknown": 12635902800.75,
+          "direct": 202972774598.78516,
+          "summon": 3122361501.90625
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.19319069186318913,
+        "last15MinutesKills": 3711,
+        "last15MinutesKillShare": 0.19319069186318913,
+        "dps": 348003440.7036802,
+        "critRate": null
+      },
+      {
+        "id": "1010",
+        "damage": 266136222813.30542,
+        "hits": 470599,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 3073,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "火": 24667549061.027344,
+          "冰": 205832419575.7273,
+          "毒": 35636254176.55078
+        },
+        "bySource": {
+          "unknown": 117691314975.87695,
+          "normal": 132125056940.89722,
+          "direct": 16319850896.53125
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.1599770940704878,
+        "last15MinutesKills": 3073,
+        "last15MinutesKillShare": 0.1599770940704878,
+        "dps": 334591250.53380495,
+        "critRate": null
+      },
+      {
+        "id": "1031",
+        "damage": 172697566598.17114,
+        "hits": 76201,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 3339,
+        "procs": 4291,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 59799621663.33911,
+          "unknown": 104079298391.0586,
+          "毒": 8818646543.773438
+        },
+        "bySource": {
+          "normal": 50701067263.875,
+          "武器技能": 104079298391.0586,
+          "unknown": 11094655956.897705,
+          "summon": 6822544986.339844
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.1738247696392316,
+        "last15MinutesKills": 3339,
+        "last15MinutesKillShare": 0.1738247696392316,
+        "dps": 217118489.77717698,
+        "critRate": null
+      },
+      {
+        "id": "6002",
+        "damage": 124878336629.5039,
+        "hits": 225971,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 1829,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "火": 101876636984.4336,
+          "毒": 23001699645.070312
+        },
+        "bySource": {
+          "unknown": 110504954848.04297,
+          "normal": 14373381781.460938
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.09521578426779113,
+        "last15MinutesKills": 1829,
+        "last15MinutesKillShare": 0.09521578426779113,
+        "dps": 156999292.97770974,
+        "critRate": null
+      },
+      {
+        "id": "1012",
+        "damage": 114199693764.69531,
+        "hits": 27138,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 1916,
+        "procs": 1366,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "冰": 9351746055.582031,
+          "unknown": 104119983514.55078,
+          "毒": 727964194.5625
+        },
+        "bySource": {
+          "normal": 8679893846.28125,
+          "武器技能": 104119983514.55078,
+          "unknown": 1399816403.8632812
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.09974491123952314,
+        "last15MinutesKills": 1916,
+        "last15MinutesKillShare": 0.09974491123952314,
+        "dps": 143573910.92196962,
+        "critRate": null
+      },
+      {
+        "id": "1024",
+        "damage": 70714598976.36328,
+        "hits": 52402,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 947,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "毒": 70714598976.36328
+        },
+        "bySource": {
+          "normal": 46424169148.75391,
+          "unknown": 24290429827.609375
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.04929980738195638,
+        "last15MinutesKills": 947,
+        "last15MinutesKillShare": 0.04929980738195638,
+        "dps": 88903666.89804472,
+        "critRate": null
+      },
+      {
+        "id": "unattributed",
+        "damage": 51442276609.916016,
+        "hits": 3949,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 0,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "毒": 8547700634.275391,
+          "unknown": 42894575975.640625
+        },
+        "bySource": {
+          "unknown": 51442276609.916016
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0,
+        "last15MinutesKills": 1100,
+        "last15MinutesKillShare": 0.05726482378051955,
+        "dps": 64674156.26204336,
+        "critRate": null
+      },
+      {
+        "id": "6003",
+        "damage": 44609320585.07031,
+        "hits": 62080,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 1195,
+        "procs": 2381,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "雷": 32026271323.14746,
+          "毒": 12583049261.922852
+        },
+        "bySource": {
+          "normal": 23042473644.226562,
+          "High Voltage Field": 8983797678.920898,
+          "unknown": 12583049261.922852
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.06221042219792806,
+        "last15MinutesKills": 1195,
+        "last15MinutesKillShare": 0.06221042219792806,
+        "dps": 56083640.934862874,
+        "critRate": null
+      },
+      {
+        "id": "3005",
+        "damage": 44378614674.40625,
+        "hits": 18638,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 827,
+        "procs": 5255,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "unknown": 1780068338.109375,
+          "物理": 32949576068.421875,
+          "雷": 1138808531.125,
+          "毒": 8510161736.75
+        },
+        "bySource": {
+          "unknown": 8510494800.75,
+          "normal": 32949576068.421875,
+          "武器技能": 1779735274.109375,
+          "Overcharged Core chain": 1138808531.125
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.043052735696808786,
+        "last15MinutesKills": 827,
+        "last15MinutesKillShare": 0.043052735696808786,
+        "dps": 55793593.31061002,
+        "critRate": null
+      },
+      {
+        "id": "1007",
+        "damage": 8637247424.958984,
+        "hits": 4431,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 227,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 6959299891.404297,
+          "毒": 1677947533.5546875
+        },
+        "bySource": {
+          "normal": 6817909255.6015625,
+          "unknown": 1819338169.3574219
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.011817377271070852,
+        "last15MinutesKills": 227,
+        "last15MinutesKillShare": 0.011817377271070852,
+        "dps": 10858902.95780673,
+        "critRate": null
+      },
+      {
+        "id": "1006",
+        "damage": 7179952715.78125,
+        "hits": 4939,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 207,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 5290377371.09375,
+          "毒": 1889575344.6875
+        },
+        "bySource": {
+          "normal": 5138121306.71875,
+          "unknown": 2041831409.0625
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.010776198656879588,
+        "last15MinutesKills": 207,
+        "last15MinutesKillShare": 0.010776198656879588,
+        "dps": 9026765.813957185,
+        "critRate": null
+      },
+      {
+        "id": "2010",
+        "damage": 7069140047.8359375,
+        "hits": 6849,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 198,
+        "procs": 560,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 4875962299.828125,
+          "雷": 552386381.8359375,
+          "毒": 1640791366.171875
+        },
+        "bySource": {
+          "normal": 4875962299.828125,
+          "Overcharged Core chain": 552386381.8359375,
+          "unknown": 1640791366.171875
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.010307668280493518,
+        "last15MinutesKills": 198,
+        "last15MinutesKillShare": 0.010307668280493518,
+        "dps": 8887450.132871492,
+        "critRate": null
+      },
+      {
+        "id": "2002",
+        "damage": 7067410445.28125,
+        "hits": 5408,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 154,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "冰": 5180711705.546875,
+          "毒": 1886698739.734375
+        },
+        "bySource": {
+          "normal": 5180711705.546875,
+          "unknown": 1886698739.734375
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.008017075329272736,
+        "last15MinutesKills": 154,
+        "last15MinutesKillShare": 0.008017075329272736,
+        "dps": 8885275.645401947,
+        "critRate": null
+      },
+      {
+        "id": "2013",
+        "damage": 6450183730.84375,
+        "hits": 3427,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 170,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 4915228754.25,
+          "毒": 1534954976.59375
+        },
+        "bySource": {
+          "normal": 4915228754.25,
+          "unknown": 1534954976.59375
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.008850018220625748,
+        "last15MinutesKills": 170,
+        "last15MinutesKillShare": 0.008850018220625748,
+        "dps": 8109287.108165557,
+        "critRate": null
+      },
+      {
+        "id": "1008",
+        "damage": 5826911284.225586,
+        "hits": 2234,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 181,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 5051616476.756836,
+          "毒": 775294807.46875
+        },
+        "bySource": {
+          "normal": 4967617211.28125,
+          "unknown": 859294072.9443359
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.009422666458430944,
+        "last15MinutesKills": 181,
+        "last15MinutesKillShare": 0.009422666458430944,
+        "dps": 7325697.767591172,
+        "critRate": null
+      },
+      {
+        "id": "1009",
+        "damage": 5418345288.90625,
+        "hits": 1862,
+        "critHits": 0,
+        "critKnownHits": 0,
+        "kills": 135,
+        "procs": 0,
+        "hp": 0,
+        "mp": 0,
+        "byElement": {
+          "物理": 4646607062.59375,
+          "毒": 771738226.3125
+        },
+        "bySource": {
+          "normal": 4123069729.90625,
+          "unknown": 1295275559
+        },
+        "buffAttribution": {},
+        "overkill": 0,
+        "sessionKillShare": 0.007027955645791035,
+        "last15MinutesKills": 135,
+        "last15MinutesKillShare": 0.007027955645791035,
+        "dps": 6812041.242919661,
+        "critRate": null
+      }
+    ],
+    "procs": [
+      {
+        "ownerId": "1024",
+        "proc": "Chain Thunder check",
+        "attempts": 45193,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Earthshatter",
+        "attempts": 45193,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Chain Thunder check",
+        "attempts": 4936,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Earthshatter",
+        "attempts": 4939,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Chain Thunder check",
+        "attempts": 3898,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Earthshatter",
+        "attempts": 3897,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Chain Thunder check",
+        "attempts": 17877,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Earthshatter",
+        "attempts": 17875,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Chain Thunder check",
+        "attempts": 85452,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Earthshatter",
+        "attempts": 85456,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Chain Thunder check",
+        "attempts": 22021,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Earthshatter",
+        "attempts": 22025,
+        "activations": 4291
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Chain Thunder check",
+        "attempts": 3074,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Earthshatter",
+        "attempts": 3075,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Chain Thunder check",
+        "attempts": 4299,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Earthshatter",
+        "attempts": 4300,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Automaton Core",
+        "attempts": 7949,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Frost Nova",
+        "attempts": 7950,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Ice Explosion",
+        "attempts": 7952,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "High Voltage Field",
+        "attempts": 7953,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Fortress Strike",
+        "attempts": 7953,
+        "activations": 0
+      },
+      {
+        "ownerId": "6002",
+        "proc": "Rapid Fire",
+        "attempts": 7954,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Automaton Core",
+        "attempts": 8007,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Frost Nova",
+        "attempts": 8007,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Ice Explosion",
+        "attempts": 8007,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "High Voltage Field",
+        "attempts": 8008,
+        "activations": 2381
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Fortress Strike",
+        "attempts": 8008,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Rapid Fire",
+        "attempts": 8009,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Chain Thunder check",
+        "attempts": 35762,
+        "activations": 0
+      },
+      {
+        "ownerId": "6003",
+        "proc": "Earthshatter",
+        "attempts": 35761,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Automaton Core",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Frost Nova",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Ice Explosion",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "High Voltage Field",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Fortress Strike",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Rapid Fire",
+        "attempts": 6123,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Automaton Core",
+        "attempts": 8323,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Frost Nova",
+        "attempts": 8322,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Ice Explosion",
+        "attempts": 8323,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "High Voltage Field",
+        "attempts": 8324,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Fortress Strike",
+        "attempts": 8324,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Rapid Fire",
+        "attempts": 8324,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Automaton Core",
+        "attempts": 4641,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Frost Nova",
+        "attempts": 4641,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Ice Explosion",
+        "attempts": 4642,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "High Voltage Field",
+        "attempts": 4642,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Fortress Strike",
+        "attempts": 4642,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Rapid Fire",
+        "attempts": 4641,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Automaton Core",
+        "attempts": 9241,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Frost Nova",
+        "attempts": 9243,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Ice Explosion",
+        "attempts": 9244,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "High Voltage Field",
+        "attempts": 9244,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Fortress Strike",
+        "attempts": 9244,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Rapid Fire",
+        "attempts": 9240,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Automaton Core",
+        "attempts": 4905,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Frost Nova",
+        "attempts": 4906,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Ice Explosion",
+        "attempts": 4906,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "High Voltage Field",
+        "attempts": 4906,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Fortress Strike",
+        "attempts": 4906,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Rapid Fire",
+        "attempts": 4906,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Automaton Core",
+        "attempts": 8034,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Frost Nova",
+        "attempts": 8034,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Ice Explosion",
+        "attempts": 8035,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "High Voltage Field",
+        "attempts": 8033,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Fortress Strike",
+        "attempts": 8032,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Rapid Fire",
+        "attempts": 8034,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Automaton Core",
+        "attempts": 3701,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Frost Nova",
+        "attempts": 3700,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Ice Explosion",
+        "attempts": 3700,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "High Voltage Field",
+        "attempts": 3700,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Fortress Strike",
+        "attempts": 3700,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Rapid Fire",
+        "attempts": 3700,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Automaton Core",
+        "attempts": 6233,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Frost Nova",
+        "attempts": 6234,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Ice Explosion",
+        "attempts": 6234,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "High Voltage Field",
+        "attempts": 6234,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Fortress Strike",
+        "attempts": 6234,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Rapid Fire",
+        "attempts": 6234,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Automaton Core",
+        "attempts": 6272,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Frost Nova",
+        "attempts": 6273,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Ice Explosion",
+        "attempts": 6273,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "High Voltage Field",
+        "attempts": 6273,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Fortress Strike",
+        "attempts": 6273,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Rapid Fire",
+        "attempts": 6274,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Automaton Core",
+        "attempts": 4210,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Frost Nova",
+        "attempts": 4211,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Ice Explosion",
+        "attempts": 4212,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "High Voltage Field",
+        "attempts": 4212,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Fortress Strike",
+        "attempts": 4212,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Rapid Fire",
+        "attempts": 4212,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Automaton Core",
+        "attempts": 4974,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Frost Nova",
+        "attempts": 4974,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Ice Explosion",
+        "attempts": 4974,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "High Voltage Field",
+        "attempts": 4974,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Fortress Strike",
+        "attempts": 4974,
+        "activations": 4808
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Rapid Fire",
+        "attempts": 4973,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Overcharged Core chain",
+        "attempts": 447,
+        "activations": 447
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Chain Thunder check",
+        "attempts": 11250,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Earthshatter",
+        "attempts": 11251,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Chain Thunder check",
+        "attempts": 12593,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Earthshatter",
+        "attempts": 12593,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Chain Thunder check",
+        "attempts": 3901,
+        "activations": 0
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Earthshatter",
+        "attempts": 3902,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Chain Thunder check",
+        "attempts": 1678,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Earthshatter",
+        "attempts": 1678,
+        "activations": 1366
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Chain Thunder check",
+        "attempts": 1615,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Earthshatter",
+        "attempts": 1615,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Automaton Core",
+        "attempts": 5082,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Frost Nova",
+        "attempts": 5083,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Ice Explosion",
+        "attempts": 5084,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "High Voltage Field",
+        "attempts": 5084,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Fortress Strike",
+        "attempts": 5084,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Rapid Fire",
+        "attempts": 5084,
+        "activations": 0
+      },
+      {
+        "ownerId": "1014",
+        "proc": "Meteor",
+        "attempts": 515,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Meteor",
+        "attempts": 368,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Overcharged Core chain",
+        "attempts": 560,
+        "activations": 560
+      },
+      {
+        "ownerId": "1007",
+        "proc": "Meteor",
+        "attempts": 881,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Automaton Core",
+        "attempts": 3341,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Frost Nova",
+        "attempts": 3341,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Ice Explosion",
+        "attempts": 3341,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "High Voltage Field",
+        "attempts": 3341,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Fortress Strike",
+        "attempts": 3341,
+        "activations": 0
+      },
+      {
+        "ownerId": "1024",
+        "proc": "Rapid Fire",
+        "attempts": 3342,
+        "activations": 0
+      },
+      {
+        "ownerId": "2002",
+        "proc": "Meteor",
+        "attempts": 245,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Chain Thunder check",
+        "attempts": 1958,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Earthshatter",
+        "attempts": 1957,
+        "activations": 0
+      },
+      {
+        "ownerId": "3005",
+        "proc": "Meteor",
+        "attempts": 77,
+        "activations": 0
+      },
+      {
+        "ownerId": "1006",
+        "proc": "Meteor",
+        "attempts": 175,
+        "activations": 0
+      },
+      {
+        "ownerId": "1008",
+        "proc": "Meteor",
+        "attempts": 599,
+        "activations": 0
+      },
+      {
+        "ownerId": "2013",
+        "proc": "Meteor",
+        "attempts": 174,
+        "activations": 0
+      },
+      {
+        "ownerId": "2010",
+        "proc": "Meteor",
+        "attempts": 174,
+        "activations": 0
+      },
+      {
+        "ownerId": "1031",
+        "proc": "Meteor",
+        "attempts": 173,
+        "activations": 0
+      },
+      {
+        "ownerId": "1010",
+        "proc": "Meteor",
+        "attempts": 173,
+        "activations": 0
+      },
+      {
+        "ownerId": "1012",
+        "proc": "Meteor",
+        "attempts": 407,
+        "activations": 0
+      },
+      {
+        "ownerId": "1009",
+        "proc": "Meteor",
+        "attempts": 170,
+        "activations": 0
+      }
+    ]
+  }
+}
