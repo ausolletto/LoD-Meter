@@ -1,0 +1,28 @@
+name: Windows desktop package
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  portable:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - name: Compile, bundle, and verify portable app
+        shell: pwsh
+        run: ./Desktop/build-desktop.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LoD-Meter-Windows-x64
+          path: dist/*.zip
+          if-no-files-found: error

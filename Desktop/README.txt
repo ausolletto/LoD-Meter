@@ -1,16 +1,27 @@
-LoD Meter desktop app
+LoD Meter portable Windows desktop app
 
-Double-click Launch_LoD_Meter.cmd to compile and open the native Windows app.
-It uses the Windows compiler already on this PC. No browser or Electron download is needed.
-After the first build, open LoD_Meter.exe directly.
+For users: extract the full portable ZIP and open LoD Meter.exe. Node and Frida are
+bundled. Choose the game folder, open the game, then click Start capture. Stop capture
+and closing the app detach only its own collector. Recordings and preferences stay
+in Data/ beside the EXE. Replay recording reads NDJSON without attaching to the game.
 
-The app reads the current localhost capture service. Existing PowerShell capture can stay running.
-For later sessions, Start capture launches Node and Frida with hidden windows.
-Stop capture only stops a collector launched by this app; it never closes the game.
-Closing the app stops only its owned capture/service processes.
+Build from source on Windows x64 with Node >=22 and .NET Framework 4.8:
+  npm ci
+  powershell -NoProfile -ExecutionPolicy Bypass -File Desktop/build-desktop.ps1
 
-Build output: build.log. Capture diagnostics: ../desktop-capture.log.
-Live statistics remain experimental. Crit, recovery, delayed procs and Kill Gold ownership are incomplete.
+Output: dist/LoD-Meter-0.4.0-win-x64/ and its ZIP. An existing output directory is
+never removed or overwritten; choose -OutputDirectory for another build. The build
+fetches the matching Node license if not cached, compiles the native GUI, bundles
+dependencies, and verifies the native window, bundled Frida, and real-event replay.
+GitHub's Windows desktop package workflow publishes the ZIP as a workflow artifact.
 
-Source delimiter/literal checks passed; Windows reference assemblies exist.
-Compilation and visual launch have not run because the session command runner fails during sandbox provisioning.
+Developer launchers Launch_LoD_Meter.cmd and Launch LoD Meter.cmd are retained.
+They compile the two C# source files and use the developer's Node installation.
+Their writable data is Desktop/Data/. No browser or terminal stays open during use.
+
+The portable app uses an isolated localhost port and does not adopt or stop an
+existing collector. Historical captures are not copied into distributable packages.
+No player saves, bearer tokens, or existing capture configurations are bundled.
+
+See PORTABLE_README.txt for runtime requirements and Data/desktop-capture.log for
+diagnostics. Measurement and attribution limitations remain visible in the app.
