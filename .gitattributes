@@ -1,0 +1,3 @@
+# Recording digests describe exact captured bytes on every checkout platform.
+# In particular, Windows core.autocrlf must not rewrite the real-event fixture.
+*.ndjson -text
