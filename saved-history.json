@@ -17,19 +17,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 28187910000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1478585090
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 16001246
             }
           ]
@@ -44,19 +44,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 11668217900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 7839450000
             },
             {
               "buffId": "100003",
-              "buffLabel": "??",
+              "buffLabel": "燃烧",
               "damage": 657435456
             }
           ]
@@ -71,19 +71,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 11686870000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 3437459000
             },
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 2284195580
             }
           ]
@@ -98,14 +98,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "毒",
               "damage": 5163257340
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 4495884000
             }
           ]
@@ -120,14 +120,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "火",
               "damage": 5213526530
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 3024136000
             }
           ]
@@ -142,14 +142,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "雷",
               "damage": 3945366270
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 2455562240
             }
           ]
@@ -164,14 +164,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 5708565500
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 635468160
             }
           ]
@@ -186,14 +186,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 932722048
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 35855420
             }
           ]
@@ -208,14 +208,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 525888064
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 362440160
             }
           ]
@@ -230,19 +230,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 499644864
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 179967216
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 53744828
             }
           ]
@@ -257,19 +257,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 524202336
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 143054320
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 56385950
             }
           ]
@@ -284,14 +284,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 386961376
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 163936592
             }
           ]
@@ -306,19 +306,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 417580864
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 97575110
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 24879038
             }
           ]
@@ -333,14 +333,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 390191744
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 87425800
             }
           ]
@@ -355,19 +355,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 177578368
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 26644820
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 10168093
             }
           ]
@@ -383,24 +383,24 @@
         "hpByActor": [
           {
             "actorKey": "s:blazingDefense",
-            "displayName": "????",
+            "displayName": "烈焰御敌",
             "amount": 2248242,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           },
           {
             "actorKey": "s:other",
-            "displayName": "??",
+            "displayName": "其他",
             "amount": 19759,
             "isUnit": false,
             "note": ""
           },
           {
             "actorKey": "s:shatterGuard",
-            "displayName": "????",
+            "displayName": "碎冰御敌",
             "amount": 2000,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           }
         ],
         "mpByActor": [
@@ -409,21 +409,21 @@
             "displayName": "1006",
             "amount": 513958.9,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "u:1024",
             "displayName": "1024",
             "amount": 315304.156,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "s:castleRegen",
-            "displayName": "??",
+            "displayName": "城堡",
             "amount": 1881854.25,
             "isUnit": false,
-            "note": "????"
+            "note": "自带回蓝"
           }
         ]
       }
@@ -444,19 +444,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 41079844900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 955228544
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 22377408
             }
           ]
@@ -471,19 +471,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 15713577000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 6848401000
             },
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1755570690
             }
           ]
@@ -498,19 +498,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 16416950000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 6676854000
             },
             {
               "buffId": "100003",
-              "buffLabel": "??",
+              "buffLabel": "燃烧",
               "damage": 483110200
             }
           ]
@@ -525,14 +525,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "毒",
               "damage": 8413177000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 3668128770
             }
           ]
@@ -547,14 +547,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "火",
               "damage": 6906874000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1976079870
             }
           ]
@@ -569,14 +569,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 8055354000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 780465800
             }
           ]
@@ -591,14 +591,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "雷",
               "damage": 6306904000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 2040133630
             }
           ]
@@ -613,14 +613,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 978175900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 20947084
             }
           ]
@@ -635,14 +635,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 623454336
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 345920800
             }
           ]
@@ -657,19 +657,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 824818100
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 96151140
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 16004577
             }
           ]
@@ -684,19 +684,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 744433152
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 106904152
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 19745964
             }
           ]
@@ -711,14 +711,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 573556864
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 137614272
             }
           ]
@@ -733,14 +733,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 604127168
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 52294930
             }
           ]
@@ -755,19 +755,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 538904000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 33638532
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 5562777.5
             }
           ]
@@ -782,19 +782,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 150234900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 14152313
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 6074192.5
             }
           ]
@@ -810,24 +810,24 @@
         "hpByActor": [
           {
             "actorKey": "s:blazingDefense",
-            "displayName": "????",
+            "displayName": "烈焰御敌",
             "amount": 5245897.5,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           },
           {
             "actorKey": "s:other",
-            "displayName": "??",
+            "displayName": "其他",
             "amount": 16687,
             "isUnit": false,
             "note": ""
           },
           {
             "actorKey": "s:shatterGuard",
-            "displayName": "????",
+            "displayName": "碎冰御敌",
             "amount": 2300,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           }
         ],
         "mpByActor": [
@@ -836,21 +836,21 @@
             "displayName": "1006",
             "amount": 547848.5,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "u:1024",
             "displayName": "1024",
             "amount": 325291.531,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "s:castleRegen",
-            "displayName": "??",
+            "displayName": "城堡",
             "amount": 2055218.75,
             "isUnit": false,
-            "note": "????"
+            "note": "自带回蓝"
           }
         ]
       }
@@ -871,19 +871,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 56362467300
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 707151100
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 265475248
             }
           ]
@@ -898,19 +898,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 15549380000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 5990341000
             },
             {
               "buffId": "100003",
-              "buffLabel": "??",
+              "buffLabel": "燃烧",
               "damage": 481994100
             }
           ]
@@ -925,14 +925,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "毒",
               "damage": 10908855300
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 4332165000
             }
           ]
@@ -947,14 +947,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 13175036900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 506212700
             }
           ]
@@ -969,19 +969,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 10620270000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 1795255550
             },
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1239523580
             }
           ]
@@ -996,14 +996,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "火",
               "damage": 5436251650
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1283014270
             }
           ]
@@ -1018,14 +1018,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "雷",
               "damage": 5235003000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1181551620
             }
           ]
@@ -1040,14 +1040,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 562774900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 936913664
             }
           ]
@@ -1062,14 +1062,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 1069054140
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 14552474
             }
           ]
@@ -1084,19 +1084,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 806260544
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 67131784
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 15251010
             }
           ]
@@ -1111,19 +1111,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 642555000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 74558650
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 26302168
             }
           ]
@@ -1138,14 +1138,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 586532400
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 39371110
             }
           ]
@@ -1160,14 +1160,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 583175100
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 23518412
             }
           ]
@@ -1182,19 +1182,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 425137500
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 23739862
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 6386535
             }
           ]
@@ -1209,19 +1209,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 195101152
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 25581934
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 6834102
             }
           ]
@@ -1237,24 +1237,24 @@
         "hpByActor": [
           {
             "actorKey": "s:blazingDefense",
-            "displayName": "????",
+            "displayName": "烈焰御敌",
             "amount": 3864204.5,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           },
           {
             "actorKey": "s:other",
-            "displayName": "??",
+            "displayName": "其他",
             "amount": 11908.6084,
             "isUnit": false,
             "note": ""
           },
           {
             "actorKey": "s:shatterGuard",
-            "displayName": "????",
+            "displayName": "碎冰御敌",
             "amount": 9700,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           }
         ],
         "mpByActor": [
@@ -1263,14 +1263,14 @@
             "displayName": "1006",
             "amount": 606078,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "s:castleRegen",
-            "displayName": "??",
+            "displayName": "城堡",
             "amount": 2188887.5,
             "isUnit": false,
-            "note": "????"
+            "note": "自带回蓝"
           }
         ]
       }
@@ -1291,19 +1291,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 21430253600
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 816422100
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 14215220
             }
           ]
@@ -1318,19 +1318,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 7636685310
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 4006278000
             },
             {
               "buffId": "100003",
-              "buffLabel": "??",
+              "buffLabel": "燃烧",
               "damage": 315170144
             }
           ]
@@ -1345,19 +1345,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 4486580000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 2415573250
             },
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1131902460
             }
           ]
@@ -1372,14 +1372,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "毒",
               "damage": 4814238720
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 2843024640
             }
           ]
@@ -1394,14 +1394,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "火",
               "damage": 2775071490
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1638928900
             }
           ]
@@ -1416,14 +1416,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "雷",
               "damage": 2728021500
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 1626361730
             }
           ]
@@ -1438,14 +1438,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 2907596800
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 409286240
             }
           ]
@@ -1460,14 +1460,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 400663360
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 223575744
             }
           ]
@@ -1482,14 +1482,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 591422400
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 18060452
             }
           ]
@@ -1504,19 +1504,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 429186880
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 74740296
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 18512320
             }
           ]
@@ -1531,19 +1531,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 327936600
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 73682696
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 19865978
             }
           ]
@@ -1558,14 +1558,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 295320640
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 75029160
             }
           ]
@@ -1580,14 +1580,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 266334900
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 40331180
             }
           ]
@@ -1602,19 +1602,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 200422352
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 23409002
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 6390266
             }
           ]
@@ -1629,19 +1629,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 135176592
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 11818740
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 1947220.38
             }
           ]
@@ -1657,24 +1657,24 @@
         "hpByActor": [
           {
             "actorKey": "s:blazingDefense",
-            "displayName": "????",
+            "displayName": "烈焰御敌",
             "amount": 3864204.5,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           },
           {
             "actorKey": "s:other",
-            "displayName": "??",
+            "displayName": "其他",
             "amount": 6076.453,
             "isUnit": false,
             "note": ""
           },
           {
             "actorKey": "s:shatterGuard",
-            "displayName": "????",
+            "displayName": "碎冰御敌",
             "amount": 1340,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           }
         ],
         "mpByActor": [
@@ -1683,14 +1683,14 @@
             "displayName": "1006",
             "amount": 492708.2,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "s:castleRegen",
-            "displayName": "??",
+            "displayName": "城堡",
             "amount": 1675325,
             "isUnit": false,
-            "note": "????"
+            "note": "自带回蓝"
           }
         ]
       }
@@ -1711,19 +1711,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 36417030000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 348187616
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 101959672
             }
           ]
@@ -1738,19 +1738,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 13148911600
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 4678296000
             },
             {
               "buffId": "100003",
-              "buffLabel": "??",
+              "buffLabel": "燃烧",
               "damage": 428789300
             }
           ]
@@ -1765,14 +1765,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 12367566800
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 216706464
             }
           ]
@@ -1787,14 +1787,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "毒",
               "damage": 7605054000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 3305373440
             }
           ]
@@ -1809,19 +1809,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 7073427460
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 1499360510
             },
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 687491200
             }
           ]
@@ -1836,14 +1836,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "雷",
               "damage": 4535355000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 864723840
             }
           ]
@@ -1858,14 +1858,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "火",
               "damage": 3950981000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 990477500
             }
           ]
@@ -1880,14 +1880,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 1005902000
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 15468327
             }
           ]
@@ -1902,14 +1902,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "?",
+              "element": "冰",
               "damage": 395112700
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 362446464
             }
           ]
@@ -1924,19 +1924,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 634943500
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 49822396
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 13680768
             }
           ]
@@ -1951,19 +1951,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 502185920
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 52716452
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 14471346
             }
           ]
@@ -1978,14 +1978,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 416639500
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 16891528
             }
           ]
@@ -2000,14 +2000,14 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 359077056
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 56829296
             }
           ]
@@ -2022,19 +2022,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 253306144
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 15883244
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 3355337.5
             }
           ]
@@ -2049,19 +2049,19 @@
           "independentTrueDamage": 0,
           "damageByElement": [
             {
-              "element": "??",
+              "element": "物理",
               "damage": 195474600
             }
           ],
           "damageByBuff": [
             {
               "buffId": "100007",
-              "buffLabel": "??",
+              "buffLabel": "毒素",
               "damage": 16405389
             },
             {
               "buffId": "100008",
-              "buffLabel": "??",
+              "buffLabel": "撕裂",
               "damage": 3844738.25
             }
           ]
@@ -2077,24 +2077,24 @@
         "hpByActor": [
           {
             "actorKey": "s:blazingDefense",
-            "displayName": "????",
+            "displayName": "烈焰御敌",
             "amount": 3812682,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           },
           {
             "actorKey": "s:other",
-            "displayName": "??",
+            "displayName": "其他",
             "amount": 6067.03125,
             "isUnit": false,
             "note": ""
           },
           {
             "actorKey": "s:shatterGuard",
-            "displayName": "????",
+            "displayName": "碎冰御敌",
             "amount": 1100,
             "isUnit": false,
-            "note": "??"
+            "note": "天赋"
           }
         ],
         "mpByActor": [
@@ -2103,14 +2103,14 @@
             "displayName": "1006",
             "amount": 425988.719,
             "isUnit": true,
-            "note": "??_20000445_Name"
+            "note": "装备_20000445_Name"
           },
           {
             "actorKey": "s:castleRegen",
-            "displayName": "??",
+            "displayName": "城堡",
             "amount": 1429614.38,
             "isUnit": false,
-            "note": "????"
+            "note": "自带回蓝"
           }
         ]
       }

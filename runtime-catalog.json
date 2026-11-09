@@ -11446,15 +11446,15 @@
           "type": "System.Action<DPSManager.HeroDamageDeltaEvent>"
         },
         {
-          "name": "hero?",
+          "name": "hero榜",
           "type": "System.Collections.Generic.List<DPSManager.HeroDamageEntry>"
         },
         {
-          "name": "buff?",
+          "name": "buff榜",
           "type": "System.Collections.Generic.List<DPSManager.BuffDamageEntry>"
         },
         {
-          "name": "???",
+          "name": "混合榜",
           "type": "System.Collections.Generic.List<DPSManager.MixedDamageEntry>"
         },
         {
