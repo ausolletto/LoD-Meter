@@ -1,0 +1,220 @@
+{
+  "file": "research/combat-probe-2026-11-10T00-08-22-935Z.ndjson",
+  "scope": "Snapshot-conditioned stage comparison; upstream fields are inputs, finalDamage is held-out validation; not equipped-team DPS prediction",
+  "candidates": {
+    "poolAttack": {
+      "count": 3137,
+      "matched": 3137,
+      "maxRelativeError": 9.228458363692742e-8,
+      "fail": []
+    },
+    "poolDamage": {
+      "count": 3137,
+      "matched": 3137,
+      "maxRelativeError": 7.18039299929671e-8,
+      "fail": []
+    },
+    "poolElement": {
+      "count": 3137,
+      "matched": 3137,
+      "maxRelativeError": 5.020441473067106e-8,
+      "fail": []
+    },
+    "coefficient": {
+      "count": 3137,
+      "matched": 3137,
+      "maxRelativeError": 4.880694354910818e-8,
+      "fail": []
+    },
+    "mitigationA": {
+      "count": 3137,
+      "matched": 0,
+      "maxRelativeError": 0.37915197133810274,
+      "fail": [
+        {
+          "id": "1794269303768:87",
+          "ownerId": "6002",
+          "predicted": 755761.4594638203,
+          "actual": 793549.4375,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "火",
+            "baseAtk": 25889.75,
+            "attackFlatTotal": 25889.75,
+            "attackPower": 77314.546875,
+            "damageBonusMul": 2.5,
+            "attackPowerPctSum": 198.62994384765625,
+            "damageBonusPctSum": 150,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 722891.0625,
+            "skillDamageCoef": 0.8999999761581421,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 0.8999999761581421,
+            "damageAfterBonus": 193286.375,
+            "baseDamageBeforeMitigation": 650601.9375,
+            "afterResistDamage": 650601.9375,
+            "finalDamage": 793549.4375,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.550000011920929,
+            "critRate01": 0.550000011920929,
+            "baseCritMul": 1.5,
+            "critMul": 4.470000267028809,
+            "isCritical": true,
+            "targetDefense": 2160,
+            "defenseMul": 0.3164556920528412,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "targetInputs": {
+            "resist01": 0.40000003576278687,
+            "penetration01": 0.07000000029802322,
+            "hp": 26935250,
+            "maxHp": 43764172
+          }
+        },
+        {
+          "id": "1794269303768:111",
+          "ownerId": "6003",
+          "predicted": 257622.92523734365,
+          "actual": 351655.28125,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "雷",
+            "baseAtk": 24182.25,
+            "attackFlatTotal": 24182.25,
+            "attackPower": 71731.796875,
+            "damageBonusMul": 2.690000057220459,
+            "attackPowerPctSum": 196.62994384765625,
+            "damageBonusPctSum": 169,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 721664.9375,
+            "skillDamageCoef": 1,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1,
+            "damageAfterBonus": 192958.53125,
+            "baseDamageBeforeMitigation": 721664.9375,
+            "afterResistDamage": 721664.9375,
+            "finalDamage": 351655.28125,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.5,
+            "critRate01": 0.5,
+            "baseCritMul": 1.5,
+            "critMul": 4.470000267028809,
+            "isCritical": false,
+            "targetDefense": 2150,
+            "defenseMul": 0.3174603283405304,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "targetInputs": {
+            "resist01": 0.6000000238418579,
+            "penetration01": 0.23000000417232513,
+            "hp": 7068814.5,
+            "maxHp": 29839164
+          }
+        }
+      ]
+    },
+    "mitigationB": {
+      "count": 3137,
+      "matched": 0,
+      "maxRelativeError": 0.551080304430721,
+      "fail": [
+        {
+          "id": "1794269303768:87",
+          "ownerId": "6002",
+          "predicted": 674332.1084748615,
+          "actual": 793549.4375,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "火",
+            "baseAtk": 25889.75,
+            "attackFlatTotal": 25889.75,
+            "attackPower": 77314.546875,
+            "damageBonusMul": 2.5,
+            "attackPowerPctSum": 198.62994384765625,
+            "damageBonusPctSum": 150,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 722891.0625,
+            "skillDamageCoef": 0.8999999761581421,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 0.8999999761581421,
+            "damageAfterBonus": 193286.375,
+            "baseDamageBeforeMitigation": 650601.9375,
+            "afterResistDamage": 650601.9375,
+            "finalDamage": 793549.4375,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.550000011920929,
+            "critRate01": 0.550000011920929,
+            "baseCritMul": 1.5,
+            "critMul": 4.470000267028809,
+            "isCritical": true,
+            "targetDefense": 2160,
+            "defenseMul": 0.3164556920528412,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "targetInputs": {
+            "resist01": 0.40000003576278687,
+            "penetration01": 0.07000000029802322,
+            "hp": 26935250,
+            "maxHp": 43764172
+          }
+        },
+        {
+          "id": "1794269303768:111",
+          "ownerId": "6003",
+          "predicted": 158033.15809838954,
+          "actual": 351655.28125,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "雷",
+            "baseAtk": 24182.25,
+            "attackFlatTotal": 24182.25,
+            "attackPower": 71731.796875,
+            "damageBonusMul": 2.690000057220459,
+            "attackPowerPctSum": 196.62994384765625,
+            "damageBonusPctSum": 169,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 721664.9375,
+            "skillDamageCoef": 1,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1,
+            "damageAfterBonus": 192958.53125,
+            "baseDamageBeforeMitigation": 721664.9375,
+            "afterResistDamage": 721664.9375,
+            "finalDamage": 351655.28125,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.5,
+            "critRate01": 0.5,
+            "baseCritMul": 1.5,
+            "critMul": 4.470000267028809,
+            "isCritical": false,
+            "targetDefense": 2150,
+            "defenseMul": 0.3174603283405304,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "targetInputs": {
+            "resist01": 0.6000000238418579,
+            "penetration01": 0.23000000417232513,
+            "hp": 7068814.5,
+            "maxHp": 29839164
+          }
+        }
+      ]
+    }
+  }
+}

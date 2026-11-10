@@ -1,0 +1,122 @@
+[
+  {
+    "Id": 1,
+    "Name": "伤害",
+    "NameLocKey": "世界树_1_Name",
+    "Desc": "伤害提升{0}%",
+    "DescLocKey": "世界树_1_Desc",
+    "Icon": "伤害+",
+    "AttributeId": 10,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 1
+  },
+  {
+    "Id": 3,
+    "Name": "火元素伤害",
+    "NameLocKey": "世界树_3_Name",
+    "Desc": "火元素伤害提升{0}%",
+    "DescLocKey": "世界树_3_Desc",
+    "Icon": "火元素伤害+",
+    "AttributeId": 11,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 4,
+    "Name": "冰元素伤害",
+    "NameLocKey": "世界树_4_Name",
+    "Desc": "冰元素伤害提升{0}%",
+    "DescLocKey": "世界树_4_Desc",
+    "Icon": "冰元素伤害+",
+    "AttributeId": 12,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 5,
+    "Name": "雷元素伤害",
+    "NameLocKey": "世界树_5_Name",
+    "Desc": "雷元素伤害提升{0}%",
+    "DescLocKey": "世界树_5_Desc",
+    "Icon": "雷元素伤害+",
+    "AttributeId": 13,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 6,
+    "Name": "毒元素伤害",
+    "NameLocKey": "世界树_6_Name",
+    "Desc": "毒元素伤害提升{0}%",
+    "DescLocKey": "世界树_6_Desc",
+    "Icon": "毒元素伤害+",
+    "AttributeId": 14,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 7,
+    "Name": "物理伤害",
+    "NameLocKey": "世界树_7_Name",
+    "Desc": "物理伤害提升{0}%",
+    "DescLocKey": "世界树_7_Desc",
+    "Icon": "物理伤害+",
+    "AttributeId": 15,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 8,
+    "Name": "暴击伤害",
+    "NameLocKey": "世界树_8_Name",
+    "Desc": "暴击伤害提升{0}%",
+    "DescLocKey": "世界树_8_Desc",
+    "Icon": "暴击伤害+",
+    "AttributeId": 8,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 9,
+    "Name": "最大生命值",
+    "NameLocKey": "世界树_9_Name",
+    "Desc": "最大生命值提升{0}%",
+    "DescLocKey": "世界树_9_Desc",
+    "Icon": "最大生命值+",
+    "AttributeId": 2,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 1
+  },
+  {
+    "Id": 11,
+    "Name": "金币获取",
+    "NameLocKey": "世界树_11_Name",
+    "Desc": "金币获取提升{0}%",
+    "DescLocKey": "世界树_11_Desc",
+    "Icon": "金币获取",
+    "AttributeId": 25,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  },
+  {
+    "Id": 12,
+    "Name": "经验获取",
+    "NameLocKey": "世界树_12_Name",
+    "Desc": "经验获取提升{0}%",
+    "DescLocKey": "世界树_12_Desc",
+    "Icon": "经验获取",
+    "AttributeId": 26,
+    "EffectTarget": -1,
+    "ContentId": 10,
+    "isDemo": 0
+  }
+]

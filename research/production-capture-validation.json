@@ -1,0 +1,62 @@
+{
+  "dataDir": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z",
+  "productionAgent": true,
+  "isolatedPort": 18767,
+  "observationalOnly": true,
+  "startObserved": true,
+  "exit": {
+    "code": 0,
+    "signal": null
+  },
+  "errors": "",
+  "raw": {
+    "events": 21,
+    "totalDamage": 0,
+    "hpRestored": null,
+    "mpRestored": null,
+    "lostEvents": 0,
+    "recoveryEvents": 0,
+    "zeroRecoveryEvents": 0
+  },
+  "journal": {
+    "events": 21,
+    "totalDamage": 0,
+    "hpRestored": null,
+    "mpRestored": null,
+    "lostEvents": 0,
+    "recoveryEvents": 0,
+    "zeroRecoveryEvents": 0
+  },
+  "deliveryExact": true,
+  "replayTotalsEqual": true,
+  "hooks": {
+    "startedAt": "2026-11-10T00:30:38.676Z",
+    "sessionFile": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z\\capture-2026-11-10T00-30-36-287Z.ndjson",
+    "attached": 24,
+    "attributionHooks": {
+      "installed": [
+        "SummonTreasureDamageRuntime.ApplyHit",
+        "WeaponSkillLightningChainCombat.ApplyLightningDamage",
+        "ElementDebuffDamageRuntime.ApplyDamageAndNotify"
+      ],
+      "unavailable": []
+    },
+    "recoveryHooks": {
+      "installed": [
+        "CastleBase.Heal",
+        "CastleBase.RestoreMP"
+      ],
+      "unavailable": []
+    },
+    "defenseSampling": {
+      "installed": true
+    },
+    "mode": "HP loss and game lethal-attacker capture",
+    "limitations": [
+      "Kill Gold reward ownership is not verified",
+      "Delayed proc damage may remain unattributed to its originating proc",
+      "Proc checks are not proc activations",
+      "Recovery ownership uses verified u: unit ActorKeys; system sources remain explicit"
+    ]
+  }
+}

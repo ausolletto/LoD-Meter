@@ -1,0 +1,668 @@
+{
+  "mode": "discovery-only",
+  "module": "GameAssembly.dll",
+  "classes": [
+    {
+      "namespace": "",
+      "name": "MonsterBase",
+      "methods": [
+        {
+          "name": "get_IsTower",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "set_IsTower",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "name": "get_GoldDrop",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "name": "get_ExpDrop",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "name": "get_MoveSpeedFactor",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_MonsterId",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "name": "get_StageId",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "name": "get_MonsterName",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_MaxHp",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_Atk",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_Defense",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_AttackSpeed",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_Range",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_HasRangeRandomAdd",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "get_RangeRandomMinAdd",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_RangeRandomMaxAdd",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "name": "get_IsBoss",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "get_MonsterRare",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "name": "get_Untargetable",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "get_SkillId",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_SkillRow",
+          "parameters": [],
+          "returns": "SkillConfigRow"
+        },
+        {
+          "name": "get_BulletId",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_IsBoom",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "get_Passive",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_BulletRow",
+          "parameters": [],
+          "returns": "BulletConfigRow"
+        },
+        {
+          "name": "get_MonsterType",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_FxPath",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "get_FxPath2",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "Awake",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "Setup",
+          "parameters": [
+            {
+              "name": "monsterId",
+              "type": "System.Int32"
+            },
+            {
+              "name": "stageId",
+              "type": "System.Int32"
+            },
+            {
+              "name": "waveIndex",
+              "type": "System.Int32"
+            },
+            {
+              "name": "groupId",
+              "type": "System.Int32"
+            },
+            {
+              "name": "waveTime",
+              "type": "System.Single"
+            },
+            {
+              "name": "waveTotalCount",
+              "type": "System.Int32"
+            },
+            {
+              "name": "cfg",
+              "type": "MonsterConfigRow"
+            },
+            {
+              "name": "stats",
+              "type": "MonsterRuntimeStats"
+            },
+            {
+              "name": "forceTowerObjective",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "name": "GetCfgIsBoom",
+          "parameters": [
+            {
+              "name": "cfg",
+              "type": "MonsterConfigRow"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "GetCfgPassive",
+          "parameters": [
+            {
+              "name": "cfg",
+              "type": "MonsterConfigRow"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "name": "AnyToBool",
+          "parameters": [
+            {
+              "name": "v",
+              "type": "System.Object"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "ResolveSkillRowRobust",
+          "parameters": [
+            {
+              "name": "monsterSkillStr",
+              "type": "System.String"
+            },
+            {
+              "name": "debug",
+              "type": "System.String&"
+            }
+          ],
+          "returns": "SkillConfigRow"
+        },
+        {
+          "name": "GetPrivateField",
+          "parameters": [
+            {
+              "name": "obj",
+              "type": "System.Object"
+            },
+            {
+              "name": "fieldName",
+              "type": "System.String"
+            }
+          ],
+          "returns": "T"
+        },
+        {
+          "name": "GetAllSkillRowsFromDb",
+          "parameters": [
+            {
+              "name": "db",
+              "type": "System.Object"
+            }
+          ],
+          "returns": "System.Collections.Generic.List<SkillConfigRow>"
+        },
+        {
+          "name": "LoadSpriteById_Safe",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "CoLoadSpriteByKeyIfExists",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.String"
+            },
+            {
+              "name": "loadVersion",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Collections.IEnumerator"
+        },
+        {
+          "name": "ReleaseSpriteHandle",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "OnSpriteLoaded",
+          "parameters": [
+            {
+              "name": "op",
+              "type": "UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.Sprite>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "name": "OnDestroy",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "RefreshFormulaDebug",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "TryGetFormulaRow",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.String"
+            },
+            {
+              "name": "row",
+              "type": "FomulaConfigRow&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "ResolveBulletRowSafe",
+          "parameters": [
+            {
+              "name": "bulletIdOrName",
+              "type": "System.String"
+            }
+          ],
+          "returns": "BulletConfigRow"
+        },
+        {
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 32,
+          "name": "monsterId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 40,
+          "name": "monsterName",
+          "type": "System.String"
+        },
+        {
+          "offset": 48,
+          "name": "stageId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 52,
+          "name": "waveIndex",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 56,
+          "name": "groupId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 60,
+          "name": "waveTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 64,
+          "name": "waveTotalCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 68,
+          "name": "cfg_baseHp",
+          "type": "System.Single"
+        },
+        {
+          "offset": 72,
+          "name": "cfg_increaseHp",
+          "type": "System.Single"
+        },
+        {
+          "offset": 76,
+          "name": "cfg_baseAtk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 80,
+          "name": "cfg_increaseAtk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 84,
+          "name": "cfg_defense",
+          "type": "System.Single"
+        },
+        {
+          "offset": 88,
+          "name": "cfg_baseGold",
+          "type": "System.Single"
+        },
+        {
+          "offset": 92,
+          "name": "cfg_attackSpeed",
+          "type": "System.Single"
+        },
+        {
+          "offset": 96,
+          "name": "cfg_attackRange",
+          "type": "System.Single"
+        },
+        {
+          "offset": 100,
+          "name": "cfg_hasRangeRandomAdd",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 104,
+          "name": "cfg_rangeRandomMinAdd",
+          "type": "System.Single"
+        },
+        {
+          "offset": 108,
+          "name": "cfg_rangeRandomMaxAdd",
+          "type": "System.Single"
+        },
+        {
+          "offset": 112,
+          "name": "cfg_isBoss",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 116,
+          "name": "cfg_monsterRare",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 120,
+          "name": "cfg_showBigHpBar",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 121,
+          "name": "cfg_untargetable",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 124,
+          "name": "cfg_speed",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 128,
+          "name": "cfg_baseExp",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 136,
+          "name": "cfg_skillId",
+          "type": "System.String"
+        },
+        {
+          "offset": 144,
+          "name": "cfg_skillRow",
+          "type": "SkillConfigRow"
+        },
+        {
+          "offset": 152,
+          "name": "cfg_bulletId",
+          "type": "System.String"
+        },
+        {
+          "offset": 160,
+          "name": "cfg_bulletRow",
+          "type": "BulletConfigRow"
+        },
+        {
+          "offset": 168,
+          "name": "rt_maxHp",
+          "type": "System.Single"
+        },
+        {
+          "offset": 172,
+          "name": "rt_atk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 176,
+          "name": "rt_defense",
+          "type": "System.Single"
+        },
+        {
+          "offset": 180,
+          "name": "rt_goldDrop",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 184,
+          "name": "rt_attackSpeed",
+          "type": "System.Single"
+        },
+        {
+          "offset": 188,
+          "name": "rt_range",
+          "type": "System.Single"
+        },
+        {
+          "offset": 192,
+          "name": "rt_isBoss",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 196,
+          "name": "rt_monsterRare",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 200,
+          "name": "rt_showBigHpBar",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 201,
+          "name": "rt_untargetable",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 204,
+          "name": "rt_expDrop",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 208,
+          "name": "rt_moveSpeedFactor",
+          "type": "System.Single"
+        },
+        {
+          "offset": 216,
+          "name": "cfg_monsterType",
+          "type": "System.String"
+        },
+        {
+          "offset": 224,
+          "name": "<IsTower>k__BackingField",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 232,
+          "name": "spriteRenderer",
+          "type": "UnityEngine.SpriteRenderer"
+        },
+        {
+          "offset": 240,
+          "name": "iconSuffix",
+          "type": "System.String"
+        },
+        {
+          "offset": 248,
+          "name": "_spriteHandle",
+          "type": "UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.Sprite>"
+        },
+        {
+          "offset": 272,
+          "name": "_spriteLoaded",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 276,
+          "name": "_spriteLoadVersion",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 280,
+          "name": "cfg_isBoom",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 288,
+          "name": "cfg_passive",
+          "type": "System.String"
+        },
+        {
+          "offset": 296,
+          "name": "cfg_fxPath",
+          "type": "System.String"
+        },
+        {
+          "offset": 304,
+          "name": "cfg_fxPath2",
+          "type": "System.String"
+        },
+        {
+          "offset": 312,
+          "name": "debugShowFormulas",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 320,
+          "name": "dbg_hpFormula",
+          "type": "System.String"
+        },
+        {
+          "offset": 328,
+          "name": "dbg_hpParams",
+          "type": "System.String"
+        },
+        {
+          "offset": 336,
+          "name": "dbg_hpStep",
+          "type": "System.String"
+        },
+        {
+          "offset": 344,
+          "name": "dbg_hpResult",
+          "type": "System.Single"
+        },
+        {
+          "offset": 352,
+          "name": "dbg_atkFormula",
+          "type": "System.String"
+        },
+        {
+          "offset": 360,
+          "name": "dbg_atkParams",
+          "type": "System.String"
+        },
+        {
+          "offset": 368,
+          "name": "dbg_atkStep",
+          "type": "System.String"
+        },
+        {
+          "offset": 376,
+          "name": "dbg_atkResult",
+          "type": "System.Single"
+        },
+        {
+          "offset": 384,
+          "name": "dbg_goldFormula",
+          "type": "System.String"
+        },
+        {
+          "offset": 392,
+          "name": "dbg_goldParams",
+          "type": "System.String"
+        },
+        {
+          "offset": 400,
+          "name": "dbg_goldStep",
+          "type": "System.String"
+        },
+        {
+          "offset": 408,
+          "name": "dbg_goldResult",
+          "type": "System.Int32"
+        }
+      ]
+    }
+  ],
+  "warning": "Names and signatures are not proof of damage semantics or kill/reward ownership."
+}

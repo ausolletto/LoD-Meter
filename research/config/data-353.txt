@@ -1,0 +1,32 @@
+[
+  {
+    "Rarity": 1,
+    "CostGold": 1000,
+    "CostMat": 0,
+    "CostMatCount": 0
+  },
+  {
+    "Rarity": 2,
+    "CostGold": 5000,
+    "CostMat": 0,
+    "CostMatCount": 0
+  },
+  {
+    "Rarity": 3,
+    "CostGold": 10000,
+    "CostMat": 21,
+    "CostMatCount": 1
+  },
+  {
+    "Rarity": 4,
+    "CostGold": 50000,
+    "CostMat": 22,
+    "CostMatCount": 1
+  },
+  {
+    "Rarity": 5,
+    "CostGold": 100000,
+    "CostMat": 23,
+    "CostMatCount": 1
+  }
+]

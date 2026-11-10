@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "taskId": "HR01",
+  "producer": "hr01-session-20261110",
+  "generatedAt": "2026-11-10T02:10:25.837Z",
+  "compatibility": {
+    "buildHashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "addressConvention": "RVA relative to GameAssembly.dll",
+    "evidenceSchema": "Existing mechanics-database finding shape; integration must explicitly review scope.",
+    "calculatorExecutable": false,
+    "componentQueryRequirements": {
+      "includeInactive": true,
+      "queriedScopes": [
+        "own components",
+        "descendants including self",
+        "ancestors including self"
+      ],
+      "positiveControl": "same typed queries against source HeroUnit",
+      "buildHashes": {
+        "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+        "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+      }
+    }
+  },
+  "findings": [
+    {
+      "id": "castle.live-summon-boundaries-7008-7011-7013",
+      "topic": "castle",
+      "status": "confirmed",
+      "gameIds": [
+        7008,
+        7011,
+        7013
+      ],
+      "gameIdNamespace": "SummonUnit._summonId (runtime numeric strings)",
+      "statement": "During the captured lifecycle callbacks for summons7008/7011/7013, Castle Total and EquipmentTotal did not change, and no Castle contributor callback was nested inside the instrumented SummonUnit callbacks. Paired Init-to-OnDisable lifetimes identify actual spawned/despawned instances. This confirms the measured boundaries only; it does not prove all summon-related contributions are absent.",
+      "formula": "For every retained lifecycle callback: after.Total[field]=before.Total[field] and after.EquipmentTotal[field]=before.EquipmentTotal[field].",
+      "condition": "Observed existing lineup; summon7008 sourceHeroId1031,7011 sourceHeroId1014,7013 sourceHeroId1012; Init/OnEnable/OnDisable/RecycleNow instrumented. No forced spawns or gameplay writes.",
+      "evidence": [
+        {
+          "kind": "live-observation",
+          "file": "research/hr01-session-20261110/summon-capture.json"
+        },
+        {
+          "kind": "runtime-metadata",
+          "file": "research/followup-catalog.json",
+          "class": "SummonUnit",
+          "functions": [
+            {
+              "name": "Init",
+              "rva": "0x5d2e70"
+            },
+            {
+              "name": "OnEnable",
+              "rva": "0x5d3690"
+            },
+            {
+              "name": "OnDisable",
+              "rva": "0x5d3540"
+            },
+            {
+              "name": "RecycleNow",
+              "rva": "0x5d3860"
+            }
+          ]
+        },
+        {
+          "kind": "observer-source",
+          "file": "research/hr01-manual-agent.js",
+          "function": "installManualHr01"
+        }
+      ],
+      "conflicts": [
+        "Zero immediate delta is not proof of absent component or absent deferred registration. OnEnable can expose identity retained from a previous pooled lifetime; use post-Init identity and generation for pairing."
+      ],
+      "reproducibleTest": "Keep lineup and gear unchanged and observe combat through Init and OnDisable of each summon ID. Pair object+Init generation, compare all12 pool fields across callbacks, and inspect nested contributor events. Extend with component/caller inspection before a universal exclusion rule.",
+      "calculatorSafe": false
+    },
+    {
+      "id": "castle.summon-component-composition-7008-7011-7013",
+      "topic": "castle",
+      "status": "confirmed",
+      "gameIds": [
+        7008,
+        7011,
+        7013
+      ],
+      "gameIdNamespace": "SummonerConfig.Id; runtime SummonUnit._summonId",
+      "statement": "Sampled summons7008/7011/7013 contain no HeroStatSystem or HeroEquipStatResolver on their own object, inactive-inclusive child hierarchy or parent chain at recorded stages. The same typed queries find both components on their source heroes1031/1014/1012. The sampled7013 Ice Pillar lacks CombatSummonController, whereas7008/7011 have it.",
+      "formula": null,
+      "condition": "Exact build and observed source/skill profiles in summon-profiles.json; post-Init/pre-disable samples for all three and post-controller-Init for7008/7011.",
+      "evidence": [
+        {
+          "kind": "controlled-component-query",
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json"
+        },
+        {
+          "kind": "live-component-query",
+          "file": "research/hr01-session-20261110/component-probe.json"
+        },
+        {
+          "kind": "runtime-metadata",
+          "file": "research/hr01-session-20261110/unity-component-metadata.json",
+          "functions": [
+            "Component.GetComponents0x2ff2c00",
+            "GameObject.GetComponentsInChildren0x2ff7540",
+            "Component.GetComponentsInParent0x2ff2a70"
+          ]
+        }
+      ],
+      "conflicts": [
+        "SummonUnit is also present on an anonymous CaptainController body with empty summonId. Do not equate the component type with a numbered summon or infer captain gear exclusion.",
+        "Samples are not continuous component monitoring and do not cover every prefab or external owner-level effect."
+      ],
+      "reproducibleTest": "Run the component probe during unchanged combat. Require own SummonUnit and positive source-hero HSS/resolver results, then compare typed child/parent queries after initialization and before disable. Repeat for a newly introduced summon ID.",
+      "calculatorSafe": false
+    },
+    {
+      "id": "castle.summon-spawn-callers-7008-7011-7013",
+      "topic": "castle",
+      "status": "confirmed",
+      "gameIds": [
+        7008,
+        7011,
+        7013,
+        103101,
+        101402,
+        101201
+      ],
+      "gameIdNamespace": "SummonerConfig.Id and SkillConfig.GroupId",
+      "statement": "Live callers distinguish three source routes.7008:SkillGroup_103101.SpawnConfiguredSummons→SpawnCombatSummonAt→SetupSummonUnit→SummonUnit.Init.7011:SkillGroup_101402.TrySpawn→same shared route.7013:SkillGroup_101201.SetupSummonFromSummonRow→SetupSummonUnit→SummonUnit.Init.7008/7011 also call CombatSummonController.Init from the shared spawn function. Observed instrumented spawn/setup callbacks preserved Castle pools and had no nested Castle contributor callbacks.",
+      "formula": null,
+      "condition": "Successful sampled spawns in the recorded running lineup; only the explicitly instrumented synchronous scopes are covered.",
+      "evidence": [
+        {
+          "kind": "native-and-live-caller",
+          "file": "research/hr01-session-20261110/native-caller-evidence.json",
+          "callSites": [
+            "0x8992f6",
+            "0x87cb0b",
+            "0x8b916c",
+            "0x5c7804",
+            "0x5c7842",
+            "0x5d6f71"
+          ]
+        },
+        {
+          "kind": "archived-native",
+          "file": "research/native-functions.json",
+          "class": "SummonerStatResolver",
+          "function": "SetupSummonUnit",
+          "rva": "0x5d6bb0",
+          "callSite": "0x5d6f71"
+        },
+        {
+          "kind": "live-scopes",
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json"
+        },
+        {
+          "kind": "disk-byte-verification",
+          "file": "research/hr01-session-20261110/component-validation.json"
+        }
+      ],
+      "conflicts": [
+        "Earlier lifecycle-only observations could not identify spawn callers; these explicit routes supersede that limitation for three profiles only.",
+        "TrySpawnCombatSummon0x5c9010 was instrumented but not exercised by these routes; do not claim its coverage.",
+        "The live Init entry is observer-patched; cited call-site bytes are independently disk-verified."
+      ],
+      "reproducibleTest": "Capture return addresses, containing runtime method names and synchronous scopes for each spawn. Verify E8 targets against the hashed DLL and all pool fields before/after. Retain incomplete startup boundary calls separately from complete chains.",
+      "calculatorSafe": false
+    },
+    {
+      "id": "castle.summon-no-duplicate-owner-gear-observed-profiles",
+      "topic": "castle",
+      "status": "inferred",
+      "gameIds": [
+        7008,
+        7011,
+        7013
+      ],
+      "gameIdNamespace": "SummonerConfig.Id",
+      "statement": "For the observed profiles, each summon should not be assigned another copy of its source hero Castle equipment contribution: sampled summon hierarchies lack the registration components and their observed spawn/lifecycle scopes did not register or alter Castle pools. Owner registration remains separate.",
+      "formula": "additionalSelfCastleEquipmentContribution = 0 for observed compatible profiles only",
+      "condition": "Profiles and component state match summon-profiles.json; build hashes match; no new prefab, deferred component or owner-level contribution path is assumed.",
+      "evidence": [
+        {
+          "kind": "combined-component-and-caller",
+          "file": "research/hr01-session-20261110/summon-profiles.json"
+        }
+      ],
+      "conflicts": [
+        "This remains inferred as a continuous simulation rule; evidence confirms sampled component state and observed callbacks, not every future/deferred path."
+      ],
+      "reproducibleTest": "Hold owner gear fixed and compare one versus multiple summons with complete spawn/disable and deferred contributor coverage. Any matching registration or added HSS/resolver invalidates the zero-self-contribution profile.",
+      "calculatorSafe": false
+    },
+    {
+      "id": "castle.hr01-flame-gem-test-source",
+      "topic": "castle",
+      "status": "confirmed",
+      "gameIds": [
+        31,
+        30000031,
+        100,
+        7003
+      ],
+      "gameIdNamespace": "TreasureConfig.Id, OtherSkillConfig.GroupId/Id, SummonerConfig.Id",
+      "statement": "The save/configuration/native handler identify treasure31 and a guarded30000031 queue path. The completed trial did not exercise that queue or capture summon7003, so suitability as a currently functioning live summon source is unverified. Native handler existence alone does not prove activation. Follow-up flame-success-result.json confirms live activation for the second trial; the first trial remains inconclusive.",
+      "formula": "1+max(0,PassiveSkillDispatcher.GetGlobalSummonCountBonus())",
+      "condition": "TreasureManager exists and byte at manager+0x28 is nonzero. TryGetEquippedSlot(31,out slot)0x816620 returns true. Both FireGem static guard bytes at+0 and+1 are zero. Referenced battle-state static byte at+8 is nonzero; semantic field name is not independently resolved here.",
+      "evidence": [
+        {
+          "kind": "read-only-save-and-config",
+          "file": "research/hr01-session-20261110/summon-inventory.json"
+        },
+        {
+          "kind": "native",
+          "file": "research/hr01-session-20261110/treasure-source-native.json",
+          "class": "TreasureSkillFireGem30000031",
+          "function": "OnBattleStarted",
+          "rva": "0x97d1f0",
+          "queueCall": "0x97d4bb"
+        },
+        {
+          "kind": "test-protocol-and-validation",
+          "file": "research/hr01-session-20261110/flame-test-plan.json"
+        },
+        {
+          "kind": "live-trial-conflict",
+          "file": "research/hr01-session-20261110/flame-trial-result.json"
+        },
+        {
+          "kind": "bounded-live-fixture",
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seqRange": [
+            2415,
+            2592
+          ]
+        }
+      ],
+      "conflicts": [
+        "The English label comes from archived localization; numeric IDs and native code determine the test source.",
+        "Owned gear called Summon/Advanced Summoning is described as modifying count, not a proven new elemental-spawn trigger. Do not substitute it for Flame Gem.",
+        "A new battle is requested to exercise the guarded opening handler; simply equipping during an existing battle is not equivalent.",
+        "The initial observer recorded neither TreasureManager.Equip arguments nor TryGetEquippedSlot result. It cannot identify which gate rejected the request.",
+        "User-reported fire visuals and the UI damage description are retained as conflicting evidence, not proof of runtime summonId7003.",
+        "Loaded TreasureManager config still maps31 to30000031; current data were read after restoration, not during the equip.",
+        "No Castle eligibility conclusion can be made for7003."
+      ],
+      "reproducibleTest": "Finish or leave current combat. In Treasures, replace Gilded Coin Pouch (ID2, currently fifth slot) with Flame Gem (ID31). Leave the other four treasures unchanged. Wait5seconds outside combat with Flame Gem equipped. Start a fresh ordinary battle of the same type used before; let it run60seconds. Keep lineup, unit gear and talents unchanged. Note whether Fire Elementals appeared and whether there were multiple; exact count is not required to match1 because global summon count bonuses remain active. Leave or finish combat, restore Gilded Coin Pouch in the same treasure slot, and wait5seconds. Report completion and any missing spawn or unexpected UI restriction.",
+      "calculatorSafe": false
+    },
+    {
+      "id": "castle.flame-gem-trial-no-spawn",
+      "topic": "castle",
+      "status": "confirmed",
+      "gameIds": [
+        31,
+        30000031,
+        7003
+      ],
+      "gameIdNamespace": "TreasureConfig.Id, OtherSkillConfig.GroupId, SummonerConfig.Id",
+      "statement": "During the captured trial, FireGem.OnBattleStarted executed but no opening summon request or summon7003 lifecycle event was recorded. Only7008/7011/7013 numbered summon calls were observed. This confirms a negative observation, not that Flame Gem universally cannot summon or that its fire-damage effect is proven.",
+      "formula": null,
+      "condition": "Recorded trial window and instrumented callbacks only; exact equipped treasure ID and failed native gate were not captured.",
+      "evidence": [
+        {
+          "kind": "live-test",
+          "file": "research/hr01-session-20261110/flame-trial-result.json"
+        },
+        {
+          "kind": "loaded-runtime-config",
+          "file": "research/hr01-session-20261110/flame-conflict-runtime.json"
+        }
+      ],
+      "conflicts": [
+        "The initial observer recorded neither TreasureManager.Equip arguments nor TryGetEquippedSlot result. It cannot identify which gate rejected the request.",
+        "User-reported fire visuals and the UI damage description are retained as conflicting evidence, not proof of runtime summonId7003.",
+        "Loaded TreasureManager config still maps31 to30000031; current data were read after restoration, not during the equip.",
+        "No Castle eligibility conclusion can be made for7003."
+      ],
+      "reproducibleTest": "Observe TreasureManager.Equip(slotIndex,treasureId) and TryGetEquippedSlot31; equip UI Flame Gem out of combat, keep it equipped for inspection and capture exact tooltip. Only then retry battle with all gate values logged.",
+      "calculatorSafe": false
+    },
+    {
+      "topic": "castle",
+      "gameIds": [
+        31,
+        30000031,
+        7003
+      ],
+      "gameIdNamespace": "TreasureConfig.Id, OtherSkillConfig.GroupId, SummonerConfig.Id",
+      "evidence": [
+        {
+          "kind": "bounded-live-fixture",
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seqRange": [
+            2415,
+            2592
+          ]
+        },
+        {
+          "kind": "native",
+          "file": "research/hr01-session-20261110/treasure-source-native.json",
+          "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+          "rva": "0x97d1f0",
+          "callSite": "0x97d4bb",
+          "target": "0x5c5cb0"
+        }
+      ],
+      "conflicts": [
+        "First complete paired battle only. Later samples include generation0 and missing Init coverage; do not claim continuous coverage for the full user-reported60seconds.",
+        "SourceHero is null; typed positive controls are from earlier hero-owned summon probes, not this ownerless object.",
+        "Unrelated contributor key -2200452 changes total HP points by30 between the two spawns (seq2421/2441); equipment pool stays unchanged. Only within-callback pool comparisons support the zero direct-delta claim.",
+        "Pre-disable sample is before OnDisable, not a measured post-disable pool result.",
+        "First failed trial remains valid negative evidence with unknown gate failure. Tooltip fire-damage-only report does not establish exclusivity or fire damage formula.",
+        "Global exclusion of other summon routes, deferred owner-level contributions and intrinsic lifetime are unverified."
+      ],
+      "calculatorSafe": false,
+      "reproducibleTest": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+      "id": "castle.flame-gem-live-source-7003",
+      "status": "confirmed",
+      "statement": "Treasure31 was equipped in slot4; the successful battle-start check queued group30000031 requesting two7003 summons. Two distinct7003 objects with null sourceHero traversed the shared spawn/setup/init route.",
+      "formula": "requestedCount = 1 + max(0, GetGlobalSummonCountBonus()); observed requestedCount=2",
+      "condition": "TreasureManager exists and IsInited; TryGetEquippedSlot(31) true; !_spawnedThisBattle; !_spawnInProgress; WaveSpawner.InWave. Observed states satisfy these gates; source of global count bonus is not isolated."
+    },
+    {
+      "topic": "castle",
+      "gameIds": [
+        31,
+        30000031,
+        7003
+      ],
+      "gameIdNamespace": "TreasureConfig.Id, OtherSkillConfig.GroupId, SummonerConfig.Id",
+      "evidence": [
+        {
+          "kind": "bounded-live-fixture",
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seqRange": [
+            2415,
+            2592
+          ]
+        },
+        {
+          "kind": "native",
+          "file": "research/hr01-session-20261110/treasure-source-native.json",
+          "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+          "rva": "0x97d1f0",
+          "callSite": "0x97d4bb",
+          "target": "0x5c5cb0"
+        }
+      ],
+      "conflicts": [
+        "First complete paired battle only. Later samples include generation0 and missing Init coverage; do not claim continuous coverage for the full user-reported60seconds.",
+        "SourceHero is null; typed positive controls are from earlier hero-owned summon probes, not this ownerless object.",
+        "Unrelated contributor key -2200452 changes total HP points by30 between the two spawns (seq2421/2441); equipment pool stays unchanged. Only within-callback pool comparisons support the zero direct-delta claim.",
+        "Pre-disable sample is before OnDisable, not a measured post-disable pool result.",
+        "First failed trial remains valid negative evidence with unknown gate failure. Tooltip fire-damage-only report does not establish exclusivity or fire damage formula.",
+        "Global exclusion of other summon routes, deferred owner-level contributions and intrinsic lifetime are unverified."
+      ],
+      "calculatorSafe": false,
+      "reproducibleTest": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+      "id": "castle.summon-components-7003",
+      "status": "confirmed",
+      "statement": "Two captured7003 lifecycles have CombatSummonController and no HeroStatSystem or HeroEquipStatResolver on self/descendants/ancestors at three sampled stages. Selected spawn/setup callbacks preserve Castle pools and contain no Castle contributor callback.",
+      "formula": null,
+      "condition": "Only the six samples and selected callbacks in the bounded fixture; no whole-battle constant-pool or post-disable claim."
+    },
+    {
+      "topic": "castle",
+      "gameIds": [
+        31,
+        30000031,
+        7003
+      ],
+      "gameIdNamespace": "TreasureConfig.Id, OtherSkillConfig.GroupId, SummonerConfig.Id",
+      "evidence": [
+        {
+          "kind": "bounded-live-fixture",
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seqRange": [
+            2415,
+            2592
+          ]
+        },
+        {
+          "kind": "native",
+          "file": "research/hr01-session-20261110/treasure-source-native.json",
+          "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+          "rva": "0x97d1f0",
+          "callSite": "0x97d4bb",
+          "target": "0x5c5cb0"
+        }
+      ],
+      "conflicts": [
+        "First complete paired battle only. Later samples include generation0 and missing Init coverage; do not claim continuous coverage for the full user-reported60seconds.",
+        "SourceHero is null; typed positive controls are from earlier hero-owned summon probes, not this ownerless object.",
+        "Unrelated contributor key -2200452 changes total HP points by30 between the two spawns (seq2421/2441); equipment pool stays unchanged. Only within-callback pool comparisons support the zero direct-delta claim.",
+        "Pre-disable sample is before OnDisable, not a measured post-disable pool result.",
+        "First failed trial remains valid negative evidence with unknown gate failure. Tooltip fire-damage-only report does not establish exclusivity or fire damage formula.",
+        "Global exclusion of other summon routes, deferred owner-level contributions and intrinsic lifetime are unverified."
+      ],
+      "calculatorSafe": false,
+      "reproducibleTest": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+      "id": "castle.summon-self-contribution-7003",
+      "status": "inferred",
+      "statement": "Observed ownerless7003 profile appears to add no direct Castle equipment contribution. Keep this conditional inference disabled for automatic calculator rules.",
+      "formula": "selfEquipmentContribution = 0 (conditional inferred profile)",
+      "condition": "Same build, component profile and creation route; does not suppress independent hero/global contributions."
+    }
+  ],
+  "unknowns": [
+    {
+      "id": "castle.damaged-maxhp-live",
+      "status": "unverified",
+      "reason": "Combat roster lock and no captured maxHP change starting below full HP.",
+      "evidence": "research/hr01-natural-damaged-test.json"
+    },
+    {
+      "id": "castle.summon-global-eligibility",
+      "status": "unverified",
+      "question": "Other summon IDs, gear-triggered/ownerless routes, deferred component changes and owner-level effects remain unverified.",
+      "resolvingTest": "Controlled spawn from one identified gear/talent elemental summon while deployed hero gear is fixed; record numeric ID, creator route and lifecycle/component probes. Do not change an item and compare Castle totals without accounting for the item itself."
+    },
+    {
+      "id": "castle.flame-gem-source-conflict",
+      "status": "unverified",
+      "question": "Item31 activation is resolved by the second trial. Why the first trial did not queue and how the reported fire-damage tooltip relates to this handler remain unverified.",
+      "resolvingTest": "Matched ID2 baseline, then31 repeat only if a gate fails; record exact tooltip separately."
+    }
+  ],
+  "validation": {
+    "errors": 0,
+    "archivedRvasMatched": 4,
+    "pairedLifetimes": 421,
+    "totalAndEquipmentUnchanged": true,
+    "nestedContributorEvents": 0,
+    "componentAndCallerValidation": "research/hr01-session-20261110/component-validation.json",
+    "componentSamples": 48,
+    "typedPositiveControlSamples": 24,
+    "flame7003": {
+      "observerErrors": [],
+      "pairedObjects": 2,
+      "componentSamples": 6,
+      "poolPreservingCalls": 12,
+      "nestedContributorCallbacks": 0
+    }
+  },
+  "integrationNotes": [
+    "Preserve existing confirmed native binary32 HP/mitigation helpers.",
+    "Do not turn this observation into a universal summon exclusion rule.",
+    "This session does not write shared mechanics databases after parallel-session coordination instruction."
+  ],
+  "tests": {
+    "command": "node --test research/hr01-session-20261110/validate-components.test.mjs",
+    "passed": 5,
+    "failed": 0,
+    "recordedAt": "2026-11-10T01:46:29.566Z",
+    "containingMethodChecksPassed": 6
+  }
+}

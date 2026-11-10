@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "taskId": "HR01",
+  "compatibility": {
+    "buildHashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "addressConvention": "RVA relative to GameAssembly.dll",
+    "evidenceSchema": "Existing mechanics-database finding shape; integration must explicitly review scope.",
+    "calculatorExecutable": false,
+    "componentQueryRequirements": {
+      "includeInactive": true,
+      "queriedScopes": [
+        "own components",
+        "descendants including self",
+        "ancestors including self"
+      ],
+      "positiveControl": "same typed queries against source HeroUnit",
+      "buildHashes": {
+        "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+        "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+      }
+    }
+  },
+  "profiles": [
+    {
+      "summonId": 7008,
+      "sourceHeroId": 1031,
+      "skillGroupId": 103101,
+      "componentSamples": 18,
+      "stages": [
+        "post-init",
+        "post-controller-init",
+        "pre-disable"
+      ],
+      "heroStatSystemPresent": false,
+      "equipmentResolverPresent": false,
+      "combatSummonControllerPresent": true,
+      "selfEquipmentContribution": {
+        "value": 0,
+        "status": "inferred",
+        "scope": "Observed compatible spawn profile only; absence of native registration components plus zero observed boundary/caller deltas. Not a universal rule for the summon ID across modifications."
+      },
+      "evidence": [
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 137,
+          "stage": "post-init",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 141,
+          "stage": "post-controller-init",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 147,
+          "stage": "post-init",
+          "object": "0x2012c83e120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 151,
+          "stage": "post-controller-init",
+          "object": "0x2012c83e120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 172,
+          "stage": "pre-disable",
+          "object": "0x2014af90b40",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 173,
+          "stage": "pre-disable",
+          "object": "0x2012d6a2120",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 235,
+          "stage": "post-init",
+          "object": "0x2014af90c60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 239,
+          "stage": "post-controller-init",
+          "object": "0x2014af90c60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 250,
+          "stage": "pre-disable",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 75,
+          "stage": "post-init",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 79,
+          "stage": "post-controller-init",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 85,
+          "stage": "post-init",
+          "object": "0x2014af90c60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 89,
+          "stage": "post-controller-init",
+          "object": "0x2014af90c60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 105,
+          "stage": "pre-disable",
+          "object": "0x2014af90b40",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 106,
+          "stage": "pre-disable",
+          "object": "0x2012c83e120",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 239,
+          "stage": "pre-disable",
+          "object": "0x2012c83e240",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 243,
+          "stage": "post-init",
+          "object": "0x2012d6a2120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 247,
+          "stage": "post-controller-init",
+          "object": "0x2012d6a2120",
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "summonId": 7011,
+      "sourceHeroId": 1014,
+      "skillGroupId": 101402,
+      "componentSamples": 18,
+      "stages": [
+        "pre-disable",
+        "post-init",
+        "post-controller-init"
+      ],
+      "heroStatSystemPresent": false,
+      "equipmentResolverPresent": false,
+      "combatSummonControllerPresent": true,
+      "selfEquipmentContribution": {
+        "value": 0,
+        "status": "inferred",
+        "scope": "Observed compatible spawn profile only; absence of native registration components plus zero observed boundary/caller deltas. Not a universal rule for the summon ID across modifications."
+      },
+      "evidence": [
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 8,
+          "stage": "pre-disable",
+          "object": "0x20270c50360",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 9,
+          "stage": "pre-disable",
+          "object": "0x2014b343c60",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 10,
+          "stage": "pre-disable",
+          "object": "0x2026fccd360",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 15,
+          "stage": "post-init",
+          "object": "0x202708bc120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 19,
+          "stage": "post-controller-init",
+          "object": "0x202708bc120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 25,
+          "stage": "post-init",
+          "object": "0x2012ed62d80",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 29,
+          "stage": "post-controller-init",
+          "object": "0x2012ed62d80",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 35,
+          "stage": "post-init",
+          "object": "0x20187226b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 39,
+          "stage": "post-controller-init",
+          "object": "0x20187226b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 4,
+          "stage": "post-init",
+          "object": "0x2014b343b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 8,
+          "stage": "post-controller-init",
+          "object": "0x2014b343b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 14,
+          "stage": "post-init",
+          "object": "0x20270c50360",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 18,
+          "stage": "post-controller-init",
+          "object": "0x20270c50360",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 24,
+          "stage": "post-init",
+          "object": "0x2012e3b2d80",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 28,
+          "stage": "post-controller-init",
+          "object": "0x2012e3b2d80",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 102,
+          "stage": "pre-disable",
+          "object": "0x2012ed62c60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 107,
+          "stage": "pre-disable",
+          "object": "0x202707aeea0",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 108,
+          "stage": "pre-disable",
+          "object": "0x202703796c0",
+          "generation": 0
+        }
+      ]
+    },
+    {
+      "summonId": 7013,
+      "sourceHeroId": 1012,
+      "skillGroupId": 101201,
+      "componentSamples": 12,
+      "stages": [
+        "post-init",
+        "pre-disable"
+      ],
+      "heroStatSystemPresent": false,
+      "equipmentResolverPresent": false,
+      "combatSummonControllerPresent": false,
+      "selfEquipmentContribution": {
+        "value": 0,
+        "status": "inferred",
+        "scope": "Observed compatible spawn profile only; absence of native registration components plus zero observed boundary/caller deltas. Not a universal rule for the summon ID across modifications."
+      },
+      "evidence": [
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 5,
+          "stage": "post-init",
+          "object": "0x2012ef6db40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 11,
+          "stage": "pre-disable",
+          "object": "0x2012e9c7ea0",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 67,
+          "stage": "pre-disable",
+          "object": "0x2012ef6db40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 100,
+          "stage": "pre-disable",
+          "object": "0x2014b2f4240",
+          "generation": 0
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 156,
+          "stage": "post-init",
+          "object": "0x2012ef6da20",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe.json",
+          "seq": 161,
+          "stage": "post-init",
+          "object": "0x2014b2f4360",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 94,
+          "stage": "post-init",
+          "object": "0x2014b2f4480",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 99,
+          "stage": "post-init",
+          "object": "0x2012e9c7b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 103,
+          "stage": "pre-disable",
+          "object": "0x2012e9c7b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 127,
+          "stage": "post-init",
+          "object": "0x2012e9c7d80",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 309,
+          "stage": "pre-disable",
+          "object": "0x2012ef6dc60",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/component-probe-positive-controls.json",
+          "seq": 310,
+          "stage": "pre-disable",
+          "object": "0x2012e9c7ea0",
+          "generation": 1
+        }
+      ]
+    },
+    {
+      "summonId": 7003,
+      "sourceHeroId": null,
+      "treasureId": 31,
+      "skillGroupId": 30000031,
+      "componentSamples": 6,
+      "stages": [
+        "post-init",
+        "post-controller-init",
+        "pre-disable"
+      ],
+      "heroStatSystemPresent": false,
+      "equipmentResolverPresent": false,
+      "combatSummonControllerPresent": true,
+      "selfEquipmentContribution": {
+        "value": 0,
+        "status": "inferred",
+        "scope": "Observed ownerless FireGem route only; not enabled automatically."
+      },
+      "evidence": [
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2431,
+          "stage": "post-init",
+          "object": "0x2012da91b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2435,
+          "stage": "post-controller-init",
+          "object": "0x2012da91b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2462,
+          "stage": "post-init",
+          "object": "0x2026c915120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2466,
+          "stage": "post-controller-init",
+          "object": "0x2026c915120",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2591,
+          "stage": "pre-disable",
+          "object": "0x2012da91b40",
+          "generation": 1
+        },
+        {
+          "file": "research/hr01-session-20261110/flame-success-result.json",
+          "seq": 2592,
+          "stage": "pre-disable",
+          "object": "0x2026c915120",
+          "generation": 1
+        }
+      ]
+    }
+  ],
+  "consumerPolicy": "Empirical profiles for evidence-aware simulator integration. The inferred zero-self-contribution rule is not enabled as globally calculatorSafe; preserve unknown routes and owner contributions."
+}

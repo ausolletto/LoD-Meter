@@ -1,0 +1,15 @@
+{
+  "taskId": "HR01",
+  "status": "starting",
+  "pid": 36416,
+  "startedAt": "2026-11-10T03:03:05.274Z",
+  "autoStopAt": "2026-11-10T03:23:05.274Z",
+  "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T03-03-05-274Z.ndjson",
+  "sourceSha256": "bb200709a40aa7b6b5b91a4cc0fa7d5c2f33514b215589ad5d04c4bb27192046",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "events": 0,
+  "errors": []
+}

@@ -1,0 +1,23 @@
+name: Offline research diagnostics
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run test:diagnostics
+      # Explicit inert paths only. Full raw-archive validation remains a local,
+      # hash-gated check; no game adapter or live observer is run by this job.
+      - run: node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs research/hr02-investigation/telemetry-proposal/tests/hr02-telemetry.test.mjs

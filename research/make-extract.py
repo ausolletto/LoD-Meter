@@ -1,0 +1,2 @@
+import pathlib
+p=pathlib.Path('research/extract-config.py');s=p.read_text();s=s.replace("for bundle in root.glob('defaultlocalgroup*'):","for bundle in [root.parents[2]/'data.unity3d']:");s=s.replace("target=out/(str(obj.path_id)+'.txt')","target=out/('data-'+str(obj.path_id)+'.txt')");s=s.replace("'research/config-manifest.json'","'research/data-config-manifest.json'");p=pathlib.Path('research/extract-data.py');p.write_text(s)

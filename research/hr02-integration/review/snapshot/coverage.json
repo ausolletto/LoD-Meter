@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 1,
+  "notCaptureComplete": true,
+  "coverage": [
+    {
+      "stage": "process-entry",
+      "status": "partial",
+      "requiredSignals": [
+        "RCX target",
+        "XMM1 requested float and raw bits",
+        "R8B critical",
+        "remaining signature arguments",
+        "HP before and after",
+        "parent/child hit IDs"
+      ],
+      "planSites": [
+        "process-hit"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "equipment",
+      "status": "partial",
+      "requiredSignals": [
+        "branch at 0x583cba/0x583cdd",
+        "source pointer",
+        "native returned multiplier",
+        "amount before/after multiply"
+      ],
+      "planSites": [
+        "equipment-call",
+        "equipment-result",
+        "equipment-join"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "weapon-hit-effects",
+      "status": "partial",
+      "requiredSignals": [
+        "direct/ignore/context gates",
+        "source and target pointers",
+        "resolved element",
+        "returned RAX struct raw 24 bytes",
+        "first float used at 0x583e1f",
+        "selected skill group/config row",
+        "Fire Mark membership, target mark and eligibility",
+        "WeaponSkillFireIceRuntime.PrepareHit at 0x98e2c0 actual arguments/result"
+      ],
+      "planSites": [
+        "weapon-hit-call",
+        "weapon-hit-result",
+        "weapon-hit-multiply",
+        "weapon-hit-after"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "late-crit",
+      "status": "partial",
+      "requiredSignals": [
+        "incoming critical flag",
+        "guaranteed-crit and ShouldForceCrit branch results",
+        "actual hero and element",
+        "native crit multiplier",
+        "fallback branch 0x583f7c",
+        "amount before/after and resulting critical flag"
+      ],
+      "planSites": [
+        "late-crit-test",
+        "late-crit-result",
+        "late-crit-after",
+        "late-crit-fallback"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "lightning-link",
+      "status": "partial",
+      "requiredSignals": [
+        "target",
+        "resolved element",
+        "mark source and membership",
+        "returned multiplier",
+        "amount before/after"
+      ],
+      "planSites": [
+        "lightning-link-call",
+        "lightning-link-result",
+        "lightning-link-after"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "falcon-eye",
+      "status": "partial",
+      "requiredSignals": [
+        "source",
+        "target",
+        "read-only/preparation suppression gate at 0x584002",
+        "returned multiplier",
+        "amount before/after"
+      ],
+      "planSites": [
+        "falcon-suppression-test",
+        "falcon-call",
+        "falcon-result",
+        "falcon-join"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "resolve-entry",
+      "status": "partial",
+      "requiredSignals": [
+        "actual raw amount",
+        "debug vs non-debug path",
+        "actual result",
+        "ignore-amplification bypass"
+      ],
+      "planSites": [
+        "resolve",
+        "pipeline",
+        "debug-resolve",
+        "resolve-result"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "flying-training",
+      "status": "partial",
+      "requiredSignals": [
+        "monsterTypeCode at target+0x330",
+        "isFlying separately",
+        "IsDamageTransfer",
+        "AttributeValueManager.GetFlyingDamagePercent at 0xb4ef00 actual return",
+        "amount before/after",
+        "branch taken; do not derive type from damage/HP"
+      ],
+      "planSites": [
+        "flying-type",
+        "transfer-result",
+        "flying-percent-return",
+        "flying-factor-join",
+        "flying-multiply",
+        "flying-after"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "incoming-vulnerability",
+      "status": "partial",
+      "requiredSignals": [
+        "actual amount on entry and exit",
+        "Tear 0xa10f70 entry/exit and buff 100008 state",
+        "Paralysis 0xa19f10 entry/exit and buff 100013 state",
+        "Missile Mark 0x8455c0 actual context and percent",
+        "stage order and nested invocation IDs"
+      ],
+      "planSites": [
+        "incoming",
+        "tear",
+        "paralysis",
+        "missile-mark"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "death-gaze",
+      "status": "partial",
+      "requiredSignals": [
+        "actual amount in/out",
+        "IsEquipped result at 0x97accf",
+        "runtime enable gate at 0x97acfd",
+        "target instance ID from native call at 0x97adb6",
+        "marked instance ID and comparison at 0x97adc9",
+        "resolver 0x94ee00 actual result at 0x97adf0",
+        "config group 30000003 and row 78/version",
+        "mark changes/refresh and exact branch outcome"
+      ],
+      "planSites": [
+        "death-gaze",
+        "gaze-equipped-result",
+        "gaze-runtime-gate",
+        "gaze-target-instance",
+        "gaze-mark-compare",
+        "gaze-percent-return",
+        "gaze-multiply",
+        "gaze-applied-result"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "positive-clamp",
+      "status": "partial",
+      "requiredSignals": [
+        "XMM0 actual input/output and raw float bits",
+        "record zero/negative inputs without inventing damage"
+      ],
+      "planSites": [
+        "shared-positive-clamp"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "frozen",
+      "status": "partial",
+      "requiredSignals": [
+        "actual amount in/out",
+        "buff 100011 state at this stage",
+        "talent 64 eligibility",
+        "resolved percent points vs 20-point fallback",
+        "state changes since Process entry"
+      ],
+      "planSites": [
+        "frozen",
+        "frozen-config-fallback",
+        "frozen-percent",
+        "frozen-multiply",
+        "frozen-applied-result"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "post-resolver",
+      "status": "partial",
+      "requiredSignals": [
+        "each transformation before/after at calls 0x5841fa, 0x584240, 0x5842f5",
+        "BuffBossDamageLimit.ClampActive 0x8c4ec0 in/out",
+        "boss ratio cap getter 0xce3f10",
+        "boss classification and maxHP",
+        "ignore shield/transfer flags",
+        "nested hit IDs"
+      ],
+      "planSites": [
+        "buff-a-call",
+        "buff-a-result",
+        "buff-b-call",
+        "buff-b-result",
+        "buff-byref-call",
+        "buff-byref-result",
+        "boss-clamp-call",
+        "boss-clamp-result",
+        "boss-ratio-result",
+        "boss-ratio-cap"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "hp-commit",
+      "status": "partial",
+      "requiredSignals": [
+        "HP before native subtraction",
+        "XMM1 requested amount",
+        "float32 result of subtraction",
+        "HP after zero clamp",
+        "spawnSerial before/after",
+        "whole-hit inclusive delta",
+        "exact child-inclusive deltas counted once",
+        "final exclusive delta"
+      ],
+      "planSites": [
+        "hp-subtract",
+        "hp-stored-before-clamp",
+        "hp-after-clamp"
+      ],
+      "unknownsMustRemainExplicit": true
+    },
+    {
+      "stage": "other-routes",
+      "status": "partial",
+      "requiredSignals": [
+        "native entry and return address",
+        "actual requested amount",
+        "source API or method identity",
+        "Process hitId even without Commit",
+        "explicit owner/source context and origin IDs",
+        "no fabricated PreparedHit"
+      ],
+      "planSites": [],
+      "unknownsMustRemainExplicit": true
+    }
+  ],
+  "blockers": [
+    "No live adapter supplied: Windows x64 XMM extraction, midpoint context and memory-only context/lifetime readers require independent validation.",
+    "Adjacent sites are observation addresses, not independent detour slots: a future adapter must prove non-overlapping instrumentation and preserve all registers/flags. Naive Interceptor.attach at every site is not approved.",
+    "Fire Mark selected config/equip/mark identity and helper 0x98e2c0 body are unavailable; raw returned HitEffects is observable but ownership/eligibility remains unknown.",
+    "Context merge/restore 0xce8bd0, detailed buff/talent eligibility and mark-change events outside a Process span are not reconstructed.",
+    "Wrapper 0x58d5d0 entry and interface route resolution are not byte-pinned here; Process return RVA is captured but API naming remains unresolved.",
+    "No definitive skipped-branch events: absent stage observations remain unknown; joins and executed sites are retained.",
+    "Installation-window / preexisting native frames and non-Process damage routes require coverage validation."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "file": "research/attribution2-validation-1794272008025.ndjson",
+  "damageEvents": 20715,
+  "totalDamage": 23744358919.359375,
+  "oldUnknownDamage": 54710296.25,
+  "newUnknownDamage": 29106572.25,
+  "recoveredDamage": 25603724,
+  "recoveredEvents": 1,
+  "changedKnownOwners": 0,
+  "loss": [],
+  "owners": [
+    "1014"
+  ]
+}

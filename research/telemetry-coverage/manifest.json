@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T03:18:09.438Z",
+  "builder": {
+    "file": "research/telemetry-coverage/build.mjs",
+    "sha256": "d3399bb5aa78726afc68278b709b8e0948d3b94683b122442e85b5b76cec2f65"
+  },
+  "inputs": {
+    "live-agent.js": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+    "attribution-hooks.js": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d",
+    "recovery-hooks.js": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+    "defense-agent.js": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86",
+    "capture.mjs": "9f400314ba63591cab36759dfc3b44079a3686646fccf50758d79bdcb14fc620",
+    "recording.mjs": "0327bc57641db071d7008c97e829c65275148eb7dbecedd90b2b116420a15174",
+    "meter.mjs": "4493c8e74ed91d9fb9adb029a23d381d3a888b2503a962b1fe4391b131ca03e0",
+    "EVENT_SCHEMA.md": "98c42a51a604616b58f5a1485a5ef1fd9053f98f82591b0e7fa3d80f57e3b3a3",
+    "research/combat-research-agent.js": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+    "research/combat-probe.mjs": "40ae55e7caff14e47c0f0b4bd056be46961146213efa828d22eb4729be7b36fc",
+    "research/test-matrices.json": "234c4fd38e80ad245f093b96cb4994b323960b637d6c44789e13c05703bff68f",
+    "samples/live-restoration-events.json": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845",
+    "samples/live-mechanics-snapshots.json": "9f0685b870acede73db37e75a22c0f602e56275d8b70c11dc060a99e429b7739",
+    "samples/poison-credits-verified.ndjson": "9f7863b97a230ee7342b534508bd1bec168428cd926e8c3a43eead84bda3c027",
+    "samples/captain-ownership-verified.ndjson": "9c563e62dbbd3d241793d009fecbda1dec33bffdab72e34cba81e7f87b341403",
+    "samples/poison-residual-ownerless.ndjson": "fab112e26b0fd8a8f2e649e53160ef4a25fc4f1f3e6eb48d5475bc845cfdc57e",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/config-tables.json": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49"
+  },
+  "files": [
+    {
+      "file": "research/telemetry-coverage/REPORT.md",
+      "bytes": 12310,
+      "sha256": "b5d2218b97b3e7b9a0eda5b1a1dcb0053c6263a2c5b86587407dbf139d958a5d"
+    },
+    {
+      "file": "research/telemetry-coverage/checklist.md",
+      "bytes": 389858,
+      "sha256": "e0388db705f8bc94f6755a8cba1b515c433010fece8f696a306ec793570c13c0"
+    },
+    {
+      "file": "research/telemetry-coverage/coverage.json",
+      "bytes": 571389,
+      "sha256": "153f5596e313e2b2412a27863f948b222bca7f3c1a8e2260e2377e2860363430"
+    },
+    {
+      "file": "research/telemetry-coverage/signal-catalog.json",
+      "bytes": 122678,
+      "sha256": "924fc8805d2808d3cea01a4bcbc23c3b28c7f4a49f7378e350a5ab33eed6c4fe"
+    },
+    {
+      "file": "research/telemetry-coverage/sample-field-inventory.json",
+      "bytes": 13071,
+      "sha256": "76fe9ec730fb75e88b27941e6410b1f68b3a7f474fbd5617351938f846e36a92"
+    },
+    {
+      "file": "research/telemetry-coverage/proposed-contracts.json",
+      "bytes": 2992,
+      "sha256": "4f30746c3efc205990d806e70f3d83919a5adc7f5f581916ce4b4e769c58b8aa"
+    },
+    {
+      "file": "research/telemetry-coverage/validation.json",
+      "bytes": 5269,
+      "sha256": "9cb889811c46889d066b0540beed94dc7a89c761c3a6439774d762546c4f27c5"
+    }
+  ],
+  "scope": "Offline coverage audit only; no reserved session, hooks, active save, live capture or checkpoint writes."
+}

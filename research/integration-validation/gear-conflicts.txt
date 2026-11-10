@@ -1,0 +1,20 @@
+node:fs:561
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open 'C:\Users\<USER>\Documents\ChatGPT\Legend of Defenders\integration\lod-meter-research-2026-11-10\research\preset-catalog.json'
+    at Object.openSync (node:fs:561:18)
+    at Object.readFileSync (node:fs:445:35)
+    at src (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/gear-description-conflicts/build.mjs:3:231)
+    at read (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/gear-description-conflicts/build.mjs:4:29)
+    at file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/gear-description-conflicts/build.mjs:6:189
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\preset-catalog.json'
+}
+
+Node.js v22.21.0

@@ -1,0 +1,58 @@
+{
+  "createdAt": "2026-11-10T00:43:49.737Z",
+  "jsonValid": [
+    "MECHANICS_EVIDENCE.json",
+    "RESEARCH_PROGRESS.json",
+    "research/checkpoint-native-index.json",
+    "research/checkpoint-id-catalog.json"
+  ],
+  "existingFilesChecked": 189,
+  "existingFileChangesDuringGeneration": [],
+  "checks": {
+    "all54FindingsCopied": true,
+    "allGearRecordsCopied": true,
+    "tenTasks": true,
+    "allTaskFindingsResolve": true,
+    "allNativePackageRvasResolve": true,
+    "existingFilesUnchanged": true
+  },
+  "files": [
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\RESEARCH_CHECKPOINT.md",
+      "sha256": "503895d9b90e0762e54443cd54cfcaada28cbbd8a49edb11be5d86442695dbac",
+      "bytes": 61317
+    },
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\MECHANICS_EVIDENCE.json",
+      "sha256": "9e70ebc9f2c9318e42a820ae60e160ce2e085329126c382c5bac7bcb22e01bb3",
+      "bytes": 949464
+    },
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\HIGH_REASONING_TASKS.md",
+      "sha256": "d73256b9330096eed5dce1e1d8a268b2187600a1f7a10f88bcbedc7ba4d446d0",
+      "bytes": 56458
+    },
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\RESEARCH_PROGRESS.json",
+      "sha256": "fca466381cd2c869e349d88b2f9651e0838f589ece62c1a5c407cc1e1752b413",
+      "bytes": 15022
+    },
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\checkpoint-native-index.json",
+      "sha256": "77ad3c11a1dd3051a9eb4973a1a7076a19d4ade8880b5d52261fefd530e40f22",
+      "bytes": 1711733
+    },
+    {
+      "file": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\checkpoint-id-catalog.json",
+      "sha256": "d9903cb123060128c6eb1e6a26b996e3836482c172fe7f6b5cebea204f70d396",
+      "bytes": 2894723
+    }
+  ],
+  "counts": {
+    "findings": 54,
+    "tasks": 10,
+    "nativeMethods": 549,
+    "indexedConfigRows": 8970
+  },
+  "success": true
+}

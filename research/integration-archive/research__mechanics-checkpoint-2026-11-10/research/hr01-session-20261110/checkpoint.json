@@ -1,0 +1,101 @@
+{
+  "taskId": "HR01",
+  "phase": "flame7003_confirmed_baseline_restoration_pending",
+  "updatedAt": "2026-11-10T02:10:25.837Z",
+  "observer": {
+    "pid": 23576,
+    "directory": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-33-17-852Z",
+    "startedAt": "2026-11-10T01:33:18.675Z",
+    "autoStopAt": "2026-11-10T02:03:18.675Z"
+  },
+  "findings": "research/hr01-session-20261110/findings.json",
+  "remaining": [
+    {
+      "id": "castle.damaged-maxhp-live",
+      "status": "unverified",
+      "reason": "Combat roster lock and no captured maxHP change starting below full HP.",
+      "evidence": "research/hr01-natural-damaged-test.json"
+    },
+    {
+      "id": "castle.summon-global-eligibility",
+      "status": "unverified",
+      "question": "7003 ownerless treasure route is now sampled. Other IDs, gear-triggered routes, deferred changes and owner-level effects remain unverified.",
+      "resolvingTest": "Controlled spawn from one identified gear/talent elemental summon while deployed hero gear is fixed; record numeric ID, creator route and lifecycle/component probes. Do not change an item and compare Castle totals without accounting for the item itself."
+    }
+  ],
+  "nextTest": "Out of combat, select Gilded Coin Pouch2 in fifth slot, wait10seconds, start one fresh battle for15seconds. Capture TryGetEquippedSlot31=false and absence of a FireGem opening request. Do not change roster or talents.",
+  "git": {
+    "repositoryDetected": false,
+    "committed": false
+  },
+  "sharedDatabaseUpdates": false,
+  "validation": {
+    "at": "2026-11-10T01:45:50.383Z",
+    "buildHashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "nativeInstructionsChecked": 1414,
+    "callSitesChecked": 6,
+    "callSiteByteMismatches": [],
+    "instrumentedEntryMismatches": [
+      {
+        "rva": "0x5d2e70",
+        "function": "SummonUnit.Init",
+        "captured": [
+          233,
+          147,
+          227,
+          161,
+          255
+        ],
+        "onDisk": [
+          72,
+          137,
+          92,
+          36,
+          8
+        ]
+      }
+    ],
+    "unexpectedByteMismatches": [],
+    "componentSamples": 48,
+    "typedPositiveControlSamples": 24,
+    "scriptErrors": [],
+    "queryErrors": [],
+    "profileCounts": [
+      {
+        "summonId": 7008,
+        "samples": 18
+      },
+      {
+        "summonId": 7011,
+        "samples": 18
+      },
+      {
+        "summonId": 7013,
+        "samples": 12
+      }
+    ],
+    "liveCallCount": 527,
+    "notes": [
+      "The original observer patches the first5bytes at SummonUnit.Init0x5d2e70. Retain both bytes; no mechanic is inferred from that patched instruction. All six cited call-site instructions match the build DLL.",
+      "Initial probe startup failed before hooks because Component.GetComponentsInChildren(Type,bool) is absent in this build; the successful probe uses GameObject.GetComponentsInChildren(Type,bool), including inactive objects."
+    ]
+  },
+  "tests": {
+    "command": "node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs",
+    "passed": 8,
+    "failed": 0,
+    "recordedAt": "2026-11-10T02:15:07.529Z"
+  },
+  "flameObserver": {
+    "statusFile": "research/hr01-session-20261110/flame-observer-status.json",
+    "pid": 35280,
+    "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T02-01-29-609Z.ndjson",
+    "autoStopAt": "2026-11-10T02:21:29.610Z",
+    "mode": "treasure identity and gate checks"
+  },
+  "flameTrialResult": "research/hr01-session-20261110/flame-trial-result.json",
+  "flameSuccessResult": "research/hr01-session-20261110/flame-success-result.json"
+}

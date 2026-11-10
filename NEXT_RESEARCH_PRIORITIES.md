@@ -1,0 +1,13 @@
+# Next research priorities
+
+1. Finish the HR02 telemetry review corrections and synthetic Windows x64 adapter validation before seeking any live authorization. Preserve real register/flags/ABI/lifetime/unwind semantics, reliable readiness/final loss barriers, stage taint and exact float bits. Validate whole-set site coexistence and wrapper/interface coverage. HR01 inactivity alone is insufficient.
+2. Resolve damage order by observing original stage calls and own return RVAs. Prioritize equipment 0x8fd7b0, PrepareWeaponDirectHit 0x8ffc60, Fire/Ice 0x98e2c0, late crit 0x54c990, Lightning Link 0x95ae70, Falcon Eye 0x959520, resolver 0x588330 and suffix/cap stages through HP write 0x5843a2–0x5843bc. Keep 12,103 paired and 1,865 unpaired routes; freeze the model before held-out comparison.
+3. Test Fire Mark row216/group20000502 and Death Gaze row78/group30000003 eligibility/config units using observed branch decisions and native resolver returns. Do not fit 1.2×/2× factors to residuals.
+4. Resolve gear proc retriggers with parent hit/commit/child identities, actual activation/ICD decisions, exact selected gear row/carrier and zero-result exits. Target Rapid Fire, chain effects, automatic/bonus hits and SYN-023; a scope label is not the immediate caller.
+5. Separate critical/basic firing events from HP/MP recovery requests and capped actual deltas. Observe shared volley latch changes, requested flat/percent pieces, zero recoveries, deployed carrier eligibility and effective maxima. Existing 16 recovery protocols are prepared tests, not universal activation proof.
+6. Extend verified conditional synergy coverage using the 43-finding package. Prioritize native eligibility, count/lifetime/cap/flag-range measurements and effective element conversion. Preserve SYN-005's fixed-cooldown exception and all Freeze-consumer conflicts.
+7. Resolve remaining gear-description discrepancies against native selected rows and unit conversions. Preserve configuration IDs, localization keys, exact bytes/source hashes and both conflicting descriptions. Do not rank builds from text.
+8. Validate Rift boss classification, resistance/caps, reward trigger timing and nonlethal survival using separately authorized controlled tests. Keep nonlethal diamond farming and boss-safe damage limits unresolved.
+9. After the review PR and independent-DPS gates, add a reviewed adapter from the registry's source references into optimizer inputs. helperCalculatorSafe is not optimizer eligibility. Keep unknowns unavailable and preserve measured-versus-predicted separation.
+
+No item above authorizes live hooks, captures, native gameplay calls or changes to active saves. Use the existing 38 protocols and source packages; do not repeat extraction unnecessarily.

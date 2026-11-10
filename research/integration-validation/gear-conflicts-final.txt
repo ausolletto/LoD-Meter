@@ -1,0 +1,18 @@
+{
+  "success": true,
+  "summary": {
+    "groups": 98,
+    "linkedAttributeRows": 101,
+    "groupsWithAnyDifference": 36,
+    "textComparisonsWithDifferences": 92,
+    "nonCosmeticReviewPairs": 72,
+    "cosmeticPairs": 20,
+    "parameterDifferenceRecords": 2,
+    "parameterDifferenceGroups": 1,
+    "loadedRowsCompared": 98,
+    "loadedFieldMismatches": 0,
+    "missingArchivedLocalizationKeys": 2,
+    "newMechanicsConfirmed": 0,
+    "newOptimizerEligibleRules": 0
+  }
+}

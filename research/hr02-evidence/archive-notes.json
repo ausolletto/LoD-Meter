@@ -1,0 +1,50 @@
+{
+  "sources": [
+    {
+      "file": "research/commit-pair-validation.json",
+      "status": "primary-reproduced",
+      "reason": "Exact12,103-pair comparison replicated; full pair evidence now indexed."
+    },
+    {
+      "file": "research/live-paired-comparison.json",
+      "status": "earlier-analysis-not-merged",
+      "reason": "Uses latest compute snapshot per root trace/target. Snapshot preview versus actual commit association is not uniquely established."
+    },
+    {
+      "file": "research/live-paired-validation.json",
+      "status": "superseded-analysis-not-merged",
+      "reason": "Earlier validate-live-pairs.mjs multiplies projectile.combinedMultiplier. Later probe identifies rsp+0x94 as outgoingDamageForValidation rather than a multiplier. Its mismatch totals are not merged into the primary model."
+    },
+    {
+      "file": "research/damage-stage-comparison.json",
+      "status": "earlier-stage-failure-evidence",
+      "reason": "Useful rejected model evidence, not terminal HP agreement."
+    },
+    {
+      "file": "research/scalar-validation.json",
+      "status": "separate-supported-scalar-validation",
+      "reason": "1,315 supported scalar outputs held out; different sample/scope and not a terminal paired-hit validation."
+    },
+    {
+      "file": "research/ATTRIBUTION_IMPROVEMENT.md",
+      "status": "later-separate-attribution-research",
+      "reason": "Later turret attribution was not present in this older capture. Do not retroactively assign old unknown sources/owners; consult existing explicit source evidence for future instrumentation."
+    }
+  ],
+  "sourceHashes": {
+    "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson": "861203eb89a18dfafed9198bd7ec5b5708e0da24b0c3f41721d5e386f219dee4",
+    "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson.json": "685b69f824edd4e25b89210851da8b0d6830b3bdec24e7895f2125c8fdf44acf",
+    "research/commit-pair-validation.json": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+    "research/validate-commit-pairs.mjs": "2237bd137fb2e73d4008224b824d9d636608fe31c331ead2b506ae436fbcd539",
+    "research/combat-research-agent.js": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/native-catalog.json": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+    "research/live-paired-comparison.json": "94dd1c5477fe327c5b6fd0e33d9fffa57b113908aecd7ccadb6e26c5fbba7b15",
+    "research/live-paired-validation.json": "426792662e1fd888f6f7f51e42f9829621de2280b6832c77b4035318eac2a969",
+    "research/validate-live-pairs.mjs": "f300a8eea882fd8f7664c4df3b71cb28ee74fa7b89e73ba46a33341d4102684d",
+    "research/analyze-live-pairs.mjs": "e25e2151a02d6680a9cd3ba8758e1ff1dd73121cd6be76f85863f04bf9c37079",
+    "research/damage-stage-comparison.json": "8873de2ee6ca79637a8a0f39ec258856dbe6a63a54bc52274a7da917f2ea511c",
+    "research/scalar-validation.json": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+    "research/ATTRIBUTION_IMPROVEMENT.md": "3d55d6041c0f36efbddbdd0a9743141c3d6590fdc11eacfd41dd1d5bd05d1ab2"
+  }
+}

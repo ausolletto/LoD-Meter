@@ -1,0 +1,68 @@
+{
+  "createdAt": "2026-11-10T03:07:45.430Z",
+  "success": true,
+  "summary": {
+    "groups": 98,
+    "linkedAttributeRows": 101,
+    "groupsWithAnyDifference": 36,
+    "textComparisonsWithDifferences": 92,
+    "nonCosmeticReviewPairs": 72,
+    "cosmeticPairs": 20,
+    "parameterDifferenceRecords": 2,
+    "parameterDifferenceGroups": 1,
+    "loadedRowsCompared": 98,
+    "loadedFieldMismatches": 0,
+    "missingArchivedLocalizationKeys": 2,
+    "newMechanicsConfirmed": 0,
+    "newOptimizerEligibleRules": 0
+  },
+  "checks": {
+    "all98GroupsIndexed": true,
+    "allSourcePointersResolve": true,
+    "allQuotedDifferencesReproduce": true,
+    "allIdsJoin": true,
+    "allLoadedRawComparisonsMatch": true,
+    "classificationVocabularyValid": true,
+    "noOptimizerRulesPromoted": true,
+    "sourceFilesUnchanged": true,
+    "jsonParses": true
+  },
+  "sourceChecks": [
+    {
+      "file": "research/config-tables.json",
+      "expectedSha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "unchanged": true
+    },
+    {
+      "file": "C:/Users/theod/Documents/Codex/2026-11-09/new-chat-3/work/armory-data.json",
+      "expectedSha256": "b6ca8cb8727ce85b5e27257ebfa25c946dd582ce93b144ffbc8356cfe2e6a297",
+      "unchanged": true
+    },
+    {
+      "file": "C:/Users/theod/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json",
+      "expectedSha256": "26e71ce155374a15e9d069ede23b2a61f0b0626d52567073814b53f56294d50e",
+      "unchanged": true
+    },
+    {
+      "file": "research/loaded-skill-config.json",
+      "expectedSha256": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c",
+      "unchanged": true
+    },
+    {
+      "file": "research/native-functions.json",
+      "expectedSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+      "unchanged": true
+    },
+    {
+      "file": "research/native-catalog.json",
+      "expectedSha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+      "unchanged": true
+    },
+    {
+      "file": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\preset-catalog.json",
+      "expectedSha256": "8648727b062a09e586aab4a723ae343b0756856e9e9efc349bfff808359726d9",
+      "unchanged": true
+    }
+  ],
+  "scope": "Offline textual/configuration/provenance validation only; no native behavior or current UI result asserted."
+}

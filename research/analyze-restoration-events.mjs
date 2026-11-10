@@ -1,0 +1,8 @@
+import fs from 'node:fs';
+const source='research/combat-probe-2026-11-10T00-23-51-476Z.ndjson';const frames=new Map(),calls={},recoveries={},states=new Map(),examples=[];let stateSamples=0;
+for(const line of fs.readFileSync(source,'utf8').trim().split('\n')){const e=JSON.parse(line);
+ if(e.phase==='enter'){frames.set(e.traceId,e);calls[e.function]=(calls[e.function]||0)+1;}
+ if(e.phase==='attack-state'){stateSamples++;const x=states.get(e.restoreState)??new Set();x.add(e.attackState);states.set(e.restoreState,x);}
+ if(e.kind==='recovery'){let f=frames.get(e.researchTraceId),ancestry=[];while(f&&ancestry.length<30){ancestry.push(f.function);f=frames.get(f.parentTraceId);}const key=JSON.stringify([e.resource,e.sourceActorKey,e.sourceNote,ancestry]);const r=recoveries[key]??={count:0,positive:0,zero:0,total:0};r.count++;r.positive+=e.amount>0?1:0;r.zero+=e.amount===0?1:0;r.total+=e.amount;if(examples.length<10||!examples.some(x=>x.sourceNote===e.sourceNote))examples.push({...e,ancestry});}
+}
+const shared=[...states].filter(([,s])=>s.size>1);const report={source,scope:'Observational active battle, unchanged equipment; callback counts are checks, not successful activations. Resource recovery is actual terminal delta, not a predicted proc count.',calls,attackStateSamples:stateSamples,restoreStates:states.size,restoreStatesObservedWithMultipleAttackObjects:shared.length,recoveries:Object.entries(recoveries).map(([k,v])=>({key:JSON.parse(k),...v})),examples};fs.writeFileSync('research/restoration-event-validation.json',JSON.stringify(report,null,2));console.log(JSON.stringify({...report,examples:undefined},null,2));

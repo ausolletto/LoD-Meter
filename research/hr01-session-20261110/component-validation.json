@@ -1,0 +1,61 @@
+{
+  "at": "2026-11-10T01:45:50.383Z",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "nativeInstructionsChecked": 1414,
+  "callSitesChecked": 6,
+  "callSiteByteMismatches": [],
+  "instrumentedEntryMismatches": [
+    {
+      "rva": "0x5d2e70",
+      "function": "SummonUnit.Init",
+      "captured": [
+        233,
+        147,
+        227,
+        161,
+        255
+      ],
+      "onDisk": [
+        72,
+        137,
+        92,
+        36,
+        8
+      ]
+    }
+  ],
+  "unexpectedByteMismatches": [],
+  "componentSamples": 48,
+  "typedPositiveControlSamples": 24,
+  "scriptErrors": [],
+  "queryErrors": [],
+  "profileCounts": [
+    {
+      "summonId": 7008,
+      "samples": 18
+    },
+    {
+      "summonId": 7011,
+      "samples": 18
+    },
+    {
+      "summonId": 7013,
+      "samples": 12
+    }
+  ],
+  "liveCallCount": 527,
+  "notes": [
+    "The original observer patches the first5bytes at SummonUnit.Init0x5d2e70. Retain both bytes; no mechanic is inferred from that patched instruction. All six cited call-site instructions match the build DLL.",
+    "Initial probe startup failed before hooks because Component.GetComponentsInChildren(Type,bool) is absent in this build; the successful probe uses GameObject.GetComponentsInChildren(Type,bool), including inactive objects."
+  ],
+  "tests": {
+    "command": "node --test research/hr01-session-20261110/validate-components.test.mjs",
+    "passed": 5,
+    "failed": 0,
+    "recordedAt": "2026-11-10T01:46:29.566Z",
+    "containingMethodChecksPassed": 6
+  }
+}

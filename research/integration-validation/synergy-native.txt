@@ -1,0 +1,1 @@
+{"status":"Confirmed","scope":"Disk byte identity and metadata literal decoding; not semantic proof or live activation.","binarySha256":"0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069","metadataSha256":"730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d","methods":97,"instructions":10159,"bytes":45101,"decodedLiteralReferences":174,"mismatches":0}

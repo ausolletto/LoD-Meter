@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "description": "Shared record contract; statuses refer to claim scope, never the whole containing document.",
+  "statusEnum": [
+    "Confirmed",
+    "Inferred",
+    "Unverified",
+    "Contradicted"
+  ],
+  "requiredFindingFields": [
+    "id",
+    "status",
+    "statement",
+    "gameIds",
+    "activationRequirements",
+    "compatibilityRequirements",
+    "scope",
+    "nativeFunctions",
+    "sourceReferences",
+    "evidenceConfidence",
+    "knownConflicts",
+    "optimizer",
+    "resolvingTest"
+  ],
+  "idNamespaces": [
+    "CharactorConfig.HeroId",
+    "SkillConfig.Id",
+    "SkillConfig.GroupId",
+    "OtherSkillConfig.Id",
+    "OtherSkillConfig.GroupId",
+    "EquipConfig.Id",
+    "EquipAttributeConfig.Id",
+    "EquipAttributeConfig.GroupID",
+    "BuffConfig.BuffID",
+    "NativeRuntimeBuffId (not a BuffConfig row)",
+    "SummonerConfig.Id"
+  ],
+  "nullMeans": "unknown/not applicable; never infer zero",
+  "readme": "See SYNERGY_MATRIX.json.schemaContract and integration for cross-session joins."
+}

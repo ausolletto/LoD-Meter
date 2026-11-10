@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "Name": "火焰",
+    "Desc": "xxxx",
+    "Icon": "Fire",
+    "NodeGroupId": 1
+  },
+  {
+    "id": 2,
+    "Name": "寒冰",
+    "Desc": "xxxx",
+    "Icon": "Ice",
+    "NodeGroupId": 2
+  },
+  {
+    "id": 3,
+    "Name": "雷电",
+    "Desc": "xxxx",
+    "Icon": "Light",
+    "NodeGroupId": 3
+  },
+  {
+    "id": 4,
+    "Name": "毒素",
+    "Desc": "xxxx",
+    "Icon": "Posion",
+    "NodeGroupId": 4
+  },
+  {
+    "id": 5,
+    "Name": "物理",
+    "Desc": "xxxx",
+    "Icon": "Wuli",
+    "NodeGroupId": 5
+  },
+  {
+    "id": 6,
+    "Name": "特殊",
+    "Desc": "xxxx",
+    "Icon": "Wu",
+    "NodeGroupId": 6
+  }
+]

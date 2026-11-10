@@ -1,0 +1,25 @@
+{
+  "source": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson",
+  "scope": "All predeclared Fire/Lightning/Poison snapshots; effective upstream stats and modifier percentages only; finalDamage held out. Not hit attribution or full DPS validation.",
+  "groups": {
+    "毒": {
+      "count": 59,
+      "matched": 59,
+      "maxRelativeError": 8.752313272040411e-8
+    },
+    "火": {
+      "count": 149,
+      "matched": 149,
+      "maxRelativeError": 1.1096318942952884e-7
+    },
+    "雷": {
+      "count": 1107,
+      "matched": 1107,
+      "maxRelativeError": 2.01590396537148e-7
+    }
+  },
+  "rejectedUnresolvedElements": {
+    "物理": 1225,
+    "冰": 1105
+  }
+}

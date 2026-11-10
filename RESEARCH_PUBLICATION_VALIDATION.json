@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "at": "2026-11-10T02:16:24.631Z",
+  "branch": "research/mechanics-checkpoint-2026-11-10",
+  "baseCommit": "43f18de710a95b23d91d51b3d72cc0eb0a05b516",
+  "checkedManifestFiles": 352,
+  "changedFiles": 349,
+  "allStagedBytesMatch": true,
+  "allJsonParsed": true,
+  "existingFilesModified": [],
+  "forbiddenNewFiles": [],
+  "tests": {
+    "command": "node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs",
+    "passed": 8,
+    "failed": 0,
+    "output": "TAP version 13\n# Subtest: three observed summon profiles lack Castle registration components at sampled lifecycle stages\nok 1 - three observed summon profiles lack Castle registration components at sampled lifecycle stages\n  ---\n  duration_ms: 2.5395\n  type: 'test'\n  ...\n# Subtest: typed query positive controls find the expected components on each source hero\nok 2 - typed query positive controls find the expected components on each source hero\n  ---\n  duration_ms: 0.5548\n  type: 'test'\n  ...\n# Subtest: captured summon caller edges agree with native opcodes and preserve separate spawn routes\nok 3 - captured summon caller edges agree with native opcodes and preserve separate spawn routes\n  ---\n  duration_ms: 8.6673\n  type: 'test'\n  ...\n# Subtest: sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body\nok 4 - sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body\n  ---\n  duration_ms: 0.3778\n  type: 'test'\n  ...\n# Subtest: native call-site bytes are disk-verified; observer-patched entry is kept separate\nok 5 - native call-site bytes are disk-verified; observer-patched entry is kept separate\n  ---\n  duration_ms: 0.5639\n  type: 'test'\n  ...\n# Subtest: Flame Gem identity and battle gates lead to the numbered opening request\nok 6 - Flame Gem identity and battle gates lead to the numbered opening request\n  ---\n  duration_ms: 0.9378\n  type: 'test'\n  ...\n# Subtest: two complete object generations lack Castle components and retain null sourceHero\nok 7 - two complete object generations lack Castle components and retain null sourceHero\n  ---\n  duration_ms: 1.2831\n  type: 'test'\n  ...\n# Subtest: direct creation preserves pools without hiding unrelated HP contributor transitions\nok 8 - direct creation preserves pools without hiding unrelated HP contributor transitions\n  ---\n  duration_ms: 2.0933\n  type: 'test'\n  ...\n1..8\n# tests 8\n# suites 0\n# pass 8\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 123.0405\n"
+  },
+  "limitations": [
+    "Other sessions validation reports preserved as recorded; not independently rerun.",
+    "Excluded raw captures and private inventory prevent some older analyses from reproducing without local inputs.",
+    "This report is generated after staging; its own addition is outside the manifest hash set."
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "mode": "stateless native math helper calls; no hooks or gameplay object arguments",
+  "rows": [
+    {
+      "cls": "CastleIncomingDamageMitigation",
+      "name": "PointsToMitigationRate",
+      "cases": [
+        [
+          -20
+        ],
+        [
+          0
+        ],
+        [
+          50
+        ],
+        [
+          100
+        ],
+        [
+          200
+        ],
+        [
+          1000
+        ]
+      ],
+      "rva": "0x4e4830",
+      "results": [
+        0,
+        0,
+        0.3333333432674408,
+        0.5,
+        0.6666666865348816,
+        0.9090909361839294
+      ]
+    },
+    {
+      "cls": "CastleBase",
+      "name": "CalculateManaRegenPerSecond",
+      "cases": [
+        [
+          1000,
+          0,
+          0
+        ],
+        [
+          1000,
+          50,
+          1
+        ],
+        [
+          1000,
+          -200,
+          20
+        ],
+        [
+          1000,
+          0,
+          20
+        ]
+      ],
+      "rva": "0x4dbc30",
+      "results": [
+        1,
+        11.5,
+        99,
+        101
+      ]
+    },
+    {
+      "cls": "HeroStatSystem",
+      "name": "ApplyCooldownReducePercentPoints",
+      "cases": [
+        [
+          10,
+          0
+        ],
+        [
+          10,
+          50
+        ],
+        [
+          10,
+          80
+        ],
+        [
+          10,
+          150
+        ],
+        [
+          10,
+          -20
+        ],
+        [
+          0,
+          50
+        ]
+      ],
+      "rva": "0x53fc50",
+      "results": [
+        10,
+        5,
+        2,
+        2,
+        12,
+        0
+      ]
+    },
+    {
+      "cls": "HeroStatSystem",
+      "name": "CalculateDefenseDamageMultiplier",
+      "cases": [
+        [
+          -100
+        ],
+        [
+          0
+        ],
+        [
+          1000
+        ],
+        [
+          3000
+        ]
+      ],
+      "rva": "0x545090",
+      "results": [
+        1,
+        1,
+        0.5,
+        0.25
+      ]
+    },
+    {
+      "cls": "HeroStatSystem",
+      "name": "CalculateCombinedDamageMultiplier",
+      "cases": [
+        [
+          1000,
+          0.5,
+          0.1
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          -0.5,
+          0
+        ],
+        [
+          1000,
+          0.5,
+          2
+        ]
+      ],
+      "rva": "0x544ff0",
+      "results": [
+        0.3499999940395355,
+        0,
+        1.5,
+        2.25
+      ]
+    },
+    {
+      "cls": "SummonTreasureDamageRuntime",
+      "name": "ComputeAttackTimerProgress",
+      "cases": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          100
+        ],
+        [
+          1,
+          -200
+        ],
+        [
+          -1,
+          100
+        ]
+      ],
+      "rva": "0x5d0b20",
+      "results": [
+        1,
+        2,
+        0.009999999776482582,
+        0
+      ]
+    },
+    {
+      "cls": "SummonTreasureDamageRuntime",
+      "name": "ComputeCriticalDamage",
+      "cases": [
+        [
+          100,
+          1.5,
+          20
+        ],
+        [
+          100,
+          0.5,
+          -200
+        ],
+        [
+          -100,
+          2,
+          0
+        ]
+      ],
+      "rva": "0x5d0b50",
+      "results": [
+        180,
+        0,
+        0
+      ]
+    }
+  ]
+}

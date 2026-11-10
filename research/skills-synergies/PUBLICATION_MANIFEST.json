@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-11-10T02:19:29.523Z",
+  "repository": "ausolletto/LoD-Meter",
+  "branch": "research/skills-synergies-checkpoint-2026-11-10",
+  "parentCommit": "de95ab97f2c358474e1b8eea462088afa3abbf5e",
+  "parentTree": "628e5c79e4810c68b9e344bbe0dd2f1d80c2a72c",
+  "originalMainCommit": "43f18de710a95b23d91d51b3d72cc0eb0a05b516",
+  "scope": "Latest skill/gear findings and exact shared dependencies layered on the already published mechanics snapshot. Other session output files are never modified locally.",
+  "sourcePreservation": "These entries preserve original UTF-8 bytes, numerical IDs, addresses and source paths. Parent publication manifests describe their own historical snapshot; this manifest supersedes hashes only for entries listed here.",
+  "inheritedResearch": "Parent retains native findings, HR01/HR02, gear-conflict and telemetry reports, bounded fixtures, schemas and historical validation reports. Production files and prior history are preserved.",
+  "excluded": [
+    "Game binaries/assets",
+    "Credentials and local connection settings",
+    "Raw combat/event NDJSON streams",
+    "Personal saves, inventory and preset exports",
+    "Duplicate backups and publication transport snapshots"
+  ],
+  "reproductionLimitations": [
+    "Some archived localization references remain external and require the original local archive.",
+    "Native byte/symbol validation requires the matching locally installed game build; binaries are intentionally omitted.",
+    "Historical live validation reports are preserved results, not new live tests."
+  ],
+  "validation": {
+    "synergy": {
+      "checks": 11,
+      "sourcePointers": 2826,
+      "nativeRanges": 120,
+      "uniqueNativeFunctions": 110,
+      "nativeBytesCompared": 62867,
+      "heroes": 71,
+      "skillEntries": 195,
+      "gearEffects": 98,
+      "findings": 43,
+      "combinations": 15
+    },
+    "secretScan": {
+      "files": 33,
+      "issues": []
+    },
+    "liveTrialsExecuted": 0
+  },
+  "files": [
+    {
+      "file": "HIGH_REASONING_TASKS.md",
+      "bytes": 58500,
+      "sha256": "fea9f4a61d62c530d80384abbe1f6a2cd188762cece88d2a740cc7d1425a2fd9",
+      "gitBlobSha": "7319b52fe2b8d8549d68c638d8649b2bb711a1d2",
+      "sourceModifiedAt": "2026-11-10T01:26:59.826Z"
+    },
+    {
+      "file": "MECHANICS_EVIDENCE.json",
+      "bytes": 1044661,
+      "sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+      "gitBlobSha": "19d1131ad1b54cd8f834d90932166fbde1693011",
+      "sourceModifiedAt": "2026-11-10T01:33:04.911Z"
+    },
+    {
+      "file": "MECHANICS_VERIFICATION.md",
+      "bytes": 11527,
+      "sha256": "77db5078cad8ac0e09efc6596df96ac838a6c3044ef04d5395e640dfd7c4bdcb",
+      "gitBlobSha": "90fd27f7aed7e4ea706a0d226bf19d56a7658c62",
+      "sourceModifiedAt": "2026-11-10T00:34:48.706Z"
+    },
+    {
+      "file": "RESEARCH_CHECKPOINT.md",
+      "bytes": 67736,
+      "sha256": "6f54d881a09a6e5ed41fd5507d8362c05152b4e966e8a972de517a4c2b7ab9b7",
+      "gitBlobSha": "dde41c9793d1f73d79e8a1b54125f5deeb97beff",
+      "sourceModifiedAt": "2026-11-10T01:33:04.911Z"
+    },
+    {
+      "file": "RESEARCH_PROGRESS.json",
+      "bytes": 26826,
+      "sha256": "598fbee8b23b7f4c385f6f9421e5d987edd20c8c300426fc19afe2144f8b41d0",
+      "gitBlobSha": "686426730076e3d8382ee8f9124f76b562eba9ad",
+      "sourceModifiedAt": "2026-11-10T01:33:04.893Z"
+    },
+    {
+      "file": "research/archive-audit.json",
+      "bytes": 3912,
+      "sha256": "d732bfee1559d79b816331b954cac0606f574a7071cf6f7291d48a50ccf9a324",
+      "gitBlobSha": "e56a036a9da4efa6c419b3f3a0bd5495897b8020",
+      "sourceModifiedAt": "2026-11-09T23:49:36.074Z"
+    },
+    {
+      "file": "research/config-tables.json",
+      "bytes": 5287072,
+      "sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "gitBlobSha": "9ddc0aaaede5d4d49b928d5a81a8640531b6baee",
+      "sourceModifiedAt": "2026-11-09T23:49:35.808Z"
+    },
+    {
+      "file": "research/native-catalog.json",
+      "bytes": 2482775,
+      "sha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+      "gitBlobSha": "69d8b974912eec14db909fc0321b9587e35a341a",
+      "sourceModifiedAt": "2026-11-10T00:25:06.385Z"
+    },
+    {
+      "file": "research/native-functions.json",
+      "bytes": 12123204,
+      "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+      "gitBlobSha": "2abd3e09382cc15459960a425dd024fefb3dde92",
+      "sourceModifiedAt": "2026-11-10T00:25:07.122Z"
+    },
+    {
+      "file": "research/skills-synergies/CHECKPOINT.md",
+      "bytes": 7371,
+      "sha256": "6e33c81811b3215605f1343072d4f256b59341529c4b1bcd6bb2f9212deb18e9",
+      "gitBlobSha": "9588c9a9bd9912d66b44ac80d63615fe7a8bf001",
+      "sourceModifiedAt": "2026-11-10T02:17:42.923Z"
+    },
+    {
+      "file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+      "bytes": 8183055,
+      "sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+      "gitBlobSha": "01bcebdd4a970646a7676abf8cfb026fb6b85a66",
+      "sourceModifiedAt": "2026-11-10T02:16:01.832Z"
+    },
+    {
+      "file": "research/skills-synergies/HIGH_VALUE_COMBINATIONS.md",
+      "bytes": 9064,
+      "sha256": "31198dac5fb39a5afebd847875b95b4f0917d51f26a76c284232c12951e18311",
+      "gitBlobSha": "8fca1154f5713030bb815fa233e7e30dd6f7ae47",
+      "sourceModifiedAt": "2026-11-10T02:16:01.859Z"
+    },
+    {
+      "file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+      "bytes": 3534210,
+      "sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+      "gitBlobSha": "79959edd767e40143f33f7f99b13a20eb73e5f46",
+      "sourceModifiedAt": "2026-11-10T02:16:01.858Z"
+    },
+    {
+      "file": "research/skills-synergies/SCHEMA.json",
+      "bytes": 1039,
+      "sha256": "397a4ce0b6cfa0ce28f96c31cf3d1e3262bdaab5485119dc5cc0b29ef0e2bb1c",
+      "gitBlobSha": "d71e81da9f00ac48a75da0bc4cdec67044798cd7",
+      "sourceModifiedAt": "2026-11-10T02:16:01.860Z"
+    },
+    {
+      "file": "research/skills-synergies/SYNERGY_MATRIX.json",
+      "bytes": 525971,
+      "sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+      "gitBlobSha": "8b53b7a8d75e3d842ca2909664d6d898bc19a90a",
+      "sourceModifiedAt": "2026-11-10T02:16:01.781Z"
+    },
+    {
+      "file": "research/skills-synergies/UNVERIFIED_INTERACTIONS.md",
+      "bytes": 13040,
+      "sha256": "7aaf4765f65b00248d95dcebdf8e980f3046f9f57dce43ad58ce4c8502412b8c",
+      "gitBlobSha": "e7e7ee698960de60a0df048daf123df3b6a7f32c",
+      "sourceModifiedAt": "2026-11-10T02:16:01.860Z"
+    },
+    {
+      "file": "research/skills-synergies/build-findings.mjs",
+      "bytes": 63392,
+      "sha256": "aafc0b9e369696766446917a0768738eb58466083037f19cb22a76c71f8c4cf9",
+      "gitBlobSha": "be544a53f94910106e8d21246eb45b8ba1b8c4fd",
+      "sourceModifiedAt": "2026-11-10T02:15:59.809Z"
+    },
+    {
+      "file": "research/skills-synergies/continuation-findings.mjs",
+      "bytes": 18796,
+      "sha256": "38fd0351af287b1a11c608a2a36fba202dd004b1df1c758bb51c8068fa34ac27",
+      "gitBlobSha": "6c6c4fa9bf2eaceff48b6c0060882bf181fffdb5",
+      "sourceModifiedAt": "2026-11-10T02:15:33.324Z"
+    },
+    {
+      "file": "research/skills-synergies/find-callers.mjs",
+      "bytes": 1461,
+      "sha256": "5ad902c31c400bb160f1628008fc9c9975a120a8fa5190ee3f5b35a2d0b15b2e",
+      "gitBlobSha": "e42a135dad8ac4670643ac2fb9d58011c02a03e4",
+      "sourceModifiedAt": "2026-11-10T01:41:51.893Z"
+    },
+    {
+      "file": "research/skills-synergies/find-data-references.mjs",
+      "bytes": 1106,
+      "sha256": "90c22a7cdff06d220ac6da10b2f55f5ec71ccdb1365562adb11928f49af05f9e",
+      "gitBlobSha": "7393526b01d0c02c0b9b80438767c9af405fc712",
+      "sourceModifiedAt": "2026-11-10T02:00:00.811Z"
+    },
+    {
+      "file": "research/skills-synergies/inspect-offline.mjs",
+      "bytes": 6100,
+      "sha256": "6199e893d32f5031f51efc103a480776cead56a4224f4753b052aedeac1bc06c",
+      "gitBlobSha": "c0cfcf41723d937ae39084bc76989f5f3535f8dc",
+      "sourceModifiedAt": "2026-11-10T02:06:24.347Z"
+    },
+    {
+      "file": "research/skills-synergies/native-offline.json",
+      "bytes": 2364709,
+      "sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+      "gitBlobSha": "354487b9047e20ded57b03578e55de0c2d5e6ee7",
+      "sourceModifiedAt": "2026-11-10T02:08:50.115Z"
+    },
+    {
+      "file": "research/skills-synergies/native-offline.txt",
+      "bytes": 470452,
+      "sha256": "90a5d808ea2a7cc083ce9c20c4604b124651ed550c0b79e9bc853b9155021590",
+      "gitBlobSha": "5f21c8b1e8bf3dac1192ad728931c7d71e83e915",
+      "sourceModifiedAt": "2026-11-10T02:08:50.138Z"
+    },
+    {
+      "file": "research/skills-synergies/native-validation.json",
+      "bytes": 419,
+      "sha256": "6968e1611d2cb74cad3567eb490fccd97c1f79166196602537e5f1558ae5a0a0",
+      "gitBlobSha": "05e67cfaf49d105f860ea543a14755141a468335",
+      "sourceModifiedAt": "2026-11-10T02:08:50.183Z"
+    },
+    {
+      "file": "research/skills-synergies/prepare-publication.mjs",
+      "bytes": 4433,
+      "sha256": "a812d26ddcaf0d065fe45d05e5dd6e3a0d793273f4c539abacb10503531b2d06",
+      "gitBlobSha": "875f627962a80326c547f164d5466076bee5e3d3",
+      "sourceModifiedAt": "2026-11-10T02:19:27.444Z"
+    },
+    {
+      "file": "research/skills-synergies/read-publication.mjs",
+      "bytes": 709,
+      "sha256": "cf51d9ef9d3bba1d6ecbd4ce5776f5842e6f7274f2d17f5df446a5b9e4800fef",
+      "gitBlobSha": "4acf4ee753030d393f29c44978bf1ee0521920ec",
+      "sourceModifiedAt": "2026-11-10T02:19:28.127Z"
+    },
+    {
+      "file": "research/skills-synergies/resolve-targeted-symbols.mjs",
+      "bytes": 4985,
+      "sha256": "e3f56e30a00243229f7e4745610b916afc44660f5d8b9fdd0f3c2b882bed85f8",
+      "gitBlobSha": "495e144e6d18439268d0ffdcefb8c1d6b022ce43",
+      "sourceModifiedAt": "2026-11-10T02:06:23.662Z"
+    },
+    {
+      "file": "research/skills-synergies/show-native.mjs",
+      "bytes": 717,
+      "sha256": "7e33ae92ad911c4d9c24940fbfe810e5b09bab0cfcc3edd3e2c42ff075e4264d",
+      "gitBlobSha": "fc6ab1e8c561f4b962dfa75f8b24fd7b223ba4b7",
+      "sourceModifiedAt": "2026-11-10T01:43:04.135Z"
+    },
+    {
+      "file": "research/skills-synergies/show-range.mjs",
+      "bytes": 875,
+      "sha256": "2eff418e1c138083fa1efbc35d8b489a672e6c480dd043e6fc74743df2829e80",
+      "gitBlobSha": "ec86430d80913dd21a740f988b63160dd0718644",
+      "sourceModifiedAt": "2026-11-10T02:01:46.727Z"
+    },
+    {
+      "file": "research/skills-synergies/targeted-symbols.json",
+      "bytes": 39100,
+      "sha256": "a57a58ffe8e1481c550fd7e4ef797f54236d91ee6e607b13e16bb55cc73105c0",
+      "gitBlobSha": "cdf73830620580f4905ceaf470a8067902045e23",
+      "sourceModifiedAt": "2026-11-10T02:06:25.553Z"
+    },
+    {
+      "file": "research/skills-synergies/validate-findings.mjs",
+      "bytes": 8577,
+      "sha256": "5f23183fb86f9e95d0b39c24ae1e971842fae13bcb92fb51c6d34a492b8095f6",
+      "gitBlobSha": "010a291fe3ce61a0a5b8e2395d339e94735fb7b9",
+      "sourceModifiedAt": "2026-11-10T02:16:58.260Z"
+    },
+    {
+      "file": "research/skills-synergies/validate-native.mjs",
+      "bytes": 4317,
+      "sha256": "fd35fb722105109f95ed7e32f6255c3e77d9bcac5aae7a62914a04260db02580",
+      "gitBlobSha": "ed9d801fe96434f7047da67819bb17d8226da55e",
+      "sourceModifiedAt": "2026-11-10T02:08:46.819Z"
+    },
+    {
+      "file": "research/skills-synergies/validation.json",
+      "bytes": 1803,
+      "sha256": "fcb52b8aedf9609114b3ec4e86adbc1b5843322acc341e6afd03aea9d3a08274",
+      "gitBlobSha": "9d14d7bbe5ea16e3c1071fddd1a69a769e25981a",
+      "sourceModifiedAt": "2026-11-10T02:17:00.946Z"
+    }
+  ]
+}

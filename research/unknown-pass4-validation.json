@@ -1,0 +1,15 @@
+{
+  "file": "research/unknown-pass4-validation-1794275482630.ndjson",
+  "damageEvents": 80182,
+  "totalBefore": 113721835332.59375,
+  "totalAfter": 113721835332.59375,
+  "heroBefore": 113679198376.47656,
+  "heroAfter": 113679198376.47656,
+  "unknownBefore": 32076746.890625,
+  "unknownAfter": 22750802.359375,
+  "mechanicBefore": 10560209.2265625,
+  "mechanicAfter": 19886153.7578125,
+  "additionalMechanicDamage": 9325944.53125,
+  "additionalHits": 14,
+  "lossEvents": []
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 1,
+    "GroupId": "10连抽",
+    "GroupIdLocKey": "特殊抽卡_1_GroupId",
+    "Content": "5次连抽",
+    "ContentLocKey": "特殊抽卡_1_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 2,
+    "GroupId": "10连抽",
+    "GroupIdLocKey": "特殊抽卡_2_GroupId",
+    "Content": "10次连抽",
+    "ContentLocKey": "特殊抽卡_2_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 3,
+    "GroupId": "百次大转盘",
+    "GroupIdLocKey": "特殊抽卡_3_GroupId",
+    "Content": "10连抽",
+    "ContentLocKey": "特殊抽卡_3_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 4,
+    "GroupId": "百次大转盘",
+    "GroupIdLocKey": "特殊抽卡_4_GroupId",
+    "Content": "20连抽",
+    "ContentLocKey": "特殊抽卡_4_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 5,
+    "GroupId": "百次大转盘",
+    "GroupIdLocKey": "特殊抽卡_5_GroupId",
+    "Content": "30连抽",
+    "ContentLocKey": "特殊抽卡_5_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 6,
+    "GroupId": "百次大转盘",
+    "GroupIdLocKey": "特殊抽卡_6_GroupId",
+    "Content": "50连抽",
+    "ContentLocKey": "特殊抽卡_6_Content",
+    "Weight": 100
+  },
+  {
+    "Id": 7,
+    "GroupId": "百次大转盘",
+    "GroupIdLocKey": "特殊抽卡_7_GroupId",
+    "Content": "100连抽",
+    "ContentLocKey": "特殊抽卡_7_Content",
+    "Weight": 100
+  }
+]

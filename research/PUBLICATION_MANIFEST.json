@@ -1,0 +1,415 @@
+{
+  "schemaVersion": 1,
+  "preparedAt": "2026-11-10T02:24:26.770Z",
+  "repository": "ausolletto/LoD-Meter",
+  "branch": "research/mechanics-checkpoints-2026-11-10",
+  "baseCommit": "43f18de710a95b23d91d51b3d72cc0eb0a05b516",
+  "baseTree": "840f5ed0397d55ac4ef105950e442c4208150d8b",
+  "scope": "Exact allowlist of requested checkpoints, authored mechanics/synergy/native findings and compact historical validation reports",
+  "bytePreserving": true,
+  "classificationPreserved": true,
+  "liveValidationRerun": false,
+  "files": [
+    {
+      "file": "RESEARCH_CHECKPOINT.md",
+      "bytes": 67736,
+      "sha256": "6f54d881a09a6e5ed41fd5507d8362c05152b4e966e8a972de517a4c2b7ab9b7",
+      "gitBlobSha": "dde41c9793d1f73d79e8a1b54125f5deeb97beff",
+      "sourceModifiedAt": "2026-11-10T01:33:04.911Z"
+    },
+    {
+      "file": "MECHANICS_EVIDENCE.json",
+      "bytes": 1044661,
+      "sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+      "gitBlobSha": "19d1131ad1b54cd8f834d90932166fbde1693011",
+      "sourceModifiedAt": "2026-11-10T01:33:04.911Z"
+    },
+    {
+      "file": "HIGH_REASONING_TASKS.md",
+      "bytes": 58500,
+      "sha256": "fea9f4a61d62c530d80384abbe1f6a2cd188762cece88d2a740cc7d1425a2fd9",
+      "gitBlobSha": "7319b52fe2b8d8549d68c638d8649b2bb711a1d2",
+      "sourceModifiedAt": "2026-11-10T01:26:59.826Z"
+    },
+    {
+      "file": "MECHANICS_VERIFICATION.md",
+      "bytes": 11527,
+      "sha256": "77db5078cad8ac0e09efc6596df96ac838a6c3044ef04d5395e640dfd7c4bdcb",
+      "gitBlobSha": "90fd27f7aed7e4ea706a0d226bf19d56a7658c62",
+      "sourceModifiedAt": "2026-11-10T00:34:48.706Z"
+    },
+    {
+      "file": "RESEARCH_PROGRESS.json",
+      "bytes": 26826,
+      "sha256": "598fbee8b23b7f4c385f6f9421e5d987edd20c8c300426fc19afe2144f8b41d0",
+      "gitBlobSha": "686426730076e3d8382ee8f9124f76b562eba9ad",
+      "sourceModifiedAt": "2026-11-10T01:33:04.893Z"
+    },
+    {
+      "file": "research/skills-synergies/CHECKPOINT.md",
+      "bytes": 7371,
+      "sha256": "6e33c81811b3215605f1343072d4f256b59341529c4b1bcd6bb2f9212deb18e9",
+      "gitBlobSha": "9588c9a9bd9912d66b44ac80d63615fe7a8bf001",
+      "sourceModifiedAt": "2026-11-10T02:17:42.923Z"
+    },
+    {
+      "file": "research/skills-synergies/HIGH_VALUE_COMBINATIONS.md",
+      "bytes": 9064,
+      "sha256": "31198dac5fb39a5afebd847875b95b4f0917d51f26a76c284232c12951e18311",
+      "gitBlobSha": "8fca1154f5713030bb815fa233e7e30dd6f7ae47",
+      "sourceModifiedAt": "2026-11-10T02:16:01.859Z"
+    },
+    {
+      "file": "research/skills-synergies/SYNERGY_MATRIX.json",
+      "bytes": 525971,
+      "sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+      "gitBlobSha": "8b53b7a8d75e3d842ca2909664d6d898bc19a90a",
+      "sourceModifiedAt": "2026-11-10T02:16:01.781Z"
+    },
+    {
+      "file": "research/skills-synergies/UNVERIFIED_INTERACTIONS.md",
+      "bytes": 13040,
+      "sha256": "7aaf4765f65b00248d95dcebdf8e980f3046f9f57dce43ad58ce4c8502412b8c",
+      "gitBlobSha": "e7e7ee698960de60a0df048daf123df3b6a7f32c",
+      "sourceModifiedAt": "2026-11-10T02:16:01.860Z"
+    },
+    {
+      "file": "research/skills-synergies/SCHEMA.json",
+      "bytes": 1039,
+      "sha256": "397a4ce0b6cfa0ce28f96c31cf3d1e3262bdaab5485119dc5cc0b29ef0e2bb1c",
+      "gitBlobSha": "d71e81da9f00ac48a75da0bc4cdec67044798cd7",
+      "sourceModifiedAt": "2026-11-10T02:16:01.860Z"
+    },
+    {
+      "file": "research/skills-synergies/validation.json",
+      "bytes": 1803,
+      "sha256": "fcb52b8aedf9609114b3ec4e86adbc1b5843322acc341e6afd03aea9d3a08274",
+      "gitBlobSha": "9d14d7bbe5ea16e3c1071fddd1a69a769e25981a",
+      "sourceModifiedAt": "2026-11-10T02:17:00.946Z"
+    },
+    {
+      "file": "research/skills-synergies/native-validation.json",
+      "bytes": 419,
+      "sha256": "6968e1611d2cb74cad3567eb490fccd97c1f79166196602537e5f1558ae5a0a0",
+      "gitBlobSha": "05e67cfaf49d105f860ea543a14755141a468335",
+      "sourceModifiedAt": "2026-11-10T02:08:50.183Z"
+    },
+    {
+      "file": "research/gear-description-conflicts/REPORT.md",
+      "bytes": 5092,
+      "sha256": "ef863eec70f991824c2edbaaae251e66e6eedf481dfee2d8c1dec8a600d56665",
+      "gitBlobSha": "c7b341b40e224ad388faba82a89996bc1008750b",
+      "sourceModifiedAt": "2026-11-10T01:52:52.378Z"
+    },
+    {
+      "file": "research/gear-description-conflicts/DETAILS.md",
+      "bytes": 114802,
+      "sha256": "8c0b8113a1afa5ac473bbf7c0b2d808eabbf740208efcb2e1d5dd1b1e79ce08f",
+      "gitBlobSha": "420ef714738d83434e72088f6cb9ba9e0952c28d",
+      "sourceModifiedAt": "2026-11-10T01:52:52.380Z"
+    },
+    {
+      "file": "research/gear-description-conflicts/validation.json",
+      "bytes": 2318,
+      "sha256": "39f7c9d8269ffe3ca5ecbf1ffad329ffd7466c3912c340e4f3c285ab88e3dd8b",
+      "gitBlobSha": "8ab2730ba1d4f702c98728891f94483df7deaae9",
+      "sourceModifiedAt": "2026-11-10T01:52:52.623Z"
+    },
+    {
+      "file": "research/telemetry-coverage/REPORT.md",
+      "bytes": 12310,
+      "sha256": "4d81ad1c4b358efa16b0a90e275b02011573288994c01ad33ddf8b04f7834497",
+      "gitBlobSha": "d015cae42c3c8624834e443294a9738130449dcd",
+      "sourceModifiedAt": "2026-11-10T01:39:35.138Z"
+    },
+    {
+      "file": "research/telemetry-coverage/validation.json",
+      "bytes": 5269,
+      "sha256": "d0876b9074734732f63d6ee2a51981a3f340f447560d1cdd31b0c9a8675f7345",
+      "gitBlobSha": "f43fe5d03528ed4fc9b1edefde2be0026eb9dd69",
+      "sourceModifiedAt": "2026-11-10T01:39:35.216Z"
+    },
+    {
+      "file": "research/telemetry-coverage/proposed-contracts.json",
+      "bytes": 2992,
+      "sha256": "4f30746c3efc205990d806e70f3d83919a5adc7f5f581916ce4b4e769c58b8aa",
+      "gitBlobSha": "b91419e7607dfb5de45108e4a93bb68d2589a726",
+      "sourceModifiedAt": "2026-11-10T01:39:35.137Z"
+    },
+    {
+      "file": "research/HR01_RESULT.md",
+      "bytes": 6684,
+      "sha256": "259ed178442f9fef30d713b4bbaf5db87843e678688acdf51782fd353c9dd8ea",
+      "gitBlobSha": "e82a1b79fdc8fb2cf49ff7a210f48ad92a259509",
+      "sourceModifiedAt": "2026-11-10T01:04:12.944Z"
+    },
+    {
+      "file": "research/HR01_LIVE_RESULT.md",
+      "bytes": 5201,
+      "sha256": "03f56db64947209fcf22253dea68027016b4102b62198437fa8353341c998cf1",
+      "gitBlobSha": "5e377b12f5e975fbf4938e4a91575da8e664ab0d",
+      "sourceModifiedAt": "2026-11-10T01:04:12.868Z"
+    },
+    {
+      "file": "research/hr01-validation.json",
+      "bytes": 2060,
+      "sha256": "42f69296aa48ae839513e78e7fe6ab9f8d474b91f9b0762e473c9c467b38e29f",
+      "gitBlobSha": "615208c48975f629dddb201e82075468219d175c",
+      "sourceModifiedAt": "2026-11-10T00:54:24.780Z"
+    },
+    {
+      "file": "research/hr01-live-validation.json",
+      "bytes": 723,
+      "sha256": "6aea10fb1cbd73cd277014eb8285cd613d24b907ed8f15ccb56769e93e30c238",
+      "gitBlobSha": "a1de664b85903e25deccc7ee003a9f14721e3a8e",
+      "sourceModifiedAt": "2026-11-10T01:02:03.758Z"
+    },
+    {
+      "file": "research/hr01-session-20261110/REPORT.md",
+      "bytes": 7219,
+      "sha256": "b928accdb9f21d1756abd900c8f1a708d70d2bca4070e395af041a1d08a688cb",
+      "gitBlobSha": "2e8b23e41b65a713a90ded1710bb23641b42448e",
+      "sourceModifiedAt": "2026-11-10T02:10:25.855Z"
+    },
+    {
+      "file": "research/hr01-session-20261110/findings.json",
+      "bytes": 25406,
+      "sha256": "62d0cfff2fb9715d653703f8fbe2d422de4463b0949f0fde2d49dfc3ada45434",
+      "gitBlobSha": "49cce0bb71391a98db6580e1bd5852e065c21b5c",
+      "sourceModifiedAt": "2026-11-10T02:10:25.853Z"
+    },
+    {
+      "file": "research/hr01-session-20261110/component-validation.json",
+      "bytes": 1724,
+      "sha256": "6c5857adc176f2742fd43083a802771ac00156bab86976d6f07c64d94c49757e",
+      "gitBlobSha": "07b7ac8dd79e384a658439440e159702b9d7844f",
+      "sourceModifiedAt": "2026-11-10T01:46:29.568Z"
+    },
+    {
+      "file": "research/hr02-evidence/HR02_HANDOFF.md",
+      "bytes": 10647,
+      "sha256": "31a2d34fba524773630a471cad71ade7245890d271f1e6ad89294e031c3dfe48",
+      "gitBlobSha": "f6f1bd073b0b1e7bef79f21d803d22ee1d641d98",
+      "sourceModifiedAt": "2026-11-10T01:23:55.539Z"
+    },
+    {
+      "file": "research/hr02-evidence/summary.json",
+      "bytes": 3856,
+      "sha256": "164ae1617e1c376cf947e1fb8c9f566dffe39c5870dfda9f2ecaba3e27815532",
+      "gitBlobSha": "f8f022e7a51bcc46c4cfe1c99820cd93d430615c",
+      "sourceModifiedAt": "2026-11-10T01:23:55.508Z"
+    },
+    {
+      "file": "research/hr02-evidence/groups.json",
+      "bytes": 26463,
+      "sha256": "358ea76e94d6d00d550717367e735d8fc60f8c21d341f6d1dae4bd7b45a6b271",
+      "gitBlobSha": "7fa491c45803d9c6498173c405d48b5ac2ac3ef6",
+      "sourceModifiedAt": "2026-11-10T01:23:55.538Z"
+    },
+    {
+      "file": "research/hr02-evidence/next-analysis.json",
+      "bytes": 5456,
+      "sha256": "cf2ce41bb9b5230fc94f22c999becb14c17881ee72837b34df27d56361459375",
+      "gitBlobSha": "0bee0d5d40ac467a209062ab075097d242f2d84f",
+      "sourceModifiedAt": "2026-11-10T01:23:55.539Z"
+    },
+    {
+      "file": "research/hr02-evidence/validation.json",
+      "bytes": 1037,
+      "sha256": "fb8271be8002641b52d419363576ce1c8ad2eba5cd618543f449e734688c1dd4",
+      "gitBlobSha": "8e8045d38565edcf9a739b5d84fd6b9b8a0759d8",
+      "sourceModifiedAt": "2026-11-10T01:23:55.608Z"
+    },
+    {
+      "file": "research/hr02-investigation/HR02_INTEGRATION_HANDOFF.md",
+      "bytes": 8749,
+      "sha256": "68fd01e1537f788c69f449efccb9f075f7c50c426030de7e6427d12ba7211716",
+      "gitBlobSha": "c09e503e4299ae3e8881603644c434666d8f3669",
+      "sourceModifiedAt": "2026-11-10T01:43:46.350Z"
+    },
+    {
+      "file": "research/hr02-investigation/FINDINGS.md",
+      "bytes": 8844,
+      "sha256": "4b81ea1638b960ead068cf48232363e4cae2a9b3df114dcdacf59c4e2562e4a3",
+      "gitBlobSha": "a5ca45ec94ed788c29d363c2333358736a4a28c0",
+      "sourceModifiedAt": "2026-11-10T01:41:40.918Z"
+    },
+    {
+      "file": "research/hr02-investigation/evidence-ledger.json",
+      "bytes": 46841,
+      "sha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+      "gitBlobSha": "a3bdd759dc1ff48b9ac96d82486068ea910a25ae",
+      "sourceModifiedAt": "2026-11-10T01:37:37.164Z"
+    },
+    {
+      "file": "research/hr02-investigation/evidence-ledger.schema.json",
+      "bytes": 1296,
+      "sha256": "e030b2caa737fda0d5af74f1095ea6ce1f890245806bf7f0d24ec2fb565f21d8",
+      "gitBlobSha": "dd731f28f17006b7f0a38d9f46c446593f89ca05",
+      "sourceModifiedAt": "2026-11-10T01:37:37.164Z"
+    },
+    {
+      "file": "research/hr02-investigation/claim-native-ranges.json",
+      "bytes": 8834,
+      "sha256": "5970a765305dc5eb2a0eb828aa865292663db6e6fcf75603b2daa15a02f7c423",
+      "gitBlobSha": "e5ce3b505930b7a8d883c68e5df278cfebb180f8",
+      "sourceModifiedAt": "2026-11-10T01:37:37.165Z"
+    },
+    {
+      "file": "research/hr02-investigation/native-metadata.json",
+      "bytes": 17610,
+      "sha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19",
+      "gitBlobSha": "ecf6594f263b960a2aa1bde37e583fb2c57eb6f0",
+      "sourceModifiedAt": "2026-11-10T01:37:37.035Z"
+    },
+    {
+      "file": "research/hr02-investigation/TELEMETRY_AND_VALIDATION.md",
+      "bytes": 7500,
+      "sha256": "9b5c5ba2a3b45db10b881899f27776bcd0135fd63acc3ffc759dfa38c266fe74",
+      "gitBlobSha": "d2ca10692dc9ddd84e39c6fdbbaa54d4a0c1d708",
+      "sourceModifiedAt": "2026-11-10T01:40:28.301Z"
+    },
+    {
+      "file": "research/hr02-investigation/TELEMETRY_PATCH_REVIEW.md",
+      "bytes": 2473,
+      "sha256": "f9cf34d3fe85083c3c0d6de895dcf5e9ab4b6c759a8dbd933541d35ff50ed35c",
+      "gitBlobSha": "22b88d1984c5c2d985fcf086dd7c0a826bdc09b0",
+      "sourceModifiedAt": "2026-11-10T01:56:07.218Z"
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-contract.json",
+      "bytes": 9061,
+      "sha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b",
+      "gitBlobSha": "21e9cb91b6cd89c4d0db659b41196938ca8b4fde",
+      "sourceModifiedAt": "2026-11-10T01:40:26.945Z"
+    },
+    {
+      "file": "research/hr02-investigation/offline-tests.json",
+      "bytes": 9971,
+      "sha256": "2ae14c1ba92750e000ad20e0901cc1b213b897f7dd4c9dda28c506cac95c37e2",
+      "gitBlobSha": "6809752c75923c19b2d205546f0849686ad28a3c",
+      "sourceModifiedAt": "2026-11-10T01:32:42.465Z"
+    },
+    {
+      "file": "research/hr02-investigation/validation.json",
+      "bytes": 1188,
+      "sha256": "de9f1e10aae05a1de18850b53491deb8f5262b1dfce71328b19573ab9a558096",
+      "gitBlobSha": "dcff982f5b44ed08d8a4de5db756016f5f592493",
+      "sourceModifiedAt": "2026-11-10T01:41:44.345Z"
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-proposal/coverage.json",
+      "bytes": 8970,
+      "sha256": "61e1ccdc9996f29bb23e95204c22c4599faf1413ab3734e6df4bb6000f10535c",
+      "gitBlobSha": "fcdba3b37d55a288c4887c2cea4aec9695cb44d1",
+      "sourceModifiedAt": "2026-11-10T01:57:11.798Z"
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-proposal/validation.json",
+      "bytes": 7043,
+      "sha256": "19ec5de5030e4511c36338b6faf3a19b46a0b8f2c00e94af8ebbe67116b187b0",
+      "gitBlobSha": "34b76108aff071cfd715c1d5e92c81012b82fa58",
+      "sourceModifiedAt": "2026-11-10T01:57:13.236Z"
+    },
+    {
+      "file": "research/checkpoint-validation.json",
+      "bytes": 1999,
+      "sha256": "2563f32ff3f1ffe3640df9606f462dbabb6b292bf90d57c432bca17d18272597",
+      "gitBlobSha": "f8ea207fe2d05e979363d73de170a6f55dbebb25",
+      "sourceModifiedAt": "2026-11-10T00:43:52.135Z"
+    },
+    {
+      "file": "research/native-byte-validation.json",
+      "bytes": 65,
+      "sha256": "b8015aecfe4dc927730ceca3f9c8e62faafefd0d9c02f654ceec2dcb78322b87",
+      "gitBlobSha": "bc3c0dde801306324ac39b5dd9da3d16a80945a7",
+      "sourceModifiedAt": "2026-11-10T00:25:07.124Z"
+    },
+    {
+      "file": "research/validation.json",
+      "bytes": 5372,
+      "sha256": "251c857475e1ced3bc15d2878c352996ddc001771c47e946ec51b7642bb7400b",
+      "gitBlobSha": "1666402c698562fc26e6e610cc52709ab4beeb57",
+      "sourceModifiedAt": "2026-11-10T00:35:57.335Z"
+    },
+    {
+      "file": "research/scalar-validation.json",
+      "bytes": 676,
+      "sha256": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+      "gitBlobSha": "c202c28754d57193525f18cb2f1f4d9f924c5f86",
+      "sourceModifiedAt": "2026-11-10T00:29:42.851Z"
+    },
+    {
+      "file": "research/commit-pair-validation.json",
+      "bytes": 3643,
+      "sha256": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+      "gitBlobSha": "4049952695f4988125886c13d0ca9db50d05d53d",
+      "sourceModifiedAt": "2026-11-10T00:25:40.595Z"
+    },
+    {
+      "file": "research/live-paired-validation.json",
+      "bytes": 11709,
+      "sha256": "426792662e1fd888f6f7f51e42f9829621de2280b6832c77b4035318eac2a969",
+      "gitBlobSha": "2c56be6a3fdb02be02cde715ba3121929332f2fc",
+      "sourceModifiedAt": "2026-11-10T00:19:04.295Z"
+    },
+    {
+      "file": "research/restoration-delivery-validation.json",
+      "bytes": 487,
+      "sha256": "61c01633c6c00e73be618cab956999e7dba2e7eb66b1c33d849b1a6cd223cacb",
+      "gitBlobSha": "65ba1f2cd2ffe9b6c2af2064a5611e1ac38900b6",
+      "sourceModifiedAt": "2026-11-10T00:32:22.512Z"
+    }
+  ],
+  "excluded": [
+    {
+      "file": "research/config/",
+      "reason": "Raw extracted configuration rejected by automatic approval review"
+    },
+    {
+      "file": "research/config-tables.json",
+      "reason": "Raw configuration excluded"
+    },
+    {
+      "file": "research/loaded-skill-config.json",
+      "reason": "Loaded configuration excluded"
+    },
+    {
+      "file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+      "reason": "Full catalog excluded from narrowed publication; authored synergy matrix and findings included"
+    },
+    {
+      "file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+      "reason": "Full catalog excluded from narrowed publication; authored synergy matrix and findings included"
+    },
+    {
+      "file": "research/native-functions.json and full native/config/discovery catalogs",
+      "reason": "Full dumps excluded; native findings, exact RVAs/source references and validation summaries included"
+    },
+    {
+      "file": "Research scripts, hooks, unapplied .patch files and detailed probe/capture datasets",
+      "reason": "Automatic approval review rejected broad mixed import; no executable tooling in curated commit"
+    },
+    {
+      "file": "Game binaries, credentials, saves/private preset inputs, dependencies, operational state and raw .ndjson captures",
+      "reason": "Excluded as requested"
+    }
+  ],
+  "scan": {
+    "filesScanned": 50,
+    "checks": [
+      "exact report-only allowlist",
+      "valid UTF-8 / JSON",
+      "no binaries",
+      "credential patterns",
+      "source stability"
+    ],
+    "issues": []
+  },
+  "totals": {
+    "files": 50,
+    "bytes": 2169547
+  },
+  "reproducibility": "Published reports retain exact original source references and classifications. Raw sources, full catalogs, scripts and proposed patches are not included; some historical checks cannot be rerun from this branch alone.",
+  "approvalReview": "Raw configuration publication and a broader mixed runtime/capture import were rejected. This narrowed allowlist contains no runtime scripts, event datasets, configuration tables, disassembly dumps or unapplied executable patches."
+}

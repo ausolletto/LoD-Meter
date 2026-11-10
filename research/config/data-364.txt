@@ -1,0 +1,178 @@
+[
+  {
+    "Id": "MonsterHP",
+    "Formula": "A/100*(B/100*x+C/100)^(D/100)*Monster.IncreaseHp+Monster.baseHp*2^(floor(x/80000))",
+    "Param_A": 30,
+    "Param_B": 55,
+    "Param_C": -100,
+    "Param_D": 127
+  },
+  {
+    "Id": "MonsterATK",
+    "Formula": "25/1000*(x-1)*Monster.IncreaseATK + Monster.baseATK/10 + A/100*max(B/100*(x-C),0)^(D/100)*Monster.IncreaseATK/10",
+    "Param_A": 2,
+    "Param_B": 1,
+    "Param_C": 20000,
+    "Param_D": 200
+  },
+  {
+    "Id": "MonsterCount",
+    "Formula": "Min(4,floor(A/100 * ln(B/100*x + C/100) + D/100))",
+    "Param_A": 105,
+    "Param_B": 12,
+    "Param_C": 305,
+    "Param_D": 0
+  },
+  {
+    "Id": "GoldDrop",
+    "Formula": "A/100*(x-1)*Monster.IncreaseGold + D",
+    "Param_A": 26,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "ExpDrop",
+    "Formula": "A/100*(x-1)*Monster.IncreaseExp + D",
+    "Param_A": 25,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "GoldPassLevel",
+    "Formula": "floor(A/100 * ln(B/100*x + C/100) + D/100)",
+    "Param_A": 0,
+    "Param_B": 100,
+    "Param_C": 100,
+    "Param_D": 0
+  },
+  {
+    "Id": "GoldLoopLevel",
+    "Formula": "floor(A/100 * ln(B/100*x + C/100) + D/100)",
+    "Param_A": 0,
+    "Param_B": 100,
+    "Param_C": 100,
+    "Param_D": 0
+  },
+  {
+    "Id": "WaveTime",
+    "Formula": "Min(40,floor(A/100 * ln(B/100*x + C/100) + D/100))",
+    "Param_A": 500,
+    "Param_B": 120,
+    "Param_C": 200,
+    "Param_D": 200
+  },
+  {
+    "Id": "GemLoopLevel",
+    "Formula": "1",
+    "Param_A": 0,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "CastleHP",
+    "Formula": "(CastleLevel*A/100+B/100）*D/100+C/100",
+    "Param_A": 5500,
+    "Param_B": 5000,
+    "Param_C": 0,
+    "Param_D": 100
+  },
+  {
+    "Id": "CastleMP",
+    "Formula": "(CastleLevel*A/100+B/100）*D/100+C/100",
+    "Param_A": 1000,
+    "Param_B": 5000,
+    "Param_C": 0,
+    "Param_D": 100
+  },
+  {
+    "Id": "CastleCostG",
+    "Formula": "(50*floor((A*CastleLevel*(1+B/100*CastleLevel/(CastleLevel+C))+D)/50+0.5))*9^(min(4,floor(CastleLevel/1200)))",
+    "Param_A": 150,
+    "Param_B": 200,
+    "Param_C": 140,
+    "Param_D": 0
+  },
+  {
+    "Id": "HumanMineGoldLevel",
+    "Formula": "HumanGoldorMine*（HumanLevel-10）*(1+A/100)",
+    "Param_A": 5,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "MonsterMineGoldLevel",
+    "Formula": "MonsterGoldorMine*（MonsterLevel-10）*(1+A/100)",
+    "Param_A": 5,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "HumanMineGoldCostLevel",
+    "Formula": "int（Cost*（HumanLevel-10）*(1+A/100)）",
+    "Param_A": 5,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "MonsterMineGoldCostLevel",
+    "Formula": "int（Cost*（MonsterLevel-10）*(1+A/100)）",
+    "Param_A": 5,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "TalentPointGain",
+    "Formula": " (A*talentorder^2+B*talentorder+c)/(talentorder+D)*(1020/1000)^max(0,(talentorder-480))",
+    "Param_A": 424,
+    "Param_B": 506,
+    "Param_C": 14099,
+    "Param_D": 500
+  },
+  {
+    "Id": "WorldTreeExpCost",
+    "Formula": "WorldTreeSkillLevel*10000",
+    "Param_A": 0,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "MonsterMagicDef",
+    "Formula": "min{0.6,A/1000*Wave/B}",
+    "Param_A": 100,
+    "Param_B": 10000,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "CaptainHP",
+    "Formula": "100+500*min{10000,CaptainLevel}+15000*max{0,(CaptainLevel-10000)}",
+    "Param_A": 10,
+    "Param_B": 0,
+    "Param_C": 100,
+    "Param_D": 0
+  },
+  {
+    "Id": "StrongMonsterNum",
+    "Formula": "A+floor（x/500）",
+    "Param_A": 10,
+    "Param_B": 0,
+    "Param_C": 0,
+    "Param_D": 0
+  },
+  {
+    "Id": "MonsterDef",
+    "Formula": "A/10*Wave/B",
+    "Param_A": 1200,
+    "Param_B": 10000,
+    "Param_C": 0,
+    "Param_D": 0
+  }
+]

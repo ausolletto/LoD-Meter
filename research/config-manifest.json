@@ -1,0 +1,227 @@
+[
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -8063846096652841499,
+    "name": "gear.atlas",
+    "file": "research\\config\\-8063846096652841499.txt",
+    "sha256": "50455cef83f45e4fe20ecdf9b32348439c1015a956f645e827376d7ab3077547",
+    "length": 163
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -6780723875821045948,
+    "name": "skeleton.atlas",
+    "file": "research\\config\\-6780723875821045948.txt",
+    "sha256": "0ea3fab075b45c1740d6af781b179e2d05eae7366b1c723220c30ec61079401f",
+    "length": 3446
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -5465179288269150834,
+    "name": "horn",
+    "file": "research\\config\\-5465179288269150834.txt",
+    "sha256": "dffd153e828d18a63ef84161844f2cb42e1282f1988feec5443cdac2c12d8100",
+    "length": 20732
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -4835263567799248126,
+    "name": "dianji",
+    "file": "research\\config\\-4835263567799248126.txt",
+    "sha256": "857a347b8b494c923cee747f1295c717c9b2c48b829e681a1a4d1f33d9a92105",
+    "length": 1721
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -4470676297545938737,
+    "name": "horn.atlas",
+    "file": "research\\config\\-4470676297545938737.txt",
+    "sha256": "619f4f9d1ef817e1022a77adf4879574500a5cc69620d2481f0ed53389ef90f3",
+    "length": 367
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -4460145387138330640,
+    "name": "gold",
+    "file": "research\\config\\-4460145387138330640.txt",
+    "sha256": "d100509108fb281dd6f6c929c5c7b091f1ee521e89ee1f56e6a548c5dd2ee489",
+    "length": 1500
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -2630121125330756728,
+    "name": "gacha.atlas",
+    "file": "research\\config\\-2630121125330756728.txt",
+    "sha256": "021b5fb477a624593b24c3af582e666e0c7c32ffe683131ff8132c675a7330a1",
+    "length": 588
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -794222090590308876,
+    "name": "gear",
+    "file": "research\\config\\-794222090590308876.txt",
+    "sha256": "0faf2b4e01a008fb05397e620c62e025ffb5e94dbcfd3495bb7c218c1b24efe6",
+    "length": 2541
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": -164964261837701400,
+    "name": "head.atlas",
+    "file": "research\\config\\-164964261837701400.txt",
+    "sha256": "4e1749340a918d10331a2fcab62702dbd63f696bbc287343a308611664d4895d",
+    "length": 1308
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 1176837174546099442,
+    "name": "gacha",
+    "file": "research\\config\\1176837174546099442.txt",
+    "sha256": "3d75b81f8b06956da85085a24d9c3ee200a712d5643c6d6975b847d88d044376",
+    "length": 46119
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 1526924335513865388,
+    "name": "dianji.atlas",
+    "file": "research\\config\\1526924335513865388.txt",
+    "sha256": "f8f96022b529902609a72d80c0aa49177e6871e33a82662a88064aac62b8e625",
+    "length": 184
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 1837986754414834317,
+    "name": "feather",
+    "file": "research\\config\\1837986754414834317.txt",
+    "sha256": "d06dcbbaac8b97d9f02015f1f62019e46c01738f3c77d5409cd1f8ae4b44c91d",
+    "length": 3496
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 3714014674657141317,
+    "name": "gacha.atlas",
+    "file": "research\\config\\3714014674657141317.txt",
+    "sha256": "90196eff90f18e657641b78bf3665024225645c6f1ef8e6d44dfe6bf09e1996e",
+    "length": 514
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 4192911484877722075,
+    "name": "gold.atlas",
+    "file": "research\\config\\4192911484877722075.txt",
+    "sha256": "c29c4fe702b53b4c0f2a7eed986a7353ccbd51370a760068ba9cbce76572f02d",
+    "length": 241
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 4422192929002391488,
+    "name": "feather.atlas",
+    "file": "research\\config\\4422192929002391488.txt",
+    "sha256": "0c636c961422a1519ea90da876e4688dd583cacaff3686dccd57e8d3931ff325",
+    "length": 2743
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 6393531436415346913,
+    "name": "skeleton.atlas",
+    "file": "research\\config\\6393531436415346913.txt",
+    "sha256": "2bfef92faad13fd0840b632ada9dc33158b2be2201147e4b129c1136c6ec8867",
+    "length": 237
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 6460856247950501436,
+    "name": "castle",
+    "file": "research\\config\\6460856247950501436.txt",
+    "sha256": "5be4df06013e33aa89cf1a4690060431a8aa10564fac0b8def5af1876abd7d48",
+    "length": 400653
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 6493965528996788515,
+    "name": "light.atlas",
+    "file": "research\\config\\6493965528996788515.txt",
+    "sha256": "5e78879e5f05ffa939213272516898bffccca34e95ea964ac12d9f00d6b53fa8",
+    "length": 611
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 6978054120924261151,
+    "name": "KeepOnlineConfig",
+    "file": "research\\config\\6978054120924261151.txt",
+    "sha256": "60dcc2611c10ac4fb3d81a97ec72f2bc61d89d6b964ea962f6361236d70fced8",
+    "length": 1975
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 7148209210398796443,
+    "name": "skeleton",
+    "file": "research\\config\\7148209210398796443.txt",
+    "sha256": "dc693d2a9115e0f586aec98c2b65cbfbe47cf10797597760e98efbc797f95503",
+    "length": 2814
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 7894801952350355447,
+    "name": "castle.atlas",
+    "file": "research\\config\\7894801952350355447.txt",
+    "sha256": "decdbc15f3d50a67811f6a2e275f3a04723fa042807b024e8e5ccc8546300474",
+    "length": 6967
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 7993607788906956726,
+    "name": "skeleton",
+    "file": "research\\config\\7993607788906956726.txt",
+    "sha256": "5fed58332927120094ce769c4a31d7bdf07827a2ea9d9a53ea234198a473f553",
+    "length": 8936
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 8699012633870120759,
+    "name": "gacha",
+    "file": "research\\config\\8699012633870120759.txt",
+    "sha256": "9841a19f47b959f9a3c2f7f0e033fc77d3a25da89e26092ed7b63718d612843c",
+    "length": 134923
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 8893559894332449972,
+    "name": "head",
+    "file": "research\\config\\8893559894332449972.txt",
+    "sha256": "8b872cd185ed3ed4b18c10d602ba23402a6b0916cb98e642009e31ab65ced715",
+    "length": 2678
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "pathId": 9100173055111114737,
+    "name": "light",
+    "file": "research\\config\\9100173055111114737.txt",
+    "sha256": "5f524dc995317810b1bf40bfd50c2bb82a6cb57fa6a03c79f980a360785991da",
+    "length": 31387
+  }
+]

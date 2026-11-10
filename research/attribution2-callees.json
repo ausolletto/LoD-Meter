@@ -1,0 +1,2536 @@
+{
+  "mode": "discovery-only",
+  "module": "GameAssembly.dll",
+  "classes": [
+    {
+      "namespace": "",
+      "name": "BuffStackCapGlobalManager",
+      "methods": [
+        {
+          "rva": "0xa05e40",
+          "name": "ClearBattle",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa06330",
+          "name": "SyncFromHeroUnit",
+          "parameters": [
+            {
+              "name": "hu",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa06180",
+          "name": "SyncAllFromField",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa065b0",
+          "name": "TryResolve",
+          "parameters": [
+            {
+              "name": "passive",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String&"
+            },
+            {
+              "name": "bonus",
+              "type": "System.Int32&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa06500",
+          "name": "TryInferBuffIdFromDesc",
+          "parameters": [
+            {
+              "name": "desc",
+              "type": "System.String"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa05f20",
+          "name": "GetGlobalBonusForBuffId",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa05eb0",
+          "name": "GetEffectiveMaxStacks",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "baseMaxFromConfig",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa068b0",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "_byHeroId",
+          "type": "System.Collections.Generic.Dictionary<System.String,BuffStackCapGlobalManager.Entry>"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "ElementDebuffDamageRuntime",
+      "methods": [
+        {
+          "rva": "0xa12ca0",
+          "name": "IsManagedDamageDebuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa11a80",
+          "name": "ClampMaxStacksForBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "baseMaxFromConfig",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa13a40",
+          "name": "TryGetManagedCodeBaseCap",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "codeBase",
+              "type": "System.Int32&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa12730",
+          "name": "GetManagedBuffDefaultTableMaxStacks",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa12810",
+          "name": "GetNormalizedElementForBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0xa129c0",
+          "name": "GetTearFullStackBonusRatio",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa12be0",
+          "name": "GetTearVulnerabilityRatio",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa10f70",
+          "name": "ApplyTearVulnerability",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "incomingDamage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa13b20",
+          "name": "TryTickIntervalDamage",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "row",
+              "type": "BuffConfigRow"
+            },
+            {
+              "name": "repRt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "now",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa13140",
+          "name": "TriggerExtraTick",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa12020",
+          "name": "ComputeTickDamage",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "row",
+              "type": "BuffConfigRow"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa12920",
+          "name": "GetPoisonEffectiveLostHp",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa11c00",
+          "name": "ComputePoisonDetonateDamage",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "row",
+              "type": "BuffConfigRow"
+            },
+            {
+              "name": "doubleBeyondBaseCap",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa11d50",
+          "name": "ComputePoisonStackDamage",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "row",
+              "type": "BuffConfigRow"
+            },
+            {
+              "name": "stacks",
+              "type": "System.Int32"
+            },
+            {
+              "name": "doubleBeyondPoisonCap",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "dpsShares",
+              "type": "System.Collections.Generic.List<ElementDebuffDamageRuntime.DotDpsShare>"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa11530",
+          "name": "BuildEquipmentDotShares",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "rawDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "element",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Collections.Generic.List<ElementDebuffDamageRuntime.DotDpsShare>"
+        },
+        {
+          "rva": "0xa10ec0",
+          "name": "ApplyStackSourceBonuses",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "perStack",
+              "type": "System.Single"
+            },
+            {
+              "name": "stacks",
+              "type": "System.Int32"
+            },
+            {
+              "name": "doubleBeyondPoisonCap",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "dpsShares",
+              "type": "System.Collections.Generic.List<ElementDebuffDamageRuntime.DotDpsShare>"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa10700",
+          "name": "ApplyStackSourceBonusesCore",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "perStack",
+              "type": "System.Single"
+            },
+            {
+              "name": "stacks",
+              "type": "System.Int32"
+            },
+            {
+              "name": "doubleBeyondPoisonCap",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "dpsShares",
+              "type": "System.Collections.Generic.List<ElementDebuffDamageRuntime.DotDpsShare>"
+            },
+            {
+              "name": "poisonAttackRatio",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa13290",
+          "name": "TryExplodeBurnArea",
+          "parameters": [
+            {
+              "name": "center",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "worldRadius",
+              "type": "System.Single"
+            },
+            {
+              "name": "clearBurnOnAllHit",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa12500",
+          "name": "GetEffectiveStacks",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa122b0",
+          "name": "FindRepresentativeRuntime",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "BuffReceiver.BuffRuntime"
+        },
+        {
+          "rva": "0xa12670",
+          "name": "GetLastSourceAtk",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa0f850",
+          "name": "ApplyDamageAndNotify",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "repRt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa110f0",
+          "name": "BuildDotFormula",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "repRt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "rawDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "postScaleDesc",
+              "type": "System.String"
+            }
+          ],
+          "returns": "CombatSkillDamageDebug.DamageFormulaInfo"
+        },
+        {
+          "rva": "0xa0f8d0",
+          "name": "ApplyElementDebuffTickDamage",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "repRt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "rawDamage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa12f00",
+          "name": "SpawnFireExplosionFx",
+          "parameters": [
+            {
+              "name": "worldPosition",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa12370",
+          "name": "GetDotTintForElement",
+          "parameters": [
+            {
+              "name": "normalizedElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "UnityEngine.Color"
+        },
+        {
+          "rva": "0xa12d30",
+          "name": "ResolveEnemyMask",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa13ec0",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "BurnBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "ColdBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "ShockBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "PoisonBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "TearBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "TearVulnerabilityExtraRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "TearFullStackBonusRatioPerStack",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "BurnAreaExplodeTickMultiplier",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "BurnMaxStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "BurnCoefPerStackPerTick",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "PoisonMaxStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "PoisonCoefPerStackPerTick",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "PoisonLostHpCapRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "ShockMaxStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "TearMaxStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "TearCoefPerStackPerTick",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "ElementDotDurationSeconds",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "s_managedIds",
+          "type": "System.Collections.Generic.HashSet<System.String>"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "ParalysisBuffRuntime",
+      "methods": [
+        {
+          "rva": "0xa1a000",
+          "name": "GetVulnerabilityRatioFromConfig",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa1a010",
+          "name": "ResolveDurationSeconds",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "requestedDuration",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa19f10",
+          "name": "ApplyParalysisVulnerability",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "incomingDamage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa19ff0",
+          "name": "GetDefaultDurationSeconds",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa1a080",
+          "name": "TryApplyToShockedTarget",
+          "parameters": [
+            {
+              "name": "br",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "procChance01",
+              "type": "System.Single"
+            },
+            {
+              "name": "durationSeconds",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "ParalysisBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "DefaultVulnerabilityRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "DurationSeconds",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "PreparedHit",
+      "methods": [
+        {
+          "rva": "0xce7b00",
+          "name": ".ctor",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            },
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "label",
+              "type": "System.String"
+            },
+            {
+              "name": "element",
+              "type": "System.String"
+            },
+            {
+              "name": "critical",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "showNumbers",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "direct",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "normal",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "equipmentApplied",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "formula",
+              "type": "CombatSkillDamageDebug.DamageFormulaInfo"
+            },
+            {
+              "name": "enemyDamageApi",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "reportSkillDamage",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "target",
+          "type": "IDamageable"
+        },
+        {
+          "offset": 24,
+          "name": "source",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 32,
+          "name": "damage",
+          "type": "System.Single"
+        },
+        {
+          "offset": 40,
+          "name": "label",
+          "type": "System.String"
+        },
+        {
+          "offset": 48,
+          "name": "element",
+          "type": "System.String"
+        },
+        {
+          "offset": 56,
+          "name": "formula",
+          "type": "CombatSkillDamageDebug.DamageFormulaInfo"
+        },
+        {
+          "offset": 104,
+          "name": "critical",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 105,
+          "name": "useTint",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 106,
+          "name": "showNumbers",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 107,
+          "name": "direct",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 108,
+          "name": "normal",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 109,
+          "name": "equipmentApplied",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 110,
+          "name": "enemyDamageApi",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 111,
+          "name": "reportSkillDamage",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 112,
+          "name": "tint",
+          "type": "UnityEngine.Color"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "CombatDamagePipeline",
+      "methods": [
+        {
+          "rva": "0x4458b0",
+          "name": "Reset",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xcd6020",
+          "name": "BeginReadOnlyPreparation",
+          "parameters": [
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "CombatDamagePipeline.PreparationScope"
+        },
+        {
+          "rva": "0x28eac0",
+          "name": "ApplyOrderedArea",
+          "parameters": [
+            {
+              "name": "targets",
+              "type": "System.Collections.Generic.List<SimpleEnemy>"
+            },
+            {
+              "name": "operation",
+              "type": "T&"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xcd5fb0",
+          "name": "BeginLegacyStagePreparation",
+          "parameters": [
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "CombatDamagePipeline.PreparationScope"
+        },
+        {
+          "rva": "0xcd60c0",
+          "name": "Commit",
+          "parameters": [
+            {
+              "name": "hit",
+              "type": "CombatDamagePipeline.PreparedHit&"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xcd7a20",
+          "name": "SkillLabel",
+          "parameters": [
+            {
+              "name": "element",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0xcd6690",
+          "name": "PrepareWeaponElementHit",
+          "parameters": [
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "element",
+              "type": "System.String"
+            },
+            {
+              "name": "percentPoints",
+              "type": "System.Single"
+            },
+            {
+              "name": "label",
+              "type": "System.String"
+            }
+          ],
+          "returns": "CombatDamagePipeline.PreparedHit"
+        },
+        {
+          "rva": "0xcd64d0",
+          "name": "PrepareWeaponElementHitFromBase",
+          "parameters": [
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "element",
+              "type": "System.String"
+            },
+            {
+              "name": "percentPoints",
+              "type": "System.Single"
+            },
+            {
+              "name": "label",
+              "type": "System.String"
+            },
+            {
+              "name": "basis",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "CombatDamagePipeline.PreparedHit"
+        },
+        {
+          "rva": "0xcd6d00",
+          "name": "ResolveFireSkillHit",
+          "parameters": [
+            {
+              "name": "attacker",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "statSys",
+              "type": "HeroStatSystem"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            },
+            {
+              "name": "isCritical",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "triggerExplosionOnCrit",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "damageNumberTintOverride",
+              "type": "System.Nullable<UnityEngine.Color>"
+            },
+            {
+              "name": "showDamageNumbers",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "debugDamageSource",
+              "type": "System.String"
+            },
+            {
+              "name": "alreadyCalculated",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "isDirectAttack",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xcd7bd0",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "CommitProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        },
+        {
+          "offset": 8,
+          "name": "FirePreparationProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "HeroSkillDamageKind",
+      "methods": [],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "value__",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "NormalAttack",
+          "type": "HeroStatSystem.HeroSkillDamageKind"
+        },
+        {
+          "offset": 0,
+          "name": "Ultimate",
+          "type": "HeroStatSystem.HeroSkillDamageKind"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "NormalAttackDamageDebug",
+      "methods": [
+        {
+          "rva": "0x55a610",
+          "name": "get_critDamageMul",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x55a620",
+          "name": "set_critDamageMul",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x55a590",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "targetName",
+          "type": "System.String"
+        },
+        {
+          "offset": 24,
+          "name": "targetIsDead",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 32,
+          "name": "element",
+          "type": "System.String"
+        },
+        {
+          "offset": 40,
+          "name": "baseAtk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 44,
+          "name": "attackFlatTotal",
+          "type": "System.Single"
+        },
+        {
+          "offset": 48,
+          "name": "attackPower",
+          "type": "System.Single"
+        },
+        {
+          "offset": 52,
+          "name": "damageBonusMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 56,
+          "name": "attackPowerPctSum",
+          "type": "System.Single"
+        },
+        {
+          "offset": 60,
+          "name": "damageBonusPctSum",
+          "type": "System.Single"
+        },
+        {
+          "offset": 64,
+          "name": "elementDamagePctSum",
+          "type": "System.Single"
+        },
+        {
+          "offset": 68,
+          "name": "elementDamageMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 72,
+          "name": "damageAfterElementBonus",
+          "type": "System.Single"
+        },
+        {
+          "offset": 76,
+          "name": "skillDamageCoef",
+          "type": "System.Single"
+        },
+        {
+          "offset": 80,
+          "name": "normalAttackRateBonusMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 84,
+          "name": "damageMultiplier",
+          "type": "System.Single"
+        },
+        {
+          "offset": 88,
+          "name": "damageAfterBonus",
+          "type": "System.Single"
+        },
+        {
+          "offset": 92,
+          "name": "baseDamageBeforeMitigation",
+          "type": "System.Single"
+        },
+        {
+          "offset": 96,
+          "name": "afterResistDamage",
+          "type": "System.Single"
+        },
+        {
+          "offset": 100,
+          "name": "finalDamage",
+          "type": "System.Single"
+        },
+        {
+          "offset": 104,
+          "name": "independentTrueDamage",
+          "type": "System.Single"
+        },
+        {
+          "offset": 108,
+          "name": "baseCritRate01",
+          "type": "System.Single"
+        },
+        {
+          "offset": 112,
+          "name": "addCritRate01",
+          "type": "System.Single"
+        },
+        {
+          "offset": 116,
+          "name": "critRate01",
+          "type": "System.Single"
+        },
+        {
+          "offset": 120,
+          "name": "baseCritMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 124,
+          "name": "critMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 128,
+          "name": "isCritical",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 132,
+          "name": "targetDefense",
+          "type": "System.Single"
+        },
+        {
+          "offset": 136,
+          "name": "defenseMul",
+          "type": "System.Single"
+        },
+        {
+          "offset": 144,
+          "name": "terms",
+          "type": "System.Collections.Generic.List<HeroStatSystem.StatTerm>"
+        },
+        {
+          "offset": 152,
+          "name": "explain",
+          "type": "System.String"
+        },
+        {
+          "offset": 160,
+          "name": "captureTermsForExplain",
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "ContributorBonus",
+      "methods": [
+        {
+          "rva": "0x554830",
+          "name": "Clear",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x554840",
+          "name": "IsAllZero",
+          "parameters": [
+            {
+              "name": "eps",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "teamAttackPctPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 20,
+          "name": "teamDamagePctPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 24,
+          "name": "swordJobDamagePctPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 28,
+          "name": "bowJobDamagePctPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 32,
+          "name": "hammerJobDamagePctPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 36,
+          "name": "staffJobDamagePctPoints",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TeamStatBonusManager",
+      "methods": [
+        {
+          "rva": "0x56bba0",
+          "name": "get_Instance",
+          "parameters": [],
+          "returns": "TeamStatBonusManager"
+        },
+        {
+          "rva": "0x56bd40",
+          "name": "get_Total",
+          "parameters": [],
+          "returns": "TeamStatBonusManager.ContributorBonus"
+        },
+        {
+          "rva": "0x56bb80",
+          "name": "get_EquipmentDamageTotal",
+          "parameters": [],
+          "returns": "TeamStatBonusManager.ContributorBonus"
+        },
+        {
+          "rva": "0x56be00",
+          "name": "set_EquipmentDamageTotal",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "TeamStatBonusManager.ContributorBonus"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56bae0",
+          "name": "add_OnBonusChanged",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56bd60",
+          "name": "remove_OnBonusChanged",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x4e4420",
+          "name": "get_PanelContributors",
+          "parameters": [],
+          "returns": "System.Collections.Generic.IReadOnlyList<TeamStatBonusManager.ContributorEntry>"
+        },
+        {
+          "rva": "0x56b990",
+          "name": "SetContributor",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.Int32"
+            },
+            {
+              "name": "name",
+              "type": "System.String"
+            },
+            {
+              "name": "bonus",
+              "type": "TeamStatBonusManager.ContributorBonus"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56b9d0",
+          "name": "SetEquipmentContributor",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.Int32"
+            },
+            {
+              "name": "name",
+              "type": "System.String"
+            },
+            {
+              "name": "bonus",
+              "type": "TeamStatBonusManager.ContributorBonus"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56b620",
+          "name": "SetContributorCore",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.Int32"
+            },
+            {
+              "name": "name",
+              "type": "System.String"
+            },
+            {
+              "name": "bonus",
+              "type": "TeamStatBonusManager.ContributorBonus"
+            },
+            {
+              "name": "equipment",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56b510",
+          "name": "RemoveContributor",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56aeb0",
+          "name": "GetTotalTeamDamagePctPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x56aea0",
+          "name": "GetTotalTeamAttackPctPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x56ae70",
+          "name": "GetTotalJobDamagePctPoints",
+          "parameters": [
+            {
+              "name": "job",
+              "type": "TeamStatBonusManager.JobType"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x56af70",
+          "name": "ParseJobType",
+          "parameters": [
+            {
+              "name": "raw",
+              "type": "System.String"
+            }
+          ],
+          "returns": "TeamStatBonusManager.JobType"
+        },
+        {
+          "rva": "0x56b1a0",
+          "name": "RecalcTotal",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56aec0",
+          "name": "OnDestroy",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x56ba10",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "_instance",
+          "type": "TeamStatBonusManager"
+        },
+        {
+          "offset": 32,
+          "name": "contributors",
+          "type": "System.Collections.Generic.List<TeamStatBonusManager.ContributorEntry>"
+        },
+        {
+          "offset": 40,
+          "name": "total",
+          "type": "TeamStatBonusManager.ContributorBonus"
+        },
+        {
+          "offset": 64,
+          "name": "_map",
+          "type": "System.Collections.Generic.Dictionary<System.Int32,TeamStatBonusManager.ContributorEntry>"
+        },
+        {
+          "offset": 72,
+          "name": "<EquipmentDamageTotal>k__BackingField",
+          "type": "TeamStatBonusManager.ContributorBonus"
+        },
+        {
+          "offset": 96,
+          "name": "OnBonusChanged",
+          "type": "System.Action"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "PlannerTableCombatRuntime",
+      "methods": [
+        {
+          "rva": "0x845e50",
+          "name": "GetSpellwardenExtraShots",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x845d50",
+          "name": "GetSpellwardenCooldownSeconds",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x845b60",
+          "name": "ApplyTowerUltimateStatus",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8457a0",
+          "name": "ApplyMissileMark",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8455c0",
+          "name": "ApplyMissileMarkVulnerability",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "amount",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x845d20",
+          "name": "Count",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x8454d0",
+          "name": "AddStacks",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "count",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "SpellwardenGroup",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "MissileMarkBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "MissileMarkAttribute",
+          "type": "System.String"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "PassiveSkillTickDriver",
+      "methods": [
+        {
+          "rva": "0x91beb0",
+          "name": "get_Instance",
+          "parameters": [],
+          "returns": "PassiveSkillTickDriver"
+        },
+        {
+          "rva": "0x91c020",
+          "name": "set_Instance",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "PassiveSkillTickDriver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91bf00",
+          "name": "get_UseCentralTick",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x91b7a0",
+          "name": "EnsureInstance",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91b5b0",
+          "name": "Awake",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91b900",
+          "name": "OnDestroy",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91ba30",
+          "name": "Register",
+          "parameters": [
+            {
+              "name": "d",
+              "type": "PassiveSkillRuntimeDriver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91bb90",
+          "name": "Unregister",
+          "parameters": [
+            {
+              "name": "d",
+              "type": "PassiveSkillRuntimeDriver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91bc50",
+          "name": "Update",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x52f2d0",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x91be20",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "<Instance>k__BackingField",
+          "type": "PassiveSkillTickDriver"
+        },
+        {
+          "offset": 8,
+          "name": "s_Drivers",
+          "type": "System.Collections.Generic.List<PassiveSkillRuntimeDriver>"
+        },
+        {
+          "offset": 32,
+          "name": "centralTickEnabled",
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillAbsoluteZero86",
+      "methods": [
+        {
+          "rva": "0x91c090",
+          "name": "GetExecuteChance01",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91c190",
+          "name": "TryExecuteOnIceAttack",
+          "parameters": [
+            {
+              "name": "attacker",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "ExecuteMarkVfxPoolKey",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackExecuteChance01",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillArmorBreak194",
+      "methods": [
+        {
+          "rva": "0x91c560",
+          "name": "GetDefenseReducePercentPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91c640",
+          "name": "GetDurationSeconds",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91c790",
+          "name": "TryRegisterHitFromPhysicalHero",
+          "parameters": [
+            {
+              "name": "attacker",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackDefReducePts",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackDurationSeconds",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillArmorPierce202",
+      "methods": [
+        {
+          "rva": "0x91cca0",
+          "name": "GetIgnorePercentPointsPerTear",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91cd80",
+          "name": "GetMaxIgnorePercentPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91c9f0",
+          "name": "GetDefenseIgnorePercentPoints",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Single"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackIgnorePtsPerTear",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackMaxIgnorePts",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillBerserkCastle217",
+      "methods": [
+        {
+          "rva": "0x91d130",
+          "name": "GetHpThresholdRatio",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91d210",
+          "name": "GetMaxMeleeReducePercentPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91d2f0",
+          "name": "GetMaxRangedReducePercentPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91d3d0",
+          "name": "GetScale01",
+          "parameters": [
+            {
+              "name": "castle",
+              "type": "CastleBase"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91ce60",
+          "name": "ApplyCastleIncomingDamageReductionIfNeeded",
+          "parameters": [
+            {
+              "name": "attackerEnemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "castle",
+              "type": "CastleBase"
+            },
+            {
+              "name": "incomingDamage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackHpThresholdRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackMaxMeleeReducePts",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackMaxRangedReducePts",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TreasureSkillDeathGaze30000003",
+      "methods": [
+        {
+          "rva": "0x97b0c0",
+          "name": "IsEquipped",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x97b5b0",
+          "name": "ResetForNewBattle",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97b120",
+          "name": "OnBattleStarted",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97b230",
+          "name": "OnMarkedEnemyDied",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97ac30",
+          "name": "ApplyIncomingDamageBonusIfMarked",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "incomingDamage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x97ae40",
+          "name": "EnsureMarkValidOrRefresh",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97af00",
+          "name": "IsEnemyAliveById",
+          "parameters": [
+            {
+              "name": "instanceId",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x97b9e0",
+          "name": "TryPickNewTarget",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97b610",
+          "name": "SpawnMarkFx",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97b310",
+          "name": "RecycleMarkFx",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x97aee0",
+          "name": "GetDamageTakenBonusPercentPoints",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x97be60",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "TreasureId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "OtherSkillGroupId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackDamageTakenBonusPercentPoints",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "_markedEnemyInstanceId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 8,
+          "name": "_markFx",
+          "type": "UnityEngine.GameObject"
+        },
+        {
+          "offset": 16,
+          "name": "_markFxKey",
+          "type": "System.String"
+        },
+        {
+          "offset": 24,
+          "name": "MembershipProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TreasureSkillRealmBreakTome30000043",
+      "methods": [
+        {
+          "rva": "0x983ad0",
+          "name": "IsEquipped",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x9839c0",
+          "name": "GetPersistentFxKey",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0x983a50",
+          "name": "GetTearDamageMultiplier",
+          "parameters": [],
+          "returns": "System.Single"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "TreasureId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "OtherSkillGroupId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "TearDamageMultiplier",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "AttackState",
+      "methods": [
+        {
+          "rva": "0x976a40",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "forceCrit",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 20,
+          "name": "damageMultiplier",
+          "type": "System.Single"
+        },
+        {
+          "offset": 24,
+          "name": "leech",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 25,
+          "name": "splashApplied",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 26,
+          "name": "rapidApplied",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 27,
+          "name": "muddyPoison",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 32,
+          "name": "octoberHitTargets",
+          "type": "System.Collections.Generic.HashSet<System.Int32>"
+        },
+        {
+          "offset": 40,
+          "name": "equipmentRestore",
+          "type": "WeaponSkillSpecialRuntime.EquipmentRestoreState"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "EquipmentRestoreState",
+      "methods": [
+        {
+          "rva": "0x451a40",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "criticalHealApplied",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 17,
+          "name": "percentManaApplied",
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "HeroRuntimeState",
+      "methods": [
+        {
+          "rva": "0x976b90",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "attack",
+          "type": "WeaponSkillSpecialRuntime.AttackState"
+        },
+        {
+          "offset": 24,
+          "name": "sacrificeCastleDamageCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 32,
+          "name": "sacrificeExpireTimes",
+          "type": "System.Collections.Generic.List<System.Single>"
+        },
+        {
+          "offset": 40,
+          "name": "executionDeathCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 44,
+          "name": "pendingExecutionCharges",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 48,
+          "name": "zeroDomainNextTriggerTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 52,
+          "name": "overclockMuteStartTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 56,
+          "name": "overclockMuted",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 60,
+          "name": "endlessFrenzyStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 64,
+          "name": "poisonEvolutionStacks",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 68,
+          "name": "forceFieldNextTriggerTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 72,
+          "name": "poisonLeechAttackCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 76,
+          "name": "poisonLeechPending",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 80,
+          "name": "frostNovaAttackCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 84,
+          "name": "frostNovaPending",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 88,
+          "name": "iceExplosionNextAllowedTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 92,
+          "name": "autoCoreNextAllowedTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 96,
+          "name": "slayerColdDeathCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 100,
+          "name": "instantCooldownDoubleDamageUntil",
+          "type": "System.Single"
+        },
+        {
+          "offset": 104,
+          "name": "spellComboGuaranteedHitsLeft",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 108,
+          "name": "muddyPoisonAttackCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 112,
+          "name": "hellSeedKills",
+          "type": "System.Int32"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "<CoRapidFire>d__322",
+      "methods": [
+        {
+          "rva": "0x45e5b0",
+          "name": ".ctor",
+          "parameters": [
+            {
+              "name": "<>1__state",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x4458b0",
+          "name": "System.IDisposable.Dispose",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x987850",
+          "name": "MoveNext",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x45e480",
+          "name": "System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+          "parameters": [],
+          "returns": "System.Object"
+        },
+        {
+          "rva": "0x987dd0",
+          "name": "System.Collections.IEnumerator.Reset",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x45e480",
+          "name": "System.Collections.IEnumerator.get_Current",
+          "parameters": [],
+          "returns": "System.Object"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "<>1__state",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 24,
+          "name": "<>2__current",
+          "type": "System.Object"
+        },
+        {
+          "offset": 32,
+          "name": "hero",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 40,
+          "name": "enemy",
+          "type": "SimpleEnemy"
+        },
+        {
+          "offset": 48,
+          "name": "spawnSerial",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 52,
+          "name": "runId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 56,
+          "name": "decay",
+          "type": "System.Single"
+        },
+        {
+          "offset": 60,
+          "name": "chance",
+          "type": "System.Single"
+        },
+        {
+          "offset": 64,
+          "name": "<interval>5__2",
+          "type": "UnityEngine.WaitForSeconds"
+        },
+        {
+          "offset": 72,
+          "name": "<chain>5__3",
+          "type": "System.Int32"
+        }
+      ]
+    }
+  ],
+  "warning": "Names and signatures are not proof of damage semantics or kill/reward ownership."
+}

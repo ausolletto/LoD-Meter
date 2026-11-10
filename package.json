@@ -9,7 +9,8 @@
     "discover": "node discover.mjs --discover",
     "test": "node scripts/run-tests.mjs",
     "benchmark": "node benchmark.mjs",
-    "predict": "node predict.mjs"
+    "predict": "node predict.mjs",
+    "test:diagnostics": "node --test research/hr02-integration/tests/terminal-stage-diagnostic.test.mjs research/hr02-integration/review/counterexamples.test.mjs research/hr02-integration/review/snapshot/tests/hr02-telemetry.test.mjs"
   },
   "engines": {
     "node": ">=22"

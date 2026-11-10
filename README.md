@@ -66,3 +66,11 @@ The user supplied a LoD Stats screenshot showing final-hit kills, session share,
 
 ## First live bridge (runtime verification pending)
 Discovery completed on the local installed Frida version 17.26.2. Start with node capture.mjs while the game runs. The host verifies both GameAssembly and metadata hashes against runtime-catalog.json, attaches the observational live-agent.js, journals events and feeds the viewer. Ctrl+C detaches. No save or targeting edits. Damage is observed positive HP loss in ProcessIncomingDamageHit, excluding nested same-target losses; death credit uses _lethalDamageAttacker mapped through StatOwnerHeroId. Enemy pointer, spawn serial and observed OnEnable generation form lifetime IDs. These measurements need a live comparison against the game report. Kill Gold reward ownership is not proved by lethal-attacker credit. Proc checks and synchronous damage-producing calls are separate; delayed proc effects, summon ownership edge cases and recovery are not fully covered. No old absolute function offsets are used.
+
+## Research integration
+
+See INTEGRATION_REPORT.md, RESEARCH_MASTER_INDEX.md, VALIDATION_REPORT.md and MECHANICS_CONFLICTS.md for the consolidated evidence and limits. Application sources and tests follow the authoritative codex/dps-meter-0.6.1 branch; research snapshots do not replace its collector, attribution, reporting or packaging code.
+
+npm test preserves the release's explicit offline test runner. npm run test:diagnostics runs isolated research arithmetic/mock checks. Avoid unrestricted node --test discovery because legacy research filenames include live utilities.
+
+research/mechanics-registry.json indexes source findings without enabling optimizer rules. HR02 telemetry remains unapplied and requires separate adapter validation and authorization before activation. Whole-hit damage order, recursive proc eligibility, Fire Mark attribution, immediate callers and unpaired routes remain unresolved.

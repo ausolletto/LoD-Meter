@@ -1,0 +1,95 @@
+{
+  "createdAt": "2026-11-10T00:57:16.971Z",
+  "checks": {
+    "all15NamesMapped": true,
+    "tenPresets": true,
+    "allEquipmentResolved": true,
+    "allTrialsUnexecuted": true,
+    "noHR01Analysis": true,
+    "sourcePreservation": true,
+    "currentCheckpointHashesMatch": true,
+    "mechanicsDatabaseUnchanged": true,
+    "nativeEvidenceUnchanged": true
+  },
+  "preservation": {
+    "mechanics-database.json": true,
+    "research/native-functions.json": true,
+    "research/config-tables.json": true,
+    "data/save.sqlite": true,
+    "live-agent.js": true,
+    "attribution-hooks.js": true,
+    "recovery-hooks.js": true,
+    "combat-mechanics.mjs": true,
+    "simulator.mjs": true,
+    "mechanics.mjs": true
+  },
+  "baselineHashes": {
+    "mechanics-database.json": "97f1fe3b5e430a55f47fb9968722bb83597d0bd7caa51f17d8358aa3daf04dc2",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/config-tables.json": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+    "data/save.sqlite": "1514613909afddd7067739547177c1daf96de4840f6ef58517950e73fc6f9d28",
+    "live-agent.js": "c0b6980884a721d3cd17833575ab4a8ac9e565dd248b9bf2ca92f8f7113f05cc",
+    "attribution-hooks.js": "dfe995dbbe9a9350f871b99b51c33a9e89cf1f08b07ccc4221c1f8a1a7409eac",
+    "recovery-hooks.js": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+    "combat-mechanics.mjs": "7afcb34995e51703f57f5542051ebfcafd6734daefe0248ec8d934767f1004ac",
+    "simulator.mjs": "ee0a3ec1633daa9cb31a354301f41de6f611a23863e37486e58f321332e188eb",
+    "mechanics.mjs": "1adfe51e244f430fa69bcfdce733f98d0a03e303b377aa4db03afeb399cc489f"
+  },
+  "counts": {
+    "mappings": 15,
+    "presets": 10,
+    "trials": 38
+  },
+  "jsonValid": [
+    "research/name-id-mappings.json",
+    "research/preset-catalog.json",
+    "research/preset-effect-coverage.json",
+    "research/test-matrices.json"
+  ],
+  "success": true,
+  "checkpointUpdate": {
+    "backup": "research/checkpoint-history/2026-11-10T00-58-01-866Z",
+    "previousFiles": [
+      {
+        "file": "RESEARCH_CHECKPOINT.md",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\RESEARCH_CHECKPOINT.md",
+        "sha256": "938627546d717cb58b19e95a9ada2f2c6659b8ba5f889f25637d1a3b3fa53edd"
+      },
+      {
+        "file": "MECHANICS_EVIDENCE.json",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\MECHANICS_EVIDENCE.json",
+        "sha256": "f57a2171b395a2c99ff601e7b7e9fbe012ed4dfc86327df1c785e12337c30824"
+      },
+      {
+        "file": "HIGH_REASONING_TASKS.md",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\HIGH_REASONING_TASKS.md",
+        "sha256": "d220cf4767fbb28409dcbc947b1e08e1c846e63792d36a050c22c203f5f6f438"
+      },
+      {
+        "file": "RESEARCH_PROGRESS.json",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\RESEARCH_PROGRESS.json",
+        "sha256": "191a140bc04caf7b5aa6077bbcaf6e068aaeba1c973c0b0bc03a4a1336a8ba08"
+      },
+      {
+        "file": "research/checkpoint-id-catalog.json",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\research__checkpoint-id-catalog.json",
+        "sha256": "d9903cb123060128c6eb1e6a26b996e3836482c172fe7f6b5cebea204f70d396"
+      },
+      {
+        "file": "research/checkpoint-validation.json",
+        "backup": "research\\checkpoint-history\\2026-11-10T00-58-01-866Z\\research__checkpoint-validation.json",
+        "sha256": "2563f32ff3f1ffe3640df9606f462dbabb6b292bf90d57c432bca17d18272597"
+      }
+    ],
+    "allJsonValid": true,
+    "findingsUnchanged": true,
+    "hr01Performed": false
+  },
+  "currentCheckpointHashes": {
+    "RESEARCH_CHECKPOINT.md": "169c140f2168008a582e5a7e93c0d4c106703ef06ab34e9eafd161abb7bdd583",
+    "MECHANICS_EVIDENCE.json": "9387f292c2f5c02083d3b13ec8cfd9d0f4ac929519aa4ef2e6241ea6bed700c7",
+    "HIGH_REASONING_TASKS.md": "380b74cc9b71b91fc8ab57e1737c91ff8c93d77e6274f44e4c7da9df592268ce",
+    "RESEARCH_PROGRESS.json": "b0085259a130d3621fcd2ddcae4a6ff4d3b438740089c6afdadc6707eda786fb",
+    "research/checkpoint-id-catalog.json": "37aa68aee0f333897122abea053852dbd85236b31b3018b12fdd35418cd2f3a0"
+  }
+}

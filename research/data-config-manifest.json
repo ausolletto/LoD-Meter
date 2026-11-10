@@ -1,0 +1,758 @@
+[
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 329,
+    "name": "GachaConfig",
+    "file": "research\\config\\data-329.txt",
+    "sha256": "43b00754bb50da12e6e0954c25eb62844bde763ffa08dbe438d78230da1a7eb4",
+    "length": 2300
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 330,
+    "name": "EquipDecomposeConfig",
+    "file": "research\\config\\data-330.txt",
+    "sha256": "7c035b4479d032833bc0747c9f0f8f0f5deed378161041bda8c4a8f5f306aeef",
+    "length": 686
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 331,
+    "name": "MonsterConfig",
+    "file": "research\\config\\data-331.txt",
+    "sha256": "641fb3a635eec2eccc8db8ee1e4b76f844ecb3c7fd002f35a27c52de6d9cfb30",
+    "length": 79748
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 332,
+    "name": "AchievementConfig",
+    "file": "research\\config\\data-332.txt",
+    "sha256": "f5568f675ed45d5c4f2e181c6737ab3f7f8bf54a9e39110d6740a887f851c7bc",
+    "length": 84299
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 333,
+    "name": "SkillConfig",
+    "file": "research\\config\\data-333.txt",
+    "sha256": "c48e7b513f304b8f81daa8e321e109cb65c7e7853f33341814d083874d724611",
+    "length": 794135
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 334,
+    "name": "TowerConfig",
+    "file": "research\\config\\data-334.txt",
+    "sha256": "56100a4f34844e4385fc6224d10a1c8dd3e74f1a390d034d8f5a45cf4aac89d6",
+    "length": 315238
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 335,
+    "name": "OtherverseDungeonConfig",
+    "file": "research\\config\\data-335.txt",
+    "sha256": "7854997b8e7abe186d742e68fa9fd10e8cdd4b09c756ad082fbf23462b972641",
+    "length": 11362
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 336,
+    "name": "ShopConfig",
+    "file": "research\\config\\data-336.txt",
+    "sha256": "93ad1238561eddcc325c5626118b6761843d95d7489fa0142f783d911f726212",
+    "length": 61076
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 337,
+    "name": "light",
+    "file": "research\\config\\data-337.txt",
+    "sha256": "5f524dc995317810b1bf40bfd50c2bb82a6cb57fa6a03c79f980a360785991da",
+    "length": 31387
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 338,
+    "name": "CastleUpgradeContentConfig",
+    "file": "research\\config\\data-338.txt",
+    "sha256": "963ec340be984a890e77bdf30b9663bcd6b70d2f3b950a6a081b1529ce4d7a14",
+    "length": 16875
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 339,
+    "name": "ForgeUpgradeConfig",
+    "file": "research\\config\\data-339.txt",
+    "sha256": "6563cec2b3c26a0ee979f26e9a2dc829c8c276cee7205de00e4bad984f8d760a",
+    "length": 1684
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 340,
+    "name": "CowStage",
+    "file": "research\\config\\data-340.txt",
+    "sha256": "af49688f4b815e1f1e12348058a739ef79279d0a0567aaa3d3df488abad17b78",
+    "length": 3663
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 341,
+    "name": "CharactorLevelUpConfig",
+    "file": "research\\config\\data-341.txt",
+    "sha256": "0372458e8318b4ea05cd3c2e4fe9df79c81e0ad5cb71ff26e00d943b33cae4da",
+    "length": 107305
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 342,
+    "name": "light.atlas",
+    "file": "research\\config\\data-342.txt",
+    "sha256": "5e78879e5f05ffa939213272516898bffccca34e95ea964ac12d9f00d6b53fa8",
+    "length": 611
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 343,
+    "name": "AttributeConfig",
+    "file": "research\\config\\data-343.txt",
+    "sha256": "64544da514161ea44beaa88d173daf8a9407c7e0d10f5c45f98273493643a94a",
+    "length": 2107
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 344,
+    "name": "EquipEnhanceConfig",
+    "file": "research\\config\\data-344.txt",
+    "sha256": "a0a758937e1d2ca245b65bfb298f7340d0885e214eb6e436a12b1974892ae631",
+    "length": 14850
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 345,
+    "name": "AutoGainConfig",
+    "file": "research\\config\\data-345.txt",
+    "sha256": "eb2c0e8bec58eb63f69985d3239534d22cb7f5749046a246cf682c7b266e9fbd",
+    "length": 333355
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 346,
+    "name": "GameConstConfig",
+    "file": "research\\config\\data-346.txt",
+    "sha256": "a866e7557ca65ae9718610d86fa698c27b5ada1dad94cd5530f747db71eccc6e",
+    "length": 124
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 347,
+    "name": "ManualConfig",
+    "file": "research\\config\\data-347.txt",
+    "sha256": "231bd4ec70fd07ab51dfc84bd871085c33315bf81643e6b0e283178aaa8c06d3",
+    "length": 6416
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 348,
+    "name": "HandBookAtrriConfig",
+    "file": "research\\config\\data-348.txt",
+    "sha256": "71e1b66e49c457f27c73b9ce188ffc019a388a6efcef80f3c7ef24314407e5ec",
+    "length": 1171
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 349,
+    "name": "SpellFieldConfig",
+    "file": "research\\config\\data-349.txt",
+    "sha256": "9e91cdde53f2ccf813341c896b82245d2bcf22fd09b9a9a5e6363622e08f0bde",
+    "length": 1076
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 350,
+    "name": "DropGroupConfig",
+    "file": "research\\config\\data-350.txt",
+    "sha256": "d6d785815d74aa41bd17847a594f3639195277f711d3987a3eff1b1db5825688",
+    "length": 473248
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 351,
+    "name": "DemoConfig",
+    "file": "research\\config\\data-351.txt",
+    "sha256": "1bd83b05f02a0ae1ac36aad94c366312a8c37a429805684bbb6a32985909d81b",
+    "length": 1275
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 352,
+    "name": "huoshan",
+    "file": "research\\config\\data-352.txt",
+    "sha256": "8aaca9a873a2a2c37cffd9d14082db8ed030f9d1c94b541836bb025a9a555724",
+    "length": 262830
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 353,
+    "name": "EquipFumo",
+    "file": "research\\config\\data-353.txt",
+    "sha256": "713e64119103adfedd671f789bcd9ee679a8d8701914e0dd10be0ebc84941b4e",
+    "length": 480
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 354,
+    "name": "Locolization",
+    "file": "research\\config\\data-354.txt",
+    "sha256": "44c0c5004a2be72f3255b864c88a21a1d3eb9b537a7450786eebd33026c3531a",
+    "length": 2516380
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 355,
+    "name": "skeleton",
+    "file": "research\\config\\data-355.txt",
+    "sha256": "5fed58332927120094ce769c4a31d7bdf07827a2ea9d9a53ea234198a473f553",
+    "length": 8936
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 356,
+    "name": "SpecialGachaConfig",
+    "file": "research\\config\\data-356.txt",
+    "sha256": "d4f06a75d0378752614eed7b448a9bb8eda844aef05b38bdf5620e3459f7e2de",
+    "length": 1416
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 357,
+    "name": "CharactorUpgradeConfig",
+    "file": "research\\config\\data-357.txt",
+    "sha256": "8ffc23930cb837f3f1ea5b77b12b1adfc663b62c5e183f4a0a43443592735cc8",
+    "length": 262074
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 358,
+    "name": "castle",
+    "file": "research\\config\\data-358.txt",
+    "sha256": "5be4df06013e33aa89cf1a4690060431a8aa10564fac0b8def5af1876abd7d48",
+    "length": 400653
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 359,
+    "name": "MonsterGroupConfig",
+    "file": "research\\config\\data-359.txt",
+    "sha256": "a8ae9fb7792a2e668cdb64a14883cde441e37c1a34fc7e8939cd7f36a6573dc6",
+    "length": 137655
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 360,
+    "name": "GainPathConfig",
+    "file": "research\\config\\data-360.txt",
+    "sha256": "b87e6bdaa441ded4ed96dcf14803e0c87417c3a9930d61d41d3f5c41b73ede02",
+    "length": 920
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 361,
+    "name": "CharactorConfig",
+    "file": "research\\config\\data-361.txt",
+    "sha256": "010ed968df5139225c9970612e68a32d226451f2a95d37d8d82ae8c6ce2b9f4d",
+    "length": 58505
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 362,
+    "name": "SummonerConfig",
+    "file": "research\\config\\data-362.txt",
+    "sha256": "be2af077b8f96b366b4c05f5cda7bc6f07ba3095cea175d308c54da7f418861d",
+    "length": 6765
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 363,
+    "name": "CowStageConfig",
+    "file": "research\\config\\data-363.txt",
+    "sha256": "afb5c53e827b8ed2d04fa793de79c482a0c94bdc56b7d4f2862bf1e24d79078b",
+    "length": 3009
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 364,
+    "name": "FomulaConfig",
+    "file": "research\\config\\data-364.txt",
+    "sha256": "a3529f6cdf1826e10f09da3504eb02e7f786c9a9e5357f73dea392226a61f78a",
+    "length": 4080
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 365,
+    "name": "ItemConfig",
+    "file": "research\\config\\data-365.txt",
+    "sha256": "8494109fd204dc367dc165484a11b65d39b896daac35b74fb8e8b2e54f55a634",
+    "length": 145242
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 366,
+    "name": "MainLevelConfig",
+    "file": "research\\config\\data-366.txt",
+    "sha256": "d663b4135ea0d1e19eb2130aac01ad933acb579c077c1bedd5c3710dfcec0bf6",
+    "length": 210745
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 367,
+    "name": "CastleUpgradeConfig",
+    "file": "research\\config\\data-367.txt",
+    "sha256": "56f1f4420e4cb4bc8c9257ca3ba9dea858a2e40ce6d5c5df9fbed5b604703414",
+    "length": 10232
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 368,
+    "name": "TreasureConfig",
+    "file": "research\\config\\data-368.txt",
+    "sha256": "7c22c47f7c7ed67dc8627c8774f6c9dd4d041a68523a990ea42b342db1e87db9",
+    "length": 17964
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 369,
+    "name": "BulletConfig",
+    "file": "research\\config\\data-369.txt",
+    "sha256": "e09690acb29c22a0b7256ac7bb651679dc6339a706c400c74bdc031d6a6afa8c",
+    "length": 37053
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 370,
+    "name": "EquipAttributeConfig",
+    "file": "research\\config\\data-370.txt",
+    "sha256": "5ab5ba4d0ce6a853f3666d40d675f15b173934e516229504ca9c66c699227ad7",
+    "length": 447045
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 371,
+    "name": "ShopLevelUpConfig",
+    "file": "research\\config\\data-371.txt",
+    "sha256": "a6630175d528a05e6c1a4dd6f1cac2e92e2108d561394c1572c821d756afc77e",
+    "length": 1227
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 372,
+    "name": "SoundConfig",
+    "file": "research\\config\\data-372.txt",
+    "sha256": "0a5bd3dadfd0e03c486a1715198cf9f1ebb985f4f474288fb1d523efe12f7b10",
+    "length": 61165
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 373,
+    "name": "EquipConfig",
+    "file": "research\\config\\data-373.txt",
+    "sha256": "b1ca5b6e85aad9c7ff404b24cc2481a4e37426c7117c6def8bc42ecddaf20509",
+    "length": 40888
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 374,
+    "name": "FunctionConfig",
+    "file": "research\\config\\data-374.txt",
+    "sha256": "6e6ef202047c69b1f0a7bc09a659f675a241009912c05f6ff334ddc570e7ad11",
+    "length": 21363
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 375,
+    "name": "RepeatBouns",
+    "file": "research\\config\\data-375.txt",
+    "sha256": "6986d4f32443ccaeaa16794128c24ca5b5f423a840348fca21f3a850cf1f5a35",
+    "length": 13422
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 376,
+    "name": "TalentNodeConfig",
+    "file": "research\\config\\data-376.txt",
+    "sha256": "b5132cb43e2626d180fb468a5af79f8840e0af4a25981c9b8413304a4bfd54f3",
+    "length": 309551
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 377,
+    "name": "EquipXilian",
+    "file": "research\\config\\data-377.txt",
+    "sha256": "18edde1ef78172302f8d6c620bd9d8970fbb6f30d4f64056ea38a74a63bac7ee",
+    "length": 525
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 378,
+    "name": "castle.atlas",
+    "file": "research\\config\\data-378.txt",
+    "sha256": "decdbc15f3d50a67811f6a2e275f3a04723fa042807b024e8e5ccc8546300474",
+    "length": 6967
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 379,
+    "name": "ShortTermTaskConfig",
+    "file": "research\\config\\data-379.txt",
+    "sha256": "cd318b0b9aeb704b32e7936451bf3fd71145b6906d6aa6c2abdd3e976f470211",
+    "length": 47604
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 380,
+    "name": "AttributeTagConfig",
+    "file": "research\\config\\data-380.txt",
+    "sha256": "795c14d5eb7a654f4ebb8902c3228b3ce6cf0411335acfb1c3dd0a59c4a0df85",
+    "length": 459
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 381,
+    "name": "TalentConfig",
+    "file": "research\\config\\data-381.txt",
+    "sha256": "613d58d9818dd59d95ad0cae2fb06d60a15a47f025ed2a6da4fffad7b99459b6",
+    "length": 675
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 382,
+    "name": "KeyWordsConfig",
+    "file": "research\\config\\data-382.txt",
+    "sha256": "c43e89ffb520c4bc4edd8dae31e14a710282085becf1a674f92d40e92bfecc31",
+    "length": 11885
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 383,
+    "name": "huoshan.atlas",
+    "file": "research\\config\\data-383.txt",
+    "sha256": "e485d79acefa7e6b9ae811690e2706823c94505d44d951c1ec26667cb9a7f8f9",
+    "length": 667
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 384,
+    "name": "WorldTreeConfig",
+    "file": "research\\config\\data-384.txt",
+    "sha256": "436d708c30078ca933b904708b0cf9daf039ea16d72f071c7bcb3c8efc033aa5",
+    "length": 2922
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 385,
+    "name": "OtherSkillConfig",
+    "file": "research\\config\\data-385.txt",
+    "sha256": "85ce25b6078ce98d690094c86cad9e62e4a2562d1e7962aa18e98df636cda722",
+    "length": 188738
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 386,
+    "name": "BuffConfig",
+    "file": "research\\config\\data-386.txt",
+    "sha256": "6e2013c45eaa3acd859927d433069a873ffea6b116c39ea2bca4e51017dffa73",
+    "length": 89760
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 387,
+    "name": "EquipCraftConfig",
+    "file": "research\\config\\data-387.txt",
+    "sha256": "9338e752cc30e45525ac5bcce1e546e5a2c140a732f6a6419cfa2e586334b5a2",
+    "length": 17820
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 388,
+    "name": "EquipAttrFilterTagMap",
+    "file": "research\\config\\data-388.txt",
+    "sha256": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f",
+    "length": 4
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 389,
+    "name": "GachaPoolConfig",
+    "file": "research\\config\\data-389.txt",
+    "sha256": "a659955edda3309bd8fdf6c278cda1188b507d8d7356076da62941cd697eec95",
+    "length": 181804
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 390,
+    "name": "AtrributeTagConfig",
+    "file": "research\\config\\data-390.txt",
+    "sha256": "285c38f64c016e6d7157901cf473c60f2d983552e380892bc89bc182c8d0c159",
+    "length": 3174
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 391,
+    "name": "skeleton.atlas",
+    "file": "research\\config\\data-391.txt",
+    "sha256": "0ea3fab075b45c1740d6af781b179e2d05eae7366b1c723220c30ec61079401f",
+    "length": 3446
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 392,
+    "name": "HandBookConfig",
+    "file": "research\\config\\data-392.txt",
+    "sha256": "a05bdd6fdc97ca69fa685095a99c6242fa89bff023974d515d9ca92aa12ca7a6",
+    "length": 7116
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 137,
+    "name": "InstancedSpriteTextureArrayEncrypted",
+    "file": "research\\config\\data-137.txt",
+    "sha256": "7147ddb782027113c2cf88166190cb30a27fcc0cf7d76d777a9661041ddf371a",
+    "length": 156991980
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 138,
+    "name": "BossAtlas_98009",
+    "file": "research\\config\\data-138.txt",
+    "sha256": "b9d82e752ab76a7013307b60de57d786543a30f7462b51b216b0ab0e26660511",
+    "length": 302844
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 139,
+    "name": "BossAtlas_97009",
+    "file": "research\\config\\data-139.txt",
+    "sha256": "35e2717ae771c4b25f7067d241ee53aecb5ca4a5178508dd44c09776869fb23f",
+    "length": 83916
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 140,
+    "name": "BossAtlas_9021_9022_9023",
+    "file": "research\\config\\data-140.txt",
+    "sha256": "d52eb88ad55352ba27f52864062dce594388339298020af7d31123b984d71bbe",
+    "length": 1417132
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 141,
+    "name": "BossAtlas_9014",
+    "file": "research\\config\\data-141.txt",
+    "sha256": "250327e65a45bdda0fcde7efaf5bcfe37e662858ddcd2df284d9503e53227694",
+    "length": 1387580
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 142,
+    "name": "BossAtlas_9012",
+    "file": "research\\config\\data-142.txt",
+    "sha256": "09c3a4fa8cdfca0c93d7db549edaca0aa5e13a5ae2f6ad24a1469c292c8bc691",
+    "length": 1265196
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 143,
+    "name": "BossAtlas_9013",
+    "file": "research\\config\\data-143.txt",
+    "sha256": "bfb645f6cc2ec7483483d6b7e8dc6662d4c51ce14f7aacfc4211d753dfc20c6e",
+    "length": 377276
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 144,
+    "name": "TalentLayoutExport",
+    "file": "research\\config\\data-144.txt",
+    "sha256": "ceaeeef672350181fa8566edf81cd9fef1ae494f4c81d3826735bedbea59872b",
+    "length": 453986
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 145,
+    "name": "BossAtlas_9017",
+    "file": "research\\config\\data-145.txt",
+    "sha256": "cb3b9660b973d664dbec00ff847147b551eee0f60e990943a4fefa8d4b555f89",
+    "length": 1197628
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 146,
+    "name": "BossAtlas_9015",
+    "file": "research\\config\\data-146.txt",
+    "sha256": "5da6da53a93ad8edd4865656cda44a66e1e3ec3e6f5045f72c8c0db0e325c888",
+    "length": 1906476
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 147,
+    "name": "PerformanceTestRunSettings",
+    "file": "research\\config\\data-147.txt",
+    "sha256": "600c5c3dab7e18e51c28aad096457da91fcf60a3eedd908b6bf30194dae2b55b",
+    "length": 23
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 148,
+    "name": "PerformanceTestRunInfo",
+    "file": "research\\config\\data-148.txt",
+    "sha256": "e0f7d5dcd8577eb63f05a880397f9fc4bf0860c7b44e3fd3bac4378ef37083ae",
+    "length": 3271
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 149,
+    "name": "BossAtlas_97010",
+    "file": "research\\config\\data-149.txt",
+    "sha256": "79c73813f5df733d9b00d8f8892eef19ec4fbc4c25ce6b9d877bfc12f2a7dccc",
+    "length": 170220
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 150,
+    "name": "CastleBuildVersion",
+    "file": "research\\config\\data-150.txt",
+    "sha256": "bda583f1cdd9113ea53e601168ffc6b0679a7a9a86466932e83e7554b9810d28",
+    "length": 7
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 151,
+    "name": "BossAtlas_9018",
+    "file": "research\\config\\data-151.txt",
+    "sha256": "2786408a3c3e250830ce7e10bfebf53374726c074755449e8bd49d80e65c4d8e",
+    "length": 1875372
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 152,
+    "name": "BossAtlas_9016",
+    "file": "research\\config\\data-152.txt",
+    "sha256": "319c4719e0b424ce6accdf43e28d5326b02ae3f26b6769ce3a8c94c2e8270f5f",
+    "length": 1742220
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 153,
+    "name": "BossAtlas_9024_9025_9026",
+    "file": "research\\config\\data-153.txt",
+    "sha256": "4dccaef5358977a311cd298cba5ef34915fa8ee3dadac798e109a28f9c41c9f0",
+    "length": 2817964
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 154,
+    "name": "LineBreaking Leading Characters",
+    "file": "research\\config\\data-154.txt",
+    "sha256": "62d3f4d5f64aaf885692d2d13a8313f6918e6e4c5aeb3990a43f614652bfd89c",
+    "length": 95
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 155,
+    "name": "LineBreaking Following Characters",
+    "file": "research\\config\\data-155.txt",
+    "sha256": "3a73e5ffe2510756dd3c2e982fdc1218b4be82c6e21abde88070d6860e1bc8e6",
+    "length": 269
+  },
+  {
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\data.unity3d",
+    "bundleSha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+    "pathId": 156,
+    "name": "BossAtlas_98010",
+    "file": "research\\config\\data-156.txt",
+    "sha256": "b9dac602affa05cbf33798ecd119b3b68fca6272390fe6602d58c5c3153b4687",
+    "length": 432492
+  }
+]

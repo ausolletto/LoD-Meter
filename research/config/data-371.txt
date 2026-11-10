@@ -1,0 +1,57 @@
+[
+  {
+    "Id": 1,
+    "ShopPoints": "1000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_1_ShopPoints"
+  },
+  {
+    "Id": 2,
+    "ShopPoints": "2000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_2_ShopPoints"
+  },
+  {
+    "Id": 3,
+    "ShopPoints": "5000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_3_ShopPoints"
+  },
+  {
+    "Id": 4,
+    "ShopPoints": "10000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_4_ShopPoints"
+  },
+  {
+    "Id": 5,
+    "ShopPoints": "20000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_5_ShopPoints"
+  },
+  {
+    "Id": 6,
+    "ShopPoints": "50000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_6_ShopPoints"
+  },
+  {
+    "Id": 7,
+    "ShopPoints": "100000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_7_ShopPoints"
+  },
+  {
+    "Id": 8,
+    "ShopPoints": "200000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_8_ShopPoints"
+  },
+  {
+    "Id": 9,
+    "ShopPoints": "500000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_9_ShopPoints"
+  },
+  {
+    "Id": 10,
+    "ShopPoints": "1000000",
+    "ShopPointsLocKey": "ShopLevelUpConfig_10_ShopPoints"
+  },
+  {
+    "Id": 11,
+    "ShopPoints": "-1",
+    "ShopPointsLocKey": "ShopLevelUpConfig_11_ShopPoints"
+  }
+]

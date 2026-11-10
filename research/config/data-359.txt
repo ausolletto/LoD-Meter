@@ -1,0 +1,7409 @@
+[
+  {
+    "Id": 1,
+    "MonsterGroup": 9999,
+    "Monster": 9005,
+    "MonsterName": "锤-洞",
+    "WaveId": 1000,
+    "isOnce": 1,
+    "FocusXY": "55,20"
+  },
+  {
+    "Id": 2,
+    "MonsterGroup": 9999,
+    "Monster": 9006,
+    "MonsterName": "剑-洞",
+    "WaveId": 5000,
+    "isOnce": 1,
+    "FocusXY": "65,20"
+  },
+  {
+    "Id": 3,
+    "MonsterGroup": 9999,
+    "Monster": 9007,
+    "MonsterName": "弓-洞",
+    "WaveId": 10000,
+    "isOnce": 1,
+    "FocusXY": "75,20"
+  },
+  {
+    "Id": 5,
+    "MonsterGroup": 9999,
+    "Monster": 9009,
+    "MonsterName": "毒素流星法师塔",
+    "WaveId": 15000,
+    "isOnce": 1,
+    "FocusXY": "65,40"
+  },
+  {
+    "Id": 6,
+    "MonsterGroup": 9999,
+    "Monster": 9010,
+    "MonsterName": "治疗法师塔",
+    "WaveId": 20000,
+    "isOnce": 1,
+    "FocusXY": "75,40"
+  },
+  {
+    "Id": 7,
+    "MonsterGroup": 9999,
+    "Monster": 9011,
+    "MonsterName": "加防法师塔",
+    "WaveId": 25000,
+    "isOnce": 1,
+    "FocusXY": "85,40"
+  },
+  {
+    "Id": 8,
+    "MonsterGroup": 1,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 9,
+    "MonsterGroup": 1,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 10,
+    "MonsterGroup": 1,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 11,
+    "MonsterGroup": 1,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 12,
+    "MonsterGroup": 1,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 13,
+    "MonsterGroup": 2,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 14,
+    "MonsterGroup": 2,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 15,
+    "MonsterGroup": 2,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 16,
+    "MonsterGroup": 2,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 17,
+    "MonsterGroup": 2,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 18,
+    "MonsterGroup": 3,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 19,
+    "MonsterGroup": 3,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 20,
+    "MonsterGroup": 3,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 21,
+    "MonsterGroup": 3,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 22,
+    "MonsterGroup": 3,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 23,
+    "MonsterGroup": 3,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 24,
+    "MonsterGroup": 4,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 25,
+    "MonsterGroup": 4,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 26,
+    "MonsterGroup": 4,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 27,
+    "MonsterGroup": 4,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 28,
+    "MonsterGroup": 4,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 29,
+    "MonsterGroup": 4,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 30,
+    "MonsterGroup": 5,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 31,
+    "MonsterGroup": 5,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 32,
+    "MonsterGroup": 5,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 33,
+    "MonsterGroup": 5,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 34,
+    "MonsterGroup": 5,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 35,
+    "MonsterGroup": 5,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 36,
+    "MonsterGroup": 5,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 37,
+    "MonsterGroup": 5,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 38,
+    "MonsterGroup": 5,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 39,
+    "MonsterGroup": 5,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 40,
+    "MonsterGroup": 5,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 41,
+    "MonsterGroup": 6,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 42,
+    "MonsterGroup": 6,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 43,
+    "MonsterGroup": 6,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 44,
+    "MonsterGroup": 6,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 45,
+    "MonsterGroup": 6,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 46,
+    "MonsterGroup": 6,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 47,
+    "MonsterGroup": 6,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 48,
+    "MonsterGroup": 6,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 49,
+    "MonsterGroup": 6,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 50,
+    "MonsterGroup": 6,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 51,
+    "MonsterGroup": 6,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 52,
+    "MonsterGroup": 7,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 53,
+    "MonsterGroup": 7,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 54,
+    "MonsterGroup": 7,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 55,
+    "MonsterGroup": 7,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 56,
+    "MonsterGroup": 7,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 57,
+    "MonsterGroup": 7,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 58,
+    "MonsterGroup": 7,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 59,
+    "MonsterGroup": 7,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 60,
+    "MonsterGroup": 8,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 61,
+    "MonsterGroup": 8,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 62,
+    "MonsterGroup": 8,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 63,
+    "MonsterGroup": 8,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 64,
+    "MonsterGroup": 8,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 65,
+    "MonsterGroup": 8,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 66,
+    "MonsterGroup": 8,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 67,
+    "MonsterGroup": 9,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 68,
+    "MonsterGroup": 9,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 69,
+    "MonsterGroup": 9,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 70,
+    "MonsterGroup": 9,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 71,
+    "MonsterGroup": 9,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 72,
+    "MonsterGroup": 9,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 73,
+    "MonsterGroup": 9,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 74,
+    "MonsterGroup": 9,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 75,
+    "MonsterGroup": 9,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 76,
+    "MonsterGroup": 10,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 77,
+    "MonsterGroup": 10,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 78,
+    "MonsterGroup": 10,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 79,
+    "MonsterGroup": 10,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 80,
+    "MonsterGroup": 10,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 81,
+    "MonsterGroup": 10,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 82,
+    "MonsterGroup": 10,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 83,
+    "MonsterGroup": 10,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 84,
+    "MonsterGroup": 10,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 85,
+    "MonsterGroup": 11,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 86,
+    "MonsterGroup": 11,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 87,
+    "MonsterGroup": 11,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 88,
+    "MonsterGroup": 11,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 89,
+    "MonsterGroup": 11,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 90,
+    "MonsterGroup": 11,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 91,
+    "MonsterGroup": 11,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 92,
+    "MonsterGroup": 11,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 93,
+    "MonsterGroup": 11,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 94,
+    "MonsterGroup": 11,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 95,
+    "MonsterGroup": 12,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 96,
+    "MonsterGroup": 12,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 97,
+    "MonsterGroup": 12,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 98,
+    "MonsterGroup": 12,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 99,
+    "MonsterGroup": 12,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 100,
+    "MonsterGroup": 12,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 101,
+    "MonsterGroup": 12,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 102,
+    "MonsterGroup": 12,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 103,
+    "MonsterGroup": 12,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 104,
+    "MonsterGroup": 12,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 105,
+    "MonsterGroup": 12,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 106,
+    "MonsterGroup": 13,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 107,
+    "MonsterGroup": 13,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 108,
+    "MonsterGroup": 13,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 109,
+    "MonsterGroup": 13,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 110,
+    "MonsterGroup": 13,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 111,
+    "MonsterGroup": 13,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 112,
+    "MonsterGroup": 13,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 113,
+    "MonsterGroup": 14,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 114,
+    "MonsterGroup": 14,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 115,
+    "MonsterGroup": 14,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 116,
+    "MonsterGroup": 14,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 117,
+    "MonsterGroup": 14,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 118,
+    "MonsterGroup": 14,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 119,
+    "MonsterGroup": 14,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 120,
+    "MonsterGroup": 15,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 121,
+    "MonsterGroup": 15,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 122,
+    "MonsterGroup": 15,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 123,
+    "MonsterGroup": 15,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 124,
+    "MonsterGroup": 15,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 125,
+    "MonsterGroup": 15,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 126,
+    "MonsterGroup": 15,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 127,
+    "MonsterGroup": 15,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 128,
+    "MonsterGroup": 16,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 129,
+    "MonsterGroup": 16,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 130,
+    "MonsterGroup": 16,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 131,
+    "MonsterGroup": 16,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 132,
+    "MonsterGroup": 16,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 133,
+    "MonsterGroup": 16,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 134,
+    "MonsterGroup": 16,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 135,
+    "MonsterGroup": 16,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 136,
+    "MonsterGroup": 16,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 137,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 138,
+    "MonsterGroup": 17,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 139,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 140,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 141,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 142,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 143,
+    "MonsterGroup": 17,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 144,
+    "MonsterGroup": 17,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 145,
+    "MonsterGroup": 17,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 146,
+    "MonsterGroup": 17,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 147,
+    "MonsterGroup": 17,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 148,
+    "MonsterGroup": 18,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 149,
+    "MonsterGroup": 18,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 150,
+    "MonsterGroup": 18,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 151,
+    "MonsterGroup": 18,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 152,
+    "MonsterGroup": 18,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 153,
+    "MonsterGroup": 18,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 154,
+    "MonsterGroup": 18,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 155,
+    "MonsterGroup": 18,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 156,
+    "MonsterGroup": 18,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 157,
+    "MonsterGroup": 18,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 158,
+    "MonsterGroup": 18,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 159,
+    "MonsterGroup": 19,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 160,
+    "MonsterGroup": 19,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 161,
+    "MonsterGroup": 19,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 162,
+    "MonsterGroup": 19,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 163,
+    "MonsterGroup": 19,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 164,
+    "MonsterGroup": 19,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 165,
+    "MonsterGroup": 19,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 166,
+    "MonsterGroup": 20,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 167,
+    "MonsterGroup": 20,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 168,
+    "MonsterGroup": 20,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 169,
+    "MonsterGroup": 20,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 170,
+    "MonsterGroup": 20,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 171,
+    "MonsterGroup": 20,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 172,
+    "MonsterGroup": 20,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 173,
+    "MonsterGroup": 20,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 174,
+    "MonsterGroup": 21,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 175,
+    "MonsterGroup": 21,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 176,
+    "MonsterGroup": 21,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 177,
+    "MonsterGroup": 21,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 178,
+    "MonsterGroup": 21,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 179,
+    "MonsterGroup": 21,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 180,
+    "MonsterGroup": 21,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 181,
+    "MonsterGroup": 21,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 182,
+    "MonsterGroup": 21,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 183,
+    "MonsterGroup": 22,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 184,
+    "MonsterGroup": 22,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 185,
+    "MonsterGroup": 22,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 186,
+    "MonsterGroup": 22,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 187,
+    "MonsterGroup": 22,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 188,
+    "MonsterGroup": 22,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 189,
+    "MonsterGroup": 22,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 190,
+    "MonsterGroup": 22,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 191,
+    "MonsterGroup": 22,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 192,
+    "MonsterGroup": 22,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 193,
+    "MonsterGroup": 22,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 194,
+    "MonsterGroup": 22,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 195,
+    "MonsterGroup": 23,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 196,
+    "MonsterGroup": 23,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 197,
+    "MonsterGroup": 23,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 198,
+    "MonsterGroup": 23,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 199,
+    "MonsterGroup": 23,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 200,
+    "MonsterGroup": 23,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 201,
+    "MonsterGroup": 23,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 202,
+    "MonsterGroup": 23,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 203,
+    "MonsterGroup": 23,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 204,
+    "MonsterGroup": 24,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 205,
+    "MonsterGroup": 24,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 206,
+    "MonsterGroup": 24,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 207,
+    "MonsterGroup": 24,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 208,
+    "MonsterGroup": 24,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 209,
+    "MonsterGroup": 24,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 210,
+    "MonsterGroup": 24,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 211,
+    "MonsterGroup": 24,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 212,
+    "MonsterGroup": 24,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 213,
+    "MonsterGroup": 24,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 214,
+    "MonsterGroup": 24,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 215,
+    "MonsterGroup": 24,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 216,
+    "MonsterGroup": 24,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 2500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 217,
+    "MonsterGroup": 24,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 2800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 218,
+    "MonsterGroup": 25,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 219,
+    "MonsterGroup": 25,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 220,
+    "MonsterGroup": 25,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 221,
+    "MonsterGroup": 25,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 222,
+    "MonsterGroup": 25,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 223,
+    "MonsterGroup": 25,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 224,
+    "MonsterGroup": 25,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 225,
+    "MonsterGroup": 25,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 226,
+    "MonsterGroup": 25,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 227,
+    "MonsterGroup": 25,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 228,
+    "MonsterGroup": 25,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 229,
+    "MonsterGroup": 25,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 230,
+    "MonsterGroup": 26,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 231,
+    "MonsterGroup": 26,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 232,
+    "MonsterGroup": 26,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 233,
+    "MonsterGroup": 26,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 234,
+    "MonsterGroup": 26,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 235,
+    "MonsterGroup": 26,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 236,
+    "MonsterGroup": 26,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 237,
+    "MonsterGroup": 26,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 238,
+    "MonsterGroup": 26,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 239,
+    "MonsterGroup": 26,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 240,
+    "MonsterGroup": 26,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 241,
+    "MonsterGroup": 27,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 242,
+    "MonsterGroup": 27,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 243,
+    "MonsterGroup": 27,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 244,
+    "MonsterGroup": 27,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 245,
+    "MonsterGroup": 27,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 246,
+    "MonsterGroup": 27,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 247,
+    "MonsterGroup": 27,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 248,
+    "MonsterGroup": 27,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 249,
+    "MonsterGroup": 27,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 250,
+    "MonsterGroup": 27,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 251,
+    "MonsterGroup": 28,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 252,
+    "MonsterGroup": 28,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 253,
+    "MonsterGroup": 28,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 254,
+    "MonsterGroup": 28,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 255,
+    "MonsterGroup": 28,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 256,
+    "MonsterGroup": 28,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 257,
+    "MonsterGroup": 28,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 258,
+    "MonsterGroup": 28,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 259,
+    "MonsterGroup": 28,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 260,
+    "MonsterGroup": 28,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 261,
+    "MonsterGroup": 28,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 262,
+    "MonsterGroup": 28,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 263,
+    "MonsterGroup": 28,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 264,
+    "MonsterGroup": 29,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 265,
+    "MonsterGroup": 29,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 266,
+    "MonsterGroup": 29,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 267,
+    "MonsterGroup": 29,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 268,
+    "MonsterGroup": 29,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 269,
+    "MonsterGroup": 29,
+    "Monster": 99003,
+    "MonsterName": "哥布林勇士",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 270,
+    "MonsterGroup": 29,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 271,
+    "MonsterGroup": 29,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 272,
+    "MonsterGroup": 29,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 273,
+    "MonsterGroup": 29,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 274,
+    "MonsterGroup": 29,
+    "Monster": 99006,
+    "MonsterName": "哥布林飞艇",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 275,
+    "MonsterGroup": 29,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 276,
+    "MonsterGroup": 29,
+    "Monster": 99007,
+    "MonsterName": "哥布林投弹手",
+    "WaveId": 2500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 277,
+    "MonsterGroup": 29,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 278,
+    "MonsterGroup": 29,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 3100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 279,
+    "MonsterGroup": 29,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 3400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 280,
+    "MonsterGroup": 30,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 281,
+    "MonsterGroup": 30,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 282,
+    "MonsterGroup": 30,
+    "Monster": 99001,
+    "MonsterName": "哥布林民兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 283,
+    "MonsterGroup": 30,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 284,
+    "MonsterGroup": 30,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 285,
+    "MonsterGroup": 30,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 286,
+    "MonsterGroup": 30,
+    "Monster": 99004,
+    "MonsterName": "哥布林战车",
+    "WaveId": 700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 287,
+    "MonsterGroup": 30,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 288,
+    "MonsterGroup": 30,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 289,
+    "MonsterGroup": 30,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 290,
+    "MonsterGroup": 30,
+    "Monster": 99002,
+    "MonsterName": "哥布林侦查手",
+    "WaveId": 1900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 291,
+    "MonsterGroup": 30,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 292,
+    "MonsterGroup": 30,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 293,
+    "MonsterGroup": 30,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 2800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 294,
+    "MonsterGroup": 30,
+    "Monster": 99008,
+    "MonsterName": "哥布林自爆桶",
+    "WaveId": 3100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 295,
+    "MonsterGroup": 30,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 3400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 296,
+    "MonsterGroup": 30,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 3700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 297,
+    "MonsterGroup": 30,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 4000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 298,
+    "MonsterGroup": 30,
+    "Monster": 99005,
+    "MonsterName": "哥布林弓箭手",
+    "WaveId": 4300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 299,
+    "MonsterGroup": 31,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 300,
+    "MonsterGroup": 31,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 301,
+    "MonsterGroup": 31,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 302,
+    "MonsterGroup": 31,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 303,
+    "MonsterGroup": 31,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 304,
+    "MonsterGroup": 32,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 305,
+    "MonsterGroup": 32,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 306,
+    "MonsterGroup": 32,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 307,
+    "MonsterGroup": 32,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 308,
+    "MonsterGroup": 32,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 309,
+    "MonsterGroup": 33,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 310,
+    "MonsterGroup": 33,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 311,
+    "MonsterGroup": 33,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 312,
+    "MonsterGroup": 33,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 313,
+    "MonsterGroup": 33,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 314,
+    "MonsterGroup": 34,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 315,
+    "MonsterGroup": 34,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 316,
+    "MonsterGroup": 34,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 317,
+    "MonsterGroup": 34,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 318,
+    "MonsterGroup": 34,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 319,
+    "MonsterGroup": 35,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 320,
+    "MonsterGroup": 35,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 321,
+    "MonsterGroup": 35,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 322,
+    "MonsterGroup": 35,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 323,
+    "MonsterGroup": 35,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 324,
+    "MonsterGroup": 35,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 325,
+    "MonsterGroup": 35,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 326,
+    "MonsterGroup": 35,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 327,
+    "MonsterGroup": 35,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 328,
+    "MonsterGroup": 35,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 329,
+    "MonsterGroup": 36,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 330,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 331,
+    "MonsterGroup": 36,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 332,
+    "MonsterGroup": 36,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 333,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 334,
+    "MonsterGroup": 36,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 335,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 336,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 337,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 338,
+    "MonsterGroup": 36,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 339,
+    "MonsterGroup": 37,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 340,
+    "MonsterGroup": 37,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 341,
+    "MonsterGroup": 37,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 342,
+    "MonsterGroup": 37,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 343,
+    "MonsterGroup": 37,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 344,
+    "MonsterGroup": 37,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 345,
+    "MonsterGroup": 37,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 346,
+    "MonsterGroup": 38,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 347,
+    "MonsterGroup": 38,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 348,
+    "MonsterGroup": 38,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 349,
+    "MonsterGroup": 38,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 350,
+    "MonsterGroup": 38,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 351,
+    "MonsterGroup": 38,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 352,
+    "MonsterGroup": 39,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 353,
+    "MonsterGroup": 39,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 354,
+    "MonsterGroup": 39,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 355,
+    "MonsterGroup": 39,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 356,
+    "MonsterGroup": 39,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 357,
+    "MonsterGroup": 39,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 358,
+    "MonsterGroup": 39,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 359,
+    "MonsterGroup": 39,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 360,
+    "MonsterGroup": 40,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 361,
+    "MonsterGroup": 40,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 362,
+    "MonsterGroup": 40,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 363,
+    "MonsterGroup": 40,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 364,
+    "MonsterGroup": 40,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 365,
+    "MonsterGroup": 40,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 366,
+    "MonsterGroup": 40,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 367,
+    "MonsterGroup": 40,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 368,
+    "MonsterGroup": 41,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 369,
+    "MonsterGroup": 41,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 370,
+    "MonsterGroup": 41,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 371,
+    "MonsterGroup": 41,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 372,
+    "MonsterGroup": 41,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 373,
+    "MonsterGroup": 41,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 374,
+    "MonsterGroup": 41,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 375,
+    "MonsterGroup": 41,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 376,
+    "MonsterGroup": 41,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 377,
+    "MonsterGroup": 42,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 378,
+    "MonsterGroup": 42,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 379,
+    "MonsterGroup": 42,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 380,
+    "MonsterGroup": 42,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 381,
+    "MonsterGroup": 42,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 382,
+    "MonsterGroup": 42,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 383,
+    "MonsterGroup": 42,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 384,
+    "MonsterGroup": 42,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 385,
+    "MonsterGroup": 42,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 386,
+    "MonsterGroup": 42,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 387,
+    "MonsterGroup": 43,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 388,
+    "MonsterGroup": 43,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 389,
+    "MonsterGroup": 43,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 390,
+    "MonsterGroup": 43,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 391,
+    "MonsterGroup": 43,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 392,
+    "MonsterGroup": 43,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 393,
+    "MonsterGroup": 44,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 394,
+    "MonsterGroup": 44,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 395,
+    "MonsterGroup": 44,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 396,
+    "MonsterGroup": 44,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 397,
+    "MonsterGroup": 44,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 398,
+    "MonsterGroup": 44,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 399,
+    "MonsterGroup": 45,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 400,
+    "MonsterGroup": 45,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 401,
+    "MonsterGroup": 45,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 402,
+    "MonsterGroup": 45,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 403,
+    "MonsterGroup": 45,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 404,
+    "MonsterGroup": 45,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 405,
+    "MonsterGroup": 45,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 406,
+    "MonsterGroup": 46,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 407,
+    "MonsterGroup": 46,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 408,
+    "MonsterGroup": 46,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 409,
+    "MonsterGroup": 46,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 410,
+    "MonsterGroup": 46,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 411,
+    "MonsterGroup": 46,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 412,
+    "MonsterGroup": 46,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 413,
+    "MonsterGroup": 46,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 414,
+    "MonsterGroup": 47,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 415,
+    "MonsterGroup": 47,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 416,
+    "MonsterGroup": 47,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 417,
+    "MonsterGroup": 47,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 418,
+    "MonsterGroup": 47,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 419,
+    "MonsterGroup": 47,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 420,
+    "MonsterGroup": 47,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 421,
+    "MonsterGroup": 47,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 422,
+    "MonsterGroup": 47,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 423,
+    "MonsterGroup": 47,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 424,
+    "MonsterGroup": 48,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 425,
+    "MonsterGroup": 48,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 426,
+    "MonsterGroup": 48,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 427,
+    "MonsterGroup": 48,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 428,
+    "MonsterGroup": 48,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 429,
+    "MonsterGroup": 48,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 430,
+    "MonsterGroup": 48,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 431,
+    "MonsterGroup": 48,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 432,
+    "MonsterGroup": 48,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 433,
+    "MonsterGroup": 48,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 434,
+    "MonsterGroup": 49,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 435,
+    "MonsterGroup": 49,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 436,
+    "MonsterGroup": 49,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 437,
+    "MonsterGroup": 49,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 438,
+    "MonsterGroup": 49,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 439,
+    "MonsterGroup": 49,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 440,
+    "MonsterGroup": 50,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 441,
+    "MonsterGroup": 50,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 442,
+    "MonsterGroup": 50,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 443,
+    "MonsterGroup": 50,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 444,
+    "MonsterGroup": 50,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 445,
+    "MonsterGroup": 50,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 446,
+    "MonsterGroup": 50,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 447,
+    "MonsterGroup": 51,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 448,
+    "MonsterGroup": 51,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 449,
+    "MonsterGroup": 51,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 450,
+    "MonsterGroup": 51,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 451,
+    "MonsterGroup": 51,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 452,
+    "MonsterGroup": 51,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 453,
+    "MonsterGroup": 51,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 454,
+    "MonsterGroup": 51,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 455,
+    "MonsterGroup": 52,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 456,
+    "MonsterGroup": 52,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 457,
+    "MonsterGroup": 52,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 458,
+    "MonsterGroup": 52,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 459,
+    "MonsterGroup": 52,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 460,
+    "MonsterGroup": 52,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 461,
+    "MonsterGroup": 52,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 462,
+    "MonsterGroup": 52,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 463,
+    "MonsterGroup": 52,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 464,
+    "MonsterGroup": 52,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 465,
+    "MonsterGroup": 52,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 466,
+    "MonsterGroup": 53,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 467,
+    "MonsterGroup": 53,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 468,
+    "MonsterGroup": 53,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 469,
+    "MonsterGroup": 53,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 470,
+    "MonsterGroup": 53,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 471,
+    "MonsterGroup": 53,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 472,
+    "MonsterGroup": 53,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 473,
+    "MonsterGroup": 53,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 474,
+    "MonsterGroup": 54,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 475,
+    "MonsterGroup": 54,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 476,
+    "MonsterGroup": 54,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 477,
+    "MonsterGroup": 54,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 478,
+    "MonsterGroup": 54,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 479,
+    "MonsterGroup": 54,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 480,
+    "MonsterGroup": 54,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 481,
+    "MonsterGroup": 54,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 482,
+    "MonsterGroup": 54,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 483,
+    "MonsterGroup": 54,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 484,
+    "MonsterGroup": 54,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 485,
+    "MonsterGroup": 54,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 2600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 486,
+    "MonsterGroup": 54,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 2900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 487,
+    "MonsterGroup": 55,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 488,
+    "MonsterGroup": 55,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 489,
+    "MonsterGroup": 55,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 490,
+    "MonsterGroup": 55,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 491,
+    "MonsterGroup": 55,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 492,
+    "MonsterGroup": 55,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 493,
+    "MonsterGroup": 55,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 494,
+    "MonsterGroup": 55,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 495,
+    "MonsterGroup": 55,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 496,
+    "MonsterGroup": 55,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 497,
+    "MonsterGroup": 55,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 498,
+    "MonsterGroup": 56,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 499,
+    "MonsterGroup": 56,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 500,
+    "MonsterGroup": 56,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 501,
+    "MonsterGroup": 56,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 502,
+    "MonsterGroup": 56,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 503,
+    "MonsterGroup": 56,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 504,
+    "MonsterGroup": 56,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 505,
+    "MonsterGroup": 56,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 506,
+    "MonsterGroup": 56,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 507,
+    "MonsterGroup": 56,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 508,
+    "MonsterGroup": 57,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 509,
+    "MonsterGroup": 57,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 510,
+    "MonsterGroup": 57,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 511,
+    "MonsterGroup": 57,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 512,
+    "MonsterGroup": 57,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 513,
+    "MonsterGroup": 57,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 514,
+    "MonsterGroup": 57,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 515,
+    "MonsterGroup": 57,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 516,
+    "MonsterGroup": 57,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 517,
+    "MonsterGroup": 58,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 518,
+    "MonsterGroup": 58,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 519,
+    "MonsterGroup": 58,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 520,
+    "MonsterGroup": 58,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 521,
+    "MonsterGroup": 58,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 522,
+    "MonsterGroup": 58,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 523,
+    "MonsterGroup": 58,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 524,
+    "MonsterGroup": 58,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 525,
+    "MonsterGroup": 58,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 526,
+    "MonsterGroup": 58,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 527,
+    "MonsterGroup": 58,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 528,
+    "MonsterGroup": 58,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 529,
+    "MonsterGroup": 59,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 530,
+    "MonsterGroup": 59,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 531,
+    "MonsterGroup": 59,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 532,
+    "MonsterGroup": 59,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 533,
+    "MonsterGroup": 59,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 534,
+    "MonsterGroup": 59,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 535,
+    "MonsterGroup": 59,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 1100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 536,
+    "MonsterGroup": 59,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 1400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 537,
+    "MonsterGroup": 59,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 1700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 538,
+    "MonsterGroup": 59,
+    "Monster": 98006,
+    "MonsterName": "投石机",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 539,
+    "MonsterGroup": 59,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 540,
+    "MonsterGroup": 59,
+    "Monster": 98007,
+    "MonsterName": "重骑兵",
+    "WaveId": 2600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 541,
+    "MonsterGroup": 59,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 542,
+    "MonsterGroup": 59,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 3200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 543,
+    "MonsterGroup": 59,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 3500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 544,
+    "MonsterGroup": 60,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 545,
+    "MonsterGroup": 60,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 546,
+    "MonsterGroup": 60,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 547,
+    "MonsterGroup": 60,
+    "Monster": 98003,
+    "MonsterName": "弓兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 548,
+    "MonsterGroup": 60,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 549,
+    "MonsterGroup": 60,
+    "Monster": 98001,
+    "MonsterName": "异教徒",
+    "WaveId": 800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 550,
+    "MonsterGroup": 60,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 551,
+    "MonsterGroup": 60,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 552,
+    "MonsterGroup": 60,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 553,
+    "MonsterGroup": 60,
+    "Monster": 98002,
+    "MonsterName": "轻骑兵",
+    "WaveId": 2000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 554,
+    "MonsterGroup": 60,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 555,
+    "MonsterGroup": 60,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 556,
+    "MonsterGroup": 60,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 2900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 557,
+    "MonsterGroup": 60,
+    "Monster": 98008,
+    "MonsterName": "重甲步兵",
+    "WaveId": 3200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 558,
+    "MonsterGroup": 60,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 3500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 559,
+    "MonsterGroup": 60,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 3800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 560,
+    "MonsterGroup": 60,
+    "Monster": 98005,
+    "MonsterName": "攻城车",
+    "WaveId": 4100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 561,
+    "MonsterGroup": 60,
+    "Monster": 98004,
+    "MonsterName": "空艇",
+    "WaveId": 4400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 562,
+    "MonsterGroup": 61,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 563,
+    "MonsterGroup": 61,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 564,
+    "MonsterGroup": 61,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 565,
+    "MonsterGroup": 61,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 566,
+    "MonsterGroup": 61,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 567,
+    "MonsterGroup": 62,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 568,
+    "MonsterGroup": 62,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 569,
+    "MonsterGroup": 62,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 570,
+    "MonsterGroup": 62,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 571,
+    "MonsterGroup": 62,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 572,
+    "MonsterGroup": 63,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 573,
+    "MonsterGroup": 63,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 574,
+    "MonsterGroup": 63,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 575,
+    "MonsterGroup": 63,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 576,
+    "MonsterGroup": 63,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 577,
+    "MonsterGroup": 64,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 578,
+    "MonsterGroup": 64,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 579,
+    "MonsterGroup": 64,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 580,
+    "MonsterGroup": 64,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 581,
+    "MonsterGroup": 64,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 582,
+    "MonsterGroup": 65,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 583,
+    "MonsterGroup": 65,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 584,
+    "MonsterGroup": 65,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 585,
+    "MonsterGroup": 65,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 586,
+    "MonsterGroup": 65,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 587,
+    "MonsterGroup": 65,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 588,
+    "MonsterGroup": 65,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 589,
+    "MonsterGroup": 65,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 590,
+    "MonsterGroup": 65,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 591,
+    "MonsterGroup": 65,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 592,
+    "MonsterGroup": 66,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 593,
+    "MonsterGroup": 66,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 594,
+    "MonsterGroup": 66,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 595,
+    "MonsterGroup": 66,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 596,
+    "MonsterGroup": 66,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 597,
+    "MonsterGroup": 66,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 598,
+    "MonsterGroup": 66,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 599,
+    "MonsterGroup": 66,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 600,
+    "MonsterGroup": 66,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 601,
+    "MonsterGroup": 66,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 602,
+    "MonsterGroup": 67,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 603,
+    "MonsterGroup": 67,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 604,
+    "MonsterGroup": 67,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 605,
+    "MonsterGroup": 67,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 606,
+    "MonsterGroup": 67,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 607,
+    "MonsterGroup": 67,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 608,
+    "MonsterGroup": 67,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 609,
+    "MonsterGroup": 68,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 610,
+    "MonsterGroup": 68,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 611,
+    "MonsterGroup": 68,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 612,
+    "MonsterGroup": 68,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 613,
+    "MonsterGroup": 68,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 614,
+    "MonsterGroup": 68,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 615,
+    "MonsterGroup": 69,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 616,
+    "MonsterGroup": 69,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 617,
+    "MonsterGroup": 69,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 618,
+    "MonsterGroup": 69,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 619,
+    "MonsterGroup": 69,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 620,
+    "MonsterGroup": 69,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 621,
+    "MonsterGroup": 69,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 622,
+    "MonsterGroup": 69,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 623,
+    "MonsterGroup": 70,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 624,
+    "MonsterGroup": 70,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 625,
+    "MonsterGroup": 70,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 626,
+    "MonsterGroup": 70,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 627,
+    "MonsterGroup": 70,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 628,
+    "MonsterGroup": 70,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 629,
+    "MonsterGroup": 70,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 630,
+    "MonsterGroup": 70,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 631,
+    "MonsterGroup": 71,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 632,
+    "MonsterGroup": 71,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 633,
+    "MonsterGroup": 71,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 634,
+    "MonsterGroup": 71,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 635,
+    "MonsterGroup": 71,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 636,
+    "MonsterGroup": 71,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 637,
+    "MonsterGroup": 71,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 638,
+    "MonsterGroup": 71,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 639,
+    "MonsterGroup": 71,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 640,
+    "MonsterGroup": 72,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 641,
+    "MonsterGroup": 72,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 642,
+    "MonsterGroup": 72,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 643,
+    "MonsterGroup": 72,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 644,
+    "MonsterGroup": 72,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 645,
+    "MonsterGroup": 72,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 646,
+    "MonsterGroup": 72,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 647,
+    "MonsterGroup": 72,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 648,
+    "MonsterGroup": 72,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 649,
+    "MonsterGroup": 72,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 650,
+    "MonsterGroup": 73,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 651,
+    "MonsterGroup": 73,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 652,
+    "MonsterGroup": 73,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 653,
+    "MonsterGroup": 73,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 654,
+    "MonsterGroup": 73,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 655,
+    "MonsterGroup": 73,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 656,
+    "MonsterGroup": 74,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 657,
+    "MonsterGroup": 74,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 658,
+    "MonsterGroup": 74,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 659,
+    "MonsterGroup": 74,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 660,
+    "MonsterGroup": 74,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 661,
+    "MonsterGroup": 74,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 662,
+    "MonsterGroup": 75,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 663,
+    "MonsterGroup": 75,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 664,
+    "MonsterGroup": 75,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 665,
+    "MonsterGroup": 75,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 666,
+    "MonsterGroup": 75,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 667,
+    "MonsterGroup": 75,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 668,
+    "MonsterGroup": 75,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 669,
+    "MonsterGroup": 76,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 670,
+    "MonsterGroup": 76,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 671,
+    "MonsterGroup": 76,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 672,
+    "MonsterGroup": 76,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 673,
+    "MonsterGroup": 76,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 674,
+    "MonsterGroup": 76,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 675,
+    "MonsterGroup": 76,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 676,
+    "MonsterGroup": 76,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 677,
+    "MonsterGroup": 77,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 678,
+    "MonsterGroup": 77,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 679,
+    "MonsterGroup": 77,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 680,
+    "MonsterGroup": 77,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 681,
+    "MonsterGroup": 77,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 682,
+    "MonsterGroup": 77,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 683,
+    "MonsterGroup": 77,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 684,
+    "MonsterGroup": 77,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 685,
+    "MonsterGroup": 77,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 686,
+    "MonsterGroup": 77,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 687,
+    "MonsterGroup": 78,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 688,
+    "MonsterGroup": 78,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 689,
+    "MonsterGroup": 78,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 690,
+    "MonsterGroup": 78,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 691,
+    "MonsterGroup": 78,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 692,
+    "MonsterGroup": 78,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 693,
+    "MonsterGroup": 78,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 694,
+    "MonsterGroup": 78,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 695,
+    "MonsterGroup": 78,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 696,
+    "MonsterGroup": 78,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 697,
+    "MonsterGroup": 79,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 698,
+    "MonsterGroup": 79,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 699,
+    "MonsterGroup": 79,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 700,
+    "MonsterGroup": 79,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 701,
+    "MonsterGroup": 79,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 702,
+    "MonsterGroup": 79,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 703,
+    "MonsterGroup": 80,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 704,
+    "MonsterGroup": 80,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 705,
+    "MonsterGroup": 80,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 706,
+    "MonsterGroup": 80,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 707,
+    "MonsterGroup": 80,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 708,
+    "MonsterGroup": 80,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 709,
+    "MonsterGroup": 80,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 710,
+    "MonsterGroup": 81,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 711,
+    "MonsterGroup": 81,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 712,
+    "MonsterGroup": 81,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 713,
+    "MonsterGroup": 81,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 714,
+    "MonsterGroup": 81,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 715,
+    "MonsterGroup": 81,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 716,
+    "MonsterGroup": 81,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 717,
+    "MonsterGroup": 81,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 718,
+    "MonsterGroup": 82,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 719,
+    "MonsterGroup": 82,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 720,
+    "MonsterGroup": 82,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 721,
+    "MonsterGroup": 82,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 722,
+    "MonsterGroup": 82,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 723,
+    "MonsterGroup": 82,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 724,
+    "MonsterGroup": 82,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 725,
+    "MonsterGroup": 82,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 726,
+    "MonsterGroup": 82,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 727,
+    "MonsterGroup": 82,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 728,
+    "MonsterGroup": 82,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 729,
+    "MonsterGroup": 83,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 730,
+    "MonsterGroup": 83,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 731,
+    "MonsterGroup": 83,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 732,
+    "MonsterGroup": 83,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 733,
+    "MonsterGroup": 83,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 734,
+    "MonsterGroup": 83,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 735,
+    "MonsterGroup": 83,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 736,
+    "MonsterGroup": 83,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 737,
+    "MonsterGroup": 84,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 738,
+    "MonsterGroup": 84,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 739,
+    "MonsterGroup": 84,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 740,
+    "MonsterGroup": 84,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 741,
+    "MonsterGroup": 84,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 742,
+    "MonsterGroup": 84,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 743,
+    "MonsterGroup": 84,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 744,
+    "MonsterGroup": 84,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 745,
+    "MonsterGroup": 84,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 746,
+    "MonsterGroup": 84,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 747,
+    "MonsterGroup": 84,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 748,
+    "MonsterGroup": 84,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 2700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 749,
+    "MonsterGroup": 84,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 3000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 750,
+    "MonsterGroup": 85,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 751,
+    "MonsterGroup": 85,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 752,
+    "MonsterGroup": 85,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 753,
+    "MonsterGroup": 85,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 754,
+    "MonsterGroup": 85,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 755,
+    "MonsterGroup": 85,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 756,
+    "MonsterGroup": 85,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 757,
+    "MonsterGroup": 85,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 758,
+    "MonsterGroup": 85,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 759,
+    "MonsterGroup": 85,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 760,
+    "MonsterGroup": 85,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 761,
+    "MonsterGroup": 86,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 762,
+    "MonsterGroup": 86,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 763,
+    "MonsterGroup": 86,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 764,
+    "MonsterGroup": 86,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 765,
+    "MonsterGroup": 86,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 766,
+    "MonsterGroup": 86,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 767,
+    "MonsterGroup": 86,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 768,
+    "MonsterGroup": 86,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 769,
+    "MonsterGroup": 86,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 770,
+    "MonsterGroup": 86,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 771,
+    "MonsterGroup": 87,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 772,
+    "MonsterGroup": 87,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 773,
+    "MonsterGroup": 87,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 774,
+    "MonsterGroup": 87,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 775,
+    "MonsterGroup": 87,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 776,
+    "MonsterGroup": 87,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 777,
+    "MonsterGroup": 87,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 778,
+    "MonsterGroup": 87,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 779,
+    "MonsterGroup": 87,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 780,
+    "MonsterGroup": 88,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 781,
+    "MonsterGroup": 88,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 782,
+    "MonsterGroup": 88,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 783,
+    "MonsterGroup": 88,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 784,
+    "MonsterGroup": 88,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 785,
+    "MonsterGroup": 88,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 786,
+    "MonsterGroup": 88,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 787,
+    "MonsterGroup": 88,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 788,
+    "MonsterGroup": 88,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 789,
+    "MonsterGroup": 88,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 790,
+    "MonsterGroup": 88,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 791,
+    "MonsterGroup": 88,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 2700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 792,
+    "MonsterGroup": 89,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 793,
+    "MonsterGroup": 89,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 794,
+    "MonsterGroup": 89,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 795,
+    "MonsterGroup": 89,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 796,
+    "MonsterGroup": 89,
+    "Monster": 97003,
+    "MonsterName": "大恶魔",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 797,
+    "MonsterGroup": 89,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 798,
+    "MonsterGroup": 89,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 799,
+    "MonsterGroup": 89,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 800,
+    "MonsterGroup": 89,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 801,
+    "MonsterGroup": 89,
+    "Monster": 97006,
+    "MonsterName": "地狱三头犬",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 802,
+    "MonsterGroup": 89,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 803,
+    "MonsterGroup": 89,
+    "Monster": 97007,
+    "MonsterName": "地火炎灵",
+    "WaveId": 2700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 804,
+    "MonsterGroup": 89,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 3000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 805,
+    "MonsterGroup": 89,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 3300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 806,
+    "MonsterGroup": 89,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 3600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 807,
+    "MonsterGroup": 90,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 808,
+    "MonsterGroup": 90,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 809,
+    "MonsterGroup": 90,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 810,
+    "MonsterGroup": 90,
+    "Monster": 97001,
+    "MonsterName": "小恶魔",
+    "WaveId": 0,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 811,
+    "MonsterGroup": 90,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 812,
+    "MonsterGroup": 90,
+    "Monster": 97004,
+    "MonsterName": "堕落天使",
+    "WaveId": 900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 813,
+    "MonsterGroup": 90,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 814,
+    "MonsterGroup": 90,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1500,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 815,
+    "MonsterGroup": 90,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 1800,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 816,
+    "MonsterGroup": 90,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 2100,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 817,
+    "MonsterGroup": 90,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 2400,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 818,
+    "MonsterGroup": 90,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 2700,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 819,
+    "MonsterGroup": 90,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 3000,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 820,
+    "MonsterGroup": 90,
+    "Monster": 97008,
+    "MonsterName": "恶鬼",
+    "WaveId": 3300,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 821,
+    "MonsterGroup": 90,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 3600,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 822,
+    "MonsterGroup": 90,
+    "Monster": 97002,
+    "MonsterName": "牛头恶魔",
+    "WaveId": 3900,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 823,
+    "MonsterGroup": 90,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 4200,
+    "isOnce": 0,
+    "FocusXY": ""
+  },
+  {
+    "Id": 824,
+    "MonsterGroup": 90,
+    "Monster": 97005,
+    "MonsterName": "玛各",
+    "WaveId": 4500,
+    "isOnce": 0,
+    "FocusXY": ""
+  }
+]

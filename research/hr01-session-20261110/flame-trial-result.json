@@ -1,0 +1,1935 @@
+{
+  "schemaVersion": 1,
+  "taskId": "HR01",
+  "testId": "HR01-flame-gem-7003",
+  "at": "2026-11-10T02:01:23.638Z",
+  "status": "inconclusive_source_activation_not_observed",
+  "operatorReport": "Fire Elementals appeared during the fresh60second battle; Gilded Coin Pouch restored; Flame Gem only gives increased fire damage.",
+  "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T01-51-43-692Z.ndjson",
+  "readBytes": 17376976,
+  "readPrefixSha256": "f3688e3082b00aa6e877149056e89536cf02439d8706fcdb2096693d912f042d",
+  "observerStatus": {
+    "taskId": "HR01",
+    "status": "stopped",
+    "pid": 17188,
+    "startedAt": "2026-11-10T01:51:43.692Z",
+    "autoStopAt": "2026-11-10T02:11:43.693Z",
+    "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T01-51-43-692Z.ndjson",
+    "sourceSha256": "bca3026a9588627aba8e3b359d6ae4da1ed5aa6d4f8f75a41784aa085cf3ac70",
+    "buildHashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "events": 6958,
+    "errors": [],
+    "setup": {
+      "hooks": [
+        {
+          "class": "ElementalSummonSpawnUtility",
+          "name": "TrySpawnCombatSummon",
+          "rva": "0x5c9010",
+          "types": [
+            "System.Int32",
+            "System.String",
+            "System.String",
+            "UnityEngine.Vector3",
+            "HeroUnit",
+            "System.Int32",
+            "System.Single"
+          ]
+        },
+        {
+          "class": "ElementalSummonSpawnUtility",
+          "name": "SpawnCombatSummonAt",
+          "rva": "0x5c73a0",
+          "types": [
+            "SummonerConfigRow",
+            "System.String",
+            "System.String",
+            "UnityEngine.Vector3",
+            "HeroUnit",
+            "System.Int32",
+            "System.String",
+            "System.Single",
+            "System.Boolean",
+            "System.Single",
+            "System.Single",
+            "System.Single",
+            "System.String",
+            "System.Action<SummonUnit>"
+          ]
+        },
+        {
+          "class": "SummonerStatResolver",
+          "name": "SetupSummonUnit",
+          "rva": "0x5d6bb0",
+          "types": [
+            "SummonUnit",
+            "SummonerConfigRow",
+            "System.String",
+            "System.String",
+            "System.Int32",
+            "HeroUnit",
+            "System.Single",
+            "System.Single"
+          ]
+        },
+        {
+          "class": "SummonUnit",
+          "name": "Init",
+          "rva": "0x5d2e70",
+          "types": [
+            "System.String",
+            "System.Int32",
+            "System.Single",
+            "HeroUnit",
+            "System.Single",
+            "System.String",
+            "System.Int32"
+          ]
+        },
+        {
+          "class": "CombatSummonController",
+          "name": "Init",
+          "rva": "0x5bfb90",
+          "types": [
+            "SummonerConfigRow",
+            "System.String",
+            "System.Int32",
+            "HeroUnit",
+            "SummonUnit"
+          ]
+        },
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "name": "OnBattleStarted",
+          "rva": "0x97d1f0",
+          "types": []
+        },
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "name": "ResetForNewBattle",
+          "rva": "0x97d4f0",
+          "types": []
+        },
+        {
+          "class": "ElementalSummonSpawnUtility",
+          "name": "EnqueueOpeningSummons",
+          "rva": "0x5c5cb0",
+          "types": [
+            "System.Int32",
+            "System.String",
+            "System.String",
+            "System.Int32",
+            "UnityEngine.Vector3",
+            "System.Action<System.Boolean>"
+          ]
+        },
+        {
+          "class": "ElementalSummonSpawnUtility",
+          "name": "SpawnOpeningRequestImmediately",
+          "rva": "0x5c7a40",
+          "types": [
+            "ElementalSummonSpawnUtility.OpeningSummonRequest"
+          ]
+        }
+      ],
+      "componentQueries": {
+        "own": {
+          "class": "UnityEngine.Component",
+          "name": "GetComponents",
+          "types": [
+            "System.Type"
+          ],
+          "rva": "0x2ff2c00"
+        },
+        "children": {
+          "class": "UnityEngine.GameObject",
+          "name": "GetComponentsInChildren",
+          "types": [
+            "System.Type",
+            "System.Boolean"
+          ],
+          "rva": "0x2ff7540"
+        },
+        "parents": {
+          "class": "UnityEngine.Component",
+          "name": "GetComponentsInParent",
+          "types": [
+            "System.Type",
+            "System.Boolean"
+          ],
+          "rva": "0x2ff2a70"
+        },
+        "gameObject": {
+          "class": "UnityEngine.Component",
+          "name": "get_gameObject",
+          "rva": "0x2ff31d0"
+        }
+      },
+      "scope": "HR01 only; passive hooks and read-only Unity component queries on game callback thread."
+    },
+    "lastEventAt": "2026-11-10T02:00:30.976Z",
+    "stoppedAt": "2026-11-10T02:00:31.680Z"
+  },
+  "window": {
+    "start": "2026-11-10T01:51:45.680Z",
+    "end": "2026-11-10T02:00:30.976Z"
+  },
+  "counts": {
+    "battleStartHandlers": 6,
+    "resets": 6,
+    "openingRequests": 0,
+    "fire7003Events": 0,
+    "summonCallCounts": {
+      "7008": 576,
+      "7011": 3708,
+      "7013": 928
+    }
+  },
+  "battleStartHandlers": [
+    {
+      "seq": 1863,
+      "at": "2026-11-10T01:52:44.595Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 1862
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 1862,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0xadb44"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 3933,
+      "at": "2026-11-10T01:53:55.275Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 3932
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 3932,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0xadb44"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 6182,
+      "at": "2026-11-10T01:55:19.240Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 6181
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 6181,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0xadb44"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 8258,
+      "at": "2026-11-10T01:57:28.618Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 8257
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 8257,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x3b1ab3"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x555b27"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x555c50"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 10269,
+      "at": "2026-11-10T01:58:38.209Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 10268
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 10268,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0xadb44"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 12361,
+      "at": "2026-11-10T01:59:49.382Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "OnBattleStarted",
+          "callId": 12360
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+      "callId": 12360,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x60c2b4"
+        },
+        "call": {
+          "rva": "0x60c2af",
+          "asm": "call 0x7fffdefdd1f0",
+          "bytes": [
+            232,
+            60,
+            15,
+            55,
+            0
+          ],
+          "target": "0x97d1f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c2b4"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0xadb44"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    }
+  ],
+  "resets": [
+    {
+      "seq": 1860,
+      "at": "2026-11-10T01:52:44.576Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 1859
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 1859,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 3930,
+      "at": "2026-11-10T01:53:55.257Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 3929
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 3929,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 6179,
+      "at": "2026-11-10T01:55:19.221Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 6178
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 6178,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 8256,
+      "at": "2026-11-10T01:57:28.594Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 8255
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 8255,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x3b1ab3"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x555b27"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 10266,
+      "at": "2026-11-10T01:58:38.190Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 10265
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 10265,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    },
+    {
+      "seq": 12358,
+      "at": "2026-11-10T01:59:49.363Z",
+      "thread": 23504,
+      "scopes": [
+        {
+          "class": "TreasureSkillFireGem30000031",
+          "method": "ResetForNewBattle",
+          "callId": 12357
+        }
+      ],
+      "kind": "call",
+      "function": "TreasureSkillFireGem30000031.ResetForNewBattle",
+      "callId": 12357,
+      "caller": {
+        "returnAddress": {
+          "module": "GameAssembly.dll",
+          "rva": "0x5f350c"
+        },
+        "call": {
+          "rva": "0x5f3507",
+          "asm": "call 0x7fffdefdd4f0",
+          "bytes": [
+            232,
+            228,
+            159,
+            56,
+            0
+          ],
+          "target": "0x97d4f0"
+        },
+        "stack": [
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x5f350c"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x60c165"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x300305f"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c9c9"
+          },
+          {
+            "module": "GameAssembly.dll",
+            "rva": "0x37c479"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74adf4"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b640"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74b308"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74af93"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e1a5"
+          },
+          {
+            "module": "UnityPlayer.dll",
+            "rva": "0x74e8eb"
+          }
+        ]
+      },
+      "before": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "after": {
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        }
+      },
+      "summon": null
+    }
+  ],
+  "openingRequests": [],
+  "fire7003Events": [],
+  "limitations": [
+    "The initial observer recorded neither TreasureManager.Equip arguments nor TryGetEquippedSlot result. It cannot identify which gate rejected the request.",
+    "User-reported fire visuals and the UI damage description are retained as conflicting evidence, not proof of runtime summonId7003.",
+    "Loaded TreasureManager config still maps31 to30000031; current data were read after restoration, not during the equip.",
+    "No Castle eligibility conclusion can be made for7003."
+  ],
+  "validation": {
+    "noObserverErrors": true,
+    "battleEntryObserved": true,
+    "spawnNotObserved": true
+  }
+}

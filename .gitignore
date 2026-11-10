@@ -28,3 +28,26 @@ benchmarks/save-comparison.json
 dist/
 .build-cache/
 Desktop/Data/
+# Research-private inputs and integration-only tooling/output.
+research/vendor/
+research/__pycache__/
+research/native-disassembly.json
+research/**/*.ndjson
+research/hr01-manual/
+research/production-check-*/
+research/preset-catalog.json
+research/preset-effect-coverage.json
+research/test-matrices.json
+research/hr01-session-20261110/*inventory*.json
+research/hr02-integration/generated/
+integration-plan.json
+missing-files.json
+materialize.mjs
+freeze-app.mjs
+complete-fixtures.mjs
+publish-*.mjs
+publish-files.json
+publish-inventory.mjs
+authoritative-app.json
+authoritative-fetch.json
+.transport/
