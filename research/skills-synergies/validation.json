@@ -40,21 +40,25 @@
       "passed": true
     },
     {
+      "name": "Scoped metadata tokens resolve to the recorded native function pointers",
+      "passed": true
+    },
+    {
       "name": "Catalog finding joins and native references match the finalized matrix",
       "passed": true
     }
   ],
   "summary": {
-    "checks": 10,
-    "sourcePointers": 2740,
-    "nativeRanges": 66,
-    "uniqueNativeFunctions": 57,
-    "nativeBytesCompared": 36691,
+    "checks": 11,
+    "sourcePointers": 2826,
+    "nativeRanges": 120,
+    "uniqueNativeFunctions": 110,
+    "nativeBytesCompared": 62867,
     "heroes": 71,
     "skillEntries": 195,
     "gearEffects": 98,
-    "findings": 30,
-    "combinations": 12
+    "findings": 43,
+    "combinations": 15
   },
   "liveExperimentsExecuted": 0
 }

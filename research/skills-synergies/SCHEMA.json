@@ -32,6 +32,7 @@
     "EquipAttributeConfig.Id",
     "EquipAttributeConfig.GroupID",
     "BuffConfig.BuffID",
+    "NativeRuntimeBuffId (not a BuffConfig row)",
     "SummonerConfig.Id"
   ],
   "nullMeans": "unknown/not applicable; never infer zero",

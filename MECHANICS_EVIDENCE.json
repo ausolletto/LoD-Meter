@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkpointAt": "2026-11-10T00:43:49.737Z",
-  "projectRoot": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders",
+  "projectRoot": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders",
   "build": {
     "hashes": {
       "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
@@ -33819,7 +33819,7 @@
     ],
     "presets": {
       "count": 10,
-      "source": "C:\\Users\\<USER>\\AppData\\LocalLow\\PressStart\\Legend of Defenders\\gamedata\\save.sqlite",
+      "source": "C:\\Users\\theod\\AppData\\LocalLow\\PressStart\\Legend of Defenders\\gamedata\\save.sqlite",
       "logicalSnapshotSha256": "aa43c649e5e415c3c3d581642a2e439ea3f2328464cdebbb1e4dd79baa26ef16",
       "names": [
         "Rift AoE Rewards | Arc Solar Sustain TEST",
@@ -33917,14 +33917,5 @@
       "evidence": "research/hr01-natural-damaged-test.json",
       "rosterChangeBlockedDuringCombat": true
     }
-  },
-  "publicationSupplements": {
-    "createdAt": "2026-11-10T02:15:07.532Z",
-    "mode": "Separate session evidence; not merged into earlier aggregate conclusions",
-    "hr01": "research/hr01-session-20261110/findings.json",
-    "synergies": "research/skills-synergies/SYNERGY_MATRIX.json",
-    "damageOrder": "research/hr02-investigation/evidence-ledger.json",
-    "gearDescriptionConflicts": "research/gear-description-conflicts/catalog.json",
-    "telemetryCoverage": "research/telemetry-coverage/coverage.json"
   }
 }
