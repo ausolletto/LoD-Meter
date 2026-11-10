@@ -13,7 +13,9 @@ function preparePhase51(api,config){
  function guard(fn){return function(...args){if(!active)return;try{return fn.apply(this,args);}catch(error){fail(error);}};}
  function push(map,id,value){const s=stack(map,id);if(s.length>=config.limits.maxDepth)throw Error('Native scope depth limit');s.push(value);return value;}
  function pop(map,id,value){if(stack(map,id).pop()!==value)throw Error('Native scope mismatch');}
- function record(e){if(++evidenceCount>config.limits.maxEvidence)throw Error('Native evidence limit');emit({kind:'capability',metric:'phase51_research_evidence',available:false,t:now(),nativeEvidence:e});}
+ let extension;
+ function record(e){if(++evidenceCount>config.limits.maxEvidence)throw Error('Native evidence limit');emit({kind:'capability',metric:'phase51_research_evidence',available:false,t:now(),nativeEvidence:extension?extension.decorate(e,Process.getCurrentThreadId()):e});}
+ function record52(e){if(++evidenceCount>config.limits.maxEvidence)throw Error('Native evidence limit');emit({kind:'capability',metric:'phase52_research_evidence',available:false,t:now(),nativeEvidence52:e});}
  function checkBytes(){for(const g of [...config.methods.map(m=>({rva:m.rva,bytes:m.prefix})),...config.guards]){const bytes=Array.from(new Uint8Array(game.base.add(g.rva).readByteArray(g.bytes.length)));if(g.bytes.some((v,i)=>v!==bytes[i])){const evidence={type:'phase51-byte-check',phase:'before-install',rva:g.rva,expected:g.bytes,observed:bytes};send(evidence);throw Error('Native byte mismatch at '+g.rva+' expected='+JSON.stringify(g.bytes)+' observed='+JSON.stringify(bytes));}}}
  // Resolve and verify EVERY signature and guard before installing ANY listener.
  const returns=new NativeFunction(game.getExportByName('il2cpp_method_get_return_type'),'pointer',['pointer']);
@@ -22,6 +24,7 @@ function preparePhase51(api,config){
  for(const spec of config.methods){const m=method(spec.className,spec.name,spec.parameters);if(rva(m.address)!==spec.rva||m.static!==spec.isStatic||type(returns(m.m))!==spec.returns)throw Error('Native ABI mismatch: '+spec.className+'.'+spec.name);resolved.set(spec.className+'.'+spec.name,m);}
  for(const f of config.fields){const handle=ap.field(classes.get(f.className),Memory.allocUtf8String(f.name));if(handle.isNull()||field(f.className,f.name)!==f.offset||type(fieldType(handle))!==f.type)throw Error('Native field mismatch: '+f.name);}
  checkBytes();
+ for(const raw of config.rawHooks||[]){if(!config.guards.some(g=>Number(g.rva)<=Number(raw.rva)&&Number(g.rva)+g.bytes.length>=Number(raw.rva)+raw.prefix.length))throw Error('Unguarded raw hook');resolved.set(raw.name,{address:game.base.add(raw.rva)});}
  const planned=[];let installationAttempted=false,installed=false;
  const hook=(name,callbacks)=>{const wrapped={};for(const [key,fn] of Object.entries(callbacks))wrapped[key]=guard(fn);planned.push({name,wrapped});};
  hook('CombatDamagePipeline.Commit',{
@@ -52,6 +55,7 @@ function preparePhase51(api,config){
   if(supported&&typeof e.crit==='boolean'&&e.crit!==p.critical)throw Error('Conflicting native crit flags');
   return {...e,nativeCrit:{supported,route:supported?'normal':null,attackId:p.attackId,ownerId:e.ownerId??null,enemyLifeId:frame.life,critical:p.critical,threadId:frame.phase51Thread,caller:p.caller,hpEntries:p.entries,basis:'Pinned normal Commit return 0x54174e; same native target and HP lifetime; owner preserved from existing HP capture'}};
  }
+ if(config.phase52)extension=preparePhase52({hook,identifier,readString,i64,rva,record52,heroId,now,config});
  let deadline;
  return {
   install(){if(installationAttempted||stopped)throw Error('Research installation cannot be repeated');installationAttempted=true;for(const {name,wrapped} of planned)attach(resolved.get(name),wrapped);installed=true;},
@@ -64,7 +68,7 @@ function preparePhase51(api,config){
    if(p.damageEvents.length>=config.limits.maxDepth){p.overflow=true;for(const row of p.damageEvents)emit(unsupported(row.event));p.damageEvents=[];emit(unsupported(event));emit({kind:'loss',count:1,note:'Buffered HP evidence limit; HP retained, crit scope invalid; stop required'});return;}
    p.damageEvents.push({frame,event});
   },
-  stop(){if(stopped)return;active=false;stopped=true;clearTimeout(deadline);let open=0;for(const frames of prepared.values())for(const p of frames){open++;for(const {event} of p.damageEvents)emit({...event,nativeCrit:{supported:false,reason:'PreparedHit did not return before stop'}});p.damageEvents=[];}for(const frames of stacks.values())open+=frames.length;if(open)emit({kind:'loss',count:open,note:'Research stopped with open native scopes; accepted HP retained, unresolved commits excluded'});},
+  stop(){if(stopped)return;active=false;stopped=true;clearTimeout(deadline);let open=extension?.openScopes()||0;for(const frames of prepared.values())for(const p of frames){open++;for(const {event} of p.damageEvents)emit({...event,nativeCrit:{supported:false,reason:'PreparedHit did not return before stop'}});p.damageEvents=[];}for(const frames of stacks.values())open+=frames.length;if(open)emit({kind:'loss',count:open,note:'Research stopped with open native scopes; accepted HP retained, unresolved commits excluded'});},
   summary(){return {researchOnly:true,methods:config.methods.length,byteRanges:config.guards.length,criticalRoutes:['normal call site 0x54174e only'],goldCoverage:'partial; Cow and deferred ownership unresolved'};}
  };
 }
