@@ -1,3 +1,4 @@
+import {CombatAnalysis,finalizeCombat} from './combat-analysis.mjs';
 import {RiftProfit,validateRift} from './rift-profit.mjs';
 import {validateReward,farmingSnapshot} from './farming.mjs';
 import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
@@ -46,11 +47,13 @@ export class Meter extends OriginalMeter {
  constructor(){super();this.riftProfit=new RiftProfit();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
  identity=newIdentity();
  telemetry=new Telemetry();
+ combat=new CombatAnalysis();
  ingest(e){
   validateEvent(e);
   if(!validateIdentity(e,this.identity))return false;
   const accepted=this.ingestRecord(e);
   rememberIdentity(e,this.identity);
+  if(accepted)this.combat.accept(e);
   return accepted;
  }
  ingestRecord(e){
@@ -166,7 +169,8 @@ export class Meter extends OriginalMeter {
   s.farming=farmingSnapshot(this,until,intervals);s.riftProfit=this.riftProfit.snapshot();
   s.quality={droppedEvents:this.lost,complete:this.lost===0,critKnownHits:s.units.reduce((n,u)=>n+u.critKnownHits,0),predictionReady:false};
   s.telemetry=this.telemetry.snapshot(this.first,until,s.duration);
+  s.combat=this.combat.snapshot(s,this.telemetry,this.first,until);
   s.diagnostics=diagnostics(s);
-  return s;
+  return finalizeCombat(s);
  }
 }

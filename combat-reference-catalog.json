@@ -1,0 +1,7868 @@
+{
+  "schemaVersion": 1,
+  "provenance": {
+    "configSha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+    "localizationSha256": "b6ca8cb8727ce85b5e27257ebfa25c946dd582ce93b144ffbc8356cfe2e6a297",
+    "labels": "English labels from archived localization; current config IDs and original names retained. Descriptions are not runtime proof."
+  },
+  "units": [
+    {
+      "id": "1001",
+      "name": "Ember Mage",
+      "type": "英雄",
+      "skill": "1001,100101,"
+    },
+    {
+      "id": "1002",
+      "name": "Flame Gun",
+      "type": "英雄",
+      "skill": "1002,100201,"
+    },
+    {
+      "id": "1003",
+      "name": "Toxmaster",
+      "type": "英雄",
+      "skill": "1003,100301,"
+    },
+    {
+      "id": "1004",
+      "name": "Flame Aide",
+      "type": "英雄",
+      "skill": "1004,100401,"
+    },
+    {
+      "id": "1005",
+      "name": "Pyromaniac",
+      "type": "英雄",
+      "skill": "1005,100501,"
+    },
+    {
+      "id": "1006",
+      "name": "Time Bard",
+      "type": "英雄",
+      "skill": "1006,100601,"
+    },
+    {
+      "id": "1007",
+      "name": "Drum Cats",
+      "type": "英雄",
+      "skill": "1007,100701,"
+    },
+    {
+      "id": "1008",
+      "name": "Cat Caster",
+      "type": "英雄",
+      "skill": "1008,100801,"
+    },
+    {
+      "id": "1009",
+      "name": "Cat DJ",
+      "type": "英雄",
+      "skill": "1009,100901,"
+    },
+    {
+      "id": "1010",
+      "name": "Cryomancer",
+      "type": "英雄",
+      "skill": "1010,101001,"
+    },
+    {
+      "id": "1011",
+      "name": "Ice Angel",
+      "type": "英雄",
+      "skill": "1011,101101,"
+    },
+    {
+      "id": "1012",
+      "name": "Frostbone",
+      "type": "英雄",
+      "skill": "1012,101201,"
+    },
+    {
+      "id": "1013",
+      "name": "Frost Gun",
+      "type": "英雄",
+      "skill": "1013,101301,"
+    },
+    {
+      "id": "1014",
+      "name": "Dragon Mom",
+      "type": "英雄",
+      "skill": "1014,101401,"
+    },
+    {
+      "id": "1015",
+      "name": "Siren",
+      "type": "英雄",
+      "skill": "1015,101501,"
+    },
+    {
+      "id": "1016",
+      "name": "Zap Dancer",
+      "type": "英雄",
+      "skill": "1016,101601,"
+    },
+    {
+      "id": "1017",
+      "name": "Zap Ranger",
+      "type": "英雄",
+      "skill": "1017,101701,"
+    },
+    {
+      "id": "1018",
+      "name": "Hen Gen",
+      "type": "英雄",
+      "skill": "1018,101801,"
+    },
+    {
+      "id": "1019",
+      "name": "Skybreaker",
+      "type": "英雄",
+      "skill": "1019,101901,"
+    },
+    {
+      "id": "1020",
+      "name": "Atomancer",
+      "type": "英雄",
+      "skill": "1020,102001,"
+    },
+    {
+      "id": "1021",
+      "name": "Mag Ranger",
+      "type": "英雄",
+      "skill": "1021,102101,"
+    },
+    {
+      "id": "1022",
+      "name": "Mad Doctor",
+      "type": "英雄",
+      "skill": "1022,102201,"
+    },
+    {
+      "id": "1023",
+      "name": "Venom Elf",
+      "type": "英雄",
+      "skill": "1023,102301,"
+    },
+    {
+      "id": "1024",
+      "name": "Red Rose",
+      "type": "英雄",
+      "skill": "1024,102401,"
+    },
+    {
+      "id": "1025",
+      "name": "Shaman",
+      "type": "英雄",
+      "skill": "1025,102501,"
+    },
+    {
+      "id": "1026",
+      "name": "Bog Demon",
+      "type": "英雄",
+      "skill": "1026,102601,"
+    },
+    {
+      "id": "1027",
+      "name": "Wyrm",
+      "type": "英雄",
+      "skill": "1027,102701,"
+    },
+    {
+      "id": "1028",
+      "name": "King Shield",
+      "type": "英雄",
+      "skill": "1028,102801,"
+    },
+    {
+      "id": "1029",
+      "name": "Markswoman",
+      "type": "英雄",
+      "skill": "1029,102901,"
+    },
+    {
+      "id": "1030",
+      "name": "Hive Queen",
+      "type": "英雄",
+      "skill": "1030,103001,"
+    },
+    {
+      "id": "1031",
+      "name": "War Giant",
+      "type": "英雄",
+      "skill": "1031,103101,"
+    },
+    {
+      "id": "1032",
+      "name": "Forger",
+      "type": "英雄",
+      "skill": "1032,103201,"
+    },
+    {
+      "id": "1033",
+      "name": "Moon Blade",
+      "type": "英雄",
+      "skill": "1033,103301,"
+    },
+    {
+      "id": "2001",
+      "name": "Blaze",
+      "type": "防御塔",
+      "skill": "2001,200101"
+    },
+    {
+      "id": "2002",
+      "name": "Glacier",
+      "type": "防御塔",
+      "skill": "2002,200201"
+    },
+    {
+      "id": "2003",
+      "name": "Arc",
+      "type": "防御塔",
+      "skill": "2003,200301"
+    },
+    {
+      "id": "2004",
+      "name": "Heavy Gun",
+      "type": "防御塔",
+      "skill": "2004,200401"
+    },
+    {
+      "id": "2005",
+      "name": "Stinger",
+      "type": "防御塔",
+      "skill": "2005,200501"
+    },
+    {
+      "id": "2006",
+      "name": "Thorn",
+      "type": "防御塔",
+      "skill": "2006,200601"
+    },
+    {
+      "id": "2007",
+      "name": "Elder Bow",
+      "type": "防御塔",
+      "skill": "2007,200701"
+    },
+    {
+      "id": "2008",
+      "name": "Fire Tree",
+      "type": "防御塔",
+      "skill": "2008,200801"
+    },
+    {
+      "id": "2009",
+      "name": "Sky Hunt",
+      "type": "防御塔",
+      "skill": "2009,200901"
+    },
+    {
+      "id": "2010",
+      "name": "Mirror",
+      "type": "防御塔",
+      "skill": "2010,201001"
+    },
+    {
+      "id": "2011",
+      "name": "拒马塔",
+      "type": "防御塔",
+      "skill": "2011,201101"
+    },
+    {
+      "id": "2012",
+      "name": "Bloom",
+      "type": "防御塔",
+      "skill": "2012,201201"
+    },
+    {
+      "id": "2013",
+      "name": "Solar",
+      "type": "防御塔",
+      "skill": "2013,201301"
+    },
+    {
+      "id": "3001",
+      "name": "Sun God",
+      "type": "队长",
+      "skill": "3001,300101"
+    },
+    {
+      "id": "3002",
+      "name": "Frost Beast",
+      "type": "队长",
+      "skill": "3002,300201"
+    },
+    {
+      "id": "3003",
+      "name": "Zeus",
+      "type": "队长",
+      "skill": "3003,300301,"
+    },
+    {
+      "id": "3004",
+      "name": "Toxic Blood",
+      "type": "队长",
+      "skill": "3004,300401"
+    },
+    {
+      "id": "3005",
+      "name": "Archangel",
+      "type": "队长",
+      "skill": "3005,300501"
+    },
+    {
+      "id": "4001",
+      "name": "Haste Gem",
+      "type": "辅助塔",
+      "skill": "400102"
+    },
+    {
+      "id": "4002",
+      "name": "Swiftness Gem",
+      "type": "辅助塔",
+      "skill": "400202"
+    },
+    {
+      "id": "4003",
+      "name": "Hero Gem",
+      "type": "辅助塔",
+      "skill": "400302"
+    },
+    {
+      "id": "4004",
+      "name": "Turret Gem",
+      "type": "辅助塔",
+      "skill": "400402"
+    },
+    {
+      "id": "4005",
+      "name": "Mining Gem",
+      "type": "辅助塔",
+      "skill": "400502"
+    },
+    {
+      "id": "4006",
+      "name": "Gold Gem",
+      "type": "辅助塔",
+      "skill": "400602"
+    },
+    {
+      "id": "4007",
+      "name": "EXP Gem",
+      "type": "辅助塔",
+      "skill": "400702"
+    },
+    {
+      "id": "4008",
+      "name": "Vitality Gem",
+      "type": "辅助塔",
+      "skill": "400802"
+    },
+    {
+      "id": "4009",
+      "name": "Arcane Gem",
+      "type": "辅助塔",
+      "skill": "400902"
+    },
+    {
+      "id": "4010",
+      "name": "Mana Regen Gem",
+      "type": "辅助塔",
+      "skill": "401002"
+    },
+    {
+      "id": "4011",
+      "name": "Flame Gem",
+      "type": "辅助塔",
+      "skill": "401102"
+    },
+    {
+      "id": "4012",
+      "name": "Thunder Gem",
+      "type": "辅助塔",
+      "skill": "401202"
+    },
+    {
+      "id": "4013",
+      "name": "Weapon Gem",
+      "type": "辅助塔",
+      "skill": "401302"
+    },
+    {
+      "id": "4014",
+      "name": "Frost Gem",
+      "type": "辅助塔",
+      "skill": "401402"
+    },
+    {
+      "id": "4015",
+      "name": "Toxin Gem",
+      "type": "辅助塔",
+      "skill": "401502"
+    },
+    {
+      "id": "4016",
+      "name": "Summoning Gem",
+      "type": "辅助塔",
+      "skill": "401602"
+    },
+    {
+      "id": "6001",
+      "name": "Siegebow",
+      "type": "主动炮台",
+      "skill": "6001"
+    },
+    {
+      "id": "6002",
+      "name": "Dragon Gun",
+      "type": "主动炮台",
+      "skill": "6002"
+    },
+    {
+      "id": "6003",
+      "name": "Annih Beam",
+      "type": "主动炮台",
+      "skill": "6003"
+    },
+    {
+      "id": "6004",
+      "name": "Ice Spike Gun",
+      "type": "主动炮台",
+      "skill": "6004"
+    },
+    {
+      "id": "",
+      "name": "",
+      "type": "",
+      "skill": ""
+    }
+  ],
+  "equipment": [
+    {
+      "id": "20000101",
+      "name": "Lost Edge",
+      "originalName": "无名长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000102",
+      "name": "Rogue Edge",
+      "originalName": "游侠长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000105",
+      "name": "Lost Bow",
+      "originalName": "无名大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000106",
+      "name": "Rogue Bow",
+      "originalName": "游侠大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000109",
+      "name": "Lost Maul",
+      "originalName": "无名重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000110",
+      "name": "Rogue Maul",
+      "originalName": "游侠重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000113",
+      "name": "Lost Wand",
+      "originalName": "无名法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000114",
+      "name": "Rogue Wand",
+      "originalName": "游侠法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000117",
+      "name": "Lost Ring",
+      "originalName": "无名戒指",
+      "type": "饰品"
+    },
+    {
+      "id": "20000118",
+      "name": "Rogue Charm",
+      "originalName": "游侠护符",
+      "type": "饰品"
+    },
+    {
+      "id": "20000201",
+      "name": "Empire Edge",
+      "originalName": "帝国长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000202",
+      "name": "Union Edge",
+      "originalName": "联盟长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000203",
+      "name": "Blood Edge",
+      "originalName": "兽血长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000205",
+      "name": "Empire Bow",
+      "originalName": "帝国大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000206",
+      "name": "Union Bow",
+      "originalName": "联盟大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000207",
+      "name": "Blood Bow",
+      "originalName": "兽血大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000209",
+      "name": "Empire Maul",
+      "originalName": "帝国重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000210",
+      "name": "Union Maul",
+      "originalName": "联盟重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000211",
+      "name": "Blood Maul",
+      "originalName": "兽血重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000213",
+      "name": "Empire Wand",
+      "originalName": "帝国法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000214",
+      "name": "Union Wand",
+      "originalName": "联盟法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000215",
+      "name": "Blood Wand",
+      "originalName": "兽血法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000217",
+      "name": "Empire Ring",
+      "originalName": "帝国戒指",
+      "type": "饰品"
+    },
+    {
+      "id": "20000218",
+      "name": "Union Charm",
+      "originalName": "联盟护符",
+      "type": "饰品"
+    },
+    {
+      "id": "20000219",
+      "name": "Blood Chain",
+      "originalName": "兽血项链",
+      "type": "饰品"
+    },
+    {
+      "id": "20000301",
+      "name": "Soul Edge",
+      "originalName": "灵魂长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000302",
+      "name": "Dusk Edge",
+      "originalName": "黄昏长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000303",
+      "name": "Fury Edge",
+      "originalName": "狂怒长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000304",
+      "name": "Sage Edge",
+      "originalName": "贤者长剑",
+      "type": "剑"
+    },
+    {
+      "id": "20000305",
+      "name": "Soul Bow",
+      "originalName": "灵魂大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000306",
+      "name": "Dusk Bow",
+      "originalName": "黄昏大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000307",
+      "name": "Fury Bow",
+      "originalName": "狂怒大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000308",
+      "name": "Sage Bow",
+      "originalName": "贤者大弓",
+      "type": "弓"
+    },
+    {
+      "id": "20000309",
+      "name": "Soul Maul",
+      "originalName": "灵魂重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000310",
+      "name": "Dusk Maul",
+      "originalName": "黄昏重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000311",
+      "name": "Fury Maul",
+      "originalName": "狂怒重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000312",
+      "name": "Sage Maul",
+      "originalName": "贤者重锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000313",
+      "name": "Soul Wand",
+      "originalName": "灵魂法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000314",
+      "name": "Dusk Wand",
+      "originalName": "黄昏法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000315",
+      "name": "Fury Wand",
+      "originalName": "狂怒法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000316",
+      "name": "Sage Wand",
+      "originalName": "贤者法杖",
+      "type": "杖"
+    },
+    {
+      "id": "20000317",
+      "name": "Soul Ring",
+      "originalName": "灵魂戒指",
+      "type": "饰品"
+    },
+    {
+      "id": "20000318",
+      "name": "Dusk Charm",
+      "originalName": "黄昏护符",
+      "type": "饰品"
+    },
+    {
+      "id": "20000319",
+      "name": "Fury Chain",
+      "originalName": "狂怒项链",
+      "type": "饰品"
+    },
+    {
+      "id": "20000320",
+      "name": "Sage Drops",
+      "originalName": "贤者耳坠",
+      "type": "饰品"
+    },
+    {
+      "id": "20000401",
+      "name": "Sky Render",
+      "originalName": "苍穹撕裂者",
+      "type": "剑"
+    },
+    {
+      "id": "20000402",
+      "name": "Doom Caller",
+      "originalName": "末日使者",
+      "type": "剑"
+    },
+    {
+      "id": "20000403",
+      "name": "Star Tear",
+      "originalName": "星辰泪光",
+      "type": "剑"
+    },
+    {
+      "id": "20000404",
+      "name": "Dragon Bane",
+      "originalName": "龙血宿怨",
+      "type": "剑"
+    },
+    {
+      "id": "20000405",
+      "name": "Void Murmur",
+      "originalName": "虚空低语",
+      "type": "剑"
+    },
+    {
+      "id": "20000416",
+      "name": "Volt Pulse",
+      "originalName": "雷鸣脉冲",
+      "type": "弓"
+    },
+    {
+      "id": "20000417",
+      "name": "Frost Sigh",
+      "originalName": "冰霜叹息",
+      "type": "弓"
+    },
+    {
+      "id": "20000418",
+      "name": "Demon Curse",
+      "originalName": "恶魔诅咒",
+      "type": "弓"
+    },
+    {
+      "id": "20000419",
+      "name": "Sun Totem",
+      "originalName": "太阳图腾",
+      "type": "弓"
+    },
+    {
+      "id": "20000420",
+      "name": "Moon Trace",
+      "originalName": "暗月轨迹",
+      "type": "弓"
+    },
+    {
+      "id": "20000421",
+      "name": "Mount Core",
+      "originalName": "山峦之心",
+      "type": "锤"
+    },
+    {
+      "id": "20000422",
+      "name": "Titan Grip",
+      "originalName": "泰坦之握",
+      "type": "锤"
+    },
+    {
+      "id": "20000423",
+      "name": "Quake Core",
+      "originalName": "地震核心",
+      "type": "锤"
+    },
+    {
+      "id": "20000424",
+      "name": "Judge Maul",
+      "originalName": "审判之锤",
+      "type": "锤"
+    },
+    {
+      "id": "20000425",
+      "name": "Venge Angel",
+      "originalName": "复仇天使",
+      "type": "锤"
+    },
+    {
+      "id": "20000436",
+      "name": "Chaos Line",
+      "originalName": "混沌边缘",
+      "type": "杖"
+    },
+    {
+      "id": "20000437",
+      "name": "Elem Master",
+      "originalName": "元素统御",
+      "type": "杖"
+    },
+    {
+      "id": "20000438",
+      "name": "Void Beacon",
+      "originalName": "虚空信标",
+      "type": "杖"
+    },
+    {
+      "id": "20000439",
+      "name": "Life Source",
+      "originalName": "生命之源",
+      "type": "杖"
+    },
+    {
+      "id": "20000440",
+      "name": "Arcane Tome",
+      "originalName": "万法之书",
+      "type": "杖"
+    },
+    {
+      "id": "20000456",
+      "name": "Elem Sync",
+      "originalName": "元素平衡",
+      "type": "饰品"
+    },
+    {
+      "id": "20000457",
+      "name": "Star Guard",
+      "originalName": "星辰庇护",
+      "type": "饰品"
+    },
+    {
+      "id": "20000458",
+      "name": "Dragon Pact",
+      "originalName": "龙族盟约",
+      "type": "饰品"
+    },
+    {
+      "id": "20000459",
+      "name": "Old God Mark",
+      "originalName": "古神印记",
+      "type": "饰品"
+    },
+    {
+      "id": "20000460",
+      "name": "Death Wager",
+      "originalName": "死神赌注",
+      "type": "饰品"
+    },
+    {
+      "id": "20000461",
+      "name": "Ice Core",
+      "originalName": "冰河核心",
+      "type": "饰品"
+    },
+    {
+      "id": "20000462",
+      "name": "Molten Core",
+      "originalName": "熔岩内核",
+      "type": "饰品"
+    },
+    {
+      "id": "20000463",
+      "name": "Storm Eye",
+      "originalName": "风暴之眼",
+      "type": "饰品"
+    },
+    {
+      "id": "20000464",
+      "name": "Earth Pulse",
+      "originalName": "大地脉动",
+      "type": "饰品"
+    },
+    {
+      "id": "20000465",
+      "name": "Void Rift",
+      "originalName": "虚空裂隙",
+      "type": "饰品"
+    },
+    {
+      "id": "20000466",
+      "name": "Loyal Soul",
+      "originalName": "不灭忠诚",
+      "type": "饰品"
+    },
+    {
+      "id": "20000467",
+      "name": "Soul Kiss",
+      "originalName": "蚀魂之吻",
+      "type": "饰品"
+    },
+    {
+      "id": "20000468",
+      "name": "Face Mirror",
+      "originalName": "千面之镜",
+      "type": "饰品"
+    },
+    {
+      "id": "20000469",
+      "name": "Ever Prison",
+      "originalName": "永恒监牢",
+      "type": "饰品"
+    },
+    {
+      "id": "20000470",
+      "name": "Origin Epic",
+      "originalName": "创世诗篇",
+      "type": "饰品"
+    },
+    {
+      "id": "20000408",
+      "name": "Void Gazer",
+      "originalName": "渊凝者",
+      "type": "剑"
+    },
+    {
+      "id": "20000409",
+      "name": "Dawn Glow",
+      "originalName": "破晓",
+      "type": "剑"
+    },
+    {
+      "id": "20000411",
+      "name": "Feng Plume",
+      "originalName": "鸢尾羽",
+      "type": "弓"
+    },
+    {
+      "id": "20000412",
+      "name": "Moon Chaser",
+      "originalName": "陨流",
+      "type": "弓"
+    },
+    {
+      "id": "20000426",
+      "name": "Ever Faith",
+      "originalName": "残经",
+      "type": "锤"
+    },
+    {
+      "id": "20000431",
+      "name": "Myriad Tome",
+      "originalName": "元魔典",
+      "type": "杖"
+    },
+    {
+      "id": "20000432",
+      "name": "Mana Surge",
+      "originalName": "奥术洪流",
+      "type": "杖"
+    },
+    {
+      "id": "20000441",
+      "name": "Ever Greed",
+      "originalName": "无尽贪欲",
+      "type": "饰品"
+    },
+    {
+      "id": "20000442",
+      "name": "Chrono Sign",
+      "originalName": "时空道标",
+      "type": "饰品"
+    },
+    {
+      "id": "20000443",
+      "name": "Soul Stone",
+      "originalName": "万魂珠",
+      "type": "饰品"
+    },
+    {
+      "id": "20000444",
+      "name": "Butch Core",
+      "originalName": "死亡残梦",
+      "type": "饰品"
+    },
+    {
+      "id": "20000445",
+      "name": "Elder Call",
+      "originalName": "远古回声",
+      "type": "饰品"
+    },
+    {
+      "id": "20000446",
+      "name": "God Breath",
+      "originalName": "天堂之息",
+      "type": "饰品"
+    },
+    {
+      "id": "20000998",
+      "name": "Soul Ring",
+      "originalName": "灵魂戒指",
+      "type": "饰品"
+    },
+    {
+      "id": "20000997",
+      "name": "Elem Sync",
+      "originalName": "元素平衡",
+      "type": "饰品"
+    },
+    {
+      "id": "20000996",
+      "name": "Old God Mark",
+      "originalName": "古神印记",
+      "type": "饰品"
+    },
+    {
+      "id": "20000995",
+      "name": "Feng Plume",
+      "originalName": "鸢尾羽",
+      "type": "弓"
+    }
+  ],
+  "items": [
+    {
+      "id": "20000101",
+      "rarity": 0
+    },
+    {
+      "id": "20000102",
+      "rarity": 0
+    },
+    {
+      "id": "20000105",
+      "rarity": 0
+    },
+    {
+      "id": "20000106",
+      "rarity": 0
+    },
+    {
+      "id": "20000109",
+      "rarity": 0
+    },
+    {
+      "id": "20000110",
+      "rarity": 0
+    },
+    {
+      "id": "20000113",
+      "rarity": 0
+    },
+    {
+      "id": "20000114",
+      "rarity": 0
+    },
+    {
+      "id": "20000117",
+      "rarity": 0
+    },
+    {
+      "id": "20000118",
+      "rarity": 0
+    },
+    {
+      "id": "20000201",
+      "rarity": 1
+    },
+    {
+      "id": "20000202",
+      "rarity": 1
+    },
+    {
+      "id": "20000203",
+      "rarity": 1
+    },
+    {
+      "id": "20000205",
+      "rarity": 1
+    },
+    {
+      "id": "20000206",
+      "rarity": 1
+    },
+    {
+      "id": "20000207",
+      "rarity": 1
+    },
+    {
+      "id": "20000209",
+      "rarity": 1
+    },
+    {
+      "id": "20000210",
+      "rarity": 1
+    },
+    {
+      "id": "20000211",
+      "rarity": 1
+    },
+    {
+      "id": "20000213",
+      "rarity": 1
+    },
+    {
+      "id": "20000214",
+      "rarity": 1
+    },
+    {
+      "id": "20000215",
+      "rarity": 1
+    },
+    {
+      "id": "20000217",
+      "rarity": 1
+    },
+    {
+      "id": "20000218",
+      "rarity": 1
+    },
+    {
+      "id": "20000219",
+      "rarity": 1
+    },
+    {
+      "id": "20000301",
+      "rarity": 2
+    },
+    {
+      "id": "20000302",
+      "rarity": 2
+    },
+    {
+      "id": "20000303",
+      "rarity": 2
+    },
+    {
+      "id": "20000304",
+      "rarity": 2
+    },
+    {
+      "id": "20000305",
+      "rarity": 2
+    },
+    {
+      "id": "20000306",
+      "rarity": 2
+    },
+    {
+      "id": "20000307",
+      "rarity": 2
+    },
+    {
+      "id": "20000308",
+      "rarity": 2
+    },
+    {
+      "id": "20000309",
+      "rarity": 2
+    },
+    {
+      "id": "20000310",
+      "rarity": 2
+    },
+    {
+      "id": "20000311",
+      "rarity": 2
+    },
+    {
+      "id": "20000312",
+      "rarity": 2
+    },
+    {
+      "id": "20000313",
+      "rarity": 2
+    },
+    {
+      "id": "20000314",
+      "rarity": 2
+    },
+    {
+      "id": "20000315",
+      "rarity": 2
+    },
+    {
+      "id": "20000316",
+      "rarity": 2
+    },
+    {
+      "id": "20000317",
+      "rarity": 2
+    },
+    {
+      "id": "20000318",
+      "rarity": 2
+    },
+    {
+      "id": "20000319",
+      "rarity": 2
+    },
+    {
+      "id": "20000320",
+      "rarity": 2
+    },
+    {
+      "id": "20000401",
+      "rarity": 3
+    },
+    {
+      "id": "20000402",
+      "rarity": 3
+    },
+    {
+      "id": "20000403",
+      "rarity": 3
+    },
+    {
+      "id": "20000404",
+      "rarity": 3
+    },
+    {
+      "id": "20000405",
+      "rarity": 3
+    },
+    {
+      "id": "20000416",
+      "rarity": 3
+    },
+    {
+      "id": "20000417",
+      "rarity": 3
+    },
+    {
+      "id": "20000418",
+      "rarity": 3
+    },
+    {
+      "id": "20000419",
+      "rarity": 3
+    },
+    {
+      "id": "20000420",
+      "rarity": 3
+    },
+    {
+      "id": "20000421",
+      "rarity": 3
+    },
+    {
+      "id": "20000422",
+      "rarity": 3
+    },
+    {
+      "id": "20000423",
+      "rarity": 3
+    },
+    {
+      "id": "20000424",
+      "rarity": 3
+    },
+    {
+      "id": "20000425",
+      "rarity": 3
+    },
+    {
+      "id": "20000436",
+      "rarity": 3
+    },
+    {
+      "id": "20000437",
+      "rarity": 3
+    },
+    {
+      "id": "20000438",
+      "rarity": 3
+    },
+    {
+      "id": "20000439",
+      "rarity": 3
+    },
+    {
+      "id": "20000440",
+      "rarity": 3
+    },
+    {
+      "id": "20000456",
+      "rarity": 3
+    },
+    {
+      "id": "20000457",
+      "rarity": 3
+    },
+    {
+      "id": "20000458",
+      "rarity": 3
+    },
+    {
+      "id": "20000459",
+      "rarity": 3
+    },
+    {
+      "id": "20000460",
+      "rarity": 3
+    },
+    {
+      "id": "20000461",
+      "rarity": 3
+    },
+    {
+      "id": "20000462",
+      "rarity": 3
+    },
+    {
+      "id": "20000463",
+      "rarity": 3
+    },
+    {
+      "id": "20000464",
+      "rarity": 3
+    },
+    {
+      "id": "20000465",
+      "rarity": 3
+    },
+    {
+      "id": "20000466",
+      "rarity": 3
+    },
+    {
+      "id": "20000467",
+      "rarity": 3
+    },
+    {
+      "id": "20000468",
+      "rarity": 3
+    },
+    {
+      "id": "20000469",
+      "rarity": 3
+    },
+    {
+      "id": "20000470",
+      "rarity": 3
+    },
+    {
+      "id": "20000408",
+      "rarity": 4
+    },
+    {
+      "id": "20000409",
+      "rarity": 4
+    },
+    {
+      "id": "20000411",
+      "rarity": 4
+    },
+    {
+      "id": "20000412",
+      "rarity": 4
+    },
+    {
+      "id": "20000426",
+      "rarity": 4
+    },
+    {
+      "id": "20000431",
+      "rarity": 4
+    },
+    {
+      "id": "20000432",
+      "rarity": 4
+    },
+    {
+      "id": "20000441",
+      "rarity": 4
+    },
+    {
+      "id": "20000442",
+      "rarity": 4
+    },
+    {
+      "id": "20000443",
+      "rarity": 4
+    },
+    {
+      "id": "20000444",
+      "rarity": 4
+    },
+    {
+      "id": "20000445",
+      "rarity": 4
+    },
+    {
+      "id": "20000446",
+      "rarity": 4
+    },
+    {
+      "id": "20000998",
+      "rarity": 2
+    },
+    {
+      "id": "20000997",
+      "rarity": 3
+    },
+    {
+      "id": "20000996",
+      "rarity": 3
+    },
+    {
+      "id": "20000995",
+      "rarity": 4
+    }
+  ],
+  "attributes": [
+    {
+      "id": "771",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "772",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "773",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "774",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "775",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "776",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "777",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "778",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "779",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "780",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "781",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "782",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "783",
+      "effect": "普攻眩晕概率",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "784",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "785",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "786",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "787",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "788",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "789",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "790",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "791",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "792",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "793",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "794",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "795",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "796",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "797",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "798",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "799",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "800",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "801",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "802",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "803",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "804",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "805",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "806",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "807",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "808",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "809",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "810",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "811",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "812",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "813",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "814",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "815",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "816",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "817",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "818",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "819",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "820",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "821",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "822",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "823",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "824",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "825",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "826",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "827",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "828",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "829",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "830",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "831",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "832",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "833",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "834",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "835",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "836",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "837",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "838",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "839",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "840",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "841",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "842",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "843",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "844",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "845",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "846",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "847",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "848",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "849",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "850",
+      "effect": "普攻眩晕概率",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "851",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "852",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "853",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "854",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "855",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "856",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "857",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "858",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "859",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "860",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "861",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "862",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "863",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "864",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "865",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "866",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "867",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "868",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "869",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "870",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "871",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "872",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "873",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "874",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "875",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "876",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "877",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "878",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "879",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "880",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "881",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "882",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "883",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "884",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "885",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "886",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "887",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "888",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "889",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "890",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "891",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "892",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "893",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "894",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "895",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "896",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "897",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "898",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "899",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "900",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "901",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "902",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "903",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "904",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "905",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "906",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "907",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "908",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "909",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "910",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "911",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "912",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "913",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "914",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "915",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "916",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "917",
+      "effect": "普攻眩晕概率",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "918",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "919",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "920",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "921",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "922",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "923",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "924",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "925",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "926",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "927",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "928",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "929",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "930",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "931",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "932",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "933",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "934",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "935",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "936",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "937",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "938",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "939",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "940",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "941",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "942",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "943",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "944",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "945",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "946",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "947",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "948",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "949",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "950",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "951",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "952",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "953",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "954",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "955",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "956",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "957",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "958",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "959",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "960",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "961",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "962",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "963",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "964",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "965",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "966",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "967",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "968",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "969",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "970",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "971",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "972",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "973",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "974",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "975",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "976",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "977",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "978",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "979",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "980",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "981",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "982",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "983",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "984",
+      "effect": "普攻眩晕概率",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "985",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "986",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "987",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "988",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "989",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "990",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "991",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "992",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "993",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "994",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "995",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "996",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "997",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "998",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "999",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1000",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1001",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1002",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1003",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1004",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1005",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1006",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1007",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1008",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1009",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1010",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1011",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "1012",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1013",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1014",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1015",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1016",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1017",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1018",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1019",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1020",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1021",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1022",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1023",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1024",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1025",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1026",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1027",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1028",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1029",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1030",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1031",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1032",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1033",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1034",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1035",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1036",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1037",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1038",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1300",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1301",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1302",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1303",
+      "effect": "伤害",
+      "label": "Final Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1304",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1305",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1306",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1307",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1308",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1309",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1310",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1311",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1312",
+      "effect": "普攻眩晕概率",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1313",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "1314",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1315",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1316",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1317",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1318",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1319",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1320",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1321",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1322",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1323",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1324",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1325",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1326",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "1327",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1328",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1329",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1330",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1331",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1332",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1333",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1334",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1335",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1336",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1337",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1338",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1339",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "固定"
+    },
+    {
+      "id": "1340",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1341",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1342",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1343",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1344",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1345",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1346",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1347",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1348",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1349",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1350",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1351",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1352",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1353",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1354",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1355",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1356",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1357",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1358",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1359",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1360",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1361",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1362",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1363",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1364",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1365",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1366",
+      "effect": "普攻眩晕",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1039",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1040",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1041",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1042",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1043",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1044",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1045",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1046",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1047",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1048",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1049",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1050",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1051",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1052",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1053",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1054",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1055",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1056",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1057",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1058",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1059",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1060",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1061",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1062",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1063",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1064",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1065",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1066",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1067",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1068",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1069",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1070",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1071",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1072",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1073",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1074",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1075",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1076",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1077",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1078",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1079",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1080",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1081",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1082",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "1083",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1084",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1085",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1086",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1087",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1088",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1089",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1090",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1091",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1092",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1093",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1094",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1095",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1096",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1097",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1098",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1099",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1100",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1101",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1103",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1104",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1105",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1106",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1107",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1108",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1109",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1110",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1111",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1112",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1113",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1114",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1115",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1116",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1117",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1118",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1119",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1120",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1121",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1122",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1123",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1124",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1125",
+      "effect": "剑职业伤害",
+      "label": "Edge Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1126",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1127",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1128",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1129",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1130",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1131",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1132",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1133",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1134",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1136",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1137",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1138",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1139",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1140",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1141",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1142",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1143",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1144",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1145",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1146",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1147",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1148",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1149",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1150",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1151",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1152",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1153",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1154",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1155",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1156",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1157",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1158",
+      "effect": "弓职业伤害",
+      "label": "Bow Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1159",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1160",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1161",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1162",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1163",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1164",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1165",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1166",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1167",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1169",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1170",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1171",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1172",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1173",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1174",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1175",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1176",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1177",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1178",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1179",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1180",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1181",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1182",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1183",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1184",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1185",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1186",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1187",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1188",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1189",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1190",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1191",
+      "effect": "锤职业伤害",
+      "label": "Maul Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1192",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1193",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1194",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1195",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1196",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1197",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1198",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1199",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1200",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1202",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1203",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1204",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1205",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1206",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1207",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1208",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1209",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1210",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1211",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1212",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1213",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1214",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1215",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1216",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1217",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1218",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1219",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1220",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1221",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1222",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1223",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1224",
+      "effect": "杖职业伤害",
+      "label": "Wand Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1225",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1226",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1227",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1228",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1229",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1230",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1231",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1232",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1233",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1234",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "千分比"
+    },
+    {
+      "id": "1235",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1236",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1237",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1238",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1239",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1240",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1241",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1242",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1243",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1244",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1245",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1246",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1247",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1248",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1249",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1250",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1251",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1252",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1253",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1254",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1255",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1256",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1257",
+      "effect": "全队伤害",
+      "label": "All Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1500",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1501",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1502",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1503",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1504",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1505",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1506",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1507",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1508",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1510",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1511",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1512",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1513",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1514",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1515",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1516",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1517",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1518",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1519",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1520",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1521",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1522",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1523",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1524",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1525",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1526",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1527",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1528",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1529",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1530",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1531",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1532",
+      "effect": "剑职业伤害",
+      "label": "Edge Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1533",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1534",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1535",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1536",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1537",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1538",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1539",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1540",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1541",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1543",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1544",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1545",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1546",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1547",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1548",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1549",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1550",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1551",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1552",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1553",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1554",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1555",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1556",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1557",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1558",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1559",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1560",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1561",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1562",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1563",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1564",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1565",
+      "effect": "弓职业伤害",
+      "label": "Bow Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1566",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1567",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1568",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1569",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1570",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1571",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1572",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1573",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1574",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1576",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1577",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1578",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1579",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1580",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1581",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1582",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1583",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1584",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1585",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1586",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1587",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1588",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1589",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1590",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1591",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1592",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1593",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1594",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1595",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1596",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1597",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1598",
+      "effect": "锤职业伤害",
+      "label": "Maul Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1599",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1600",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1601",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1602",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1603",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1604",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1605",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1606",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1607",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1609",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1610",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1611",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1612",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1613",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1614",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1615",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1616",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1617",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1618",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1619",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1620",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1621",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1622",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1623",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1624",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1625",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1626",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1627",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1628",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1629",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1630",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1631",
+      "effect": "杖职业伤害",
+      "label": "Wand Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1632",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "1633",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "1634",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1635",
+      "effect": "独立伤害",
+      "label": "True Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1636",
+      "effect": "冷却时间",
+      "label": "Cooldown",
+      "unit": "千分比"
+    },
+    {
+      "id": "1637",
+      "effect": "基础生命值",
+      "label": "HP",
+      "unit": "固定"
+    },
+    {
+      "id": "1638",
+      "effect": "伤害减免",
+      "label": "Dmg Reduction",
+      "unit": "千分比"
+    },
+    {
+      "id": "1639",
+      "effect": "普攻金币",
+      "label": "Atk Gold",
+      "unit": "固定"
+    },
+    {
+      "id": "1640",
+      "effect": "击杀金币",
+      "label": "Kill Gold",
+      "unit": "千分比"
+    },
+    {
+      "id": "1641",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "千分比"
+    },
+    {
+      "id": "1642",
+      "effect": "普攻生命",
+      "label": "Atk Heal",
+      "unit": "固定"
+    },
+    {
+      "id": "1643",
+      "effect": "暴击回血",
+      "label": "Crit Heal",
+      "unit": "千分比"
+    },
+    {
+      "id": "1644",
+      "effect": "远程减伤",
+      "label": "Range DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1645",
+      "effect": "boss增伤",
+      "label": "Vs Elite Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1646",
+      "effect": "精英减伤",
+      "label": "Vs Elite DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1647",
+      "effect": "近战减伤",
+      "label": "Melee DR",
+      "unit": "千分比"
+    },
+    {
+      "id": "1648",
+      "effect": "概率【眩晕】",
+      "label": "Stun Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1649",
+      "effect": "概率【毒素】",
+      "label": "Poison Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1650",
+      "effect": "概率【撕裂】",
+      "label": "Rend Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1651",
+      "effect": "概率【寒冷】",
+      "label": "Chill Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1652",
+      "effect": "概率【感电】",
+      "label": "Elec Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1653",
+      "effect": "概率【燃烧】",
+      "label": "Burn Rate",
+      "unit": "千分比"
+    },
+    {
+      "id": "1654",
+      "effect": "伤害",
+      "label": "Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1655",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "1656",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "1657",
+      "effect": "元素伤害",
+      "label": "Elemental Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "1658",
+      "effect": "火属性伤害",
+      "label": "Fire Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1659",
+      "effect": "冰属性伤害",
+      "label": "Ice Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1660",
+      "effect": "雷属性伤害",
+      "label": "Thunder Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1661",
+      "effect": "毒属性伤害",
+      "label": "Poison Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1662",
+      "effect": "物理伤害",
+      "label": "Physical Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "1663",
+      "effect": "召唤物伤害",
+      "label": "Summon Dmg+",
+      "unit": "千分比"
+    },
+    {
+      "id": "1664",
+      "effect": "全队伤害",
+      "label": "All Damage",
+      "unit": "千分比"
+    },
+    {
+      "id": "9997",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "9998",
+      "effect": "普攻蓝量",
+      "label": "Atk MPGain",
+      "unit": "固定"
+    },
+    {
+      "id": "10001",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "10002",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "10003",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10004",
+      "effect": "伤害",
+      "label": "Final Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10005",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "10006",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "10007",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "10008",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10009",
+      "effect": "伤害",
+      "label": "Final Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10010",
+      "effect": "生命值百分比",
+      "label": "HP",
+      "unit": "千分比"
+    },
+    {
+      "id": "10011",
+      "effect": "攻击",
+      "label": "Attack",
+      "unit": "千分比"
+    },
+    {
+      "id": "10012",
+      "effect": "暴击率",
+      "label": "Crit%",
+      "unit": "千分比"
+    },
+    {
+      "id": "10013",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10014",
+      "effect": "伤害",
+      "label": "Final Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10015",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "10017",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10019",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "10020",
+      "effect": "暴击伤害",
+      "label": "Crit Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10021",
+      "effect": "伤害",
+      "label": "Final Dmg",
+      "unit": "千分比"
+    },
+    {
+      "id": "10022",
+      "effect": "攻击速度",
+      "label": "Atk Speed",
+      "unit": "千分比"
+    },
+    {
+      "id": "10023",
+      "effect": "弓职业伤害",
+      "label": "Bow Dmg+",
+      "unit": "千分比"
+    }
+  ],
+  "skills": [
+    {
+      "id": "20000401",
+      "rowId": "1",
+      "name": "Sacrificial Pact",
+      "originalName": "献祭契约",
+      "description": "城堡每受到{0}次伤害，装备者的攻击力提升{1}%，持续{2}秒，可无限叠加。",
+      "referenceEnglishDescription": "Each time the Castle takes {0} hits, the holder gains {1}% Attack for {2} seconds. No stack limit."
+    },
+    {
+      "id": "20000402",
+      "rowId": "2",
+      "name": "Heroic Blessing",
+      "originalName": "英灵赐福",
+      "description": "持有者攻击有{0}%概率给攻击力最高的友方角色添加随机增益状态，持续{1}秒。",
+      "referenceEnglishDescription": "The holder's attacks have a {0}% chance to grant a random buff to the allied unit with the highest Attack for {1} seconds."
+    },
+    {
+      "id": "20000404",
+      "rowId": "3",
+      "name": "Desperate Frenzy",
+      "originalName": "绝境狂热",
+      "description": "城堡生命值越低，持有者攻击速度越快。生命值降低至{0}%时，攻击速度提升{1}%",
+      "referenceEnglishDescription": "The lower the Castle's HP, the higher the holder's Attack Speed. When the Castle's HP falls to {0}%, Attack Speed is increased by {1}%."
+    },
+    {
+      "id": "20000405",
+      "rowId": "4",
+      "name": "Earthshatter",
+      "originalName": "裂地之力",
+      "description": "持有者攻击将变为范围伤害；物理属性持有者的普攻伤害范围翻倍",
+      "referenceEnglishDescription": "The holder's attacks deal area damage. For Physical holders, the area of basic attacks is doubled."
+    },
+    {
+      "id": "20000406",
+      "rowId": "5",
+      "name": "Blood Pact",
+      "originalName": "血祭契约",
+      "description": "每次攻击时，会扣除城堡{0}%的生命值，但是攻击力提升{1}%，攻击速度提升{1}%，生命值最多可以降低至{2}%",
+      "referenceEnglishDescription": "Attack increases by 100% and Attack Speed increases by 100%, but each attack consumes 0.1% of the Castle's HP. The Castle's HP cannot drop below 50%."
+    },
+    {
+      "id": "20000407",
+      "rowId": "6",
+      "name": "Phoenix Blaze",
+      "originalName": "凤虹流火",
+      "description": "火属性持有者的普攻或技能直接命中造成伤害时，有{0}%概率追加一次伤害，追加伤害为本次最终伤害的{1}%。",
+      "referenceEnglishDescription": "When a Fire-type holder deals direct damage with a basic attack or skill, there is a {0}% chance to deal one additional hit equal to {1}% of that hit's final damage."
+    },
+    {
+      "id": "20000408",
+      "rowId": "7",
+      "name": "Magebreaker Smash",
+      "originalName": "破法重击",
+      "description": "持有者对首领造成的伤害提升{0}%。",
+      "referenceEnglishDescription": "The holder deals {0}% extra damage to Bosses."
+    },
+    {
+      "id": "20000410",
+      "rowId": "8",
+      "name": "Enchanting Melody",
+      "originalName": "魅惑魔音",
+      "description": "持有者攻击时，有{0}%的概率魅惑敌人，转身攻击其身后的一个敌人，持续{1}秒。结束后，对被魅惑的敌人造成{2}%最大生命值的真实伤害",
+      "referenceEnglishDescription": "When the holder attacks, there is a {0}% chance to Charm the target, causing it to attack an enemy behind it for {1} seconds. When the effect ends, the Charmed target takes True Damage equal to {2}% of its Max HP."
+    },
+    {
+      "id": "20000411",
+      "rowId": "9",
+      "name": "Kinetic Conversion",
+      "originalName": "动能转化",
+      "description": "持有者每提升{0}%攻速，会额外产生{1}%的攻击力提升。",
+      "referenceEnglishDescription": "For every {0}% attack speed gained, the holder gains an additional {1}% Attack."
+    },
+    {
+      "id": "20000412",
+      "rowId": "10",
+      "name": "Frozen Spikes",
+      "originalName": "极寒冰刺",
+      "description": "冰属性持有者攻击时有{0}%概率冻结目标{1}秒，对【冻结】的目标的攻击必然暴击。",
+      "referenceEnglishDescription": "When an Ice holder attacks, there is a {0}% chance to Freeze the target for {1} seconds. The first hit against a [Frozen] target is guaranteed to Crit."
+    },
+    {
+      "id": "20000413",
+      "rowId": "11",
+      "name": "Absolute Zero Domain",
+      "originalName": "零度领域",
+      "description": "每隔{0}秒，持有者自动使距离城堡最近的{1}名敌人【冻结】{2}秒。",
+      "referenceEnglishDescription": "Every {0} seconds, the holder automatically applies [Freeze] the {1} enemies closest to the Castle for {2} seconds."
+    },
+    {
+      "id": "20000416",
+      "rowId": "12",
+      "name": "Chain Lightning",
+      "originalName": "连锁雷霆",
+      "description": "持有者暴击时会弹射雷弹，最多弹射{0}次，每次弹射造成攻击力{1}%的雷属性伤害。",
+      "referenceEnglishDescription": "Crits launch a lightning bolt that chains up to {0} times. Each bounce deals Thunder Damage equal to {1}% of Attack."
+    },
+    {
+      "id": "20000418",
+      "rowId": "13",
+      "name": "Paralyzing Strike",
+      "originalName": "麻痹打击",
+      "description": "持有者攻击【感电】单位时有{0}%概率触发【麻痹】，使目标无法行动且受到伤害增加{1}%，持续{2}秒。",
+      "referenceEnglishDescription": "When attacking [Electrified] targets, the holder has a {0}% chance to inflict [Paralysis]."
+    },
+    {
+      "id": "20000419",
+      "rowId": "14",
+      "name": "Overcharged Core",
+      "originalName": "充能过载",
+      "description": "持有者每进行{0}次普攻，下一次普攻额外触发一次【闪电链】，并对主目标周围的敌人施加【麻痹】。",
+      "referenceEnglishDescription": "After every {0} attacks, the holder's next attack becomes a [Chain Thunder]. Also applies AoE [Paralysis]."
+    },
+    {
+      "id": "20000420",
+      "rowId": "15",
+      "name": "Arc Flash",
+      "originalName": "电弧闪烁",
+      "description": "持有者的伤害无视目标{0}%的雷属性抗性。",
+      "referenceEnglishDescription": "The holder's damage ignores {0}% of the target's Thunder Resistance."
+    },
+    {
+      "id": "20000494",
+      "rowId": "208",
+      "name": "Spark Splash",
+      "originalName": "火花溅射",
+      "description": "持有者的伤害无视目标{0}%的火属性抗性。",
+      "referenceEnglishDescription": "The holder's damage ignores {0}% of the target's Fire Resistance."
+    },
+    {
+      "id": "20000495",
+      "rowId": "209",
+      "name": "Snow Support",
+      "originalName": "冰雪支援",
+      "description": "持有者的伤害无视目标{0}%的冰属性抗性。",
+      "referenceEnglishDescription": "The holder's damage ignores {0}% of the target's Ice Resistance."
+    },
+    {
+      "id": "20000496",
+      "rowId": "210",
+      "name": "Toxin Spread",
+      "originalName": "毒素蔓延",
+      "description": "持有者的伤害无视目标{0}%的毒属性抗性。",
+      "referenceEnglishDescription": "The holder's damage ignores {0}% of the target's Poison Resistance."
+    },
+    {
+      "id": "20000497",
+      "rowId": "211",
+      "name": "Physical Glimmer",
+      "originalName": "物理之光",
+      "description": "持有者的伤害无视目标{0}%的物理抗性。",
+      "referenceEnglishDescription": "The holder's damage ignores {0}% of the target's Physical Resistance."
+    },
+    {
+      "id": "20000498",
+      "rowId": "212",
+      "name": "Blazing Sun",
+      "originalName": "烈阳",
+      "description": "持有者转变为火属性，击杀单位时，提升自身暴击伤害{0}%，持续{1}秒。防御塔持有者效果翻倍，持续时间翻倍。",
+      "referenceEnglishDescription": "The holder becomes Fire-type. On kill, the holder gains {0}% Crit Damage for {1} seconds. If held by a Turret, both the effect and duration are doubled."
+    },
+    {
+      "id": "20000499",
+      "rowId": "213",
+      "name": "Transmission Structure",
+      "originalName": "传动结构",
+      "description": "击杀目标后，提升所有防御塔{0}%攻击速度，持续{1}秒，如果是防御塔持有，则转为自身获得{2}%攻击速度。",
+      "referenceEnglishDescription": "On kill, increases the Attack Speed of all Turrets by {0}% for {1} seconds. If held by a Turret, instead grants itself {2}% Attack Speed."
+    },
+    {
+      "id": "20000500",
+      "rowId": "214",
+      "name": "Ice Rift Conduction",
+      "originalName": "冰隙传导",
+      "description": "持有者会转为冰属性，普攻时，对【感电】与【寒冷】单位额外造成{0}次伤害。",
+      "referenceEnglishDescription": "The holder becomes Ice-type. Basic attacks deal {0} additional hits to units affected by the [Electrified] status or [Chill]."
+    },
+    {
+      "id": "20000501",
+      "rowId": "215",
+      "name": "Toxic Fang Spell",
+      "originalName": "毒牙咒语",
+      "description": "持有者会转为毒属性，无视对方所有毒属性抗性，但伤害降低{0}%",
+      "referenceEnglishDescription": "The holder becomes Poison-type. Ignores all of the target's Poison Resistance, but deals {0}% less damage."
+    },
+    {
+      "id": "20000502",
+      "rowId": "216",
+      "name": "Fire Mark",
+      "originalName": "火标",
+      "description": "持有者攻击会标记单位，目标受到火属性伤害时，伤害提升{0}%并会触发【爆炸】",
+      "referenceEnglishDescription": "The holder's attacks mark targets. When a marked target takes Fire Damage, it takes {0}% increased damage, triggering [Explosion]."
+    },
+    {
+      "id": "20000503",
+      "rowId": "217",
+      "name": "Flammable Ice",
+      "originalName": "可燃冰",
+      "description": "持有者造成冰属性伤害，则施加【燃烧】；持有者造成火属性伤害，则施加【寒冷】",
+      "referenceEnglishDescription": "When the holder deals Ice Damage, applies [Burn]; when the holder deals Fire Damage, applies [Chill]."
+    },
+    {
+      "id": "20000504",
+      "rowId": "218",
+      "name": "Limit Break",
+      "originalName": "破禁",
+      "description": "持有者可以突破攻速上限，但无法使用技能。",
+      "referenceEnglishDescription": "The holder can exceed the Attack Speed cap but cannot use skills."
+    },
+    {
+      "id": "20000505",
+      "rowId": "219",
+      "name": "Toxic Mire",
+      "originalName": "泥泞毒沼",
+      "description": "每攻击{0}次，下一次攻击会引爆敌人身上的【中毒】，如果【中毒】层数超过{1}层，引爆伤害转为真实伤害。",
+      "referenceEnglishDescription": "Every {0} attacks, the next attack detonates [Poison] on enemies. If the [Poison] stacks exceed {1}, the detonation deals True Damage instead."
+    },
+    {
+      "id": "20000506",
+      "rowId": "220",
+      "name": "Infernal Spark",
+      "originalName": "地狱火种",
+      "description": "每击杀{0}名【燃烧】的敌人，提升全队{1}%冰属性伤害和火属性伤害。",
+      "referenceEnglishDescription": "For every {0} [Burned] enemies killed, increases the team's Ice and Fire Damage by {1}%."
+    },
+    {
+      "id": "20000507",
+      "rowId": "221",
+      "name": "Moonlit Reverie",
+      "originalName": "月色遐想",
+      "description": "攻击【撕裂】单位时，额外触发{0}次【撕裂】效果；物理属性持有者，触发{1}次。",
+      "referenceEnglishDescription": "When attacking a [Rend] target, triggers [Rend] {0} additional times, or {1} times for Physical holders."
+    },
+    {
+      "id": "20000508",
+      "rowId": "222",
+      "name": "Hex",
+      "originalName": "蛊",
+      "description": "持有者释放技能时，会标记目标，{0}秒后会重复施加相同层数的【中毒】",
+      "referenceEnglishDescription": "When the holder casts a skill, it marks the target. After {0} seconds, the target receives the same number of [Poison] stacks again."
+    },
+    {
+      "id": "20000509",
+      "rowId": "223",
+      "name": "Thunderous Dominion",
+      "originalName": "万象之雷",
+      "description": "持有者施加任意负面状态时，都会同时施加{0}层【感电】",
+      "referenceEnglishDescription": "Whenever the holder applies any negative status effect, it also applies {0} stacks of [Electrified]."
+    },
+    {
+      "id": "20000510",
+      "rowId": "224",
+      "name": "Triple Hammer Frenzy",
+      "originalName": "乱锤三重奏",
+      "description": "每次攻击必定会造成{0}次独立的攻击，物理伤害提升{1}%，但无法享受任何攻速提升",
+      "referenceEnglishDescription": "Each attack triggers {0} separate hits. Physical damage is increased by {1}%, but attack speed bonuses have no effect."
+    },
+    {
+      "id": "20000511",
+      "rowId": "225",
+      "name": "Swordsong",
+      "originalName": "剑鸣狂想",
+      "description": "提升【撕裂上限】{0}层，持有者每次攻击都会施加{1}层【撕裂】",
+      "referenceEnglishDescription": "Increases the [Rend] stack limit by {0}. Each of the holder's attacks applies {1} stacks of [Rend]."
+    },
+    {
+      "id": "20000512",
+      "rowId": "226",
+      "name": "Spellwarden",
+      "originalName": "御魔者",
+      "description": "每次普攻射出{1}枚子弹，但技能冷却时间+{0}秒",
+      "referenceEnglishDescription": "Each basic attack fires {1} projectiles, but skill cooldown is increased by {0} seconds."
+    },
+    {
+      "id": "20000513",
+      "rowId": "227",
+      "name": "Summon Frenzy",
+      "originalName": "召唤狂化",
+      "description": "强化全体召唤物{0}%伤害和生命和{1}%的移动速度",
+      "referenceEnglishDescription": "Increases all summons’ damage and HP by {0}% and movement speed by {1}%."
+    },
+    {
+      "id": "20000514",
+      "rowId": "228",
+      "name": "Advanced Summoning",
+      "originalName": "高级召唤",
+      "description": "全体的召唤物数量+{0}，持续时间延长{1}秒",
+      "referenceEnglishDescription": "Increases the number of all summons by {0} and extends their duration by {1} seconds."
+    },
+    {
+      "id": "20000515",
+      "rowId": "229",
+      "name": "Lingering Dream",
+      "originalName": "残梦",
+      "description": "全体的【中毒】层数提升{0}，且持有者引爆时，会保留一半【中毒】层数。",
+      "referenceEnglishDescription": "Increases the maximum number of [Poison] stacks by {0} across the battlefield. When the holder detonates [Poison], half of the [Poison] stacks are retained."
+    },
+    {
+      "id": "20000421",
+      "rowId": "16",
+      "name": "High Voltage Field",
+      "originalName": "高压电场",
+      "description": "持有者攻击时，有{0}%概率对目标敌人释放一次小型的雷击，造成范围攻击力*{1}%的雷属性伤害。",
+      "referenceEnglishDescription": "When the holder attacks, there is a {0}% chance to call down a small lightning strike on the target, dealing Thunder Damage equal to {2}% Attack in an area."
+    },
+    {
+      "id": "20000422",
+      "rowId": "17",
+      "name": "Execution Protocol",
+      "originalName": "瞬杀指令",
+      "description": "持有者的攻击会处决生命值低于{0}%的敌人。（对首领的效果为{1}%）",
+      "referenceEnglishDescription": "The holder instantly executes enemies below {0}% HP. (Against Bosses, the threshold is {1}%.)"
+    },
+    {
+      "id": "20000425",
+      "rowId": "18",
+      "name": "Overclock",
+      "originalName": "超频过载",
+      "description": "提升持有者{0}%的攻击力，{1}%雷属性伤害，{2}秒后，暂时虚化持有者，直到下场战斗开始。",
+      "referenceEnglishDescription": "Increases the holder's Attack by {0}% and Thunder Damage by {1}%. After {2} seconds, the holder temporarily phases out until the next battle begins."
+    },
+    {
+      "id": "20000426",
+      "rowId": "19",
+      "name": "Frost Shatter",
+      "originalName": "霜爆碎裂",
+      "description": "冰属性持有者对已被冻结的敌人攻击时，会使其解冻并受到额外{0}%的冰属性伤害。",
+      "referenceEnglishDescription": "When an Ice holder attacks a [Frozen] enemy, the target is unfrozen and takes an additional {0}% Ice Damage."
+    },
+    {
+      "id": "20000427",
+      "rowId": "20",
+      "name": "Thunder Mark",
+      "originalName": "雷鸣印记",
+      "description": "持有者会标记目标，目标受到{0}次雷属性伤害时，会造成{1}％真实伤害并【麻痹】",
+      "referenceEnglishDescription": "The holder marks its target. After the target takes Thunder Damage {0} times, it takes {1}% True Damage and is inflicted with [Paralysis]."
+    },
+    {
+      "id": "20000428",
+      "rowId": "21",
+      "name": "Rapid Fire",
+      "originalName": "连射",
+      "description": "每次普攻时有一定概率发动1-5次连击，次数越高，概率越低。",
+      "referenceEnglishDescription": "Each basic attack has a chance to trigger 1–5 consecutive attacks. Longer chains are less likely."
+    },
+    {
+      "id": "20000429",
+      "rowId": "22",
+      "name": "Force Shockwave",
+      "originalName": "力场震荡",
+      "description": "攻击有{0}%概率对所有敌人造成一次基于持有者攻击力{1}%的对应属性伤害。",
+      "referenceEnglishDescription": "Attacks have a {0}% chance to deal corresponding Elemental Damage equal to {1}% of the holder's Attack to all enemies."
+    },
+    {
+      "id": "20000430",
+      "rowId": "23",
+      "name": "Automaton Core",
+      "originalName": "自动机心",
+      "description": "攻击有{0}%概率，额外自动释放一次持有者的技能。",
+      "referenceEnglishDescription": "Attacks have a {1}% chance to automatically cast the holder's skill once."
+    },
+    {
+      "id": "20000431",
+      "rowId": "24",
+      "name": "Corpse Explosion",
+      "originalName": "尸爆术",
+      "description": "毒属性持有者击杀敌人时，爆炸对周围敌人造成最大生命值{0}%的真实伤害。（boss为{1}%",
+      "referenceEnglishDescription": "When a Poison holder kills an enemy, the explosion deals True Damage equal to {0}% of each nearby enemy's Max HP. (Bosses: {1}%)"
+    },
+    {
+      "id": "20000432",
+      "rowId": "25",
+      "name": "Endless Frenzy",
+      "originalName": "无尽狂热",
+      "description": "持有者每次攻击提升{0}%攻击速度，最多提升至{1}%，持续到战斗结束。",
+      "referenceEnglishDescription": "Each attack increases the holder's Attack Speed by {0}%, up to {1}%. Lasts until the battle ends."
+    },
+    {
+      "id": "20000433",
+      "rowId": "26",
+      "name": "Poison Mastery",
+      "originalName": "剧毒精通",
+      "description": "毒属性持有者攻击时，额外造成等同毒属性伤害{0}%的真实伤害。",
+      "referenceEnglishDescription": "When a Poison holder attacks, it deals additional True Damage equal to {0}% of its Poison Damage."
+    },
+    {
+      "id": "20000435",
+      "rowId": "27",
+      "name": "Corrosive Domain",
+      "originalName": "腐蚀领域",
+      "description": "毒属性持有者的攻击会降低目标所有元素伤害的抗性{0}%，持续{1}秒",
+      "referenceEnglishDescription": "The Poison holder's attacks reduce the target's resistance to all types of damage by {0}% for {1} seconds."
+    },
+    {
+      "id": "20000436",
+      "rowId": "28",
+      "name": "Annihilation",
+      "originalName": "灭绝",
+      "description": "攻击时，若目标身上已存在负面状态（减速、中毒等），则造成额外{0}%物理伤害。",
+      "referenceEnglishDescription": "When attacking a target already affected by a debuff (Slow, Poison, etc.), deal an additional {0}% Physical Damage."
+    },
+    {
+      "id": "20000437",
+      "rowId": "29",
+      "name": "Scorched Inferno",
+      "originalName": "焦土炼狱",
+      "description": "火属性持有者在击杀敌人后，会产生【岩浆】，对踏入的敌人附加燃烧，并降低其移动速度。",
+      "referenceEnglishDescription": "When a Fire holder kills an enemy, it creates [Magma]. Enemies that step on it are inflicted with [Burn] and have their Movement Speed reduced."
+    },
+    {
+      "id": "20000438",
+      "rowId": "30",
+      "name": "Fear of Death",
+      "originalName": "死亡之惧",
+      "description": "持有者的攻击致使一名敌人死亡时，会恐惧周围小范围内的其他敌人，使其移动速度降低{0}%，并向回走，持续{1}秒。",
+      "referenceEnglishDescription": "When the holder kills an enemy, nearby enemies become Feared, reducing their Movement Speed by {0}% and forcing them to retreat for {1} seconds."
+    },
+    {
+      "id": "20000439",
+      "rowId": "31",
+      "name": "Venom Drain",
+      "originalName": "剧毒汲取",
+      "description": "每攻击{0}次，毒属性持有者下次攻击伤害的{1}%转化为城堡生命值。",
+      "referenceEnglishDescription": "Every {0} attacks by a Poison holder, {1}% of their next attack's damage is converted into Castle HP."
+    },
+    {
+      "id": "20000440",
+      "rowId": "32",
+      "name": "Fireburst Amplification",
+      "originalName": "炎爆增幅",
+      "description": "当目标处于【燃烧】状态时，火属性技能暴击率提升 {0}%，暴击伤害提升 {1}%",
+      "referenceEnglishDescription": "When the target is affected by [Burn], Fire skill crit rate is increased by {0}% and crit damage is increased by {1}%."
+    },
+    {
+      "id": "20000441",
+      "rowId": "33",
+      "name": "Command Aura",
+      "originalName": "指挥光环",
+      "description": "提升持有者同一行英雄{0}%的攻击力和暴击率，只有英雄持有时生效。",
+      "referenceEnglishDescription": "Increases the Attack and crit rate of Heroes in the same row as the holder by {0}%. Only effective when held by a Hero."
+    },
+    {
+      "id": "20000442",
+      "rowId": "34",
+      "name": "Forbidden Words",
+      "originalName": "恶语真言",
+      "description": "持有者攻击时，有 {0}% 概率使目标 【禁疗】，{1} 秒内无法恢复生命值",
+      "referenceEnglishDescription": "When the holder attacks, there is a {0}% chance to inflict [Healing Block], preventing the target from recovering HP for {1} seconds."
+    },
+    {
+      "id": "20000443",
+      "rowId": "35",
+      "name": "Frost Blessing",
+      "originalName": "冰霜祝福",
+      "description": "持有者如果为冰属性，则技能不消耗法力值并增加{0}%技能伤害",
+      "referenceEnglishDescription": "If the holder is Ice, skills consume no Mana and deal {0}% increased skill damage."
+    },
+    {
+      "id": "20000445",
+      "rowId": "36",
+      "name": "Purifying Light",
+      "originalName": "净化之光",
+      "description": "持有者攻击目标时，若该目标已有至少{0}层【撕裂】,则本次攻击必定暴击，并叠加{1}层【撕裂】。",
+      "referenceEnglishDescription": "When the holder attacks a target with at least 10 stacks of [Rend], it applies 2 additional stacks of [Rend]."
+    },
+    {
+      "id": "20000446",
+      "rowId": "37",
+      "name": "Twin Star Link",
+      "originalName": "双子星链",
+      "description": "当有且仅有两个角色装备此装备时，它们之间会产生一道光束链接，彼此会平分两者的技能冷却时间，并提升彼此的技能伤害{0}%",
+      "referenceEnglishDescription": "When exactly two characters equip this item, they are linked by a beam of light. They share their skill cooldowns equally and increase each other's skill damage by {0}%."
+    },
+    {
+      "id": "20000447",
+      "rowId": "38",
+      "name": "Mana Blessing",
+      "originalName": "法力赐福",
+      "description": "城堡法力值高于 {0}% 时，技能伤害提升 {1}%，暴击伤害提升 {2}%",
+      "referenceEnglishDescription": "When the Castle's Mana is above {0}%, skill damage is increased by {1}% and crit damage is increased by {2}%."
+    },
+    {
+      "id": "20000450",
+      "rowId": "39",
+      "name": "Molten Core",
+      "originalName": " 熔火核心 ",
+      "description": " 攻击时，若目标身上带有【减速】或【冰冻】或【寒冷】效果，则立即将其移除并造成攻击力*{0}%的火属性伤害。 ",
+      "referenceEnglishDescription": "When attacking a target affected by [Slow], [Freeze], or [Chill], remove the effect immediately and deal Fire Damage equal to {0}% of Attack."
+    },
+    {
+      "id": "20000451",
+      "rowId": "40",
+      "name": "Infinite Arcana",
+      "originalName": "无限奥术",
+      "description": "持有者释放技能时，不再消耗法力，并有{0}%的概率不进入冷却。",
+      "referenceEnglishDescription": "Skills cast by the holder no longer consume Mana and have a {0}% chance to ignore cooldown."
+    },
+    {
+      "id": "20000452",
+      "rowId": "41",
+      "name": "Fortress Strike",
+      "originalName": "堡垒重击",
+      "description": "城堡的最大生命值提升{0}%，持有者攻击时，将附带{1}%城堡生命值的伤害",
+      "referenceEnglishDescription": "Increases the Castle's Max HP by {0}%. The holder's attacks additionally deal damage equal to {1}% of the Castle's HP."
+    },
+    {
+      "id": "20000453",
+      "rowId": "42",
+      "name": "Slayer",
+      "originalName": "狂屠者",
+      "description": "场上每有{0}个【寒冷】敌人死亡时，冰属性持有者的冷却减少{1}秒，【冻结】敌人会被计算2次；但场上的狂屠者越多，所需的死亡数也越多。",
+      "referenceEnglishDescription": "Whenever {0} [Chilled] enemies die on the battlefield, reduces the cooldown of Ice holders by {1} seconds. Each [Frozen] enemy counts as two. However, the more Slayers on the battlefield, the more kills are required."
+    },
+    {
+      "id": "20000454",
+      "rowId": "43",
+      "name": "Frost Nova",
+      "originalName": " 冰霜新星 ",
+      "description": " 每攻击{0}次，下一次攻击会对以目标为中心的小范围造成攻击力*{1}%的冰属性伤害并施加【寒冷】。 ",
+      "referenceEnglishDescription": "After every {0} attacks, the next attack deals Ice Damage equal to {1}% Attack in a small area around the target and inflicts [Chill]."
+    },
+    {
+      "id": "20000457",
+      "rowId": "44",
+      "name": "Thunder Spirit Link",
+      "originalName": "雷灵连接",
+      "description": "持有者的攻击会“标记”敌人，使该敌人受到的来自友军的雷属性伤害提升{0}%",
+      "referenceEnglishDescription": "The holder's attacks mark enemies, causing them to take {0}% increased Thunder Damage from allied units."
+    },
+    {
+      "id": "20000458",
+      "rowId": "45",
+      "name": "Instant Cooldown",
+      "originalName": " 瞬制冷却 ",
+      "description": "持有者释放技能后，普通攻击必定造成双倍伤害，持续{0}秒；若持有者为雷属性，则持续{1}秒。",
+      "referenceEnglishDescription": "After the holder casts a skill, its basic attacks deal double damage for {0} seconds, or {1} seconds if the holder deals Thunder Damage."
+    },
+    {
+      "id": "20000459",
+      "rowId": "46",
+      "name": "Neurotoxin",
+      "originalName": " 神经毒素 ",
+      "description": " 攻击有{0}%概率使目标“失明”，使其接下来的{1}次攻击全部丢失（未命中）。 ",
+      "referenceEnglishDescription": "Attacks have a {0}% chance to Blind the target, causing its next {1} attacks to miss."
+    },
+    {
+      "id": "20000460",
+      "rowId": "47",
+      "name": "Turret Sacrifice",
+      "originalName": "塔防献祭",
+      "description": "如果持有者为防御塔，则会虚化这座塔，但提升全体攻击速度{0}%和物理伤害{1}%。",
+      "referenceEnglishDescription": "If equipped by a Turret, the Turret becomes phased, but all units gain {0}% Attack Speed and {1}% Physical Damage."
+    },
+    {
+      "id": "20000461",
+      "rowId": "48",
+      "name": "Core Overload",
+      "originalName": "核心超载",
+      "description": "持有者如果是防御塔，则其技能的冷却速度加快{0}%，伤害提升{1}%。",
+      "referenceEnglishDescription": "If the holder is a Turret, its skill cooldown recovery is increased by {0}% and damage is increased by {1}%."
+    },
+    {
+      "id": "20000462",
+      "rowId": "49",
+      "name": "Dictatorship",
+      "originalName": "独裁统治",
+      "description": "我方所有其他角色伤害降低{0}%，但持有者伤害提升{1}%",
+      "referenceEnglishDescription": "All other allied units' damage is reduced by {0}%, but the holder's damage is increased by {1}%."
+    },
+    {
+      "id": "20000463",
+      "rowId": "50",
+      "name": "Spell Combo",
+      "originalName": "法术连击",
+      "description": "持有者释放技能后，后续{0}次攻击都必定暴击。",
+      "referenceEnglishDescription": "After the holder casts a skill, the next {0} attacks are guaranteed to be crits."
+    },
+    {
+      "id": "20000465",
+      "rowId": "51",
+      "name": "Radiant Combat",
+      "originalName": "流光战法",
+      "description": "每次普攻减少自身暴击率×{0}秒冷却，暴击率不封顶。",
+      "referenceEnglishDescription": "Each basic attack reduces the cooldown by a number of seconds equal to Crit Rate × {0}. Crit Rate has no cap."
+    },
+    {
+      "id": "20000466",
+      "rowId": "52",
+      "name": "All-Out Assault",
+      "originalName": "全军突击",
+      "description": "持有者释放大招后，刷新全部英雄技能冷却。全队每场战斗共用{0}次触发机会，多名持有者不增加次数。",
+      "referenceEnglishDescription": "After the holder casts their Ultimate, all hero skill cooldowns are refreshed. Can only trigger {0} time(s) per battle."
+    },
+    {
+      "id": "20000467",
+      "rowId": "53",
+      "name": "Falcon's Keen Eye",
+      "originalName": "猎鹰锐眼",
+      "description": "持有者对空中单位伤害提升{0}%。",
+      "referenceEnglishDescription": "The holder's damage to flying units is increased by {0}%."
+    },
+    {
+      "id": "20000471",
+      "rowId": "54",
+      "name": "Berserk",
+      "originalName": "狂暴",
+      "description": "攻击速度提升{0}%，攻击力提升{1}%",
+      "referenceEnglishDescription": "Attack Speed +{0}%, and Attack +{1}%."
+    },
+    {
+      "id": "20000472",
+      "rowId": "55",
+      "name": "Regeneration",
+      "originalName": "回复",
+      "description": "每次攻击时，回复{0}%的城堡生命值",
+      "referenceEnglishDescription": "Restores {0}% of the Castle's HP with each attack."
+    },
+    {
+      "id": "20000473",
+      "rowId": "56",
+      "name": "Enhance",
+      "originalName": "强化",
+      "description": "攻击力提升{0}%",
+      "referenceEnglishDescription": "Attack +{0}%"
+    },
+    {
+      "id": "20000474",
+      "rowId": "57",
+      "name": "Grievous Wounds",
+      "originalName": "重伤",
+      "description": "攻击会降低对方治疗量{0}%，持续{1}秒",
+      "referenceEnglishDescription": "Attacks reduce the target's Healing received by {0}% for {1} seconds."
+    },
+    {
+      "id": "20000475",
+      "rowId": "58",
+      "name": "Swift",
+      "originalName": "迅疾",
+      "description": "攻击速度提升{0}%",
+      "referenceEnglishDescription": "Attack Speed +{0}%"
+    },
+    {
+      "id": "20000476",
+      "rowId": "59",
+      "name": "Claw Strike",
+      "originalName": "爪击",
+      "description": "物理伤害提升{0}%",
+      "referenceEnglishDescription": "Physical Damage +{0}%"
+    },
+    {
+      "id": "20000477",
+      "rowId": "60",
+      "name": "Poison Aura",
+      "originalName": "毒气",
+      "description": "毒属性伤害提升{0}%",
+      "referenceEnglishDescription": "Poison Damage +{0}%"
+    },
+    {
+      "id": "20000478",
+      "rowId": "61",
+      "name": "Thunder",
+      "originalName": "雷霆",
+      "description": "雷属性伤害提升{0}%",
+      "referenceEnglishDescription": "Thunder Damage +{0}%"
+    },
+    {
+      "id": "20000479",
+      "rowId": "62",
+      "name": "Frost",
+      "originalName": "冰雪",
+      "description": "冰属性伤害提升{0}%",
+      "referenceEnglishDescription": "Ice Damage +{0}%"
+    },
+    {
+      "id": "20000480",
+      "rowId": "63",
+      "name": "Flame",
+      "originalName": "烈焰",
+      "description": "火属性伤害提升{0}%",
+      "referenceEnglishDescription": "Fire Damage +{0}%"
+    },
+    {
+      "id": "20000481",
+      "rowId": "64",
+      "name": "Chain Thunder",
+      "originalName": "闪电链",
+      "description": "普攻有{0}%概率触发闪电链",
+      "referenceEnglishDescription": "Basic attacks have a {0}% chance to trigger [Chain Thunder]."
+    },
+    {
+      "id": "20000482",
+      "rowId": "65",
+      "name": "Chain Thunder Boost",
+      "originalName": "闪电链强化",
+      "description": "全体闪电链链接对象+{0}",
+      "referenceEnglishDescription": "All allies' [Chain Thunder] targets +{0}"
+    },
+    {
+      "id": "20000483",
+      "rowId": "66",
+      "name": "Meteor",
+      "originalName": "陨石",
+      "description": "释放技能时有{0}%概率触发陨石",
+      "referenceEnglishDescription": "When casting a skill, there is a {0}% chance to trigger [Meteor]."
+    },
+    {
+      "id": "20000484",
+      "rowId": "67",
+      "name": "Meteor Boost",
+      "originalName": "陨石强化",
+      "description": "全体陨石触发概率提升{0}%",
+      "referenceEnglishDescription": "All allies' Meteor trigger chance +{0}%"
+    },
+    {
+      "id": "20000485",
+      "rowId": "68",
+      "name": "Summon Boost",
+      "originalName": "召唤强化",
+      "description": "强化全体召唤物{0}%伤害和生命",
+      "referenceEnglishDescription": "All Summons gain +{0}% Damage and HP."
+    },
+    {
+      "id": "20000486",
+      "rowId": "69",
+      "name": "Summon",
+      "originalName": "召唤",
+      "description": "全体的召唤物数量+{0}",
+      "referenceEnglishDescription": "All allies' Summon count +{0}"
+    },
+    {
+      "id": "20000487",
+      "rowId": "70",
+      "name": "Dart",
+      "originalName": "飞镖",
+      "description": "普攻{0}%概率触发飞镖",
+      "referenceEnglishDescription": "Basic attacks have a {0}% chance to fire a Dart."
+    },
+    {
+      "id": "20000488",
+      "rowId": "71",
+      "name": "Dart Boost",
+      "originalName": "飞镖强化",
+      "description": "全体飞镖伤害提升{0}%",
+      "referenceEnglishDescription": "All allies' Dart Damage +{0}%"
+    },
+    {
+      "id": "20000489",
+      "rowId": "72",
+      "name": "Ice Burst",
+      "originalName": "冰爆",
+      "description": "持有者攻击冰冻的敌人会对周围的敌人造成攻击力*{0}%冰属性伤害",
+      "referenceEnglishDescription": "When the holder attacks a [Frozen] enemy, it deals Ice Damage equal to {0}% Attack to nearby enemies."
+    },
+    {
+      "id": "20000490",
+      "rowId": "73",
+      "name": "Ice Burst Boost",
+      "originalName": "冰爆强化",
+      "description": "全体冰爆范围提升{0}%",
+      "referenceEnglishDescription": "All allies' Ice Burst area +{0}%"
+    },
+    {
+      "id": "20000491",
+      "rowId": "74",
+      "name": "Poison Mist",
+      "originalName": "毒雾",
+      "description": "持有者击杀【中毒】单位或者【中毒】单位因中毒死亡时，会爆发毒雾，持续对在毒雾中的敌人造成{0}%攻击力的毒属性伤害，并持续叠加【中毒】",
+      "referenceEnglishDescription": "When the holder kills a [Poisoned] enemy, or a [Poisoned] enemy dies from Poison, it creates a Poison Mist that continuously deals Poison Damage equal to {0}% Attack to enemies inside and continuously applies [Poison]."
+    },
+    {
+      "id": "20000492",
+      "rowId": "75",
+      "name": "Poison Mist Boost",
+      "originalName": "毒雾强化",
+      "description": "全体毒雾的中毒叠加层数提升{0}层",
+      "referenceEnglishDescription": "Max [Poison] stacks applied by Poison Mist increased to {0}."
+    },
+    {
+      "id": "30000001",
+      "rowId": "76",
+      "name": "Elemental Resonance",
+      "originalName": "元素共鸣",
+      "description": "场上每存在一种不同属性的友军，所有英雄的攻击速度提升{0}%。",
+      "referenceEnglishDescription": "For each different Element among allied units on the battlefield, all Heroes gain {0}% Attack Speed."
+    },
+    {
+      "id": "30000002",
+      "rowId": "77",
+      "name": "Greed's Gift",
+      "originalName": "贪婪馈赠",
+      "description": "敌人被击败时，有额外{0}%概率掉落一个临时金币包，提供{1}%该怪物的金币掉落，手动拾取后全场角色攻速提升{2}%，持续4秒。",
+      "referenceEnglishDescription": "When an enemy is defeated, it has an additional {0}% chance to drop a temporary Gold Bag worth {1}% of that enemy's Gold drop. Picking it up manually increases all allied units' Attack Speed by {2}% for 4 seconds."
+    },
+    {
+      "id": "30000003",
+      "rowId": "78",
+      "name": "Death Gaze",
+      "originalName": "死之凝视",
+      "description": "战斗开始时，标记一名敌人（首领/精英优先），使其承受的伤害提升{0}%。敌人死亡后重新标记新的攻击目标。",
+      "referenceEnglishDescription": "At the start of battle, marks an enemy (prioritizing Bosses and Elites), causing it to take {0}% increased damage. When the marked enemy dies, a new target is marked."
+    },
+    {
+      "id": "30000004",
+      "rowId": "79",
+      "name": "Time Stop",
+      "originalName": "时空停滞",
+      "description": "每{0}秒，全场敌人定身{1}秒。",
+      "referenceEnglishDescription": "Every {0} seconds, roots all enemies for {1} seconds."
+    },
+    {
+      "id": "30000005",
+      "rowId": "80",
+      "name": "Tactical Coordination",
+      "originalName": "战术协同",
+      "description": "每当有敌人被控制效果影响（减速、定身、冰冻等），防御塔的攻击力提升{0}%，持续{1}秒，可叠加{2}层。",
+      "referenceEnglishDescription": "Whenever an enemy is affected by crowd control (Slow, Root, Freeze, etc.), Turret gains {0}% Attack for {1} seconds, stacking up to {2} times."
+    },
+    {
+      "id": "30000008",
+      "rowId": "81",
+      "name": "Execution Judgment",
+      "originalName": "终结审判",
+      "description": "对生命值低于{0}%的敌人，攻击必定暴击且伤害提升{1}%。",
+      "referenceEnglishDescription": "Attacks against enemies below {0}% HP are guaranteed to crit and deal {1}% increased damage."
+    },
+    {
+      "id": "30000009",
+      "rowId": "82",
+      "name": "Aether Cycle",
+      "originalName": "以太循环",
+      "description": "生命值每降低{0}%，恢复{1}%的蓝量；蓝量每降低{0}%，恢复{1}%的生命值。",
+      "referenceEnglishDescription": "For every {0}% HP lost, restore {1}% MP. For every {0}% MP lost, restore {1}% HP."
+    },
+    {
+      "id": "30000010",
+      "rowId": "83",
+      "name": "Bounty Hunter",
+      "originalName": "赏金猎人",
+      "description": "对精英怪和BOSS的伤害提升{0}%，击败后额外获得{1}%金币。",
+      "referenceEnglishDescription": "Deal {0}% increased damage to Elite enemies and Bosses, and gain {1}% additional Gold when they are defeated."
+    },
+    {
+      "id": "30000011",
+      "rowId": "84",
+      "name": "Time Extension",
+      "originalName": "时光延展",
+      "description": "延长我方所有增益效果和敌方减益效果的持续时间{0}秒。",
+      "referenceEnglishDescription": "Extends the duration of all friendly buffs and enemy debuffs by {0} seconds."
+    },
+    {
+      "id": "30000012",
+      "rowId": "85",
+      "name": "Teleportation Scroll",
+      "originalName": "传送秘卷",
+      "description": "在第一个敌人触碰到城堡时，将所有敌人向后传送{0}码距离。一场战斗只能触发1次。",
+      "referenceEnglishDescription": "When the first enemy touches the Castle, teleports all enemies backward by {0} yards. Can only trigger once per battle."
+    },
+    {
+      "id": "30000017",
+      "rowId": "88",
+      "name": "Legion Command",
+      "originalName": "军团号令",
+      "description": "每{0}秒，召唤{1}个持续{2}秒的十字军协助作战，十字军属性随角色等级提升。",
+      "referenceEnglishDescription": "Every {0} seconds, summons {1} Crusader(s) that last for {2} seconds to assist in combat. Crusader attributes scale with character level."
+    },
+    {
+      "id": "30000018",
+      "rowId": "89",
+      "name": "Skyful of Poison Feathers",
+      "originalName": "毒羽漫天",
+      "description": "战斗开始后的{0}秒，英雄的毒属性伤害增加{1}%，{2}秒后恢复",
+      "referenceEnglishDescription": "For {0} seconds after the battle starts, the hero's Poison Damage is increased by {1}%. Reverts after {2} seconds."
+    },
+    {
+      "id": "30000019",
+      "rowId": "90",
+      "name": "Demon's Wager",
+      "originalName": "恶魔赌局",
+      "description": "非毒属性角色普攻时有{0}%概率会附带1层【中毒】",
+      "referenceEnglishDescription": "Non-Poison characters have a {0}% chance to apply 1 stack of [Poison] with their basic attacks."
+    },
+    {
+      "id": "30000021",
+      "rowId": "91",
+      "name": "Scavenger",
+      "originalName": "拾荒者",
+      "description": "击杀敌人掉落一件材料的概率增加{0}%，精英必定额外掉落一件材料。",
+      "referenceEnglishDescription": "Chance for enemies to drop a material upon defeat is increased by {0}%. Elites are guaranteed to drop an additional material."
+    },
+    {
+      "id": "30000024",
+      "rowId": "93",
+      "name": "Venom Well",
+      "originalName": "毒液深井",
+      "description": "场上每存在一个处于【中毒】状态的敌人，毒属性单位的伤害提升{0}%，最高提升{1}%",
+      "referenceEnglishDescription": "For each enemy with [Poisoned] status on the field, Poison units' damage is increased by {0}%, up to {1}%"
+    },
+    {
+      "id": "30000025",
+      "rowId": "94",
+      "name": "Fragile Shell",
+      "originalName": "易碎外壳",
+      "description": "所有减速状态的敌人，受到的物理伤害提升{0}%。",
+      "referenceEnglishDescription": "Physical damage taken by all Slowed enemies is increased by {0}%."
+    },
+    {
+      "id": "30000026",
+      "rowId": "95",
+      "name": "Absolute Hardness",
+      "originalName": "绝对坚硬",
+      "description": "物理属性单位攻击生命值满值的敌人时，伤害翻倍。",
+      "referenceEnglishDescription": "When Physical units attack enemies with full HP, damage is doubled."
+    },
+    {
+      "id": "30000028",
+      "rowId": "97",
+      "name": "Fire Resonance",
+      "originalName": "火元素共鸣",
+      "description": "【岩浆】会对空中单位也造成相同效果。",
+      "referenceEnglishDescription": "[Magma] also affects flying units in the same way."
+    },
+    {
+      "id": "30000030",
+      "rowId": "99",
+      "name": "Bone-Chilling Frost",
+      "originalName": "霜寒刺骨",
+      "description": "【寒冷】状态的目标，每秒额外受到自身的攻击力 *{0}%冰属性伤害",
+      "referenceEnglishDescription": "[Chilled] targets take additional Ice Damage equal to {0}% of their own Attack every second."
+    },
+    {
+      "id": "30000031",
+      "rowId": "100",
+      "name": "Flame Gem",
+      "originalName": "火焰宝石",
+      "description": "额外召唤一个火元素",
+      "referenceEnglishDescription": "Summons an additional [Fire Elemental]"
+    },
+    {
+      "id": "30000033",
+      "rowId": "101",
+      "name": "Eye of Flames",
+      "originalName": "火焰之眼",
+      "description": "【燃烧】单位死亡时，会触发一次【爆炸】，对周围的敌人造成死亡单位生命值*{0}%的火属性伤害",
+      "referenceEnglishDescription": "When a [Burned] unit dies, it triggers an [Explosion], dealing Fire Damage equal to {0}% of the dead unit's max HP to nearby enemies."
+    },
+    {
+      "id": "30000035",
+      "rowId": "103",
+      "name": "Ice Gem",
+      "originalName": "寒冰宝石",
+      "description": "召唤一个【冰元素】",
+      "referenceEnglishDescription": "Summons an [Ice Elemental]"
+    },
+    {
+      "id": "30000039",
+      "rowId": "106",
+      "name": "Thundercloud",
+      "originalName": "雷雨云",
+      "description": "对【寒冷】或【冰冻】的敌人，雷属性伤害提升{0}%",
+      "referenceEnglishDescription": "Deal {0}% increased Thunder Damage to [Chilled] or [Frozen] enemies."
+    },
+    {
+      "id": "30000041",
+      "rowId": "107",
+      "name": "Venom Lab Key",
+      "originalName": "猛毒实验室钥匙",
+      "description": "召唤瘟疫巨鼠，普攻时会释放毒雾，使周围的敌人受到巨鼠攻击力*{0}%的毒属性伤害，并叠加1层【中毒】层数。",
+      "referenceEnglishDescription": "Summons a Plague Rat. Its basic attacks release a poison mist, dealing Poison Damage equal to {0}% of the rat's Attack to nearby enemies and applying 1 stack of [Poison]."
+    },
+    {
+      "id": "30000042",
+      "rowId": "108",
+      "name": "Venom Grenade",
+      "originalName": "毒液手雷",
+      "description": "降低【中毒】敌人的雷属性抗性{0}%，提升毒属性和雷类属性单位的{1}%暴击伤害。",
+      "referenceEnglishDescription": "Reduces the Thunder Resistance of [Poisoned] enemies by {0}% and increases the crit damage of Poison and Thunder units by {1}%."
+    },
+    {
+      "id": "30000043",
+      "rowId": "109",
+      "name": "Sacred Tome",
+      "originalName": "圣典",
+      "description": "撕裂基础伤害翻倍",
+      "referenceEnglishDescription": "Base [Rend] damage is doubled."
+    },
+    {
+      "id": "30000048",
+      "rowId": "111",
+      "name": "Dart Mark",
+      "originalName": "飞镖印记",
+      "description": "弓类英雄射出普攻时，会射出一道穿透所有敌人的飞镖，造成攻击力*{0}%的物理伤害",
+      "referenceEnglishDescription": "When Bow Heroes perform a basic attack, they also fire a dart that pierces all enemies, dealing Physical Damage equal to {0}% Attack."
+    },
+    {
+      "id": "30000049",
+      "rowId": "112",
+      "name": "Meteor Secret Art",
+      "originalName": "陨石秘术",
+      "description": "杖类英雄释放技能时，会召唤一颗小陨石砸向目标，对目标造成范围攻击力*{0}%的火属性伤害。",
+      "referenceEnglishDescription": "When a Wand Hero casts a skill, it summons a small meteor that strikes the target, dealing Fire Damage equal to {0}% of its Attack in an area."
+    },
+    {
+      "id": "30000050",
+      "rowId": "113",
+      "name": "Gold-Digging Rod",
+      "originalName": "掘金棍",
+      "description": "所有金币来源收益提升{0}%，矿产金币提升{1}%",
+      "referenceEnglishDescription": "All Gold gained +{0}%, Mining Gold +{1}%"
+    },
+    {
+      "id": "30000055",
+      "rowId": "114",
+      "name": "Gold Nugget",
+      "originalName": "狗头金",
+      "description": "提升战斗金币{0}%",
+      "referenceEnglishDescription": "Battle Gold +{0}%"
+    },
+    {
+      "id": "30000056",
+      "rowId": "115",
+      "name": "Veteran's Shield",
+      "originalName": "老兵盾牌",
+      "description": "城堡防御力提升{0}%",
+      "referenceEnglishDescription": "Castle Defense +{0}%"
+    },
+    {
+      "id": "30000057",
+      "rowId": "116",
+      "name": "Protective Net",
+      "originalName": "防护网",
+      "description": "远程伤害降低{0}%",
+      "referenceEnglishDescription": "Ranged damage taken -{0}%"
+    },
+    {
+      "id": "30000058",
+      "rowId": "117",
+      "name": "EXP Book",
+      "originalName": "经验书",
+      "description": "提升经验{0}%",
+      "referenceEnglishDescription": "EXP gain +{0}%"
+    },
+    {
+      "id": "30000059",
+      "rowId": "118",
+      "name": "Demon's Whisper",
+      "originalName": "恶魔低语",
+      "description": "召唤物存活时间延长{0}秒",
+      "referenceEnglishDescription": "Summon duration +{0} seconds"
+    },
+    {
+      "id": "30000061",
+      "rowId": "119",
+      "name": "Demon Ring",
+      "originalName": "恶魔戒指",
+      "description": "召唤物伤害提升{0}%",
+      "referenceEnglishDescription": "Summon damage +{0}%"
+    },
+    {
+      "id": "30000062",
+      "rowId": "120",
+      "name": "Monster Horn",
+      "originalName": "怪兽号角",
+      "description": "提升怪物移动速度{0}%，并减少关卡时间{1}%",
+      "referenceEnglishDescription": "Monster Movement Speed +{0}%, stage duration -{1}%"
+    },
+    {
+      "id": "30000063",
+      "rowId": "121",
+      "name": "Thunder Gem",
+      "originalName": "雷霆宝石",
+      "description": "召唤一个【雷元素】",
+      "referenceEnglishDescription": "Summons a [Thunder Elemental]"
+    },
+    {
+      "id": "30000064",
+      "rowId": "122",
+      "name": "Ice Resonance",
+      "originalName": "冰元素共鸣",
+      "description": "所有英雄和防御塔变为冰属性伤害，普攻和技能命中时有{0}%的概率会施加【寒冷】；",
+      "referenceEnglishDescription": "All heroes and defense towers deal Ice damage. Normal attacks and skills have a {0}% chance to inflict 【Chill】 on hit.  "
+    },
+    {
+      "id": "30000065",
+      "rowId": "123",
+      "name": "Thunder Resonance",
+      "originalName": "雷元素共鸣",
+      "description": "雷属性角色对【寒冷】单位添加【感电】时，造成{0}%真实伤害，可以多次触发",
+      "referenceEnglishDescription": "When a Thunder unit inflicts [Electrified] on a [Chilled] target, deals {0}% True Damage. This effect can trigger multiple times."
+    },
+    {
+      "id": "30000066",
+      "rowId": "124",
+      "name": "Poison Resonance",
+      "originalName": "毒元素共鸣",
+      "description": "如果某只怪物的【中毒】叠至上限,则进入【必爆】时间,全体角角色{0}秒内必定暴击",
+      "referenceEnglishDescription": "When a monster's [Poison] stacks reach the maximum, activates [Guaranteed Crit], causing all characters to land critical hits for {0} seconds."
+    },
+    {
+      "id": "30000067",
+      "rowId": "125",
+      "name": "Blade Resonance",
+      "originalName": "刀剑共鸣",
+      "description": "召唤物的普攻会附带1层【撕裂】，如果该普攻为物理伤害，则回复{0}%攻击力的城堡生命值",
+      "referenceEnglishDescription": "Summons' basic attacks apply 1 stack of [Rend]. If a basic attack deals Physical Damage, it restores Castle HP equal to {0}% Attack."
+    },
+    {
+      "id": "40000001",
+      "rowId": "126",
+      "name": "Touch of [Burn]",
+      "originalName": "【燃烧】之触",
+      "description": "火属性英雄普攻有{0}%概率附带【燃烧】",
+      "referenceEnglishDescription": "Fire Heroes' basic attacks have a {0}% chance to inflict [Burn]."
+    },
+    {
+      "id": "40000002",
+      "rowId": "127",
+      "name": "Flame Shield",
+      "originalName": "火焰护盾",
+      "description": "城堡受击时反弹{0}%近战伤害给攻击者",
+      "referenceEnglishDescription": "When the Castle is hit, reflects {0}% melee damage back to the attacker."
+    },
+    {
+      "id": "40000003",
+      "rowId": "128",
+      "name": "Scorching Strike",
+      "originalName": "燃尽一击",
+      "description": "【燃烧】目标血量低于20%时，火属性伤害必定暴击",
+      "referenceEnglishDescription": "Fire Damage is guaranteed to Crit against [Burned] targets below 20% HP."
+    },
+    {
+      "id": "40000004",
+      "rowId": "129",
+      "name": "Eternal Flame",
+      "originalName": "不灭之火",
+      "description": "【燃烧】持续时间至少为{0}秒。",
+      "referenceEnglishDescription": "[Burn] lasts at least {0} seconds."
+    },
+    {
+      "id": "40000005",
+      "rowId": "130",
+      "name": "Scorching Bulwark",
+      "originalName": "炙烤壁垒",
+      "description": "城堡减免{0}%远程伤害，靠近时额外减伤{1}%",
+      "referenceEnglishDescription": "Castle takes {0}% less ranged damage and an additional {1}% less from nearby enemies."
+    },
+    {
+      "id": "40000006",
+      "rowId": "131",
+      "name": "[Burn] Spread",
+      "originalName": "【燃烧】蔓延",
+      "description": "【燃烧】效果达到满层后，可引燃{0}名相邻敌人，使其获得{1}层【燃烧】",
+      "referenceEnglishDescription": "When [Burn] reaches max stacks, it ignites {0} adjacent enemies, applying {1} stack(s) of [Burn]."
+    },
+    {
+      "id": "40000007",
+      "rowId": "132",
+      "name": "Blast Wave",
+      "originalName": "爆炎冲击",
+      "description": "火属性英雄暴击时触发小范围爆炸，造成{0}%攻击力的伤害",
+      "referenceEnglishDescription": "Fire Heroes trigger a small explosion on Critical Hits, dealing damage equal to {0}% Attack."
+    },
+    {
+      "id": "40000008",
+      "rowId": "133",
+      "name": "Flame Ward",
+      "originalName": "烈焰御敌",
+      "description": "城堡血量低于{0}%时，每秒恢复{1}%血量，恢复10秒，每场战斗最多触发1次。每多一个【燃烧】的敌人额外回血{2}%每秒，最多额外回血2%）",
+      "referenceEnglishDescription": "When the Castle's HP falls below {0}%, recover {1}% HP per second for 10 seconds. Can trigger once per battle. Recover an extra {2}% HP per second for each [Burned] enemy, up to an extra 2%."
+    },
+    {
+      "id": "40000009",
+      "rowId": "134",
+      "name": "Doom Inferno",
+      "originalName": "末日火海",
+      "description": "场上每增加{0}个【燃烧】目标，全体火属性英雄暴击率+{1}%，最高上限{2}%暴击率。",
+      "referenceEnglishDescription": "For every {0} [Burned] enemies on the field, all Fire heroes gain {1}% Critical Chance, up to a maximum of {2}%."
+    },
+    {
+      "id": "40000010",
+      "rowId": "135",
+      "name": "Sky-Burning Power",
+      "originalName": "焚天之力",
+      "description": "火属性英雄对【燃烧】目标伤害+{0}%",
+      "referenceEnglishDescription": "Fire Heroes deal +{0}% damage to [Burned] enemies."
+    },
+    {
+      "id": "40000011",
+      "rowId": "136",
+      "name": "Heavenfire Bastion",
+      "originalName": "天火护城",
+      "description": "开局{0}秒后召唤【天火】攻击全场敌人，对敌人造成其最大生命值*{1}%的火属性伤害。此伤害不受任何强化加成影响，对首领伤害最多为其最大生命值的10%。",
+      "referenceEnglishDescription": "{0} seconds after battle starts, summons [Heavenfire] to strike all enemies, dealing Fire Damage equal to {1}% of the user's Max HP. (Deals 10% damage to elite enemies.)"
+    },
+    {
+      "id": "40000012",
+      "rowId": "137",
+      "name": "Heavenfire Boost",
+      "originalName": "天火强化",
+      "description": "【天火】命中后施加【燃烧】，其持续时长+{1}秒；天火伤害不受强化加成影响。",
+      "referenceEnglishDescription": "[Heavenfire] damage is increased to {0}% of max HP, [Burn] duration is increased by {1} seconds."
+    },
+    {
+      "id": "40000013",
+      "rowId": "138",
+      "name": "Avatar of Flame",
+      "originalName": "火焰化身",
+      "description": "火属性英雄攻击速度+{0}%",
+      "referenceEnglishDescription": "Fire Hero Attack Speed +{0}%"
+    },
+    {
+      "id": "40000015",
+      "rowId": "139",
+      "name": "Sluggish Domain",
+      "originalName": "迟缓领域",
+      "description": "冰属性英雄普攻有概率附带{0}%【寒冷】，持续{1}秒",
+      "referenceEnglishDescription": "Ice Heroes' basic attacks have a {0}% chance to inflict [Chill] for {1} seconds."
+    },
+    {
+      "id": "40000016",
+      "rowId": "140",
+      "name": "Frost Barrier",
+      "originalName": "极寒壁垒",
+      "description": "城堡减免{0}%近战伤害",
+      "referenceEnglishDescription": "Castle takes {0}% less melee damage."
+    },
+    {
+      "id": "40000017",
+      "rowId": "141",
+      "name": "Icebreaker Strike",
+      "originalName": "破冰一击",
+      "description": "【寒冷】敌人受冰属性伤害+{0}%",
+      "referenceEnglishDescription": "[Chilled] enemies take +{0}% Ice Damage."
+    },
+    {
+      "id": "40000018",
+      "rowId": "142",
+      "name": "Frost Diffusion",
+      "originalName": "寒霜扩散",
+      "description": "【寒冷】的减速效果提升{0}%",
+      "referenceEnglishDescription": "[Chill] slow effect +{0}%"
+    },
+    {
+      "id": "40000019",
+      "rowId": "143",
+      "name": "Ice Armor Shield",
+      "originalName": "冰甲护盾",
+      "description": "城堡血量低于{0}%时，获得{1}秒护盾，减免{2}%远程伤害",
+      "referenceEnglishDescription": "When the Castle's HP falls below {0}%, grants a shield for {1} seconds, reducing ranged damage by {2}%."
+    },
+    {
+      "id": "40000020",
+      "rowId": "144",
+      "name": "Frozen Damage Bonus",
+      "originalName": "冰冻增伤",
+      "description": "【冻结】目标受所有伤害+{0}%",
+      "referenceEnglishDescription": "[Frozen] targets take {0}% more damage from all sources."
+    },
+    {
+      "id": "40000021",
+      "rowId": "145",
+      "name": "Glacial Zone",
+      "originalName": "冰川地带",
+      "description": "【寒冷】敌人攻速-{0}%",
+      "referenceEnglishDescription": "[Chilled] enemies have -{0}% Attack Speed."
+    },
+    {
+      "id": "40000022",
+      "rowId": "146",
+      "name": "Shattered Ice Ward",
+      "originalName": "碎冰御敌",
+      "description": "冻结目标每死亡{0}个时，城堡获得{1}点生命值",
+      "referenceEnglishDescription": "For every {0} [Frozen] enemies killed, the Castle recovers {1} HP."
+    },
+    {
+      "id": "40000023",
+      "rowId": "147",
+      "name": "Winter Storm",
+      "originalName": "凛冬风暴",
+      "description": "冰属性英雄每攻击{0}次，触发小范围冰爆，造成其攻击力*{1}%的冰属性伤害，附带{2}秒【寒冷】",
+      "referenceEnglishDescription": "Every {0} attacks by an Ice Hero triggers a small Ice Burst, dealing Ice Damage equal to {1}% Attack and inflicting [Chill] for {2} seconds."
+    },
+    {
+      "id": "40000024",
+      "rowId": "148",
+      "name": "Permafrost",
+      "originalName": "永恒冻土",
+      "description": "【冻结】时长延长至{0}秒",
+      "referenceEnglishDescription": "[Freeze] duration increased to {0} seconds."
+    },
+    {
+      "id": "40000025",
+      "rowId": "149",
+      "name": "Glacial Bulwark",
+      "originalName": "冰川壁垒",
+      "description": "城堡周围生成冰川区域，敌人额外降低{0}%攻击速度，减速{1}%",
+      "referenceEnglishDescription": "Creates a glacial zone around the Castle, reducing enemy Attack Speed by an additional {0}% and Movement Speed by {1}%."
+    },
+    {
+      "id": "40000026",
+      "rowId": "150",
+      "name": "Absolute Zero",
+      "originalName": "绝对零度",
+      "description": "冰属性英雄攻击【冻结】目标时，{0}%概率秒杀精英以下敌人",
+      "referenceEnglishDescription": "When Ice Heroes attack [Frozen] non-Elite enemies, they have a {0}% chance to instantly kill them."
+    },
+    {
+      "id": "40000027",
+      "rowId": "151",
+      "name": "Frostbond",
+      "originalName": "寒冰羁绊",
+      "description": "场上每部署1名冰属性单位，全体冰属性英雄攻速+{0}%",
+      "referenceEnglishDescription": "For every Ice unit deployed on the field, all Ice heroes' Attack Speed is increased by {0}%"
+    },
+    {
+      "id": "40000028",
+      "rowId": "152",
+      "name": "Arctic Guardian",
+      "originalName": "极寒守护",
+      "description": "【冰川壁垒】持续时间延长至{0}秒，持续期间城堡额外减免{1}%远程伤害",
+      "referenceEnglishDescription": "[Glacial Bulwark] duration is increased to {0} seconds. While active, the Castle takes an additional {1}% less ranged damage."
+    },
+    {
+      "id": "40000029",
+      "rowId": "153",
+      "name": "Touch of Electrification",
+      "originalName": "感电之触",
+      "description": "雷属性英雄普攻有{0}%概率附带【感电】",
+      "referenceEnglishDescription": "Thunder Heroes' basic attacks have a {0}% chance to inflict [Electrified]."
+    },
+    {
+      "id": "40000030",
+      "rowId": "154",
+      "name": "Thunder Bastion",
+      "originalName": "雷电护城",
+      "description": "城堡减免{0}%远程伤害",
+      "referenceEnglishDescription": "Castle takes {0}% less ranged damage."
+    },
+    {
+      "id": "40000031",
+      "rowId": "155",
+      "name": "Electrification Boost",
+      "originalName": "感电强化",
+      "description": "【感电】目标防御-{0}%",
+      "referenceEnglishDescription": "[Electrified] targets have -{0}% Defense."
+    },
+    {
+      "id": "40000032",
+      "rowId": "156",
+      "name": "Critical Amp",
+      "originalName": "暴击增幅",
+      "description": "雷属性英雄暴击率+{0}%",
+      "referenceEnglishDescription": "Thunder Heroes' crit rate +{0}%"
+    },
+    {
+      "id": "40000033",
+      "rowId": "157",
+      "name": "Lightning Strike",
+      "originalName": "落雷术",
+      "description": "雷属性单位每暴击{0}次，触发【落雷】。对目标及其附近的目标造成攻击力*{1}%的雷属性伤害。",
+      "referenceEnglishDescription": "Every {0} crits by a Thunder unit trigger [Lightning Strike], dealing Thunder Damage equal to {1}% of its Attack to the target and nearby enemies."
+    },
+    {
+      "id": "40000034",
+      "rowId": "158",
+      "name": "Charge Accumulation",
+      "originalName": "电荷累积",
+      "description": "雷属性英雄每攻击{0}次，下一次攻击必定附带【感电】",
+      "referenceEnglishDescription": "Every {0} attacks by a Thunder Hero, their next attack is guaranteed to inflict [Electrified]."
+    },
+    {
+      "id": "40000035",
+      "rowId": "159",
+      "name": "Thunderous Crit",
+      "originalName": "雷霆暴击",
+      "description": "雷属性英雄暴击时有{0}%概率触发2次暴击伤害",
+      "referenceEnglishDescription": "Thunder Heroes' crits have a {0}% chance to trigger a second crit."
+    },
+    {
+      "id": "40000036",
+      "rowId": "160",
+      "name": "High Voltage Bulwark",
+      "originalName": "高压壁垒",
+      "description": "雷属性英雄命中【感电】敌人时，有{0}%概率使其【麻痹】",
+      "referenceEnglishDescription": "When Thunder Heroes hit [Electrified] enemies, they have a {0}% chance to inflict [Paralysis]."
+    },
+    {
+      "id": "40000037",
+      "rowId": "161",
+      "name": "Thor's Wrath",
+      "originalName": "雷神之怒",
+      "description": "雷属性英雄击杀【感电】目标后，下次攻击必定暴击",
+      "referenceEnglishDescription": "Thunder Heroes' next attack is guaranteed to Crit after killing [Electrified] targets"
+    },
+    {
+      "id": "40000039",
+      "rowId": "162",
+      "name": "Thunder Barrier",
+      "originalName": "雷电屏障",
+      "description": "城堡被远程攻击时，{0}%概率向其反弹{1}%的雷属性伤害",
+      "referenceEnglishDescription": "When the Castle is hit by a ranged attack, there is a {0}% chance to reflect Thunder Damage equal to {1}% Attack back to the attacker."
+    },
+    {
+      "id": "40000040",
+      "rowId": "163",
+      "name": "Unity of Thunder",
+      "originalName": "万雷归一",
+      "description": "【感电】目标的受到暴击伤害提升{1}%，持续5秒，场上每增加{0}名【感电】目标，延长1秒。最多延长至{2}秒",
+      "referenceEnglishDescription": "[Electrified] targets take {1}% increased Crit Damage for 5 seconds. For every {0} additional [Electrified] targets on the battlefield, the duration is extended by 1 second, up to {2} seconds."
+    },
+    {
+      "id": "40000041",
+      "rowId": "164",
+      "name": "Thunder Domain",
+      "originalName": "雷霆领域",
+      "description": "【感电】目标受到额外{0}%的暴击伤害",
+      "referenceEnglishDescription": "[Electrified] targets take an additional {0}% Crit Damage."
+    },
+    {
+      "id": "40000042",
+      "rowId": "165",
+      "name": "Ultimate Thunder Ward",
+      "originalName": "终极雷御",
+      "description": "【感电】状态下的敌人对城堡造成的伤害减少{0}%",
+      "referenceEnglishDescription": "[Electrified] enemies deal {0}% less damage to the Castle."
+    },
+    {
+      "id": "40000043",
+      "rowId": "166",
+      "name": "Venom Erosion",
+      "originalName": "毒液侵蚀",
+      "description": "毒属性英雄普攻有{0}%概率附带1层【中毒】",
+      "referenceEnglishDescription": "Poison Heroes' basic attacks have a {0}% chance to apply 1 stack of [Poison]."
+    },
+    {
+      "id": "40000044",
+      "rowId": "167",
+      "name": "Poison Mist Bastion",
+      "originalName": "毒雾护城",
+      "description": "【中毒】敌人生命值首次降低至{0}%及以下时，有{1}%概率会触发一次自身的【中毒】",
+      "referenceEnglishDescription": "When a [Poisoned] enemy's HP first falls to {0}% or below, it has a {1}% chance to trigger its own [Poison] once."
+    },
+    {
+      "id": "40000045",
+      "rowId": "168",
+      "name": "Poison Damage Bonus",
+      "originalName": "毒伤加深",
+      "description": "每层【中毒】每秒造成目标已损失生命值{0}%的伤害（已损失生命值最多按最大生命值的50%计算）",
+      "referenceEnglishDescription": "[Poison] damage per second is increased to {0}% of the target's current HP."
+    },
+    {
+      "id": "40000046",
+      "rowId": "169",
+      "name": "Corrosive Armor",
+      "originalName": "腐蚀护甲",
+      "description": "毒属性英雄攻击降低敌人{0}%防御，持续{1}秒",
+      "referenceEnglishDescription": "Poison Heroes reduce the target's Defense by {0}% for {1} seconds when attacking."
+    },
+    {
+      "id": "40000047",
+      "rowId": "170",
+      "name": "Toxic Bulwark",
+      "originalName": "剧毒壁垒",
+      "description": "【中毒】敌人攻击城堡时伤害降低{0}%",
+      "referenceEnglishDescription": "[Poisoned] enemies deal {0}% less damage to the Castle."
+    },
+    {
+      "id": "40000048",
+      "rowId": "171",
+      "name": "Deadly Toxin",
+      "originalName": "致命毒素",
+      "description": "【中毒】目标血量低于{0}%时，受到的毒属性伤害提升{1}%",
+      "referenceEnglishDescription": "When a [Poisoned] target's HP is below {0}%, it takes {1}% increased Poison Damage."
+    },
+    {
+      "id": "40000049",
+      "rowId": "172",
+      "name": "Ignore Poison Resistance",
+      "originalName": "毒抗无视",
+      "description": "毒属性伤害无视敌人{0}%毒抗性",
+      "referenceEnglishDescription": "Poison Damage ignores {0}% of the target's Poison Resistance."
+    },
+    {
+      "id": "40000051",
+      "rowId": "173",
+      "name": "Bio Crisis",
+      "originalName": "生化危机",
+      "description": "场上每{0}个【中毒】目标，【中毒】层数上限+1",
+      "referenceEnglishDescription": "For every {0} [Poisoned] targets on the battlefield, the max [Poison] stacks increase by 1."
+    },
+    {
+      "id": "40000052",
+      "rowId": "174",
+      "name": "Total Corrosion",
+      "originalName": "腐蚀殆尽",
+      "description": "毒属性英雄攻击【中毒】目标时，{0}%概率扣除{1}%最大生命值上限，只能触发一次。",
+      "referenceEnglishDescription": "When Poison Heroes attack [Poisoned] targets, they have a {0}% chance to reduce the target's max HP by {1}%. Can only trigger once."
+    },
+    {
+      "id": "40000053",
+      "rowId": "175",
+      "name": "Plague Bastion",
+      "originalName": "瘟疫护城",
+      "description": "【中毒】敌人生命值降低至{0}%及以下时，受到的暴击概率提升{1}%",
+      "referenceEnglishDescription": "When a [Poisoned] enemy's HP falls to {0}% or below, its chance to receive crits is increased by {1}%."
+    },
+    {
+      "id": "40000054",
+      "rowId": "176",
+      "name": "Toxin Amp",
+      "originalName": "毒素增幅",
+      "description": "【中毒】持续时间延长{0}秒，每秒伤害提升攻击力*{1}%",
+      "referenceEnglishDescription": "[Poison] duration is increased by {0} seconds, and damage per second is increased by {1}% Attack."
+    },
+    {
+      "id": "40000055",
+      "rowId": "177",
+      "name": "Neurotoxin",
+      "originalName": "神经毒素",
+      "description": "【中毒】目标移速-{0}%、攻速-{1}%",
+      "referenceEnglishDescription": "[Poisoned] targets have -{0}% Movement Speed and -{1}% Attack Speed."
+    },
+    {
+      "id": "40000056",
+      "rowId": "178",
+      "name": "Toxic Guard",
+      "originalName": "剧毒守护",
+      "description": "【中毒】敌人生命值降低至{0}%及以下时，对城堡造成的伤害减少{1}%",
+      "referenceEnglishDescription": "When a [Poisoned] enemy's HP falls to {0}% or below, they deals {1}% less damage to the Castle."
+    },
+    {
+      "id": "40000057",
+      "rowId": "179",
+      "name": "Iron Bulwark",
+      "originalName": "钢铁壁垒",
+      "description": "城堡防御+{0}%",
+      "referenceEnglishDescription": "Castle Defense +{0}%"
+    },
+    {
+      "id": "40000058",
+      "rowId": "180",
+      "name": "Rending Smash",
+      "originalName": "撕裂重击",
+      "description": "物理英雄普攻附带一层【撕裂】",
+      "referenceEnglishDescription": "Physical Heroes' basic attacks inflict 1 stack of [Rend]"
+    },
+    {
+      "id": "40000059",
+      "rowId": "181",
+      "name": "Armor Break Strike",
+      "originalName": "破甲一击",
+      "description": "物理英雄攻击降低敌人{0}%防御，持续{1}秒",
+      "referenceEnglishDescription": "Physical Heroes reduce the target's Defense by {0}% for {1} seconds when attacking."
+    },
+    {
+      "id": "40000060",
+      "rowId": "182",
+      "name": "Ranged Defense",
+      "originalName": "远程御敌",
+      "description": "每波战斗中，每过{0}秒，城堡伤害减免加成提高{1}%，持续{2}秒。",
+      "referenceEnglishDescription": "During each wave, every {0} seconds, the castle gains {1}% damage reduction bonus for {2} seconds."
+    },
+    {
+      "id": "40000061",
+      "rowId": "183",
+      "name": "Area Smash",
+      "originalName": "范围重击",
+      "description": "物理英雄攻击范围扩大{0}%，对远程敌人额外造成{1}%伤害",
+      "referenceEnglishDescription": "Physical Heroes' Attack Range +{0}%, and deals an additional {1}% damage to ranged enemies."
+    },
+    {
+      "id": "40000062",
+      "rowId": "184",
+      "name": "Armor-Piercing Shot",
+      "originalName": "穿甲弹",
+      "description": "物理伤害无视敌人防御力，无视程度取决于该敌人身上的【撕裂】数量多少。最多不超过{0}%",
+      "referenceEnglishDescription": "Physical Damage ignores enemy Defense based on the target's [Rend] stacks, up to {0}%."
+    },
+    {
+      "id": "40000063",
+      "rowId": "185",
+      "name": "Unbreakable",
+      "originalName": "坚不可摧",
+      "description": "城堡受到的伤害降低{0}%。",
+      "referenceEnglishDescription": "The castle takes {0}% less damage."
+    },
+    {
+      "id": "40000065",
+      "rowId": "186",
+      "name": "Peerless War God",
+      "originalName": "无双战神",
+      "description": "物理英雄击杀敌人后，攻速+{0}%，持续{2}秒，最多叠加{1}层",
+      "referenceEnglishDescription": "After a Physical Hero defeats an enemy, their Attack Speed is increased by {0}% for {2} seconds, stacking up to {1} times."
+    },
+    {
+      "id": "40000066",
+      "rowId": "187",
+      "name": "Berserker Bastion",
+      "originalName": "狂战护城",
+      "description": "城堡血量越低减免伤害越高，{0}%血量时减免{1}%近战+{2}%远程伤害",
+      "referenceEnglishDescription": "The lower the Castle's HP, the more damage it reduces. At {0}% HP, it reduces {1}% melee damage and {2}% ranged damage."
+    },
+    {
+      "id": "40000067",
+      "rowId": "188",
+      "name": "Stunning Smash",
+      "originalName": "重击眩晕",
+      "description": "对【撕裂】层数超过{0}层的敌人攻击时有{1}%概率触发【眩晕】。",
+      "referenceEnglishDescription": "Attacking enemies with more than {0} [Rend] stacks has a {1}% chance to inflict [Stun]."
+    },
+    {
+      "id": "40000068",
+      "rowId": "189",
+      "name": "Deadly Strike",
+      "originalName": "致命一击",
+      "description": "物理英雄对{0}%血量以上敌人，最终伤害+{1}%",
+      "referenceEnglishDescription": "Physical Heroes deal {1}% more Final Damage to enemies above {0}% HP."
+    },
+    {
+      "id": "40000069",
+      "rowId": "190",
+      "name": "Ultimate Bulwark",
+      "originalName": "终极壁垒",
+      "description": "当城堡受到【致命伤害】时，保留1点生命，并无敌{0}秒。",
+      "referenceEnglishDescription": "When the Castle takes [Fatal Damage], it survives with 1 HP and becomes Invincible for {0} seconds."
+    },
+    {
+      "id": "40000070",
+      "rowId": "191",
+      "name": "Block Counterattack",
+      "originalName": "格挡反击",
+      "description": "敌人获得【撕裂】时，获得的层数翻倍",
+      "referenceEnglishDescription": "Enemies receive double [Rend] stacks."
+    },
+    {
+      "id": "40000071",
+      "rowId": "192",
+      "name": "Castle Fortitude",
+      "originalName": "城堡健体",
+      "description": "城堡血量上限+{0}%",
+      "referenceEnglishDescription": "Castle Max HP +{0}%"
+    },
+    {
+      "id": "40000072",
+      "rowId": "193",
+      "name": "Deployment Speed Up",
+      "originalName": "部署加速",
+      "description": "英雄冷却时间-{0}%",
+      "referenceEnglishDescription": "Hero Cooldown -{0}%"
+    },
+    {
+      "id": "40000073",
+      "rowId": "194",
+      "name": "Elemental Amp",
+      "originalName": "元素增幅",
+      "description": "场上冰/火/雷/毒属性英雄各1名，全体元素伤害+{0}%",
+      "referenceEnglishDescription": "If there is at least 1 Ice, Fire, Thunder, and Poison Hero on the battlefield, all Elemental Damage +{0}%."
+    },
+    {
+      "id": "40000074",
+      "rowId": "195",
+      "name": "Rapid Repair",
+      "originalName": "快速修复",
+      "description": "城堡血量低于{0}%时，触发一次{1}%回复，但会同时消耗{2}%蓝量",
+      "referenceEnglishDescription": "When the Castle's HP falls below {0}%, restore {1}% HP once, but consume {2}% MP at the same time."
+    },
+    {
+      "id": "40000075",
+      "rowId": "196",
+      "name": "Expanded Vision",
+      "originalName": "视野扩大",
+      "description": "所有单位攻击距离+{0}米",
+      "referenceEnglishDescription": "All units gain +{0}m Attack Range."
+    },
+    {
+      "id": "40000076",
+      "rowId": "197",
+      "name": "Physical & Elemental Synergy",
+      "originalName": "物理元素协同",
+      "description": "场上存在物理+任意元素英雄，物理伤害+{0}%、对应的元素伤害+{1}%",
+      "referenceEnglishDescription": "If there is at least 1 Physical Hero and 1 Hero of any attribute, Physical Damage +{0}% and the corresponding Elemental Damage +{1}%."
+    },
+    {
+      "id": "40000077",
+      "rowId": "198",
+      "name": "Emergency Support",
+      "originalName": "紧急支援",
+      "description": "城堡被攻击时，{0}%概率召唤1个十字军",
+      "referenceEnglishDescription": "When the Castle is attacked, there is a {0}% chance to summon a Crusader."
+    },
+    {
+      "id": "40000078",
+      "rowId": "199",
+      "name": "Turret Defense Boost",
+      "originalName": "塔防强化",
+      "description": "防御塔伤害提升{0}%",
+      "referenceEnglishDescription": "Turret Damage +{0}%"
+    },
+    {
+      "id": "40000079",
+      "rowId": "200",
+      "name": "All-Element Synergy",
+      "originalName": "全属性协同",
+      "description": "当一个敌人身上挂满火/冰/雷/毒4种元素属性时，受到的元素伤害+{0}%",
+      "referenceEnglishDescription": "When an enemy is affected by all four attributes (Fire/Ice/Thunder/Poison), it takes +{0}% Elemental Damage."
+    },
+    {
+      "id": "40000080",
+      "rowId": "201",
+      "name": "Global Damage Reduction",
+      "originalName": "全域减免",
+      "description": "全体英雄伤害+{0}%，城堡额外减免{1}%远程+{2}%近战伤害",
+      "referenceEnglishDescription": "All Hero Damage +{0}%, and the Castle takes an additional {1}% less ranged damage and {2}% less melee damage."
+    },
+    {
+      "id": "40000081",
+      "rowId": "202",
+      "name": "Trap Boost",
+      "originalName": "陷阱强化",
+      "description": "主动炮台伤害提升{0}%。",
+      "referenceEnglishDescription": "Cannon Damage +{0}%"
+    },
+    {
+      "id": "40000082",
+      "rowId": "203",
+      "name": "Unity of All Attributes",
+      "originalName": "万属性归一",
+      "description": "场上存在5种属性英雄时，全体攻速+{0}%",
+      "referenceEnglishDescription": "If Heroes of all 5 attributes are on the battlefield, all units' Attack Speed is increased by {0}%."
+    },
+    {
+      "id": "40000083",
+      "rowId": "204",
+      "name": "HP/MP Conversion",
+      "originalName": "血蓝转换",
+      "description": "城堡受击时，将会优先扣除蓝量（最少剩{0}%蓝量）",
+      "referenceEnglishDescription": "When the Castle takes damage, MP is consumed before HP (MP cannot be reduced below {0}%)."
+    },
+    {
+      "id": "40000084",
+      "rowId": "205",
+      "name": "Ultimate Defense",
+      "originalName": "终极防御",
+      "description": "场上同时存在不同属性英雄，每超过一种全体伤害+{0}%",
+      "referenceEnglishDescription": "For each additional Hero Attribute present on the battlefield, all units deal +{0}% damage."
+    },
+    {
+      "id": "30000068",
+      "rowId": "206",
+      "name": "虫洞穿梭",
+      "originalName": "虫洞穿梭",
+      "description": "现在每次防守固定会跳过{0}波敌人，但也会面临更强大的敌人",
+      "referenceEnglishDescription": "Each run now skips a fixed {0} waves of enemies, but you will face more powerful foes."
+    },
+    {
+      "id": "20000493",
+      "rowId": "207",
+      "name": "Awakening",
+      "originalName": "焕发",
+      "description": "战斗中，城堡蓝量低于{0}%时，恢复最大蓝量的{1}%。每件装备每波战斗仅触发一次，多件装备在后续再次满足条件时依次触发。",
+      "referenceEnglishDescription": "During battle, when the Castle's MP falls below {0}%, restores {1}% of its maximum MP. Each item triggers once per wave; additional items trigger one at a time when MP falls below the threshold again."
+    }
+  ],
+  "treasures": [
+    {
+      "id": "1",
+      "name": "Myriad Spirit Rune",
+      "skillId": "30000001",
+      "configEnabled": false
+    },
+    {
+      "id": "2",
+      "name": "Gilded Coin Pouch",
+      "skillId": "30000002",
+      "configEnabled": false
+    },
+    {
+      "id": "3",
+      "name": "Soul-Devouring Demon Eye",
+      "skillId": "30000003",
+      "configEnabled": false
+    },
+    {
+      "id": "4",
+      "name": "Time-Freezing Hourglass",
+      "skillId": "30000004",
+      "configEnabled": false
+    },
+    {
+      "id": "5",
+      "name": "Allied Battle Standard",
+      "skillId": "30000005",
+      "configEnabled": false
+    },
+    {
+      "id": "8",
+      "name": "Blade of Judgment",
+      "skillId": "30000008",
+      "configEnabled": false
+    },
+    {
+      "id": "9",
+      "name": "Spirit Breath Jade Disc",
+      "skillId": "30000009",
+      "configEnabled": false
+    },
+    {
+      "id": "10",
+      "name": "Treasure Hunter's Waist Plate",
+      "skillId": "30000010",
+      "configEnabled": true
+    },
+    {
+      "id": "11",
+      "name": "Fleeting Time Pocket Watch",
+      "skillId": "30000011",
+      "configEnabled": true
+    },
+    {
+      "id": "12",
+      "name": "Return Talisman",
+      "skillId": "30000012",
+      "configEnabled": false
+    },
+    {
+      "id": "17",
+      "name": "Conscription Horn",
+      "skillId": "30000017",
+      "configEnabled": true
+    },
+    {
+      "id": "18",
+      "name": "Sky-Filling Poison Feathers",
+      "skillId": "30000018",
+      "configEnabled": false
+    },
+    {
+      "id": "19",
+      "name": "Cursed Dice Cup",
+      "skillId": "30000019",
+      "configEnabled": true
+    },
+    {
+      "id": "21",
+      "name": "Looting Pouch",
+      "skillId": "30000021",
+      "configEnabled": false
+    },
+    {
+      "id": "24",
+      "name": "Venom Core",
+      "skillId": "30000024",
+      "configEnabled": false
+    },
+    {
+      "id": "25",
+      "name": "Armor-Breaking Spike",
+      "skillId": "30000025",
+      "configEnabled": false
+    },
+    {
+      "id": "26",
+      "name": "Heart-Shattering Teardrop",
+      "skillId": "30000026",
+      "configEnabled": false
+    },
+    {
+      "id": "28",
+      "name": "Blazing Crystal Core",
+      "skillId": "30000028",
+      "configEnabled": true
+    },
+    {
+      "id": "30",
+      "name": "Frostlight Ice Needle",
+      "skillId": "30000030",
+      "configEnabled": true
+    },
+    {
+      "id": "31",
+      "name": "Flame Gem",
+      "skillId": "30000031",
+      "configEnabled": true
+    },
+    {
+      "id": "33",
+      "name": "Molten Orb",
+      "skillId": "30000033",
+      "configEnabled": true
+    },
+    {
+      "id": "35",
+      "name": "Ice Gem",
+      "skillId": "30000035",
+      "configEnabled": false
+    },
+    {
+      "id": "39",
+      "name": "Thunder Cloud Bead",
+      "skillId": "30000039",
+      "configEnabled": false
+    },
+    {
+      "id": "41",
+      "name": "Poison Swamp Copper Key",
+      "skillId": "30000041",
+      "configEnabled": true
+    },
+    {
+      "id": "42",
+      "name": "Venom Grenade",
+      "skillId": "30000042",
+      "configEnabled": true
+    },
+    {
+      "id": "43",
+      "name": "World-Breaking Ancient Tome",
+      "skillId": "30000043",
+      "configEnabled": false
+    },
+    {
+      "id": "48",
+      "name": "Bone-Piercing Dart",
+      "skillId": "30000048",
+      "configEnabled": true
+    },
+    {
+      "id": "49",
+      "name": "Meteor Star Orb",
+      "skillId": "30000049",
+      "configEnabled": true
+    },
+    {
+      "id": "50",
+      "name": "Gold-Digging Rod",
+      "skillId": "30000050",
+      "configEnabled": false
+    },
+    {
+      "id": "55",
+      "name": "Gold Nugget",
+      "skillId": "30000055",
+      "configEnabled": false
+    },
+    {
+      "id": "56",
+      "name": "Veteran's Shield",
+      "skillId": "30000056",
+      "configEnabled": false
+    },
+    {
+      "id": "57",
+      "name": "Protective Net",
+      "skillId": "30000057",
+      "configEnabled": false
+    },
+    {
+      "id": "58",
+      "name": "EXP Book",
+      "skillId": "30000058",
+      "configEnabled": false
+    },
+    {
+      "id": "59",
+      "name": "Evil Spirit Earring",
+      "skillId": "30000059",
+      "configEnabled": false
+    },
+    {
+      "id": "61",
+      "name": "Demon Ring",
+      "skillId": "30000061",
+      "configEnabled": false
+    },
+    {
+      "id": "62",
+      "name": "Monster Horn",
+      "skillId": "30000062",
+      "configEnabled": false
+    },
+    {
+      "id": "63",
+      "name": "Flame Ring",
+      "skillId": "40000002",
+      "configEnabled": true
+    },
+    {
+      "id": "64",
+      "name": "Heaven-Falling Fire Core",
+      "skillId": "40000011",
+      "configEnabled": false
+    },
+    {
+      "id": "66",
+      "name": "Frozen Greatshield",
+      "skillId": "40000025",
+      "configEnabled": false
+    },
+    {
+      "id": "67",
+      "name": "Piercing Thunder Chain",
+      "skillId": "40000033",
+      "configEnabled": false
+    },
+    {
+      "id": "71",
+      "name": "Banner of Command",
+      "skillId": "40000077",
+      "configEnabled": false
+    },
+    {
+      "id": "72",
+      "name": "Thunder Gem",
+      "skillId": "30000063",
+      "configEnabled": false
+    },
+    {
+      "id": "73",
+      "name": "Frost Crystal Core",
+      "skillId": "30000064",
+      "configEnabled": false
+    },
+    {
+      "id": "74",
+      "name": "Thunder Crystal Core",
+      "skillId": "30000065",
+      "configEnabled": false
+    },
+    {
+      "id": "75",
+      "name": "Venom Crystal Core",
+      "skillId": "30000066",
+      "configEnabled": false
+    },
+    {
+      "id": "76",
+      "name": "Blade Crystal Core",
+      "skillId": "30000067",
+      "configEnabled": false
+    },
+    {
+      "id": "77",
+      "name": "Wormhole",
+      "skillId": "30000068",
+      "configEnabled": true
+    }
+  ]
+}
