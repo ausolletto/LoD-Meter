@@ -86,4 +86,3 @@ Local validation before live approval:
 - Windows normal/research package self-tests and Node 22/24 CI results are recorded in the stacked pull request.
 
 If the original kill mapper itself throws, the research bundle retains the native death diagnostic as an uncounted capability record, then preserves the existing loss/incomplete behavior. It does not invent a counted death or silently rewrite old kill accounting.
-
