@@ -40,3 +40,9 @@ The 46,750-event Phase 5.2 capture replays identically to the prior package and 
 Against the latest save reference, Preset 8, **V15 Maximum Wave Push | Zeus Thunder**, uniquely contains all 16 observed identifiers (including recovery/proc evidence). Hero 4012 is saved but unobserved. The 15 combat-damage/death identities alone also uniquely support Preset 8. Equipment and historical support deployment remain unverified. Older recordings can be partial matches against this later save; the importer does not retrofit their gear.
 
 No new native hook, attachment, production reward activation, game/save modification, automatic Diamond cost, merge, or release is part of this change.
+
+## Open offline files at launch
+
+`"LoD Meter.exe" --save "PATH_TO_LATEST_SAVE.sqlite" --replay "PATH_TO_RECORDING.ndjson"` imports the read-only save and opens the replay after constructing the normal desktop window. Optional `--data-dir` chooses the private data folder. These options never invoke capture. Missing/invalid inputs fail visibly; no fallback to an older save occurs. A unique private `offline-startup-*.json` receipt in Data records the loaded identities and UI summary.
+
+See [Combat coverage and kill ownership](COMBAT_COVERAGE.md) for physical-hit denominators, per-route gaps, unresolved deaths and the disabled offline terminal-correlation prototype.

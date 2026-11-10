@@ -36,7 +36,7 @@ $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
  'capture-lifecycle.mjs','storage-guard.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs','money.mjs','rift-profit.mjs',
- 'telemetry.mjs','diagnostics.mjs','combat-analysis.mjs','save-import.mjs','combat-reference-catalog.json',
+ 'telemetry.mjs','diagnostics.mjs','combat-analysis.mjs','combat-coverage.mjs','save-import.mjs','combat-reference-catalog.json',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
  'simulator.mjs','combat-mechanics.mjs','castle-mechanics.mjs','mechanics.mjs','mechanics-database.json','predict.mjs','prepare-model.mjs','desktop-check.mjs',
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
@@ -48,7 +48,7 @@ foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs',
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase52') -Force | Out-Null
 foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','ledger.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\phase52\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\phase52') }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase52\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase52.ps1')
-Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE52_GOLD_RESEARCH.md'),(Join-Path $projectRoot 'docs\COMBAT_ANALYSIS.md') -Destination $destination
+Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE52_GOLD_RESEARCH.md'),(Join-Path $projectRoot 'docs\COMBAT_ANALYSIS.md'),(Join-Path $projectRoot 'docs\COMBAT_COVERAGE.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase5\observation-bridge.mjs') -Destination (Join-Path $app.FullName 'research\phase5')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') -Destination (Join-Path $destination 'RESEARCH_TEST.md')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
@@ -63,7 +63,7 @@ Copy-Item -LiteralPath $nodeLicense -Destination (Join-Path $notices.FullName 'n
 Copy-Item -LiteralPath (Join-Path $projectRoot 'licenses\frida-LGPL-2.0.txt'),(Join-Path $projectRoot 'licenses\frida-WxWindows-exception.txt') -Destination $notices.FullName
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'THIRD_PARTY_NOTICES.md'),(Join-Path $PSScriptRoot 'PORTABLE_README.txt') -Destination $destination
 $executable = Join-Path $destination 'LoD Meter.exe'
-& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs') (Join-Path $PSScriptRoot 'FarmingReports.cs') (Join-Path $PSScriptRoot 'RiftProfitReports.cs') (Join-Path $PSScriptRoot 'DiagnosticsReports.cs') (Join-Path $PSScriptRoot 'CombatReports.cs')
+& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs') (Join-Path $PSScriptRoot 'FarmingReports.cs') (Join-Path $PSScriptRoot 'RiftProfitReports.cs') (Join-Path $PSScriptRoot 'DiagnosticsReports.cs') (Join-Path $PSScriptRoot 'CombatReports.cs') (Join-Path $PSScriptRoot 'OfflineStartup.cs')
 if ($LASTEXITCODE -ne 0) { throw 'Desktop compilation failed.' }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LoD Meter.exe.config') -Destination $destination
 # Run with PATH stripped to prove the bundled runtime resolves independently.
