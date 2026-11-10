@@ -1,0 +1,25 @@
+{
+  "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "events": 1223,
+  "actualRecoveryEvents": 854,
+  "zeroRecoveryEvents": 250,
+  "totals": {
+    "totalDamage": {
+      "http": 180264598.375,
+      "replay": 180264598.375
+    },
+    "hpRestored": {
+      "http": 0,
+      "replay": 0
+    },
+    "mpRestored": {
+      "http": 419664.0390625,
+      "replay": 419664.0390625
+    },
+    "lostEvents": {
+      "http": 0,
+      "replay": 0
+    }
+  },
+  "identical": true
+}

@@ -1,0 +1,1042 @@
+[
+  {
+    "group": "normal|毒|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|",
+    "count": 403,
+    "matched": 301,
+    "mismatched": 102,
+    "nearDouble": 102,
+    "hpLimited": 1,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 10,
+        "matched": 10,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999977004246456,
+        "uncappedRatioMax": 1.0000057268839022
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 75,
+        "matched": 42,
+        "nearDouble": 33,
+        "uncappedRatioMin": 0.9999952981389375,
+        "uncappedRatioMax": 2.000004951845423
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 84,
+        "matched": 73,
+        "nearDouble": 11,
+        "uncappedRatioMin": 0.9999910612927159,
+        "uncappedRatioMax": 2.0000097697089183
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 57,
+        "matched": 37,
+        "nearDouble": 20,
+        "uncappedRatioMin": 0.9999988997790914,
+        "uncappedRatioMax": 2.000000255020139
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 11,
+        "matched": 10,
+        "nearDouble": 1,
+        "uncappedRatioMin": 0.9999988600427068,
+        "uncappedRatioMax": 2.0000001914566155
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 91,
+        "matched": 54,
+        "nearDouble": 37,
+        "uncappedRatioMin": 0.9999950734305181,
+        "uncappedRatioMax": 2.000001778129189
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 6,
+        "matched": 6,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999910215566428,
+        "uncappedRatioMax": 1.0000008527389865
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 21,
+        "matched": 21,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999979386554794,
+        "uncappedRatioMax": 1.0000047088013673
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 5,
+        "matched": 5,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999991391686908,
+        "uncappedRatioMax": 1.0000003430839552
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 40,
+        "matched": 40,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999986906967068,
+        "uncappedRatioMax": 1.0000004236843159
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 1,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.0000012839919423,
+        "uncappedRatioMax": 1.0000012839919423
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 2,
+        "matched": 2,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999998961382843,
+        "uncappedRatioMax": 0.9999998961382843
+      }
+    ]
+  },
+  {
+    "group": "normal|物理|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|",
+    "count": 674,
+    "matched": 647,
+    "mismatched": 27,
+    "nearDouble": 25,
+    "hpLimited": 43,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 208,
+        "matched": 201,
+        "nearDouble": 5,
+        "uncappedRatioMin": 0.9999987255910358,
+        "uncappedRatioMax": 2.000000048985182
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 35,
+        "matched": 30,
+        "nearDouble": 5,
+        "uncappedRatioMin": 0.9999946247842597,
+        "uncappedRatioMax": 2.000002922224654
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 163,
+        "matched": 156,
+        "nearDouble": 7,
+        "uncappedRatioMin": 0.999998075932182,
+        "uncappedRatioMax": 2.000000269828226
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 44,
+        "matched": 37,
+        "nearDouble": 7,
+        "uncappedRatioMin": 0.9999963160839045,
+        "uncappedRatioMax": 1.9999996756603378
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 25,
+        "matched": 25,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999989852417392,
+        "uncappedRatioMax": 1.0000012601506854
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 134,
+        "matched": 134,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.999999113007218,
+        "uncappedRatioMax": 1.0000007633218977
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 29,
+        "matched": 29,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999983334647963,
+        "uncappedRatioMax": 1.0000027540631822
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 4,
+        "matched": 4,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999974229008552,
+        "uncappedRatioMax": 1.000002085751473
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 16,
+        "matched": 16,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999996429268342,
+        "uncappedRatioMax": 1.000000294529252
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 8,
+        "matched": 7,
+        "nearDouble": 1,
+        "uncappedRatioMin": 0.9999989148869484,
+        "uncappedRatioMax": 1.9999992030185627
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 3,
+        "matched": 3,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999990747520717,
+        "uncappedRatioMax": 1.0000033269395832
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 2,
+        "matched": 2,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.0000002171573752,
+        "uncappedRatioMax": 1.0000009836310535
+      },
+      {
+        "key": {
+          "incoming": 1.8849999904632568,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 3,
+        "matched": 3,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999999300146767,
+        "uncappedRatioMax": 1.0000000684190296
+      }
+    ]
+  },
+  {
+    "group": "normal|冰|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|",
+    "count": 1105,
+    "matched": 927,
+    "mismatched": 178,
+    "nearDouble": 171,
+    "hpLimited": 33,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 6,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 4.529998469886254,
+        "uncappedRatioMax": 9.059999709438816
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 466,
+        "matched": 366,
+        "nearDouble": 99,
+        "uncappedRatioMin": 0.999997156656192,
+        "uncappedRatioMax": 2.000002519983498
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 68,
+        "matched": 65,
+        "nearDouble": 3,
+        "uncappedRatioMin": 0.9999971169198767,
+        "uncappedRatioMax": 2.000000809427984
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 348,
+        "matched": 283,
+        "nearDouble": 65,
+        "uncappedRatioMin": 0.9999945776109557,
+        "uncappedRatioMax": 2.000000252918074
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 35,
+        "matched": 33,
+        "nearDouble": 2,
+        "uncappedRatioMin": 0.9999978215149216,
+        "uncappedRatioMax": 2.0000001193153425
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 145,
+        "matched": 145,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.999998080767135,
+        "uncappedRatioMax": 1.0000036167377013
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 12,
+        "matched": 10,
+        "nearDouble": 2,
+        "uncappedRatioMin": 0.9999993672470594,
+        "uncappedRatioMax": 1.9999998038441806
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 7,
+        "matched": 7,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999964349780421,
+        "uncappedRatioMax": 1.0000007862478084
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 12,
+        "matched": 12,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999993141568974,
+        "uncappedRatioMax": 1.0000003106790858
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 5,
+        "matched": 5,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.000000814839484,
+        "uncappedRatioMax": 1.0000046815028694
+      },
+      {
+        "key": {
+          "incoming": 1.8849999904632568,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 1,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999990680071935,
+        "uncappedRatioMax": 0.9999990680071935
+      }
+    ]
+  },
+  {
+    "group": "unknown|冰|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|冰",
+    "count": 2732,
+    "matched": 2051,
+    "mismatched": 681,
+    "nearDouble": 680,
+    "hpLimited": 5,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 1127,
+        "matched": 782,
+        "nearDouble": 344,
+        "uncappedRatioMin": 0.9999691582338938,
+        "uncappedRatioMax": 2.0000303021721475
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 172,
+        "matched": 166,
+        "nearDouble": 6,
+        "uncappedRatioMin": 0.9999691503185403,
+        "uncappedRatioMax": 2.0000030334751626
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 1046,
+        "matched": 718,
+        "nearDouble": 328,
+        "uncappedRatioMin": 0.9999708947273885,
+        "uncappedRatioMax": 2.000019742551267
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 261,
+        "matched": 261,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999762761251438,
+        "uncappedRatioMax": 1.0000318236607253
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 94,
+        "matched": 92,
+        "nearDouble": 2,
+        "uncappedRatioMin": 0.9999803687566158,
+        "uncappedRatioMax": 1.9999985628809929
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 32,
+        "matched": 32,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999900765557427,
+        "uncappedRatioMax": 1.0000109108750983
+      }
+    ]
+  },
+  {
+    "group": "normal|雷|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|",
+    "count": 697,
+    "matched": 488,
+    "mismatched": 209,
+    "nearDouble": 33,
+    "hpLimited": 9,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 145,
+        "matched": 108,
+        "nearDouble": 11,
+        "uncappedRatioMin": 0.9999946175716217,
+        "uncappedRatioMax": 2.700000037225319
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 103,
+        "matched": 78,
+        "nearDouble": 2,
+        "uncappedRatioMin": 0.9999815639034191,
+        "uncappedRatioMax": 2.000002067992551
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 139,
+        "matched": 96,
+        "nearDouble": 13,
+        "uncappedRatioMin": 0.9999800133704948,
+        "uncappedRatioMax": 2.699996926505537
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 171,
+        "matched": 115,
+        "nearDouble": 7,
+        "uncappedRatioMin": 0.9999945539013939,
+        "uncappedRatioMax": 2.700000343985579
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 45,
+        "matched": 29,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999929520837785,
+        "uncappedRatioMax": 1.3500143638025266
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 6,
+        "matched": 4,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999987198136112,
+        "uncappedRatioMax": 1.3499981294062013
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 10,
+        "matched": 9,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999993552599884,
+        "uncappedRatioMax": 1.349999921938464
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 7,
+        "matched": 6,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999937432117666,
+        "uncappedRatioMax": 1.34999761775164
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 6,
+        "matched": 6,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.999999755007054,
+        "uncappedRatioMax": 1.0000006161049688
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 53,
+        "matched": 28,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999990675058862,
+        "uncappedRatioMax": 1.3500005742527905
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 5,
+        "matched": 5,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999970654540726,
+        "uncappedRatioMax": 1.0000020320029661
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 5,
+        "matched": 3,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999919135246432,
+        "uncappedRatioMax": 1.3500045798398965
+      },
+      {
+        "key": {
+          "incoming": 1.8849999904632568,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 2,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999999203386267,
+        "uncappedRatioMax": 1.3500001330048763
+      }
+    ]
+  },
+  {
+    "group": "unknown|火|CombatDamagePipeline.Commit|火",
+    "count": 5634,
+    "matched": 5153,
+    "mismatched": 481,
+    "nearDouble": 479,
+    "hpLimited": 27,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 601,
+        "matched": 601,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999978951031274,
+        "uncappedRatioMax": 1.0000116270110253
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 300,
+        "matched": 296,
+        "nearDouble": 4,
+        "uncappedRatioMin": 0.9999944418357263,
+        "uncappedRatioMax": 1.9999998855058143
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 2694,
+        "matched": 2425,
+        "nearDouble": 267,
+        "uncappedRatioMin": 0.9999877175512805,
+        "uncappedRatioMax": 2.000003431935602
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 1929,
+        "matched": 1721,
+        "nearDouble": 208,
+        "uncappedRatioMin": 0.9999892827618989,
+        "uncappedRatioMax": 2.000006196184606
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 71,
+        "matched": 71,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999969282159381,
+        "uncappedRatioMax": 1.0000048127713976
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 38,
+        "matched": 38,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999976186282882,
+        "uncappedRatioMax": 1.0000002869139428
+      },
+      {
+        "key": {
+          "incoming": 1.8849999904632568,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 1,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.0000001448429774,
+        "uncappedRatioMax": 1.0000001448429774
+      }
+    ]
+  },
+  {
+    "group": "normal|火|HeroStatSystem.ApplyNormalAttackDamageFromProjectile|",
+    "count": 433,
+    "matched": 4,
+    "mismatched": 429,
+    "nearDouble": 0,
+    "hpLimited": 4,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 38,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999967079285498,
+        "uncappedRatioMax": 1.2000139102349876
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 43,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999812919547694,
+        "uncappedRatioMax": 1.2000188752968928
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 90,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999890827444422,
+        "uncappedRatioMax": 1.2000021668639786
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 40,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999993069993249,
+        "uncappedRatioMax": 1.200001791066003
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 119,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999956529053468,
+        "uncappedRatioMax": 1.2000034815088902
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": false
+        },
+        "count": 77,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.19998247910144,
+        "uncappedRatioMax": 1.2000189193133244
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 4,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999985897839376,
+        "uncappedRatioMax": 1.2000019597998184
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 10,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999977228876786,
+        "uncappedRatioMax": 1.2000034916734665
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 5,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999846830570173,
+        "uncappedRatioMax": 1.2000084137812361
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 3,
+        "matched": 1,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.1999998428280592,
+        "uncappedRatioMax": 1.2000000073783181
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": false
+        },
+        "count": 4,
+        "matched": 0,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.19999951667958,
+        "uncappedRatioMax": 1.2000060375300985
+      }
+    ]
+  },
+  {
+    "group": "direct|冰|unobserved|冰",
+    "count": 425,
+    "matched": 387,
+    "mismatched": 38,
+    "nearDouble": 38,
+    "hpLimited": 30,
+    "subgroups": [
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 140,
+        "matched": 102,
+        "nearDouble": 38,
+        "uncappedRatioMin": 0.999995884170704,
+        "uncappedRatioMax": 2.0000009508989955
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 79,
+        "matched": 79,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999949765785978,
+        "uncappedRatioMax": 1.0000032079529904
+      },
+      {
+        "key": {
+          "incoming": 1.2999999523162842,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 6,
+        "matched": 6,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999997458090781,
+        "uncappedRatioMax": 1.0000000611000606
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 23,
+        "matched": 23,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999896293073881,
+        "uncappedRatioMax": 1.0000033726986426
+      },
+      {
+        "key": {
+          "incoming": 1,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 168,
+        "matched": 168,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999903787871499,
+        "uncappedRatioMax": 1.000006355004845
+      },
+      {
+        "key": {
+          "incoming": 1.8849999904632568,
+          "frozen": 1,
+          "preparedCritical": true
+        },
+        "count": 3,
+        "matched": 3,
+        "nearDouble": 0,
+        "uncappedRatioMin": 0.9999991899692852,
+        "uncappedRatioMax": 1.0000000744135458
+      },
+      {
+        "key": {
+          "incoming": 1.6899998188018799,
+          "frozen": 1.2000000476837158,
+          "preparedCritical": true
+        },
+        "count": 6,
+        "matched": 6,
+        "nearDouble": 0,
+        "uncappedRatioMin": 1.0000000053617901,
+        "uncappedRatioMax": 1.0000003979707237
+      }
+    ]
+  }
+]

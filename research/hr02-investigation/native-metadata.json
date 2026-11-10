@@ -1,0 +1,662 @@
+{
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "methods": [
+    {
+      "class": "BuffBossDamageLimit",
+      "rva": "0x8c4ec0",
+      "name": "ClampActive",
+      "parameters": [
+        {
+          "name": "enemy",
+          "type": "SimpleEnemy"
+        },
+        {
+          "name": "damage",
+          "type": "System.Single"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/24/methods/2",
+      "line": 4248,
+      "bodyAvailable": false
+    },
+    {
+      "class": "AttributeValueManager",
+      "rva": "0xb4ef00",
+      "name": "GetFlyingDamagePercent",
+      "parameters": [
+        {
+          "name": "defaultValue",
+          "type": "System.Single"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/35/methods/22",
+      "line": 9009,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce4250",
+      "name": "get_EquipmentDamageMultiplierApplied",
+      "parameters": [],
+      "returns": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/2",
+      "line": 10646,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce4490",
+      "name": "get_IsDirectAttack",
+      "parameters": [],
+      "returns": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/3",
+      "line": 10652,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce4550",
+      "name": "get_IsNormalAttack",
+      "parameters": [],
+      "returns": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/4",
+      "line": 10658,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce43d0",
+      "name": "get_IsDamageTransfer",
+      "parameters": [],
+      "returns": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/5",
+      "line": 10664,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce4310",
+      "name": "get_IgnoreDamageAmplification",
+      "parameters": [],
+      "returns": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/6",
+      "line": 10670,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce2be0",
+      "name": "BeginOutgoingOnly",
+      "parameters": [
+        {
+          "name": "source",
+          "type": "System.String"
+        },
+        {
+          "name": "attacker",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "element",
+          "type": "System.String"
+        },
+        {
+          "name": "outgoingDamage",
+          "type": "System.Single"
+        }
+      ],
+      "returns": "CombatSkillDamageDebug.Scope",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/17",
+      "line": 10821,
+      "bodyAvailable": false
+    },
+    {
+      "class": "CombatSkillDamageDebug",
+      "rva": "0xce2830",
+      "name": "BeginNormalAttack",
+      "parameters": [
+        {
+          "name": "attacker",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "element",
+          "type": "System.String"
+        },
+        {
+          "name": "statDebug",
+          "type": "HeroStatSystem.NormalAttackDamageDebug"
+        },
+        {
+          "name": "projectileSnapshotDamage",
+          "type": "System.Single"
+        },
+        {
+          "name": "takeDamageAmount",
+          "type": "System.Single"
+        },
+        {
+          "name": "fromProjectileSnapshot",
+          "type": "System.Boolean"
+        }
+      ],
+      "returns": "CombatSkillDamageDebug.Scope",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/49/methods/20",
+      "line": 10906,
+      "bodyAvailable": false
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x58d5d0",
+      "name": "TakeDamageAndGetActual",
+      "parameters": [
+        {
+          "name": "amount",
+          "type": "System.Single"
+        },
+        {
+          "name": "isCritical",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "useTint",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "tintColor",
+          "type": "UnityEngine.Color"
+        },
+        {
+          "name": "showDamageNumber",
+          "type": "System.Boolean"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/methods/304",
+      "line": 25642,
+      "bodyAvailable": false
+    },
+    {
+      "class": "PassiveSkillDispatcher",
+      "rva": "0x8ffc60",
+      "name": "PrepareWeaponDirectHit",
+      "parameters": [
+        {
+          "name": "hero",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "target",
+          "type": "SimpleEnemy"
+        },
+        {
+          "name": "element",
+          "type": "System.String"
+        }
+      ],
+      "returns": "WeaponSkillFireIceRuntime.HitEffects",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/174/methods/83",
+      "line": 49303,
+      "bodyAvailable": false
+    },
+    {
+      "class": "PassiveSkillDispatcher",
+      "rva": "0x8fd7b0",
+      "name": "GetEquipmentAllDamageMultiplier",
+      "parameters": [
+        {
+          "name": "hero",
+          "type": "HeroUnit"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/174/methods/86",
+      "line": 49364,
+      "bodyAvailable": false
+    },
+    {
+      "class": "WeaponSkillFireIceRuntime",
+      "rva": "0x98e2c0",
+      "name": "PrepareHit",
+      "parameters": [
+        {
+          "name": "hero",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "target",
+          "type": "SimpleEnemy"
+        },
+        {
+          "name": "element",
+          "type": "System.String"
+        }
+      ],
+      "returns": "WeaponSkillFireIceRuntime.HitEffects",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/205/methods/2",
+      "line": 52051,
+      "bodyAvailable": false
+    },
+    {
+      "class": "WeaponSkillSpecialRuntime",
+      "rva": "0x95ae70",
+      "name": "GetLightningLinkIncomingDamageMultiplier",
+      "parameters": [
+        {
+          "name": "target",
+          "type": "IDamageable"
+        },
+        {
+          "name": "attackElement",
+          "type": "System.String"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/213/methods/66",
+      "line": 53441,
+      "bodyAvailable": false
+    },
+    {
+      "class": "WeaponSkillSpecialRuntime",
+      "rva": "0x959520",
+      "name": "GetFalconEyeFlyingDamageMultiplier",
+      "parameters": [
+        {
+          "name": "heroUnit",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "target",
+          "type": "IDamageable"
+        }
+      ],
+      "returns": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/213/methods/68",
+      "line": 53471,
+      "bodyAvailable": false
+    },
+    {
+      "class": "PreparedHit",
+      "rva": "0xce7b00",
+      "name": ".ctor",
+      "parameters": [
+        {
+          "name": "target",
+          "type": "IDamageable"
+        },
+        {
+          "name": "damage",
+          "type": "System.Single"
+        },
+        {
+          "name": "source",
+          "type": "HeroUnit"
+        },
+        {
+          "name": "label",
+          "type": "System.String"
+        },
+        {
+          "name": "element",
+          "type": "System.String"
+        },
+        {
+          "name": "critical",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "useTint",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "tint",
+          "type": "UnityEngine.Color"
+        },
+        {
+          "name": "showNumbers",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "direct",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "normal",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "equipmentApplied",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "formula",
+          "type": "CombatSkillDamageDebug.DamageFormulaInfo"
+        },
+        {
+          "name": "enemyDamageApi",
+          "type": "System.Boolean"
+        },
+        {
+          "name": "reportSkillDamage",
+          "type": "System.Boolean"
+        }
+      ],
+      "returns": "System.Void",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/methods/0",
+      "line": 99722,
+      "bodyAvailable": false
+    }
+  ],
+  "fields": [
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 16,
+      "name": "heroStatBase",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/0"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 24,
+      "name": "multiplierDesc",
+      "type": "System.String",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/1"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 32,
+      "name": "outgoingDamage",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/2"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 40,
+      "name": "postScaleDesc",
+      "type": "System.String",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/3"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 48,
+      "name": "afterRateDamage",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/4"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 52,
+      "name": "afterResistDamage",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/5"
+    },
+    {
+      "class": "DamageFormulaInfo",
+      "offset": 56,
+      "name": "heroStatFinalDamage",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/48/fields/6"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 760,
+      "name": "maxHealth",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/150"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 764,
+      "name": "_damageImmune",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/151"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 816,
+      "name": "monsterTypeCode",
+      "type": "System.Int32",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/163"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 833,
+      "name": "isFlying",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/166"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 880,
+      "name": "<IsDead>k__BackingField",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/179"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 888,
+      "name": "_currentHp",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/186"
+    },
+    {
+      "class": "SimpleEnemy",
+      "offset": 900,
+      "name": "_spawnSerial",
+      "type": "System.Int32",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/73/fields/189"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 16,
+      "name": "target",
+      "type": "IDamageable",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/0"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 24,
+      "name": "source",
+      "type": "HeroUnit",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/1"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 32,
+      "name": "damage",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/2"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 40,
+      "name": "label",
+      "type": "System.String",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/3"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 48,
+      "name": "element",
+      "type": "System.String",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/4"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 56,
+      "name": "formula",
+      "type": "CombatSkillDamageDebug.DamageFormulaInfo",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/5"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 104,
+      "name": "critical",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/6"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 105,
+      "name": "useTint",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/7"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 106,
+      "name": "showNumbers",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/8"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 107,
+      "name": "direct",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/9"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 108,
+      "name": "normal",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/10"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 109,
+      "name": "equipmentApplied",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/11"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 110,
+      "name": "enemyDamageApi",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/12"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 111,
+      "name": "reportSkillDamage",
+      "type": "System.Boolean",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/13"
+    },
+    {
+      "class": "PreparedHit",
+      "offset": 112,
+      "name": "tint",
+      "type": "UnityEngine.Color",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/879/fields/14"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 0,
+      "name": "TreasureId",
+      "type": "System.Int32",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/0"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 0,
+      "name": "OtherSkillGroupId",
+      "type": "System.Int32",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/1"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 0,
+      "name": "FallbackDamageTakenBonusPercentPoints",
+      "type": "System.Single",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/2"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 0,
+      "name": "_markedEnemyInstanceId",
+      "type": "System.Int32",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/3"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 8,
+      "name": "_markFx",
+      "type": "UnityEngine.GameObject",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/4"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 16,
+      "name": "_markFxKey",
+      "type": "System.String",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/5"
+    },
+    {
+      "class": "TreasureSkillDeathGaze30000003",
+      "offset": 24,
+      "name": "MembershipProfile",
+      "type": "Unity.Profiling.ProfilerMarker",
+      "source": "research/native-catalog.json",
+      "jsonPointer": "/classes/883/fields/6"
+    }
+  ],
+  "warning": "Value-type metadata offsets include the 16-byte boxed header; native PreparedHit& offsets are unboxed. Do not subtract 16 from reference-object fields."
+}

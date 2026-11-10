@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T01:23:55.608Z",
+  "sourceHashes": {
+    "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson": "861203eb89a18dfafed9198bd7ec5b5708e0da24b0c3f41721d5e386f219dee4",
+    "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson.json": "685b69f824edd4e25b89210851da8b0d6830b3bdec24e7895f2125c8fdf44acf",
+    "research/commit-pair-validation.json": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+    "research/validate-commit-pairs.mjs": "2237bd137fb2e73d4008224b824d9d636608fe31c331ead2b506ae436fbcd539",
+    "research/combat-research-agent.js": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/native-catalog.json": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+    "research/live-paired-comparison.json": "94dd1c5477fe327c5b6fd0e33d9fffa57b113908aecd7ccadb6e26c5fbba7b15",
+    "research/live-paired-validation.json": "426792662e1fd888f6f7f51e42f9829621de2280b6832c77b4035318eac2a969",
+    "research/validate-live-pairs.mjs": "f300a8eea882fd8f7664c4df3b71cb28ee74fa7b89e73ba46a33341d4102684d",
+    "research/analyze-live-pairs.mjs": "e25e2151a02d6680a9cd3ba8758e1ff1dd73121cd6be76f85863f04bf9c37079",
+    "research/damage-stage-comparison.json": "8873de2ee6ca79637a8a0f39ec258856dbe6a63a54bc52274a7da917f2ea511c",
+    "research/scalar-validation.json": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+    "research/ATTRIBUTION_IMPROVEMENT.md": "3d55d6041c0f36efbddbdd0a9743141c3d6590fdc11eacfd41dd1d5bd05d1ab2"
+  },
+  "builder": {
+    "file": "research/prepare-hr02-evidence.mjs",
+    "sha256": "92a557f38fe4aef5ed591835db137740fdc66aa05adb27d795ba78a19d1bc794"
+  },
+  "files": [
+    {
+      "file": "research/hr02-evidence/HR02_HANDOFF.md",
+      "bytes": 10647,
+      "sha256": "31a2d34fba524773630a471cad71ade7245890d271f1e6ad89294e031c3dfe48"
+    },
+    {
+      "file": "research/hr02-evidence/summary.json",
+      "bytes": 3856,
+      "sha256": "164ae1617e1c376cf947e1fb8c9f566dffe39c5870dfda9f2ecaba3e27815532"
+    },
+    {
+      "file": "research/hr02-evidence/groups.json",
+      "bytes": 26463,
+      "sha256": "358ea76e94d6d00d550717367e735d8fc60f8c21d341f6d1dae4bd7b45a6b271"
+    },
+    {
+      "file": "research/hr02-evidence/examples.json",
+      "bytes": 166062,
+      "sha256": "41d889a3708b901a9134f839eb19bbb959ca332e68bf9bd411a68078efbe6c1f"
+    },
+    {
+      "file": "research/hr02-evidence/native-context.json",
+      "bytes": 953935,
+      "sha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+    },
+    {
+      "file": "research/hr02-evidence/archive-notes.json",
+      "bytes": 3201,
+      "sha256": "b846f21287f58d9b50f6c122d3f0240fab3c7acd598e92ce098c363954fbea51"
+    },
+    {
+      "file": "research/hr02-evidence/next-analysis.json",
+      "bytes": 5456,
+      "sha256": "cf2ce41bb9b5230fc94f22c999becb14c17881ee72837b34df27d56361459375"
+    },
+    {
+      "file": "research/hr02-evidence/pairs.ndjson",
+      "bytes": 30677853,
+      "sha256": "8145c4a1a722fd2433de5f8ed5fe9cb0b28edec47afad235cdc99711cde6cc64"
+    },
+    {
+      "file": "research/hr02-evidence/mismatches.ndjson",
+      "bytes": 5442455,
+      "sha256": "156f888826023915dcbdd084a45c86f5f217696d64934354143238bd5a38f727"
+    },
+    {
+      "file": "research/hr02-evidence/unpaired-damage.ndjson",
+      "bytes": 1351021,
+      "sha256": "594994e9ff0f2e4097eb5f983afd340a31aa155a71a447f95006d21fd881f3f8"
+    },
+    {
+      "file": "research/hr02-evidence/validation.json",
+      "bytes": 1037,
+      "sha256": "fb8271be8002641b52d419363576ce1c8ad2eba5cd618543f449e734688c1dd4"
+    }
+  ],
+  "hr01Touched": false,
+  "liveCaptureStarted": false,
+  "newMechanicsConfirmed": 0
+}

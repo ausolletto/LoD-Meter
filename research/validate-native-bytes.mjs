@@ -1,0 +1,7 @@
+import fs from 'node:fs';
+const p='E:/SteamLibrary/steamapps/common/Legend of Defenders/GameAssembly.dll',b=fs.readFileSync(p),pe=b.readUInt32LE(0x3c),n=b.readUInt16LE(pe+6),opt=b.readUInt16LE(pe+20),sections=[];
+for(let i=0;i<n;i++){const p=pe+24+opt+40*i;sections.push({va:b.readUInt32LE(p+12),size:b.readUInt32LE(p+16),raw:b.readUInt32LE(p+20)});}
+const cat=JSON.parse(fs.readFileSync('research/native-catalog.json'));const starts=[...new Set(cat.classes.flatMap(c=>c.methods.map(m=>parseInt(m.rva))))].sort((a,b)=>a-b);
+const raw=JSON.parse(fs.readFileSync('research/native-disassembly.json'));const seen=new Set();const a=raw.filter(m=>{let k=m.class+'.'+m.name+JSON.stringify(m.parameters);if(seen.has(k))return false;seen.add(k);return true;});
+const mismatch=[];for(const m of a){const next=starts.find(n=>n>parseInt(m.rva));m.instructions=m.instructions.filter(i=>!next||parseInt(i.rva)<next);for(const i of m.instructions){const r=parseInt(i.rva),s=sections.find(s=>r>=s.va&&r<s.va+s.size);if(!s)continue;const disk=[...b.subarray(s.raw+r-s.va,s.raw+r-s.va+i.bytes.length)];if(JSON.stringify(disk)!==JSON.stringify(i.bytes))mismatch.push({function:m.class+'.'+m.name,rva:i.rva,disk,memory:i.bytes});}}
+fs.writeFileSync('research/native-functions.json',JSON.stringify(a,null,2));fs.writeFileSync('research/native-byte-validation.json',JSON.stringify({methods:a.length,instructions:a.reduce((s,m)=>s+m.instructions.length,0),mismatches:mismatch},null,2));console.log({methods:a.length,mismatches:mismatch.length});

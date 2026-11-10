@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "proposalOnly": true,
+  "sharedFilesModified": false,
+  "files": [
+    {
+      "file": "research/combat-research-agent.js",
+      "sha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c"
+    },
+    {
+      "file": "live-agent.js",
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "file": "research/hr02-investigation/native-evidence.json",
+      "sha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642"
+    },
+    {
+      "file": "research/hr02-investigation/native-metadata.json",
+      "sha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19"
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-contract.json",
+      "sha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b"
+    }
+  ],
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  }
+}

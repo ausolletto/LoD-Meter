@@ -1,0 +1,1231 @@
+{
+  "schemaVersion": 1,
+  "researchTask": "HR02",
+  "scope": "offline-only",
+  "status": "partially-resolved; event-level branch identification blocked on telemetry",
+  "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "sourceSha256": "861203eb89a18dfafed9198bd7ec5b5708e0da24b0c3f41721d5e386f219dee4",
+  "classification": [
+    "Confirmed",
+    "Inferred",
+    "Unverified",
+    "Contradicted"
+  ],
+  "entries": [
+    {
+      "id": "HR02-01",
+      "status": "Confirmed",
+      "scope": "trace-reproduction",
+      "claim": "All 12,103 pairs reproduce 9,958 matches and 2,145 failures. All 1,865 unpaired damage rows remain separate; all original payloads resolve to pinned source lines.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/checks"
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-02",
+      "status": "Confirmed",
+      "scope": "native-branch",
+      "claim": "Resolver non-debug order is optional flying-type scaling, ModifyIncomingDamage, conditional Death Gaze, positive-only minimum, then conditional frozen scaling. PreparedHit alone is insufficient.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+          "entryRva": "0x588330",
+          "rvaStart": "0x5883c5",
+          "rvaEndInclusive": "0x5884ff",
+          "instructionStart": 29,
+          "instructionEnd": 96,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 407,
+          "lineEnd": 1208
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+          "entryRva": "0x588330",
+          "rvaStart": "0x588696",
+          "rvaEndInclusive": "0x5886e0",
+          "instructionStart": 185,
+          "instructionEnd": 205,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 2243,
+          "lineEnd": 2448
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ApplyIncomingDamagePipeline",
+          "entryRva": "0x56e020",
+          "rvaStart": "0x56e06e",
+          "rvaEndInclusive": "0x56e0ba",
+          "instructionStart": 17,
+          "instructionEnd": 38,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 2799,
+          "lineEnd": 3012
+        }
+      ],
+      "triggerConditions": [
+        "positive raw amount for flying scaling; monsterTypeCode 4/5/6; !IsDamageTransfer",
+        "amplification not ignored on ProcessIncomingDamageHit resolver path"
+      ],
+      "knownConflicts": [
+        "ApplyIncomingDamagePipeline is a separate method; do not add it again after ResolveIncomingDamageAmount.",
+        "Flying training bonus and Falcon Eye are separate callsites, neither inferred from a residual."
+      ],
+      "unknowns": [
+        "Actual flying percentage and type at each hit were not captured."
+      ],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-03",
+      "status": "Confirmed",
+      "scope": "native-branch",
+      "claim": "ProcessIncomingDamageHit has additional prefix and suffix stages absent from the legacy comparison: equipment multiplier, direct weapon HitEffects first float, late crit, lightning link, Falcon Eye, buff transformations and boss caps before float32 HP subtraction.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ProcessIncomingDamageHit",
+          "entryRva": "0x583950",
+          "rvaStart": "0x583cba",
+          "rvaEndInclusive": "0x584093",
+          "instructionStart": 174,
+          "instructionEnd": 397,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 30276,
+          "lineEnd": 32776
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ProcessIncomingDamageHit",
+          "entryRva": "0x583950",
+          "rvaStart": "0x5841da",
+          "rvaEndInclusive": "0x5843bc",
+          "instructionStart": 473,
+          "instructionEnd": 582,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 33594,
+          "lineEnd": 34787
+        }
+      ],
+      "triggerConditions": [
+        "current debug context, positive amount, direct/normal flags, IgnoreDamageAmplification and target state select branches"
+      ],
+      "knownConflicts": [
+        "Do not assume these stages always multiply or always execute.",
+        "Whole-hit entry HP and immediate pre-write HP differ when child hits intervene."
+      ],
+      "unknowns": [
+        "Missing helper bodies and per-hit branch decisions preclude full terminal replay."
+      ],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-04",
+      "status": "Confirmed",
+      "scope": "native-branch",
+      "claim": "Death Gaze is conditional, compares the target instance ID to a stored mark, and multiplies positive damage by 1 + resolved positive percent points/100. Native 100 is a resolver fallback argument, not a proven capture value.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+          "entryRva": "0x97ac30",
+          "rvaStart": "0x97ac8a",
+          "rvaEndInclusive": "0x97ad01",
+          "instructionStart": 19,
+          "instructionEnd": 45,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 47898,
+          "lineEnd": 48197
+        },
+        {
+          "kind": "native",
+          "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+          "entryRva": "0x97ac30",
+          "rvaStart": "0x97adb1",
+          "rvaEndInclusive": "0x97ae06",
+          "instructionStart": 82,
+          "instructionEnd": 100,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 48656,
+          "lineEnd": 48875
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/config-evidence.json",
+          "pointer": "/0"
+        }
+      ],
+      "triggerConditions": [
+        "valid target, positive amount, IsEquipped, runtime enable gate, current mark match, resolved bonus > 0"
+      ],
+      "knownConflicts": [
+        "Extracted OtherSkillConfig row 78, GroupId 30000003 has EffectType 千分比 / EffectParam 500; preserve raw units.",
+        "TreasureConfig Id 3 points to SkillId 30000003; the group ID is not the treasure row ID."
+      ],
+      "unknowns": [
+        "No mark identity, equip membership, config-resolver return or branch result in this capture.",
+        "RVA 0x94ee00 body/conversion is absent from the reviewed bounded extraction."
+      ],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-05",
+      "status": "Confirmed",
+      "scope": "trace-statistic",
+      "claim": "1,528 near-double failures occur in 44/276 enemy lifetimes. None of the 44 has an uncapped baseline match; 9,806 uncapped baseline matches remain elsewhere.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/targetContrasts"
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/target-contrasts.json",
+          "pointer": ""
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:580",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 580
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:581",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 581
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:582",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 582
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:585",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 585
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:586",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 586
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:587",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 587
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:600",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 600
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:601",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 601
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:602",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 602
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-06",
+      "status": "Inferred",
+      "scope": "candidate-priority",
+      "claim": "The lifetime-stable near-double cohort prioritizes target-type flying scaling over a universal scalar. Death Gaze and other target state remain alternatives, not identified causes.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/target-contrasts.json",
+          "pointer": ""
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+          "entryRva": "0x588330",
+          "rvaStart": "0x5883c5",
+          "rvaEndInclusive": "0x5884ff",
+          "instructionStart": 29,
+          "instructionEnd": 96,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 407,
+          "lineEnd": 1208
+        }
+      ],
+      "triggerConditions": [
+        "requires measured monsterTypeCode, damage-transfer flag and actual GetFlyingDamagePercent result"
+      ],
+      "knownConflicts": [
+        "The cohort was selected by observed residuals and must never be used as predictive eligibility.",
+        "No live enemy identity or type is inferred from damage or HP magnitude."
+      ],
+      "unknowns": [
+        "Cannot establish that any of the 44 targets met the flying branch."
+      ],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-07",
+      "status": "Contradicted",
+      "scope": "universal-hypothesis",
+      "claim": "A universal 2x correction is incompatible with the retained 9,806 uncapped matches and native conditional branches.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/targetContrasts"
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:600",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 600
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:601",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 601
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:602",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 602
+        },
+        {
+          "kind": "native",
+          "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+          "entryRva": "0x97ac30",
+          "rvaStart": "0x97adc9",
+          "rvaEndInclusive": "0x97ae2e",
+          "instructionStart": 87,
+          "instructionEnd": 111,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 48716,
+          "lineEnd": 48981
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-08",
+      "status": "Confirmed",
+      "scope": "trace-statistic",
+      "claim": "Normal/Fire: all 4 matches are baseline HP-limited; 428 uncapped failures have actual/baseline 1.1999812919547694–1.2000189193133244; one further failure is actual-HP-capped. Every one of the 433 prepared amounts equals its recorded parent projectile outgoing input.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/normalFire"
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/normal-fire-audit.ndjson",
+          "pointer": ""
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1761",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1761
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1762",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1762
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1763",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1763
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1803",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1803
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:21668",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 21668
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:21669",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 21669
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:21767",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 21767
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:98447",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 98447
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:98448",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 98448
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:98506",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 98506
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "This is a descriptive ratio, not an adopted 1.2 correction.",
+        "All four apparent successes are censored and cannot validate the omitted stage."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-09",
+      "status": "Confirmed",
+      "scope": "trace-localization",
+      "claim": "For all 428 uncapped normal/Fire cases, parent entry HP minus first same-target child entry HP equals the emitted parent exclusive damage exactly. The residual exists before that child and is not explained by adding its damage to the parent.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/normal-fire-audit.ndjson",
+          "pointer": ""
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1763",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1763
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1787",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1787
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1788",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1788
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1789",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1789
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1803",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1803
+        }
+      ],
+      "triggerConditions": [
+        "compare same enemy lifetime and recorded enclosing parent"
+      ],
+      "knownConflicts": [
+        "No terminal requested amount or immediate HP-write snapshot was recorded; exact stage still unknown."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-10",
+      "status": "Contradicted",
+      "scope": "single-cause-hypothesis",
+      "claim": "Simply omitting the frozen helper from the baseline cannot explain all normal/Fire residuals: 25 failures already have frozenMultiplier 1.2000000476837158.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/normalFire/frozenBuckets"
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "A second independent 20% branch remains possible; time-dependent state is not ruled out."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-11",
+      "status": "Inferred",
+      "scope": "candidate-priority",
+      "claim": "Fire Mark (OtherSkillConfig row 216, GroupId 20000502, raw per-mille parameter 200) is a discriminating candidate for the Fire bonus plus child-hit pattern. Native ProcessIncomingDamageHit multiplies a returned weapon HitEffects field before ResolveIncomingDamageAmount.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/config-evidence.json",
+          "pointer": "/1"
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ProcessIncomingDamageHit",
+          "entryRva": "0x583950",
+          "rvaStart": "0x583d7d",
+          "rvaEndInclusive": "0x583e1f",
+          "instructionStart": 221,
+          "instructionEnd": 254,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 30790,
+          "lineEnd": 31172
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1763",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1763
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1787",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1787
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1788",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1788
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1789",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1789
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1803",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1803
+        }
+      ],
+      "triggerConditions": [
+        "actual direct-hit eligibility, native resolved Fire element and mark state must be observed"
+      ],
+      "knownConflicts": [
+        "Config text alone does not prove PrepareHit implements this row or that it was equipped.",
+        "Do not assign GroupId 20000502 or owner 6002 to events by magnitude."
+      ],
+      "unknowns": [
+        "Bodies for PrepareWeaponDirectHit 0x8ffc60 / WeaponSkillFireIceRuntime.PrepareHit 0x98e2c0 are not in reviewed bounded disassembly.",
+        "HitEffects first-field value and selected config ID were not recorded."
+      ],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-12",
+      "status": "Confirmed",
+      "scope": "native-layout",
+      "claim": "PreparedHit unboxed offsets target 0, source 8, damage 0x10, label 0x18, element 0x20, critical 0x58, normal 0x5c and equipmentApplied 0x5d agree with metadata minus the boxed header and native accesses. The normal projectile path deliberately passes null source/label/element and false normal/equipment fields into its constructor.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "CombatDamagePipeline.Commit",
+          "entryRva": "0xcd60c0",
+          "rvaStart": "0xcd61f6",
+          "rvaEndInclusive": "0xcd6219",
+          "instructionStart": 67,
+          "instructionEnd": 75,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 43975,
+          "lineEnd": 44058
+        },
+        {
+          "kind": "native",
+          "function": "CombatDamagePipeline.Commit",
+          "entryRva": "0xcd60c0",
+          "rvaStart": "0xcd6320",
+          "rvaEndInclusive": "0xcd6344",
+          "instructionStart": 123,
+          "instructionEnd": 130,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 44626,
+          "lineEnd": 44704
+        },
+        {
+          "kind": "native",
+          "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "entryRva": "0x540560",
+          "rvaStart": "0x541648",
+          "rvaEndInclusive": "0x5416b5",
+          "instructionStart": 859,
+          "instructionEnd": 879,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 13234,
+          "lineEnd": 13463
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/native-metadata.json",
+          "pointer": "/fields"
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "False prepared.normal is not proof that the enclosing debug normal context is false.",
+        "Only recorded fields are validated; full formula bytes and scope constructor behavior remain uncaptured."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-13",
+      "status": "Inferred",
+      "scope": "context-provenance",
+      "claim": "The normal/Fire null prepared element is consistent with intentional context inheritance, not an established bad PreparedHit offset. BeginNormalAttack precedes construction; ProcessIncomingDamageHit reads current context separately.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "entryRva": "0x540560",
+          "rvaStart": "0x541542",
+          "rvaEndInclusive": "0x541569",
+          "instructionStart": 816,
+          "instructionEnd": 824,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 12699,
+          "lineEnd": 12787
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ProcessIncomingDamageHit",
+          "entryRva": "0x583950",
+          "rvaStart": "0x583bc9",
+          "rvaEndInclusive": "0x583beb",
+          "instructionStart": 125,
+          "instructionEnd": 134,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 29716,
+          "lineEnd": 29807
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1759",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1759
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1762",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1762
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1803",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1803
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "Combat scope constructor at 0xce8bd0 is not bounded in the reviewed extraction; its full merge/restoration behavior is unverified."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-14",
+      "status": "Unverified",
+      "scope": "event-causality",
+      "claim": "Immediate native callers and actual source ownership cannot be reconstructed for all pairs. Static call at 0x541749 has return 0x54174e, but no event recorded that return address.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "entryRva": "0x540560",
+          "rvaStart": "0x54173f",
+          "rvaEndInclusive": "0x54174e",
+          "instructionStart": 898,
+          "instructionEnd": 901,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 13723,
+          "lineEnd": 13757
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1762",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1762
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1787",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1787
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "Nearest hooked scope and independent compute return RVAs are not Commit immediate callers."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-15",
+      "status": "Confirmed",
+      "scope": "coverage",
+      "claim": "All 1,865 unpaired events lack a PreparedHit; 21 also lack a prior hit-input under the legacy key and all 21 precede raw line 50. Another 1,844 have a legacy hit-input candidate, which does not by itself establish a unique terminal operation.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/unpaired"
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/unpaired-audit.ndjson",
+          "pointer": ""
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:20",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 20
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:44",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 44
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:50",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 50
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:51",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 51
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:79",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 79
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1060",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1060
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1108",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1108
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:3164",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 3164
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "No pair does not imply loss events or missing HP capture.",
+        "Startup installation window is inferred for the first 22 unpaired events, not proven for every event."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-16",
+      "status": "Confirmed",
+      "scope": "native-and-numerical",
+      "claim": "Native clamp leaves nonpositive values unchanged. Float32 baseline approximation does not rescue any of the 2,145 failures; the legacy unconditional max(1,x) is nevertheless not the native rule for x<=0.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "DamageClampRules.ClampPositiveDamageToMinOne",
+          "entryRva": "0x4ef640",
+          "rvaStart": "0x4ef640",
+          "rvaEndInclusive": "0x4ef657",
+          "instructionStart": 1,
+          "instructionEnd": 7,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 41987,
+          "lineEnd": 42052
+        },
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/offline-tests.json",
+          "pointer": "/float32Approximation"
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "Approximation aggregates vulnerability rounding; it is a diagnostic, not exact replay."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-17",
+      "status": "Confirmed",
+      "scope": "native-control",
+      "claim": "PassiveSkillDispatcher.ModifyIncomingDamage composes Tear, Paralysis, Missile Mark and WeaponSkillSpecialRuntime.ModifyIncomingDamage. The last method is identity in this build; Death Gaze is outside this helper.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "PassiveSkillDispatcher.ModifyIncomingDamage",
+          "entryRva": "0x8fe590",
+          "rvaStart": "0x8fe5de",
+          "rvaEndInclusive": "0x8fe633",
+          "instructionStart": 17,
+          "instructionEnd": 40,
+          "source": "research/native-functions.json",
+          "lineStart": 95048,
+          "lineEnd": 95281
+        },
+        {
+          "kind": "native",
+          "function": "WeaponSkillSpecialRuntime.ModifyIncomingDamage",
+          "entryRva": "0x95f5b0",
+          "rvaStart": "0x95f5b0",
+          "rvaEndInclusive": "0x95f5b3",
+          "instructionStart": 1,
+          "instructionEnd": 2,
+          "source": "research/native-functions.json",
+          "lineStart": 105294,
+          "lineEnd": 105303
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+          "entryRva": "0x588330",
+          "rvaStart": "0x58869f",
+          "rvaEndInclusive": "0x5886c5",
+          "instructionStart": 188,
+          "instructionEnd": 197,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 2270,
+          "lineEnd": 2370
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-18",
+      "status": "Confirmed",
+      "scope": "native-debug-control",
+      "claim": "The debug resolver also applies Death Gaze, positive clamp and frozen in sequence. Its second Death Gaze call is diagnostic: the first result remains in xmm8 and feeds the clamp. It is not a second sequential damage amplification.",
+      "evidence": [
+        {
+          "kind": "native",
+          "function": "SimpleEnemyIncomingDamageDebug.Resolve",
+          "entryRva": "0x5b38e0",
+          "rvaStart": "0x5b3d72",
+          "rvaEndInclusive": "0x5b3d87",
+          "instructionStart": 252,
+          "instructionEnd": 257,
+          "source": "research/native-functions.json",
+          "lineStart": 666377,
+          "lineEnd": 666434
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemyIncomingDamageDebug.Resolve",
+          "entryRva": "0x5b38e0",
+          "rvaStart": "0x5b3e38",
+          "rvaEndInclusive": "0x5b3ed2",
+          "instructionStart": 294,
+          "instructionEnd": 329,
+          "source": "research/native-functions.json",
+          "lineStart": 666901,
+          "lineEnd": 667305
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemyIncomingDamageDebug.Resolve",
+          "entryRva": "0x5b38e0",
+          "rvaStart": "0x5b3f22",
+          "rvaEndInclusive": "0x5b3f2b",
+          "instructionStart": 348,
+          "instructionEnd": 351,
+          "source": "research/native-functions.json",
+          "lineStart": 667515,
+          "lineEnd": 667542
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    },
+    {
+      "id": "HR02-19",
+      "status": "Unverified",
+      "scope": "remaining-failures",
+      "claim": "188 other failed pairs remain: normal Lightning 176, normal Ice 7, unknown Ice 1, unknown Fire 2, normal Physical 2. Config row 44 / GroupId 20000457 and native Lightning Link call identify a candidate, not event attribution.",
+      "evidence": [
+        {
+          "kind": "analysis",
+          "source": "research/hr02-investigation/config-evidence.json",
+          "pointer": "/2"
+        },
+        {
+          "kind": "native",
+          "function": "SimpleEnemy.ProcessIncomingDamageHit",
+          "entryRva": "0x583950",
+          "rvaStart": "0x583fc4",
+          "rvaEndInclusive": "0x583fd4",
+          "instructionStart": 352,
+          "instructionEnd": 356,
+          "source": "research/hr02-evidence/native-context.json",
+          "lineStart": 32252,
+          "lineEnd": 32293
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1143",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1143
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1144",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1144
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:1148",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 1148
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:149",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 149
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:150",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 150
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:154",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 154
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:84209",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 84209
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:84210",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 84210
+        },
+        {
+          "kind": "event",
+          "eventId": "1794270232302:84214",
+          "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+          "line": 84214
+        }
+      ],
+      "triggerConditions": [],
+      "knownConflicts": [
+        "Late crit, caps, context and additional target stages remain unresolved."
+      ],
+      "unknowns": [],
+      "compatibility": {
+        "buildHashes": {
+          "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+          "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+        },
+        "architecture": "Windows x64 IL2CPP; archived bounded extraction only",
+        "requiresFreshBuildVerificationBeforeLive": true
+      },
+      "integration": {
+        "independentDps": false,
+        "optimizerEligible": false,
+        "retrospectiveOwnershipAssignment": false
+      }
+    }
+  ]
+}

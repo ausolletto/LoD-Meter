@@ -1,0 +1,20 @@
+{
+  "file": "research/attribution3-validation-1794273006110.ndjson",
+  "damageEvents": 47024,
+  "totalBefore": 66223939788.65625,
+  "totalAfter": 66223939788.65625,
+  "oldUnknown": 440999854.4453125,
+  "newUnknown": 23687292.9453125,
+  "recovered": 417312561.5,
+  "recoveredHits": 34,
+  "owners": [
+    "3005"
+  ],
+  "changedKnownOwners": 0,
+  "reflectedDamage": 291584,
+  "loss": [],
+  "remainingGroups": {
+    "100007/毒": 23395708.9453125,
+    "lightning-barrier-reflect/unknown": 291584
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "researchTask",
+    "source",
+    "sourceSha256",
+    "entries"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "researchTask": {
+      "const": "HR02"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "scope",
+          "claim",
+          "evidence",
+          "triggerConditions",
+          "knownConflicts",
+          "unknowns",
+          "compatibility",
+          "integration"
+        ],
+        "properties": {
+          "status": {
+            "enum": [
+              "Confirmed",
+              "Inferred",
+              "Unverified",
+              "Contradicted"
+            ]
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1
+          },
+          "integration": {
+            "type": "object",
+            "properties": {
+              "independentDps": {
+                "const": false
+              },
+              "optimizerEligible": {
+                "const": false
+              },
+              "retrospectiveOwnershipAssignment": {
+                "const": false
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

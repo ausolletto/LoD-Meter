@@ -1,0 +1,2479 @@
+{
+  "schemaVersion": 1,
+  "source": "research/native-functions.json",
+  "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "scope": "Literal-index navigation from existing bounded disassembly only; not new native research or mechanics verification.",
+  "groups": [
+    {
+      "groupId": 20000401,
+      "matches": []
+    },
+    {
+      "groupId": 20000402,
+      "matches": []
+    },
+    {
+      "groupId": 20000404,
+      "matches": [
+        {
+          "class": "HeroStatSystem",
+          "function": "RefreshWeaponAttackSpeedOnAllHeroes",
+          "methodRva": "0x552150",
+          "instructionRva": "0x552320",
+          "asm": "mov edx, 0x1312e94",
+          "parameters": [
+            {
+              "name": "castleHpChangedOnly",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/250/instructions/104",
+            "class": "HeroStatSystem",
+            "function": "RefreshWeaponAttackSpeedOnAllHeroes",
+            "rva": "0x552320"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000405,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcEarthshatter",
+          "methodRva": "0x96e030",
+          "instructionRva": "0x96e16a",
+          "asm": "mov edx, 0x1312e95",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "finalDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/360/instructions/65",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcEarthshatter",
+            "rva": "0x96e16a"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcEarthshatter",
+          "methodRva": "0x96e030",
+          "instructionRva": "0x96e2bd",
+          "asm": "mov ecx, 0x1312e95",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "finalDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/360/instructions/135",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcEarthshatter",
+            "rva": "0x96e2bd"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000406,
+      "matches": []
+    },
+    {
+      "groupId": 20000407,
+      "matches": []
+    },
+    {
+      "groupId": 20000408,
+      "matches": []
+    },
+    {
+      "groupId": 20000410,
+      "matches": [
+        {
+          "class": "WeaponSkillCharmMelody20000410",
+          "function": "TryProcOnNormalAttackResolved",
+          "methodRva": "0x98bbf0",
+          "instructionRva": "0x98bd14",
+          "asm": "mov edx, 0x1312e9a",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/348/instructions/56",
+            "class": "WeaponSkillCharmMelody20000410",
+            "function": "TryProcOnNormalAttackResolved",
+            "rva": "0x98bd14"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillCharmMelody20000410",
+          "function": "TryProcOnNormalAttackResolved",
+          "methodRva": "0x98bbf0",
+          "instructionRva": "0x98bd4b",
+          "asm": "mov ecx, 0x1312e9a",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/348/instructions/68",
+            "class": "WeaponSkillCharmMelody20000410",
+            "function": "TryProcOnNormalAttackResolved",
+            "rva": "0x98bd4b"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000411,
+      "matches": []
+    },
+    {
+      "groupId": 20000412,
+      "matches": []
+    },
+    {
+      "groupId": 20000413,
+      "matches": []
+    },
+    {
+      "groupId": 20000416,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcChainThunder",
+          "methodRva": "0x96d3f0",
+          "instructionRva": "0x96d55d",
+          "asm": "mov edx, 0x1312ea0",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "critical",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/351/instructions/76",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcChainThunder",
+            "rva": "0x96d55d"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcChainThunder",
+          "methodRva": "0x96d3f0",
+          "instructionRva": "0x96d5be",
+          "asm": "mov ecx, 0x1312ea0",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "critical",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/351/instructions/98",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcChainThunder",
+            "rva": "0x96d5be"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcChainThunder",
+          "methodRva": "0x96d3f0",
+          "instructionRva": "0x96d667",
+          "asm": "mov ecx, 0x1312ea0",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "critical",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/351/instructions/136",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcChainThunder",
+            "rva": "0x96d667"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcChainThunder",
+          "methodRva": "0x96d3f0",
+          "instructionRva": "0x96d6e8",
+          "asm": "mov edx, 0x1312ea0",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "critical",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/351/instructions/161",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcChainThunder",
+            "rva": "0x96d6e8"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000418,
+      "matches": [
+        {
+          "class": "WeaponSkillParalysisStrike20000418",
+          "function": "TryProcOnNormalAttackResolved",
+          "methodRva": "0x991390",
+          "instructionRva": "0x99145d",
+          "asm": "mov edx, 0x1312ea2",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/363/instructions/43",
+            "class": "WeaponSkillParalysisStrike20000418",
+            "function": "TryProcOnNormalAttackResolved",
+            "rva": "0x99145d"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillParalysisStrike20000418",
+          "function": "TryProcOnNormalAttackResolved",
+          "methodRva": "0x991390",
+          "instructionRva": "0x99148f",
+          "asm": "mov ecx, 0x1312ea2",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/363/instructions/54",
+            "class": "WeaponSkillParalysisStrike20000418",
+            "function": "TryProcOnNormalAttackResolved",
+            "rva": "0x99148f"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000419,
+      "matches": [
+        {
+          "class": "WeaponSkillChargeOverload20000419",
+          "function": "TryProcOnNormalAttackFired",
+          "methodRva": "0x98b750",
+          "instructionRva": "0x98b832",
+          "asm": "mov edx, 0x1312ea3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/347/instructions/48",
+            "class": "WeaponSkillChargeOverload20000419",
+            "function": "TryProcOnNormalAttackFired",
+            "rva": "0x98b832"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillChargeOverload20000419",
+          "function": "TryProcOnNormalAttackFired",
+          "methodRva": "0x98b750",
+          "instructionRva": "0x98b881",
+          "asm": "mov ecx, 0x1312ea3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/347/instructions/63",
+            "class": "WeaponSkillChargeOverload20000419",
+            "function": "TryProcOnNormalAttackFired",
+            "rva": "0x98b881"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000420,
+      "matches": []
+    },
+    {
+      "groupId": 20000421,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcHighVoltageField",
+          "methodRva": "0x96f7a0",
+          "instructionRva": "0x96f8f5",
+          "asm": "mov edx, 0x1312ea5",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/355/instructions/66",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcHighVoltageField",
+            "rva": "0x96f8f5"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcHighVoltageField",
+          "methodRva": "0x96f7a0",
+          "instructionRva": "0x96f983",
+          "asm": "mov ecx, 0x1312ea5",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/355/instructions/91",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcHighVoltageField",
+            "rva": "0x96f983"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000422,
+      "matches": []
+    },
+    {
+      "groupId": 20000425,
+      "matches": []
+    },
+    {
+      "groupId": 20000426,
+      "matches": []
+    },
+    {
+      "groupId": 20000427,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c0e7",
+          "asm": "mov edx, 0x1312eab",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/135",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c0e7"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000428,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcRapidFire",
+          "methodRva": "0x971bf0",
+          "instructionRva": "0x971dcf",
+          "asm": "mov edx, 0x1312eac",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/359/instructions/93",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcRapidFire",
+            "rva": "0x971dcf"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcRapidFire",
+          "methodRva": "0x971bf0",
+          "instructionRva": "0x971e09",
+          "asm": "mov ecx, 0x1312eac",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/359/instructions/105",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcRapidFire",
+            "rva": "0x971e09"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcRapidFire",
+          "methodRva": "0x971bf0",
+          "instructionRva": "0x971e97",
+          "asm": "mov ecx, 0x1312eac",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/359/instructions/135",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcRapidFire",
+            "rva": "0x971e97"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "<CoRapidFire>d__322",
+          "function": "MoveNext",
+          "methodRva": "0x987850",
+          "instructionRva": "0x987b66",
+          "asm": "mov edx, 0x1312eac",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/541/instructions/162",
+            "class": "<CoRapidFire>d__322",
+            "function": "MoveNext",
+            "rva": "0x987b66"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000429,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c889",
+          "asm": "mov edx, 0x1312ead",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/564",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c889"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c8c3",
+          "asm": "mov ecx, 0x1312ead",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/576",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c8c3"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000430,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcAutoCore",
+          "methodRva": "0x96d160",
+          "instructionRva": "0x96d241",
+          "asm": "mov edx, 0x1312eae",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/362/instructions/44",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcAutoCore",
+            "rva": "0x96d241"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcAutoCore",
+          "methodRva": "0x96d160",
+          "instructionRva": "0x96d2c5",
+          "asm": "mov ecx, 0x1312eae",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/362/instructions/75",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcAutoCore",
+            "rva": "0x96d2c5"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000431,
+      "matches": []
+    },
+    {
+      "groupId": 20000432,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c60e",
+          "asm": "mov edx, 0x1312eb0",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/416",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c60e"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000433,
+      "matches": []
+    },
+    {
+      "groupId": 20000435,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c2d1",
+          "asm": "mov edx, 0x1312eb3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/233",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c2d1"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c32d",
+          "asm": "mov ecx, 0x1312eb3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/252",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c32d"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c355",
+          "asm": "mov edx, 0x1312eb3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/261",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c355"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c384",
+          "asm": "mov ecx, 0x1312eb3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/272",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c384"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000436,
+      "matches": []
+    },
+    {
+      "groupId": 20000437,
+      "matches": []
+    },
+    {
+      "groupId": 20000438,
+      "matches": []
+    },
+    {
+      "groupId": 20000439,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "BeginWeaponAttack",
+          "methodRva": "0x9540b0",
+          "instructionRva": "0x954278",
+          "asm": "mov edx, 0x1312eb7",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/546/instructions/106",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "BeginWeaponAttack",
+            "rva": "0x954278"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "BeginWeaponAttack",
+          "methodRva": "0x9540b0",
+          "instructionRva": "0x9542b3",
+          "asm": "mov ecx, 0x1312eb7",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/546/instructions/119",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "BeginWeaponAttack",
+            "rva": "0x9542b3"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000440,
+      "matches": []
+    },
+    {
+      "groupId": 20000441,
+      "matches": []
+    },
+    {
+      "groupId": 20000442,
+      "matches": []
+    },
+    {
+      "groupId": 20000443,
+      "matches": []
+    },
+    {
+      "groupId": 20000445,
+      "matches": []
+    },
+    {
+      "groupId": 20000446,
+      "matches": []
+    },
+    {
+      "groupId": 20000447,
+      "matches": []
+    },
+    {
+      "groupId": 20000450,
+      "matches": []
+    },
+    {
+      "groupId": 20000451,
+      "matches": []
+    },
+    {
+      "groupId": 20000452,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcFortressStrike",
+          "methodRva": "0x96e6f0",
+          "instructionRva": "0x96e7e2",
+          "asm": "mov edx, 0x1312ec4",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/361/instructions/51",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcFortressStrike",
+            "rva": "0x96e7e2"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcFortressStrike",
+          "methodRva": "0x96e6f0",
+          "instructionRva": "0x96e81c",
+          "asm": "mov ecx, 0x1312ec4",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/361/instructions/63",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcFortressStrike",
+            "rva": "0x96e81c"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000453,
+      "matches": []
+    },
+    {
+      "groupId": 20000454,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcFrostNova",
+          "methodRva": "0x96e990",
+          "instructionRva": "0x96eab2",
+          "asm": "mov edx, 0x1312ec6",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "finalDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/354/instructions/56",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcFrostNova",
+            "rva": "0x96eab2"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcFrostNova",
+          "methodRva": "0x96e990",
+          "instructionRva": "0x96eb39",
+          "asm": "mov ecx, 0x1312ec6",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "finalDamage",
+              "type": "System.Single"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/354/instructions/83",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcFrostNova",
+            "rva": "0x96eb39"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000457,
+      "matches": []
+    },
+    {
+      "groupId": 20000458,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "BeginWeaponAttack",
+          "methodRva": "0x9540b0",
+          "instructionRva": "0x954210",
+          "asm": "mov edx, 0x1312eca",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/546/instructions/83",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "BeginWeaponAttack",
+            "rva": "0x954210"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000459,
+      "matches": []
+    },
+    {
+      "groupId": 20000460,
+      "matches": []
+    },
+    {
+      "groupId": 20000461,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "ApplySkillCooldownSpeedBonus",
+          "methodRva": "0x953be0",
+          "instructionRva": "0x953c9c",
+          "asm": "mov edx, 0x1312ecd",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "cooldownSeconds",
+              "type": "System.Single"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/51/instructions/40",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "ApplySkillCooldownSpeedBonus",
+            "rva": "0x953c9c"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "ApplySkillCooldownSpeedBonus",
+          "methodRva": "0x953be0",
+          "instructionRva": "0x953cf5",
+          "asm": "mov ecx, 0x1312ecd",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "cooldownSeconds",
+              "type": "System.Single"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/51/instructions/60",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "ApplySkillCooldownSpeedBonus",
+            "rva": "0x953cf5"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000462,
+      "matches": []
+    },
+    {
+      "groupId": 20000463,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "BeginWeaponAttack",
+          "methodRva": "0x9540b0",
+          "instructionRva": "0x9541c6",
+          "asm": "mov edx, 0x1312ecf",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/546/instructions/64",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "BeginWeaponAttack",
+            "rva": "0x9541c6"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000465,
+      "matches": []
+    },
+    {
+      "groupId": 20000466,
+      "matches": []
+    },
+    {
+      "groupId": 20000467,
+      "matches": []
+    },
+    {
+      "groupId": 20000471,
+      "matches": []
+    },
+    {
+      "groupId": 20000472,
+      "matches": [
+        {
+          "class": "WeaponSkillSimpleStatRuntime",
+          "function": "TryApplyCastleHealOnNormalAttack",
+          "methodRva": "0x9ab8f0",
+          "instructionRva": "0x9abaf1",
+          "asm": "cmp eax, 0x1312ed8",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/55/instructions/103",
+            "class": "WeaponSkillSimpleStatRuntime",
+            "function": "TryApplyCastleHealOnNormalAttack",
+            "rva": "0x9abaf1"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSimpleStatRuntime",
+          "function": "TryApplyCastleHealOnNormalAttack",
+          "methodRva": "0x9ab8f0",
+          "instructionRva": "0x9abb6d",
+          "asm": "mov edx, 0x1312ed8",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/55/instructions/129",
+            "class": "WeaponSkillSimpleStatRuntime",
+            "function": "TryApplyCastleHealOnNormalAttack",
+            "rva": "0x9abb6d"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000473,
+      "matches": []
+    },
+    {
+      "groupId": 20000474,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c460",
+          "asm": "mov edx, 0x1312eda",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/314",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c460"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c4bf",
+          "asm": "mov ecx, 0x1312eda",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/336",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c4bf"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000475,
+      "matches": []
+    },
+    {
+      "groupId": 20000476,
+      "matches": []
+    },
+    {
+      "groupId": 20000477,
+      "matches": []
+    },
+    {
+      "groupId": 20000478,
+      "matches": []
+    },
+    {
+      "groupId": 20000479,
+      "matches": []
+    },
+    {
+      "groupId": 20000480,
+      "matches": []
+    },
+    {
+      "groupId": 20000481,
+      "matches": [
+        {
+          "class": "WeaponSkillLightningChain20000481",
+          "function": "TryProcOnNormalAttackFired",
+          "methodRva": "0x98efd0",
+          "instructionRva": "0x98f15e",
+          "asm": "mov edx, 0x1312ee1",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/349/instructions/81",
+            "class": "WeaponSkillLightningChain20000481",
+            "function": "TryProcOnNormalAttackFired",
+            "rva": "0x98f15e"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillLightningChain20000481",
+          "function": "TryProcOnNormalAttackFired",
+          "methodRva": "0x98efd0",
+          "instructionRva": "0x98f1c1",
+          "asm": "mov ecx, 0x1312ee1",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/349/instructions/103",
+            "class": "WeaponSkillLightningChain20000481",
+            "function": "TryProcOnNormalAttackFired",
+            "rva": "0x98f1c1"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillLightningChain20000481",
+          "function": "TryProcOnNormalAttackFired",
+          "methodRva": "0x98efd0",
+          "instructionRva": "0x98f745",
+          "asm": "mov dword ptr [rbp - 0x44], 0x1312ee1",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/349/instructions/434",
+            "class": "WeaponSkillLightningChain20000481",
+            "function": "TryProcOnNormalAttackFired",
+            "rva": "0x98f745"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000482,
+      "matches": []
+    },
+    {
+      "groupId": 20000483,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcMeteorOnSkillCast",
+          "methodRva": "0x970f80",
+          "instructionRva": "0x971045",
+          "asm": "mov edx, 0x1312ee3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/356/instructions/36",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcMeteorOnSkillCast",
+            "rva": "0x971045"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcMeteorOnSkillCast",
+          "methodRva": "0x970f80",
+          "instructionRva": "0x971093",
+          "asm": "mov ecx, 0x1312ee3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/356/instructions/52",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcMeteorOnSkillCast",
+            "rva": "0x971093"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcMeteorOnSkillCast",
+          "methodRva": "0x970f80",
+          "instructionRva": "0x971363",
+          "asm": "mov ecx, 0x1312ee3",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/356/instructions/199",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcMeteorOnSkillCast",
+            "rva": "0x971363"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000484,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcMeteorOnSkillCast",
+          "methodRva": "0x970f80",
+          "instructionRva": "0x971118",
+          "asm": "mov ecx, 0x1312ee4",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/356/instructions/77",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcMeteorOnSkillCast",
+            "rva": "0x971118"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000485,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonDamageAndHpPercentPoints",
+          "methodRva": "0x95cc10",
+          "instructionRva": "0x95ce1a",
+          "asm": "mov edx, 0x1312ee5",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/47/instructions/114",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonDamageAndHpPercentPoints",
+            "rva": "0x95ce1a"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonDamageAndHpPercentPoints",
+          "methodRva": "0x95cc10",
+          "instructionRva": "0x95cef1",
+          "asm": "mov ecx, 0x1312ee5",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/47/instructions/163",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonDamageAndHpPercentPoints",
+            "rva": "0x95cef1"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000486,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetPerStackSummonCount",
+          "methodRva": "0x95bab0",
+          "instructionRva": "0x95baf5",
+          "asm": "mov ecx, 0x1312ee6",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/48/instructions/13",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetPerStackSummonCount",
+            "rva": "0x95baf5"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetGlobalSummonCountBonus",
+          "methodRva": "0x959e20",
+          "instructionRva": "0x95a01a",
+          "asm": "mov edx, 0x1312ee6",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/49/instructions/110",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetGlobalSummonCountBonus",
+            "rva": "0x95a01a"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetGlobalSummonCountBonus",
+          "methodRva": "0x959e20",
+          "instructionRva": "0x95a11c",
+          "asm": "mov ecx, 0x1312ee6",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/49/instructions/167",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetGlobalSummonCountBonus",
+            "rva": "0x95a11c"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000487,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c6f3",
+          "asm": "mov edx, 0x1312ee7",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/471",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c6f3"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryOnNormalAttackFired",
+          "methodRva": "0x96be80",
+          "instructionRva": "0x96c724",
+          "asm": "mov ecx, 0x1312ee7",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            },
+            {
+              "name": "attackElement",
+              "type": "System.String"
+            },
+            {
+              "name": "sameVolley",
+              "type": "System.Boolean"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/353/instructions/482",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryOnNormalAttackFired",
+            "rva": "0x96c724"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcDart",
+          "methodRva": "0x96d8f0",
+          "instructionRva": "0x96d997",
+          "asm": "mov edx, 0x1312ee7",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/357/instructions/32",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcDart",
+            "rva": "0x96d997"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcDart",
+          "methodRva": "0x96d8f0",
+          "instructionRva": "0x96d9ce",
+          "asm": "mov ecx, 0x1312ee7",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/357/instructions/44",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcDart",
+            "rva": "0x96d9ce"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000488,
+      "matches": []
+    },
+    {
+      "groupId": 20000489,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcIceExplosion",
+          "methodRva": "0x970020",
+          "instructionRva": "0x970169",
+          "asm": "mov edx, 0x1312ee9",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/358/instructions/65",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcIceExplosion",
+            "rva": "0x970169"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcIceExplosion",
+          "methodRva": "0x970020",
+          "instructionRva": "0x970287",
+          "asm": "mov ecx, 0x1312ee9",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/358/instructions/120",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcIceExplosion",
+            "rva": "0x970287"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000490,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "TryProcIceExplosion",
+          "methodRva": "0x970020",
+          "instructionRva": "0x970350",
+          "asm": "mov ecx, 0x1312eea",
+          "parameters": [
+            {
+              "name": "heroUnit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "useTint",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/358/instructions/161",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "TryProcIceExplosion",
+            "rva": "0x970350"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000491,
+      "matches": []
+    },
+    {
+      "groupId": 20000492,
+      "matches": []
+    },
+    {
+      "groupId": 20000493,
+      "matches": []
+    },
+    {
+      "groupId": 20000494,
+      "matches": []
+    },
+    {
+      "groupId": 20000495,
+      "matches": []
+    },
+    {
+      "groupId": 20000496,
+      "matches": []
+    },
+    {
+      "groupId": 20000497,
+      "matches": []
+    },
+    {
+      "groupId": 20000498,
+      "matches": []
+    },
+    {
+      "groupId": 20000499,
+      "matches": []
+    },
+    {
+      "groupId": 20000500,
+      "matches": []
+    },
+    {
+      "groupId": 20000501,
+      "matches": []
+    },
+    {
+      "groupId": 20000502,
+      "matches": []
+    },
+    {
+      "groupId": 20000503,
+      "matches": []
+    },
+    {
+      "groupId": 20000504,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetNormalAttackSpeedLimit",
+          "methodRva": "0x95b3f0",
+          "instructionRva": "0x95b45e",
+          "asm": "mov edx, 0x1312ef8",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/46/instructions/22",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetNormalAttackSpeedLimit",
+            "rva": "0x95b45e"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000505,
+      "matches": []
+    },
+    {
+      "groupId": 20000506,
+      "matches": []
+    },
+    {
+      "groupId": 20000507,
+      "matches": []
+    },
+    {
+      "groupId": 20000508,
+      "matches": []
+    },
+    {
+      "groupId": 20000509,
+      "matches": []
+    },
+    {
+      "groupId": 20000510,
+      "matches": []
+    },
+    {
+      "groupId": 20000511,
+      "matches": []
+    },
+    {
+      "groupId": 20000512,
+      "matches": [
+        {
+          "class": "PlannerTableCombatRuntime",
+          "function": "GetSpellwardenCooldownSeconds",
+          "methodRva": "0x845d50",
+          "instructionRva": "0x845d9d",
+          "asm": "mov edx, 0x1312f00",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/535/instructions/16",
+            "class": "PlannerTableCombatRuntime",
+            "function": "GetSpellwardenCooldownSeconds",
+            "rva": "0x845d9d"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "PlannerTableCombatRuntime",
+          "function": "GetSpellwardenCooldownSeconds",
+          "methodRva": "0x845d50",
+          "instructionRva": "0x845dcf",
+          "asm": "mov ecx, 0x1312f00",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/535/instructions/27",
+            "class": "PlannerTableCombatRuntime",
+            "function": "GetSpellwardenCooldownSeconds",
+            "rva": "0x845dcf"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000513,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonDamageAndHpPercentPoints",
+          "methodRva": "0x95cc10",
+          "instructionRva": "0x95ce35",
+          "asm": "mov edx, 0x1312f01",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/47/instructions/120",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonDamageAndHpPercentPoints",
+            "rva": "0x95ce35"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonDamageAndHpPercentPoints",
+          "methodRva": "0x95cc10",
+          "instructionRva": "0x95cf8a",
+          "asm": "mov ecx, 0x1312f01",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/47/instructions/195",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonDamageAndHpPercentPoints",
+            "rva": "0x95cf8a"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000514,
+      "matches": [
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetGlobalSummonCountBonus",
+          "methodRva": "0x959e20",
+          "instructionRva": "0x95a032",
+          "asm": "mov edx, 0x1312f02",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/49/instructions/116",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetGlobalSummonCountBonus",
+            "rva": "0x95a032"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetGlobalSummonCountBonus",
+          "methodRva": "0x959e20",
+          "instructionRva": "0x95a1b3",
+          "asm": "mov ecx, 0x1312f02",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/49/instructions/200",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetGlobalSummonCountBonus",
+            "rva": "0x95a1b3"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonLifetimeExtraSeconds",
+          "methodRva": "0x95d030",
+          "instructionRva": "0x95d085",
+          "asm": "mov ecx, 0x1312f02",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/50/instructions/17",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonLifetimeExtraSeconds",
+            "rva": "0x95d085"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        },
+        {
+          "class": "WeaponSkillSpecialRuntime",
+          "function": "GetSummonLifetimeExtraSeconds",
+          "methodRva": "0x95d030",
+          "instructionRva": "0x95d0be",
+          "asm": "mov ecx, 0x1312f02",
+          "parameters": [],
+          "reference": {
+            "file": "research/native-functions.json",
+            "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+            "jsonPointer": "/50/instructions/29",
+            "class": "WeaponSkillSpecialRuntime",
+            "function": "GetSummonLifetimeExtraSeconds",
+            "rva": "0x95d0be"
+          },
+          "relationship": "Exact numeric literal appears in existing decoded instructions. Candidate reference only; semantic association and executable trigger not verified here."
+        }
+      ]
+    },
+    {
+      "groupId": 20000515,
+      "matches": []
+    }
+  ]
+}

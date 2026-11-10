@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "scope": "mechanic-damage-buckets",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "eventSchema": "EVENT_SCHEMA.md#non-hero-mechanic-credits-v06",
+  "findings": [
+    {
+      "id": "meter.mechanic.lightning-barrier",
+      "status": "Confirmed",
+      "gameIds": [
+        130
+      ],
+      "gameIdNamespace": "Talent node",
+      "trigger": "Synchronous measured HP loss inside TryReflectRangedHitToAttacker",
+      "ownerId": null,
+      "compatibility": "Exact installed game build and catalog signature",
+      "evidence": [
+        {
+          "file": "research/attribution3-disassembly.json",
+          "class": "TalentSkillLightningBarrier130",
+          "function": "TryReflectRangedHitToAttacker",
+          "rva": "0x92e8c0"
+        },
+        {
+          "file": "research/mechanic-validation-1794274567300.ndjson"
+        }
+      ],
+      "conflicts": [
+        "Source mechanic is not a hero; no killer or reward ownership is inferred."
+      ]
+    },
+    {
+      "id": "meter.mechanic.poison-mist-defense",
+      "status": "Confirmed",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "gameIdNamespaces": [
+        "Talent node",
+        "BuffConfig"
+      ],
+      "ownerId": null,
+      "trigger": "New ownerless poison runtime created under talent 146; all active ownerless layers verified by weak identity; shared formula exactly reproduces game hero credits; accepted amount fits measured HP loss.",
+      "compatibility": "Windows x64 pinned game build; pointer-width IL2CPP weak handles; exact method signatures and instruction bytes.",
+      "evidence": [
+        {
+          "file": "research/poison-origin-disassembly.json",
+          "rva": "0x940350",
+          "function": "TryProcOnEnemyTick"
+        },
+        {
+          "file": "research/poison-credit-disassembly.json",
+          "rva": "0x69bca1",
+          "function": "RegisterBuffDamageToHero"
+        },
+        {
+          "file": "research/attribution2-disassembly.json",
+          "rvas": [
+            "0xa1039f",
+            "0xa10483",
+            "0xa10488"
+          ]
+        },
+        {
+          "file": "research/gchandle-api.json",
+          "rvas": [
+            "0x3d3ac0",
+            "0x392840",
+            "0x392780"
+          ]
+        },
+        {
+          "file": "research/mechanic-validation-1794274567300.ndjson"
+        }
+      ],
+      "amountBasis": "Native binary32 share decomposition of actual HP loss, not an additional direct damage event.",
+      "conflicts": [
+        "Only previously unknown poison ticks are enriched; existing non-null hero ownership is unchanged.",
+        "Pre-existing stacks and any unverified stack keep the ownerless contribution unknown.",
+        "Strict native-credit and floating-point checks can leave legitimate mechanic damage unknown.",
+        "No general assumption that all source-less poison is talent 146."
+      ]
+    }
+  ],
+  "validation": {
+    "file": "research/mechanic-validation-1794274567300.ndjson",
+    "damageEvents": 67618,
+    "totalBefore": 85415216849.16602,
+    "totalAfter": 85415216849.16602,
+    "heroBefore": 85359236484.04102,
+    "heroAfter": 85359236484.04102,
+    "unknownBefore": 55980365.125,
+    "unknownAfter": 35629223.578125,
+    "mechanicDamage": 20351141.546875,
+    "mechanics": [
+      {
+        "id": "poison-mist-defense",
+        "name": "Poison Mist Defense",
+        "damage": 20210341.546875,
+        "dps": 435511.3896218473,
+        "hits": 21,
+        "share": 0.00023661289278893087,
+        "ownerId": null,
+        "verified": true
+      },
+      {
+        "id": "lightning-barrier",
+        "name": "Lightning Barrier",
+        "damage": 140800,
+        "dps": 3034.090419329783,
+        "hits": 1,
+        "share": 0.0000016484182232849386,
+        "ownerId": null,
+        "verified": true
+      }
+    ],
+    "lossEvents": []
+  },
+  "knownExternalTestFailures": [
+    {
+      "findingId": "castle.live-archangel-registration",
+      "function": "PushCastleHpBonus",
+      "rva": "0x550510"
+    },
+    {
+      "findingId": "castle.live-archangel-registration",
+      "function": "ReleaseGlobalBonusContributions",
+      "rva": "0x5523b0"
+    },
+    {
+      "findingId": "castle.live-archangel-nonzero-eligibility",
+      "function": "PushCastleHpBonus",
+      "rva": "0x550510"
+    },
+    {
+      "findingId": "castle.live-archangel-nonzero-eligibility",
+      "function": "ReleaseGlobalBonusContributions",
+      "rva": "0x5523b0"
+    }
+  ],
+  "committed": false,
+  "commitReason": "No assigned Git branch or worktree supplied; local changes only.",
+  "checks": {
+    "targeted": {
+      "passed": 26,
+      "failed": 0,
+      "files": [
+        "tests/mechanic-damage.test.mjs",
+        "tests/poison-credit.test.mjs",
+        "tests/attribution.test.mjs"
+      ]
+    },
+    "historicalBenchmark": "passed exact original hash and totals",
+    "desktopSelfTest": "passed",
+    "fullSuiteSnapshot": {
+      "passed": 74,
+      "failed": 1,
+      "file": "research/mechanic-buckets-final-tests.txt",
+      "failure": "pre-existing native research evidence missing instructionRange; outside assigned scope"
+    }
+  },
+  "release": {
+    "path": "dist/LoD-Meter-0.6.0-win-x64-release",
+    "desktopShortcutUpdated": true,
+    "existingDataDirectoryPreserved": true
+  }
+}

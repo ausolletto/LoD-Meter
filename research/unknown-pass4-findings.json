@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "scope": "unknown-damage-pass4-native-poison-denominator",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "findings": [
+    {
+      "id": "poison.raw-group-equality",
+      "status": "Contradicted",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "claim": "The binary32 sum of grouped contributions must exactly equal the native raw-damage denominator.",
+      "evidence": [
+        {
+          "file": "research/native-functions.json",
+          "class": "ElementDebuffDamageRuntime",
+          "function": "ApplyStackSourceBonusesCore",
+          "rvas": [
+            "0xa10c37",
+            "0xa10d25"
+          ]
+        },
+        {
+          "file": "research/unknown-pass4-analysis.json"
+        },
+        {
+          "file": "samples/poison-native-denominator.ndjson"
+        }
+      ],
+      "explanation": "Native aggregate and per-source groups accumulate in different addition orders. Binary32 addition is not associative; direct capture shows distinct totals with exact native hero-credit agreement."
+    },
+    {
+      "id": "poison.authoritative-native-denominator",
+      "status": "Confirmed",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "trigger": "Existing full runtime provenance and exact native credit checks pass; only grouped-sum equality previously rejected the component.",
+      "compatibility": [
+        "Pinned Windows x64 binary and metadata",
+        "Existing signature and instruction-byte guards",
+        "No overlapping collector hooks at guarded sites"
+      ],
+      "evidence": [
+        {
+          "file": "research/poison-credit-disassembly.json",
+          "rva": "0x69bca1",
+          "function": "RegisterBuffDamageToHero",
+          "note": "Saved native denominator and actual HP return"
+        },
+        {
+          "file": "research/attribution2-disassembly.json",
+          "rvas": [
+            "0xa10483",
+            "0xa10488"
+          ],
+          "note": "Native division and multiplication for a credited share"
+        },
+        {
+          "file": "research/unknown-pass4-validation-1794275482630.ndjson"
+        }
+      ],
+      "formula": "binary32(binary32(captured contribution / captured native denominator) * native actual HP return)",
+      "preservedRequirements": [
+        "Every ownerless runtime has verified talent-146 creation provenance",
+        "All known hero shares exactly reproduce game credits",
+        "Actual HP return equals measured hit",
+        "Combined assigned amounts cannot exceed measured HP loss",
+        "No normalization or reassignment to a hero"
+      ],
+      "knownConflicts": [
+        "Some reconstructed mechanic shares still exceed the HP-loss remainder by binary32 rounding; they remain unknown.",
+        "Pre-existing or unproven stacks remain unknown."
+      ]
+    }
+  ],
+  "validation": {
+    "file": "research/unknown-pass4-validation-1794275482630.ndjson",
+    "damageEvents": 80182,
+    "totalBefore": 113721835332.59375,
+    "totalAfter": 113721835332.59375,
+    "heroBefore": 113679198376.47656,
+    "heroAfter": 113679198376.47656,
+    "unknownBefore": 32076746.890625,
+    "unknownAfter": 22750802.359375,
+    "mechanicBefore": 10560209.2265625,
+    "mechanicAfter": 19886153.7578125,
+    "additionalMechanicDamage": 9325944.53125,
+    "additionalHits": 14,
+    "lossEvents": []
+  },
+  "git": {
+    "committed": false,
+    "reason": "No assigned branch or worktree provided."
+  },
+  "checks": {
+    "focused": {
+      "passed": 28,
+      "failed": 0,
+      "log": "research/unknown-pass4-focused-tests.txt"
+    },
+    "historicalBenchmark": "passed exact original hash and totals",
+    "desktopSelfTest": "passed",
+    "broaderRun": {
+      "passed": 98,
+      "failed": 2,
+      "log": "research/unknown-pass4-final-tests.txt",
+      "outOfScopeFailures": [
+        "research/hr01-session-20261110/observe-flame-test.mjs was automatically discovered by node --test and failed",
+        "tests/mechanics.test.mjs: existing native research evidence missing instructionRange"
+      ]
+    }
+  },
+  "delivery": {
+    "updatedFile": "dist/LoD-Meter-0.6.0-win-x64-release/app/attribution-hooks.js",
+    "previousPackagedFileBackedUp": true,
+    "activeGameSavesModified": false,
+    "existingCapturesModified": false
+  }
+}

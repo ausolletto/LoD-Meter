@@ -1,0 +1,104 @@
+diff --git a/research/terminal-stage-diagnostic.mjs b/research/terminal-stage-diagnostic.mjs
+new file mode 100644
+--- /dev/null
++++ b/research/terminal-stage-diagnostic.mjs
+@@ -0,0 +1,56 @@
++// Proposed HR02 research integration only. Not imported by production.
++// Native prepared/stage amounts are inputs; this is never independent team DPS.
++const f = Math.fround;
++export const BUILD_HASH = '0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069';
++
++export function clampPositiveDamage(x) {
++  if (!Number.isFinite(x)) throw new TypeError('Finite native float required');
++  x = f(x);
++  return x > 0 ? Math.max(1, x) : x;
++}
++
++// Models only the bounded resolver tail AFTER ModifyIncomingDamage.
++// eligible must be an observed branch decision, never guessed from a ratio,
++// owner label, missing field, or config description. Percent points must be the
++// actual resolved native parameter, not an assumed fallback or raw config unit.
++export function predictResolverTail(input) {
++  const missing = [];
++  if (input?.buildHash !== BUILD_HASH) missing.push('matching buildHash');
++  if (!Number.isFinite(input?.afterVulnerability)) missing.push('afterVulnerability');
++  for (const key of ['deathGaze', 'frozen']) {
++    const branch = input?.[key];
++    if (typeof branch?.eligible !== 'boolean') missing.push(`${key}.eligible`);
++    if (branch?.eligible && !Number.isFinite(branch.percentPoints)) missing.push(`${key}.percentPoints`);
++  }
++  if (missing.length) return {status:'incomplete', missing, prediction:null};
++  let amount = f(input.afterVulnerability);
++  const apply = (value, points) => f(value * f(1 + f(f(points) / 100)));
++  if (amount > 0 && input.deathGaze.eligible && input.deathGaze.percentPoints > 0)
++    amount = apply(amount, input.deathGaze.percentPoints);
++  amount = clampPositiveDamage(amount);
++  if (amount > 0 && input.frozen.eligible && input.frozen.percentPoints > 0)
++    amount = apply(amount, input.frozen.percentPoints);
++  return {status:'computed-from-native-stage-inputs', prediction:amount,
++    scope:'resolver tail only; excludes PreparedHit prefix, flying stage and post-resolver stages',
++    independentDps:false};
++}
++
++// Compare against immediate native HP-write operands. Whole hit entry HP is
++// unsuitable here because nested same-target operations can intervene.
++export function auditHpWrite({before, requested, after}) {
++  if (![before,requested,after].every(Number.isFinite))
++    return {status:'incomplete', missing:['finite before/requested/after'], prediction:null};
++  const expectedAfter = Math.max(0, f(f(before) - f(requested)));
++  return {status:expectedAfter === after ? 'matched-native-hp-write' : 'mismatched-native-hp-write',
++    expectedAfter, actualAfter:after, delta:Math.max(0,before)-Math.max(0,after), independentDps:false};
++}
++
++export function classifyArchivedPair(pair) {
++  return {pairId:pair.pairId, sourceLocators:pair.sourceLocators,
++    recorded:{source:pair.source,element:pair.element,ownerId:pair.ownerId},
++    prepared:{element:pair.preparedElement,ownerId:pair.preparedEvent.ownerId,damage:pair.preparedEvent.damage},
++    nearestHookedCallerScope:pair.callerScope, immediateCallerReturnRva:pair.immediateCallerReturnRva,
++    legacyDiagnostic:pair.prediction, terminalStageStatus:'incomplete',
++    missing:['native hit ID','actual terminal request','branch inputs','immediate HP-write operands'],
++    optimizerEligible:false, independentDps:false};
++}
+diff --git a/tests/terminal-stage-diagnostic.test.mjs b/tests/terminal-stage-diagnostic.test.mjs
+new file mode 100644
+--- /dev/null
++++ b/tests/terminal-stage-diagnostic.test.mjs
+@@ -0,0 +1,38 @@
++import test from 'node:test';
++import assert from 'node:assert/strict';
++import fs from 'node:fs';
++import {BUILD_HASH, clampPositiveDamage, predictResolverTail, auditHpWrite, classifyArchivedPair} from '../research/terminal-stage-diagnostic.mjs';
++
++test('native positive-only minimum preserves zero and negative values', () => {
++  assert.equal(clampPositiveDamage(0),0);
++  assert.equal(clampPositiveDamage(-5),-5);
++  assert.equal(clampPositiveDamage(.25),1);
++});
++test('missing or incompatible branch inputs never silently become identity', () => {
++  assert.equal(predictResolverTail({afterVulnerability:10}).status,'incomplete');
++  assert.equal(predictResolverTail({buildHash:BUILD_HASH,afterVulnerability:10,deathGaze:{eligible:true},frozen:{eligible:false}}).status,'incomplete');
++});
++test('Death Gaze and frozen are conditional and ordered around the positive clamp', () => {
++  const x={buildHash:BUILD_HASH,afterVulnerability:.25,deathGaze:{eligible:true,percentPoints:100},frozen:{eligible:true,percentPoints:20}};
++  assert.equal(predictResolverTail(x).prediction,Math.fround(1.2));
++  assert.equal(predictResolverTail({...x,afterVulnerability:100}).prediction,Math.fround(200*Math.fround(1.2)));
++  assert.equal(predictResolverTail({...x,afterVulnerability:100,deathGaze:{eligible:false},frozen:{eligible:false}}).prediction,100);
++});
++test('HP-write validation distinguishes float32 subtraction from real arithmetic', () => {
++  assert.equal(auditHpWrite({before:74013224,requested:267211.96875,after:73746016}).status,'matched-native-hp-write');
++  assert.equal(auditHpWrite({before:10,requested:20,after:0}).delta,10);
++  assert.equal(auditHpWrite({before:10,requested:2,after:7}).status,'mismatched-native-hp-write');
++});
++
++// Fixture test runs only when the existing HR02 archive is available beside the
++// proposal. The add-file patch's synthetic tests remain standalone after review.
++const fixture=new URL('../../../hr02-evidence/pairs.ndjson',import.meta.url);
++test('all historical matches and failures retain uncertainty and provenance', {skip:!fs.existsSync(fixture)},()=>{
++  const pairs=fs.readFileSync(fixture,'utf8').trim().split(/\r?\n/).map(JSON.parse);
++  const rows=pairs.map(classifyArchivedPair);
++  assert.equal(rows.length,12103);
++  assert.equal(rows.filter(r=>r.legacyDiagnostic.matched).length,9958);
++  assert.equal(rows.filter(r=>!r.legacyDiagnostic.matched).length,2145);
++  assert.ok(rows.every(r=>!r.optimizerEligible&&r.terminalStageStatus==='incomplete'));
++  assert.equal(rows.find(r=>r.pairId==='1794270232302:1803').prepared.element,null);
++});
