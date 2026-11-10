@@ -30,7 +30,7 @@ $runtime = New-Item -ItemType Directory -Path (Join-Path $destination 'runtime')
 $notices = New-Item -ItemType Directory -Path (Join-Path $destination 'licenses')
 $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
- 'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs',
+ 'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
  'simulator.mjs','combat-mechanics.mjs','castle-mechanics.mjs','mechanics.mjs','mechanics-database.json','predict.mjs','prepare-model.mjs','desktop-check.mjs',
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
@@ -44,7 +44,7 @@ Copy-Item -LiteralPath $nodeLicense -Destination (Join-Path $notices.FullName 'n
 Copy-Item -LiteralPath (Join-Path $projectRoot 'licenses\frida-LGPL-2.0.txt'),(Join-Path $projectRoot 'licenses\frida-WxWindows-exception.txt') -Destination $notices.FullName
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'THIRD_PARTY_NOTICES.md'),(Join-Path $PSScriptRoot 'PORTABLE_README.txt') -Destination $destination
 $executable = Join-Path $destination 'LoD Meter.exe'
-& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs')
+& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs') (Join-Path $PSScriptRoot 'FarmingReports.cs')
 if ($LASTEXITCODE -ne 0) { throw 'Desktop compilation failed.' }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LoD Meter.exe.config') -Destination $destination
 # Run with PATH stripped to prove the bundled runtime resolves independently.

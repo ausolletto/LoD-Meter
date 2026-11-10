@@ -1,0 +1,180 @@
+{
+  "status": "native-reward-capture-unverified-disabled",
+  "researchCommit": "bc353ab5900b3c27728287ebe995c67195df009c",
+  "catalogFile": "research/native-catalog.json",
+  "disassemblyFile": "research/native-functions.json",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "methods": [
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x57bfc0",
+      "name": "GrantCowStageKillRewardOnce",
+      "parameters": [],
+      "returns": "System.Void"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x571a70",
+      "name": "CoGrantRewardsDeferred",
+      "parameters": [],
+      "returns": "System.Collections.IEnumerator"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x57c4c0",
+      "name": "GrantGoldRewards",
+      "parameters": [],
+      "returns": "System.Void"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x57cb80",
+      "name": "GrantGreedyGiftReward",
+      "parameters": [],
+      "returns": "System.Void"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x57c100",
+      "name": "GrantExpRewards",
+      "parameters": [],
+      "returns": "System.Void"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x56d8e0",
+      "name": "ApplyGoldGainBuffToReward",
+      "parameters": [
+        {
+          "name": "baseGold",
+          "type": "System.Int64"
+        }
+      ],
+      "returns": "System.Int64"
+    },
+    {
+      "class": "SimpleEnemy",
+      "rva": "0x57a480",
+      "name": "GetGoldRewardPreview",
+      "parameters": [],
+      "returns": "System.Int64"
+    },
+    {
+      "class": "WaveSpawner",
+      "rva": "0x5f5540",
+      "name": "SpawnOtherverseVictoryDiamondDrops",
+      "parameters": [
+        {
+          "name": "diamondCount",
+          "type": "System.Int32"
+        }
+      ],
+      "returns": "System.Void"
+    },
+    {
+      "class": "WaveSpawner",
+      "rva": "0x5ea460",
+      "name": "CoSpawnOtherverseVictoryDiamondDrops",
+      "parameters": [
+        {
+          "name": "diamondCount",
+          "type": "System.Int32"
+        }
+      ],
+      "returns": "System.Collections.IEnumerator"
+    },
+    {
+      "class": "WaveSpawner",
+      "rva": "0x5ee8e0",
+      "name": "GrantMainlineVictoryDiamondReward",
+      "parameters": [],
+      "returns": "System.Void"
+    },
+    {
+      "class": "WaveSpawner",
+      "rva": "0x5f1160",
+      "name": "OnVictoryDiamondArrived",
+      "parameters": [
+        {
+          "name": "drop",
+          "type": "CoinDrop"
+        }
+      ],
+      "returns": "System.Void"
+    },
+    {
+      "class": "WaveSpawner",
+      "rva": "0x5eee80",
+      "name": "GrantVictoryDiamondNow",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "System.Int32"
+        }
+      ],
+      "returns": "System.Void"
+    },
+    {
+      "class": "DamageNumberManager",
+      "rva": "0x6a3050",
+      "name": "ShowDiamondGain",
+      "parameters": [
+        {
+          "name": "delta",
+          "type": "System.Int64"
+        },
+        {
+          "name": "worldPos",
+          "type": "UnityEngine.Vector3"
+        }
+      ],
+      "returns": "System.Void"
+    },
+    {
+      "class": "DiamondGainVisualUtil",
+      "rva": "0x7ca7b0",
+      "name": "BeginBatchCastleGainEffect",
+      "parameters": [
+        {
+          "name": "total",
+          "type": "System.Int32"
+        }
+      ],
+      "returns": "System.Void"
+    },
+    {
+      "class": "DiamondGainVisualUtil",
+      "rva": "0x7caa10",
+      "name": "NotifyBatchGranted",
+      "parameters": [
+        {
+          "name": "count",
+          "type": "System.Int32"
+        }
+      ],
+      "returns": "System.Void"
+    }
+  ],
+  "verifiedCallEdges": [
+    {
+      "from": "WaveSpawner.OnVictoryDiamondArrived",
+      "at": "0x5f1163",
+      "observation": "edx=1; tail jump at 0x5f1168 to GrantVictoryDiamondNow (0x5eee80)"
+    },
+    {
+      "from": "WaveSpawner.GrantVictoryDiamondNow",
+      "at": "0x5eef00",
+      "observation": "calls unresolved 0x7297e0; tests returned eax > 0 at 0x5eef07 before NotifyBatchGranted at 0x5eef3e; do not treat input count as actual award"
+    }
+  ],
+  "unresolved": [
+    "Terminal mutation signature/return semantics and resource mapping for 0x7297e0 and 0x729e60",
+    "Actual Gold and EXP terminal amount types and success semantics",
+    "Living-boss Rift awards and mode IDs (HR09 explicitly unverified)",
+    "Treasure Realm terminal reward/context mapping",
+    "Authoritative pause events and deferred drop provenance"
+  ]
+}

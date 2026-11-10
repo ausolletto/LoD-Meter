@@ -8,7 +8,7 @@ if not exist "%CSC%" (
   pause
   exit /b 1
 )
-"%CSC%" /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 /out:"LoD_Meter.exe" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll "LoDMeter.cs" "PortableRuntime.cs" "ReferenceReports.cs" > "build.log" 2>&1
+"%CSC%" /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 /out:"LoD_Meter.exe" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll "LoDMeter.cs" "PortableRuntime.cs" "ReferenceReports.cs" "FarmingReports.cs" > "build.log" 2>&1
 if errorlevel 1 (
   type "build.log"
   pause

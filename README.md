@@ -66,3 +66,19 @@ The user supplied a LoD Stats screenshot showing final-hit kills, session share,
 
 ## First live bridge (runtime verification pending)
 Discovery completed on the local installed Frida version 17.26.2. Start with node capture.mjs while the game runs. The host verifies both GameAssembly and metadata hashes against runtime-catalog.json, attaches the observational live-agent.js, journals events and feeds the viewer. Ctrl+C detaches. No save or targeting edits. Damage is observed positive HP loss in ProcessIncomingDamageHit, excluding nested same-target losses; death credit uses _lethalDamageAttacker mapped through StatOwnerHeroId. Enemy pointer, spawn serial and observed OnEnable generation form lifetime IDs. These measurements need a live comparison against the game report. Kill Gold reward ownership is not proved by lethal-attacker credit. Proc checks and synchronous damage-producing calls are separate; delayed proc effects, summon ownership edge cases and recovery are not fully covered. No old absolute function offsets are used.
+
+## Live Farming Tracker
+
+The Farming desktop tab adds Gold/min, Diamonds/min and EXP/min, session totals,
+rolling 1-minute/5-minute rates, source breakdowns and selectable hourly projection
+bases. It fits the existing compact mode and uses the same recorded events and
+replay engine as DPS. Unsupported resources display **Unavailable**; historical
+recordings do not acquire invented rewards.
+
+**Native reward capture is not yet verified and stays disabled.** The IL2CPP
+investigation found grant/drop candidates but not a fully verified terminal award
+stream for all three resources. Rift non-lethal diamond awards and Treasure Realm
+source mapping remain unresolved. No new live interceptors or hash bypass are
+installed. See [reward evidence and local validation](docs/FARMING_CAPTURE_VALIDATION.md)
+for precise findings, event contracts, pause/session policy and required local
+runtime checks. Synthetic tests and Windows UI self-tests are not game results.
