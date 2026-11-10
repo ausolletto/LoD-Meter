@@ -38,6 +38,11 @@ $assets = @(
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
 )
 foreach ($asset in $assets) { Copy-Item -LiteralPath (Join-Path $projectRoot $asset) -Destination $app.FullName }
+New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase51') -Force | Out-Null
+New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase5') -Force | Out-Null
+foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs','analyze.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\phase51\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\phase51') }
+Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase5\observation-bridge.mjs') -Destination (Join-Path $app.FullName 'research\phase5')
+Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') -Destination (Join-Path $destination 'RESEARCH_TEST.md')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null
 Copy-Item -LiteralPath (Join-Path $projectRoot 'samples\combat-first-200-events.ndjson'),(Join-Path $projectRoot 'samples\rift-profit-synthetic.ndjson') -Destination (Join-Path $app.FullName 'samples')
@@ -53,6 +58,8 @@ Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LoD Meter.exe.config') -Destina
 # Run with PATH stripped to prove the bundled runtime resolves independently.
 $smoke = Start-Process -FilePath $executable -ArgumentList @('--self-test',('"'+(Join-Path $destination 'validation.json')+'"')) -WindowStyle Hidden -Wait -PassThru
 if ($smoke.ExitCode -ne 0) { throw 'Packaged application self-test failed; inspect validation.json.' }
+& (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\phase51\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'research-validation.json') -Encoding utf8
+if ($LASTEXITCODE -ne 0) { throw 'Packaged offline research-host self-test failed.' }
 $frida = Get-Content -LiteralPath (Join-Path $projectRoot 'node_modules\frida\package.json') -Raw | ConvertFrom-Json
 $build = @{version=$version;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
 $build | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $destination 'build-info.json') -Encoding utf8

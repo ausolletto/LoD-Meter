@@ -1,0 +1,124 @@
+{
+  "sessionId": "6f2b91a8-d356-4db0-8d94-2ab4939d0d51",
+  "output": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\phase51-research-20261110\\dist\\LoD-Meter-phase51-research-win-x64-v3\\Data\\phase51-6f2b91a8-d356-4db0-8d94-2ab4939d0d51",
+  "seconds": 60,
+  "maxEvents": 150000,
+  "maxEvidence": 10000,
+  "guardRanges": 1497,
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "agentSha256": "330801983e906fabe10ccb6ab306da8988679356a19ab4d6ac0350acf7fea436",
+  "hooks": [
+    {
+      "class": "CombatDamagePipeline",
+      "name": "Commit",
+      "rva": "0xcd60c0",
+      "parameters": [
+        "CombatDamagePipeline.PreparedHit&"
+      ],
+      "returns": "System.Single",
+      "static": true
+    },
+    {
+      "class": "BackpackManager",
+      "name": "Add",
+      "rva": "0x7297e0",
+      "parameters": [
+        "System.String",
+        "System.Int32",
+        "System.Random",
+        "System.Boolean"
+      ],
+      "returns": "System.Int32",
+      "static": false
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddInternal",
+      "rva": "0x728880",
+      "parameters": [
+        "System.String",
+        "System.Int32",
+        "System.Random",
+        "System.Boolean",
+        "System.Boolean"
+      ],
+      "returns": "System.Int32",
+      "static": false
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddStackableItem",
+      "rva": "0x729710",
+      "parameters": [
+        "System.String",
+        "System.Int64"
+      ],
+      "returns": "System.Int64",
+      "static": false
+    },
+    {
+      "class": "CoinGrantUtil",
+      "name": "FlushPendingCoinGoldInternal",
+      "rva": "0x7c9e00",
+      "parameters": [],
+      "returns": "System.Void",
+      "static": true
+    },
+    {
+      "class": "CoinDrop",
+      "name": "GrantAndRecycle",
+      "rva": "0x7c7a20",
+      "parameters": [],
+      "returns": "System.Void",
+      "static": false
+    },
+    {
+      "class": "WarehouseData",
+      "name": "AllowedGain",
+      "rva": "0x629720",
+      "parameters": [
+        "System.Int64",
+        "System.Int64"
+      ],
+      "returns": "System.Int64",
+      "static": true
+    },
+    {
+      "class": "UIEventHandeler",
+      "name": "CallGoldChangedEvent",
+      "rva": "0x68d500",
+      "parameters": [
+        "System.Int64"
+      ],
+      "returns": "System.Void",
+      "static": true
+    },
+    {
+      "class": "TalentRewardBonusRuntime",
+      "name": "ApplyInboundGold",
+      "rva": "0xc8cc20",
+      "parameters": [
+        "System.Int64",
+        "System.String"
+      ],
+      "returns": "System.Int64",
+      "static": true
+    },
+    {
+      "class": "CowStageManager",
+      "name": "TryStageCowCombatGold",
+      "rva": "0x6969d0",
+      "parameters": [
+        "SimpleEnemy",
+        "System.Int32"
+      ],
+      "returns": "System.Boolean",
+      "static": true
+    }
+  ],
+  "productionEnabled": false,
+  "gameAttached": false
+}

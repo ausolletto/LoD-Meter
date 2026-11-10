@@ -1,0 +1,91 @@
+{
+  "base": "b275364db4b1850ca6707cb3e6e87a458002826f",
+  "preserved": [
+    {
+      "file": "live-agent.js",
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "parentSha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "file": "attribution-hooks.js",
+      "sha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d",
+      "parentSha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d"
+    },
+    {
+      "file": "recovery-hooks.js",
+      "sha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+      "parentSha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562"
+    },
+    {
+      "file": "defense-agent.js",
+      "sha256": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86",
+      "parentSha256": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86"
+    },
+    {
+      "file": "capture.mjs",
+      "sha256": "ee90850132207a0773b09680720bb6400c7bc3f6cc9779abeaf70771f3adfcd2",
+      "parentSha256": "ee90850132207a0773b09680720bb6400c7bc3f6cc9779abeaf70771f3adfcd2"
+    },
+    {
+      "file": "capture-lifecycle.mjs",
+      "sha256": "c0445c6ce4837b59fd3b827cfa1575e7cf0a331545cd01ef36f37e5c4e839f4e",
+      "parentSha256": "c0445c6ce4837b59fd3b827cfa1575e7cf0a331545cd01ef36f37e5c4e839f4e"
+    },
+    {
+      "file": "target-guard.mjs",
+      "sha256": "e337e8dc9dcdeba3a0153d1899a78bcb21e87b99093b57577eae8fc540e612cc",
+      "parentSha256": "e337e8dc9dcdeba3a0153d1899a78bcb21e87b99093b57577eae8fc540e612cc"
+    },
+    {
+      "file": "journal.mjs",
+      "sha256": "fb972217c7772b6ad2b98d6132e9c51642738c2e37b9e775eba983d2735bf5ad",
+      "parentSha256": "fb972217c7772b6ad2b98d6132e9c51642738c2e37b9e775eba983d2735bf5ad"
+    },
+    {
+      "file": "engine.mjs",
+      "sha256": "2c12d008b43f935e5ac8cce36aac53fbf721e745c6a4c9d24b84074d55ce69fe",
+      "parentSha256": "2c12d008b43f935e5ac8cce36aac53fbf721e745c6a4c9d24b84074d55ce69fe"
+    },
+    {
+      "file": "engine-base.mjs",
+      "sha256": "95019ef8c6251defc7854ad50756279f7bd1eb8c1ccf67946afc2514987f92d9",
+      "parentSha256": "95019ef8c6251defc7854ad50756279f7bd1eb8c1ccf67946afc2514987f92d9"
+    },
+    {
+      "file": "meter.mjs",
+      "sha256": "70f1c5184678d478d5a24ab9d14b061543b4a3545ef6677be1d0045710e48111",
+      "parentSha256": "70f1c5184678d478d5a24ab9d14b061543b4a3545ef6677be1d0045710e48111"
+    },
+    {
+      "file": "telemetry.mjs",
+      "sha256": "1bf66abbcef014f24f9e72e6ebde50b38000838ff24593e6e026423de0eb7cc4",
+      "parentSha256": "1bf66abbcef014f24f9e72e6ebde50b38000838ff24593e6e026423de0eb7cc4"
+    },
+    {
+      "file": "rift-profit.mjs",
+      "sha256": "39c52763f8da924bbd8e27577ac7f49ff54ca01f4a7d82f4e40344548ba9fb87",
+      "parentSha256": "39c52763f8da924bbd8e27577ac7f49ff54ca01f4a7d82f4e40344548ba9fb87"
+    },
+    {
+      "file": "recording.mjs",
+      "sha256": "4558b54971855eb448f0356e6d46fd69e6bbf1063795c1b8938e2e77e0e131a3",
+      "parentSha256": "4558b54971855eb448f0356e6d46fd69e6bbf1063795c1b8938e2e77e0e131a3"
+    },
+    {
+      "file": "Desktop/LoDMeter.cs",
+      "sha256": "8ebc773874eb85df6cbf998e4332301611ef97711bb09f330e37926bd2d95671",
+      "parentSha256": "8ebc773874eb85df6cbf998e4332301611ef97711bb09f330e37926bd2d95671"
+    },
+    {
+      "file": "package.json",
+      "sha256": "0bad314d336b3550049288f4def014abf7f31bfa384e9c88dfee5145d2c180e6",
+      "parentSha256": "0bad314d336b3550049288f4def014abf7f31bfa384e9c88dfee5145d2c180e6"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "62e660e3bc3f82389bd68088b7fef16679e7ba6d14b9811c2bf1759e8308e6dc",
+      "parentSha256": "62e660e3bc3f82389bd68088b7fef16679e7ba6d14b9811c2bf1759e8308e6dc"
+    }
+  ],
+  "gameAttached": false
+}
