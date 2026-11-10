@@ -22,9 +22,10 @@ replayable. Historical `events.ndjson` may include multiple deliveries/recording
 
 Control events (`pause`, `encounter`, `vitals`) must arrive in timestamp order.
 The current live agent emits damage, deaths, proc observations, capabilities and
-losses. It **does not yet emit** rewards, recovery, explicit pauses, encounters or
-vitals. Their aggregation support is ready for verified future adapters; the UI
-shows null/unavailable until evidence is captured.
+losses. Optional terminal recovery hooks and Castle defense sampling add their
+observations when bindings match. It does not yet emit rewards, explicit pauses,
+encounters or vitals. Their aggregation support is ready for verified future
+adapters; the UI shows null/unavailable until evidence is captured.
 
 `duration` excludes explicitly recorded pause intervals; `wallDuration` preserves
 elapsed capture time. Historical captures without pause events preserve their
@@ -37,3 +38,30 @@ Optional synchronous attribution hooks use catalog-checked signatures. Summon
 `ApplyHit` supplies its explicit HeroUnit owner; status hooks supply a buff/source
 label without inventing a root owner. Conflicting owner contexts retain unknown
 ownership and record both candidates. Original records are never rewritten.
+
+## Reference-style reports and defense sampling
+
+Snapshots include per-unit `damageShare`, `averageHit`, `sources` and `elements`.
+Each source/element row includes measured damage, hit count, average hit, DPS and
+unit/session shares. Unknown source labels remain unknown; no projectile, death
+burst or passive subtype is inferred from a unit name. Crit rate uses only hits
+with an observed boolean crit flag.
+
+`procReports` groups existing observations by effect and unit. Its `damageCalls`
+are confirmed synchronous damage-producing calls; checks are not CC attempts or
+landing outcomes. Their `landingRate` is always null.
+
+Optional `control` events require `effect`, `attemptConfirmed:true`, and an
+`outcome` of `landed`, `immune`, `failed` or `unknown`; `count` defaults to one and
+must be positive. Unknown outcomes make the landing percentage unavailable.
+The current collector does not emit these control-outcome events. False proc
+returns or a lack of damage do not prove immunity.
+
+`defense` is an observational Castle stat snapshot with `generalPoints`,
+`bossPoints`, `meleePoints`, `rangedPoints`, `generalRate`, `bossRate` and
+`bossCombinedRate`. An optional sampler reads discovered Castle bonus fields and
+calls the installed game's pure mitigation helper. Build hashes and value-type
+layout are checked. Missing bindings leave defense unavailable. Existing captures
+without this event have `defense:null`; current save values are never backfilled.
+The combined field describes the general and boss stat layers, before other
+incoming-damage effects. Ranged/melee DR does not add another layer against bosses.

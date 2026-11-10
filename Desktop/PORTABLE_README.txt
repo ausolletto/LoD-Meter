@@ -1,4 +1,4 @@
-LoD Meter 0.4.0 - portable Windows x64 app
+LoD Meter 0.5.0 - portable Windows x64 app
 
 1. Extract the entire ZIP into a writable folder. Keep app/ and runtime/ beside the EXE.
 2. Double-click LoD Meter.exe. No terminal, npm, or separately installed Node is needed.
@@ -21,3 +21,13 @@ For errors, see Data/desktop-capture.log.
 Damage is measured enemy HP loss. Unknown ownership stays uncredited. Missing crit,
 recovery, rewards and Rift telemetry remain unavailable. Optional attribution hooks
 are experimental; the portable package does not complete the combat simulator.
+
+Refined reports: Breakdown expands unit damage into source or element rows with
+share, hits, average hit and DPS. Effects groups observed calls by effect and unit.
+CC landing/immunity percentages require verified outcome events and remain unavailable
+until captured. Boss & defense shows sampled General/Boss DR and their combined
+stat-layer reduction. Compact and Always on top provide a smaller floating view.
+
+To reuse an existing recordings/settings folder, launch with:
+  "LoD Meter.exe" --data-dir "C:\path\to\existing\Data"
+The desktop shortcut can carry this argument when updating versions.

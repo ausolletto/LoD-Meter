@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Drawing;
 using System.IO;
+using System.Linq;
 using System.Net;
 using System.Net.Sockets;
 using System.Threading.Tasks;
@@ -35,6 +36,21 @@ namespace LoDMeter {
      if(Num(Get(window.state,"totalDamage"))!=211815796||window.damageGrid.Rows.Count!=11)throw new InvalidOperationException("Packaged replay or desktop damage binding did not match the real-event excerpt.");
      if(Get(window.state,"hpRestored")!=null||Get(window.state,"mpRestored")!=null)throw new InvalidOperationException("Unavailable recovery was incorrectly displayed as a measurement.");
      report["nativeReplayDamage"]=Get(window.state,"totalDamage");report["nativeReplayUnitRows"]=window.damageGrid.Rows.Count;
+     if(window.damageReport.Nodes.Count!=11||window.damageReport.Nodes.Cast<TreeNode>().Any(n=>n.Nodes.Count==0))throw new InvalidOperationException("Damage source report is incomplete.");
+     window.damageGrouping.SelectedIndex=1;
+     if(window.damageReport.Nodes.Cast<TreeNode>().Any(n=>n.Nodes.Count==0))throw new InvalidOperationException("Damage element report is incomplete.");
+     window.damageGrouping.SelectedIndex=0;window.effectGrouping.SelectedIndex=1;
+     if(!window.effectReportSummary.Text.Contains("not been captured"))throw new InvalidOperationException("Missing CC evidence was not shown as unavailable.");
+     window.compactToggle.Checked=true;window.compactToggle.Checked=false;
+     report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
+     if(Environment.GetEnvironmentVariable("LOD_RENDER_PREVIEW")=="1"){
+      var previewRecording=Environment.GetEnvironmentVariable("LOD_RENDER_RECORDING");if(!String.IsNullOrEmpty(previewRecording)){window.state=window.ReadReplayFile(previewRecording).GetAwaiter().GetResult();window.replayName=Path.GetFileName(previewRecording);window.Render();}
+      window.StartPosition=FormStartPosition.Manual;window.Location=new Point(-32000,-32000);window.ShowInTaskbar=false;window.Show();window.timer.Stop();Application.DoEvents();
+      window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"breakdown-preview.png"));
+      window.effectGrouping.SelectedIndex=0;window.ExportReportPreview("Effects",Path.Combine(Path.GetDirectoryName(reportFile),"effects-preview.png"));
+      window.ExportReportPreview("Boss & defense",Path.Combine(Path.GetDirectoryName(reportFile),"boss-preview.png"));
+      window.compactToggle.Checked=true;window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"compact-preview.png"));
+     }
      report["nativeWindowConstructed"]=true;report["bundledNodeResolved"]=true;report["systemNodeRequired"]=false;report["gameAttached"]=false;report["passed"]=true;
      File.WriteAllText(reportFile,window.json.Serialize(report));
     }
@@ -56,11 +72,11 @@ namespace LoDMeter {
   Control BuildPortableControls() {
    var row=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=5,Padding=new Padding(0,6,0,6) };
    row.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
-   foreach(var width in new []{100,145,145,10})row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,width));
+   foreach(var width in new []{120,165,155,10})row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,width));
    gamePath=new TextBox { Dock=DockStyle.Fill,ReadOnly=true,BackColor=panel,ForeColor=text,BorderStyle=BorderStyle.FixedSingle,AccessibleName="Game installation folder" };
-   browseButton=Button("Game folder…");browseButton.Width=96;browseButton.Click+=(s,e)=>ChooseGameFolder();
-   replayButton=Button("Replay recording…");replayButton.Width=140;replayButton.Click+=async(s,e)=>await ChooseReplay();
-   recordingsButton=Button("Open recordings");recordingsButton.Width=140;recordingsButton.Click+=(s,e)=>Process.Start(new ProcessStartInfo {FileName=dataRoot,UseShellExecute=true});
+   browseButton=Button("Game folder");browseButton.Width=110;browseButton.Click+=(s,e)=>ChooseGameFolder();
+   replayButton=Button("Replay recording…");replayButton.Width=155;replayButton.Click+=async(s,e)=>await ChooseReplay();
+   recordingsButton=Button("Open recordings");recordingsButton.Width=145;recordingsButton.Click+=(s,e)=>Process.Start(new ProcessStartInfo {FileName=dataRoot,UseShellExecute=true});
    row.Controls.Add(gamePath,0,0);row.Controls.Add(browseButton,1,0);row.Controls.Add(replayButton,2,0);row.Controls.Add(recordingsButton,3,0);
    return row;
   }
