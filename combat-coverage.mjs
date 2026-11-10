@@ -3,6 +3,7 @@ import {damageParts} from './engine-base.mjs';
 const routes=new Set(['normal','bonus','skill','summon','dot','proc','unknown']);
 const procSources=new Set(['lightning-chain','感电·闪电链','武器技能','High Voltage Field','Chain Thunder check','Rapid Fire','Automaton Core','Earthshatter','Fortress Strike','Ice Explosion','Frost Nova','Dart','Meteor','Overcharged Core chain','Lightning chain','lightning-barrier-reflect']);
 const skillSources=new Set(['captain-fixed-skill','absolute-zero-execute','turret-impact']);
+export function unknownKillReason(e){const d=e.killDiagnostic;return d?.contract==='combat-terminal-v1'&&d.verified===true&&d.sessionId===e.sessionId&&d.enemyLifeId===e.enemyLifeId&&['null-native-lethal-attacker','non-hero-native-attacker','native-attacker-class-unverified','hero-id-unresolved','lethal-pointer-not-observed','conflicting-native-owner-evidence','mapped-source-without-confirmed-kill-credit'].includes(d.reason)?d.reason:e.creditBasis?.includes('_lethalDamageAttacker')?'lethal-attacker-unresolved':'no-confirmed-native-kill-owner';}
 export function damageRoute(e){
  if(routes.has(e.hitRoute)&&e.hitId&&e.attackId)return {route:e.hitRoute,basis:'Recorded correlated hit route'};
  if(e.source==='normal'||e.source==='summon')return {route:e.source,basis:'Recorded native synchronous route context'};
@@ -27,7 +28,7 @@ const key=(...parts)=>JSON.stringify(parts);
 export class CombatCoverage {
  constructor({lifetimeLimit=40000}={}){this.total=fresh();this.routes=new Map([...routes].map(route=>[route,{route,...fresh()}]));this.sources=new Map();this.lifetimes=new Map();this.lifetimeLimit=lifetimeLimit;this.evictedLifetimes=0;this.knownKills=0;this.unknownKills=0;this.killReasons={};}
  accept(e){
-  if(e.kind==='death'){if(e.creditConfirmed===true&&typeof e.ownerId==='string'&&/^\d+$/.test(e.ownerId))this.knownKills++;else{this.unknownKills++;inc(this.killReasons,e.creditBasis?.includes('_lethalDamageAttacker')?'lethal-attacker-unresolved':'no-confirmed-native-kill-owner');}return;}
+  if(e.kind==='death'){if(e.creditConfirmed===true&&typeof e.ownerId==='string'&&/^\d+$/.test(e.ownerId))this.knownKills++;else{this.unknownKills++;inc(this.killReasons,unknownKillReason(e));}return;}
   if(e.kind!=='damage')return;
   const route=damageRoute(e);add(this.total,e,e.amount);
   if(!this.routes.has(route.route))this.routes.set(route.route,{route:route.route,...fresh()});add(this.routes.get(route.route),e,e.amount);

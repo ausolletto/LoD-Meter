@@ -24,5 +24,14 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: LoD-Meter-Windows-x64
-          path: dist/*.zip
+          path: dist/LoD-Meter-0.6.1-win-x64.zip
+          if-no-files-found: error
+
+      - name: Build isolated combat research package (offline only)
+        shell: pwsh
+        run: ./Desktop/build-desktop.ps1 -CombatResearch
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LoD-Meter-Combat-Research-Windows-x64
+          path: dist/LoD-Meter-combat-terminal-research-win-x64.zip
           if-no-files-found: error

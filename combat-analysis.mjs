@@ -1,6 +1,6 @@
 // Reporting sidecar only: accepted combat accounting remains in Meter.
 import fs from 'node:fs';
-import {CombatCoverage} from './combat-coverage.mjs';
+import {CombatCoverage,unknownKillReason} from './combat-coverage.mjs';
 const names=JSON.parse(fs.readFileSync(new URL('./unit-names.json',import.meta.url)));
 export const heroName=id=>names[id]||String(id||'Unknown');
 const hero=id=>typeof id==='string'&&/^\d+$/.test(id);
@@ -15,7 +15,7 @@ export class CombatAnalysis {
   }
   if(e.kind!=='death')return;
   const owner=e.creditConfirmed===true&&hero(e.ownerId)?e.ownerId:null;
-  const row={kind:'kill',id:e.id??null,sessionId:e.sessionId??null,t:e.t,order:this.order++,ownerId:owner,name:owner?heroName(owner):'Unknown',enemyLifeId:e.enemyLifeId,creditConfirmed:owner!==null,basis:owner?(e.creditBasis||'Recorded creditConfirmed flag; detailed native basis absent'):'No confirmed kill owner',source:e.sourceVerified===true?(e.skillId||e.source||null):null,sourceVerified:e.sourceVerified===true,unknownReason:owner?null:e.creditBasis?.includes('_lethalDamageAttacker')?'lethal-attacker-unresolved':'no-confirmed-native-kill-owner',rewardOwnership:'Not established by kill credit'};
+  const row={kind:'kill',id:e.id??null,sessionId:e.sessionId??null,t:e.t,order:this.order++,ownerId:owner,name:owner?heroName(owner):'Unknown',enemyLifeId:e.enemyLifeId,creditConfirmed:owner!==null,basis:owner?(e.creditBasis||'Recorded creditConfirmed flag; detailed native basis absent'):'No confirmed kill owner',source:e.sourceVerified===true?(e.skillId||e.source||null):null,sourceVerified:e.sourceVerified===true,unknownReason:owner?null:unknownKillReason(e),rewardOwnership:'Not established by kill credit'};
   this.killCount++;this.kills.push(row);if(this.kills.length>this.historyLimit){this.kills.sort(order);this.kills.splice(0,this.kills.length-this.historyLimit);}
   if(!this.lastKill||order(this.lastKill,row)<0)this.lastKill=row;
  }

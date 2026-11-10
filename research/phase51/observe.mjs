@@ -34,7 +34,7 @@ export class ResearchLifecycle extends CaptureLifecycle {
  constructor(options,adapters){super(options,adapters);this.research=new (options.researchAdapter??ResearchAdapter)(options.sessionId,(options.researchContract??contract).limits);this.researchFailed=false;this.wireBytes=0;
   this.adapters={...adapters,openRaw:(file,opts)=>{
    this.wireIO=opts.io??fs;this.wireFile=path.join(options.dataDir,'research-wire-'+options.sessionId+'.ndjson');this.wire=this.wireIO.openSync(this.wireFile,'wx');
-   let raw;try{this.writeWire({type:'research-manifest',sessionId:options.sessionId,hashes:(options.researchContract??contract).hashes,phase:options.researchContract?.phase52?'phase52':'phase51'});this.manifest.update({research:{wireFile:this.wireFile,limits:(options.researchContract??contract).limits,phase:options.researchContract?.phase52?'phase52':'phase51',productionEnabled:false}});raw=(adapters.openRaw??openJournal)(file,opts);}catch(error){fs.closeSync(this.wire);this.wire=null;throw error;}
+   let raw;try{this.writeWire({type:'research-manifest',sessionId:options.sessionId,hashes:(options.researchContract??contract).hashes,phase:options.researchContract?.phase??(options.researchContract?.phase52?'phase52':'phase51')});this.manifest.update({research:{wireFile:this.wireFile,limits:(options.researchContract??contract).limits,phase:options.researchContract?.phase??(options.researchContract?.phase52?'phase52':'phase51'),productionEnabled:false}});raw=(adapters.openRaw??openJournal)(file,opts);}catch(error){fs.closeSync(this.wire);this.wire=null;throw error;}
    return {...raw,close:()=>{try{if(this.wire!==null){try{fs.fsyncSync(this.wire);}finally{fs.closeSync(this.wire);this.wire=null;}}}finally{raw.close();}}};
   }};
  }
@@ -79,7 +79,7 @@ export async function main(argv=process.argv.slice(2),settings={}){
  const contract=settings.contract??phase51Contract;
  const options={...parseArguments(argv),researchContract:contract,researchAdapter:settings.Adapter??ResearchAdapter};
  if(options.mode==='help'){console.log('Prepared research host. No attachment. See docs/PHASE51_RESEARCH_TEST.md. Use --prepare for disk-only verification; --attach requires separate explicit approval and acknowledgement.');return {preparedOnly:true,gameAttached:false};}
- const bundle=buildResearchBundle(root,{...contract,sessionId:options.sessionId||'00000000-0000-0000-0000-000000000051'});new vm.Script(bundle.source); // syntax only: never evaluates native code
+ const bundle=(settings.buildBundle??buildResearchBundle)(root,{...contract,sessionId:options.sessionId||'00000000-0000-0000-0000-000000000051'});new vm.Script(bundle.source); // syntax only: never evaluates native code
  if(options.mode==='self-test')return {passed:true,gameAttached:false,productionEnabled:false,compiledResearchBundle:true,hooks:contract.methods.length};
  const files=verifyBuild(options.gameRoot,contract.hashes);
  const storage=new StorageGuard(options);
