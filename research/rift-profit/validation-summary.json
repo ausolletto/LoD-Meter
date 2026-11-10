@@ -1,0 +1,28 @@
+{
+  "baseCommit": "a1cd55c69ee198a49caf2646bf928eac2bc22fed",
+  "branch": "feature/rift-mission-profit",
+  "nodeTests": {
+    "passed": 119,
+    "failed": 0
+  },
+  "existingDiagnosticTests": {
+    "passed": 31,
+    "failed": 0
+  },
+  "additionalDiagnosticTests": {
+    "passed": 23,
+    "failed": 0
+  },
+  "windowsPackage": {
+    "passed": true,
+    "node": "v22.21.0",
+    "frida": "17.26.2",
+    "zipSha256": "47f9417ff64f863194f6f55ecb8fdff8360115b09bba558ffa0da0e8d6461fcb",
+    "dependencies": "Copied existing version-matched local node_modules and cached Node license into the isolated checkout; bundled native binding loaded by self-test."
+  },
+  "visualPreview": "Inspected synthetic Rift Profit desktop preview; no game attachment",
+  "gameAttachments": 0,
+  "productionHooksEnabled": false,
+  "preservedFiles": 19,
+  "nativeExpenseRuntimeVerified": false
+}

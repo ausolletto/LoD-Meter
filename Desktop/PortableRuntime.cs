@@ -52,6 +52,7 @@ namespace LoDMeter {
       window.ExportReportPreview("Reconciliation",Path.Combine(Path.GetDirectoryName(reportFile),"reconciliation-preview.png"));
       window.ExportReportPreview("Mechanics",Path.Combine(Path.GetDirectoryName(reportFile),"mechanics-preview.png"));
       window.ExportReportPreview("Boss & defense",Path.Combine(Path.GetDirectoryName(reportFile),"boss-preview.png"));
+      window.farmingViews.SelectedIndex=1;window.ExportReportPreview("Farming",Path.Combine(Path.GetDirectoryName(reportFile),"rift-profit-preview.png"));
       window.compactToggle.Checked=true;window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"compact-preview.png"));
      }
      report["nativeWindowConstructed"]=true;report["bundledNodeResolved"]=true;report["systemNodeRequired"]=false;report["gameAttached"]=false;report["passed"]=true;
