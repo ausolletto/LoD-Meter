@@ -35,12 +35,18 @@ if($LASTEXITCODE -ne 0){throw 'Packaging smoke harness compile failed'}
 Copy-Item (Join-Path $Bundle 'LoD_Meter.exe') $Scratch
 # Deny writes to the extracted installation to prove runtime state goes elsewhere.
 $identity=[Security.Principal.WindowsIdentity]::GetCurrent().Name
-& icacls $Bundle /deny "${identity}:(OI)(CI)(W)" /T /Q
+& icacls $Bundle /deny "${identity}:(OI)(CI)(WD,AD,WEA,WA)" /Q
 if($LASTEXITCODE -ne 0){throw 'Could not protect package from runtime writes'}
 try {
+  $denied=$false
+  try { [IO.File]::WriteAllText((Join-Path $Bundle 'write-probe.tmp'),'must not write') } catch [UnauthorizedAccessException] { $denied=$true }
+  if(!$denied){throw 'Install tree still permits file creation'}
+  $denied=$false
+  try { $handle=[IO.File]::Open((Join-Path $Bundle 'LoD_Meter.exe'),[IO.FileMode]::Open,[IO.FileAccess]::Write);$handle.Dispose() } catch [UnauthorizedAccessException] { $denied=$true }
+  if(!$denied){throw 'Install executable still permits writes'}
   & $harness $Bundle $Scratch
   if($LASTEXITCODE -ne 0){throw 'Extracted executable lifecycle validation failed'}
 } finally {
-  & icacls $Bundle /remove:d $identity /T /Q | Out-Null
+  & icacls $Bundle /remove:d $identity /Q | Out-Null
 }
 Write-Host 'PASS package assets, content hashes, privacy exclusions, replay and real executable/service lifecycle'
