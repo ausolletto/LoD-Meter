@@ -5,6 +5,7 @@ using System.IO;
 using System.Net;
 using System.Net.Http;
 using System.Security.Cryptography;
+using System.Text;
 using System.Threading.Tasks;
 using LoDMeter;
 class PackagingSmoke {
@@ -28,6 +29,9 @@ class PackagingSmoke {
   for(int i=0;i<100&&!p.HasExited;i++)await Task.Delay(100);
   Require(p.HasExited&&p.ExitCode==0,"WinForms did not close cleanly");
  }
+ static int BundledNodes() {
+  int count=0;foreach(var p in Process.GetProcessesByName("node")){try{if(String.Equals(p.MainModule.FileName,Path.Combine(root,"runtime","node.exe"),StringComparison.OrdinalIgnoreCase))count++;}catch{}finally{p.Dispose();}}return count;
+ }
  static void NoRuntimeFilesInBundle() {
   foreach(var name in new[]{"events.ndjson","desktop-capture.log","capture-config.json","capture-stop.request","live-status.json"})Require(!File.Exists(Path.Combine(root,name)),"Runtime writes escaped application data");
   Require(Directory.GetFiles(root,"capture-*.ndjson").Length==0,"Raw captures must stay out of application directory");
@@ -40,10 +44,10 @@ class PackagingSmoke {
    app=Start(Path.Combine(root,"LoD_Meter.exe"),"",null);await WaitOnline(true);await Task.Delay(1200);
    Require(!app.HasExited,"Packaged executable startup failed");
    using(var unauthorized=await http.GetAsync("http://127.0.0.1:8765/api/auth"))Require(unauthorized.StatusCode==HttpStatusCode.Unauthorized,"Owned service requires authentication");
-   bool bundled=false;
-   foreach(var p in Process.GetProcessesByName("node")){try{if(String.Equals(p.MainModule.FileName,Path.Combine(root,"runtime","node.exe"),StringComparison.OrdinalIgnoreCase))bundled=true;}catch{}finally{p.Dispose();}}
-   Require(bundled,"Desktop must use bundled Node");
+   Require(BundledNodes()==1,"Desktop must use one bundled Node service");
    await Close(app);app.Dispose();app=null;await WaitOnline(false);
+   Require(BundledNodes()==0,"Owned Node process must exit");
+   Require(File.Exists(Path.Combine(data,"desktop-capture.log")),"Desktop diagnostics must use application data");
    Require(!File.Exists(Path.Combine(data,"capture-config.json")),"Owned token must not be persisted");
    Console.WriteLine("PASS extracted WinForms executable, bundled Node, readiness, auth rejection, owned service shutdown");
    var bytes=new byte[32];using(var rng=RandomNumberGenerator.Create())rng.GetBytes(bytes);var token=BitConverter.ToString(bytes).Replace("-","");
@@ -54,11 +58,19 @@ class PackagingSmoke {
     app=Start(Path.Combine(root,"LoD_Meter.exe"),"",candidate);await Task.Delay(2000);
     Require(!app.HasExited,"Existing-service desktop startup failed");
     await Close(app);app.Dispose();app=null;
+    Require(BundledNodes()==1,"No collector or replacement server should start");
     Require(!external.HasExited&&await Online(),"Closing desktop must preserve external service");
     await CaptureAuthentication.VerifyAsync(http,"http://127.0.0.1:8765",token);
    }
    Require(!File.Exists(Path.Combine(data,"events.ndjson")),"Readiness and authentication must not write telemetry");
    Require(!File.Exists(Path.Combine(data,"live-status.json")),"Smoke test must never start live capture");
+   using(var request=new HttpRequestMessage(HttpMethod.Post,"http://127.0.0.1:8765/api/events")) {
+    request.Headers.Authorization=new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer",token);
+    request.Content=new StringContent("[{\"kind\":\"damage\",\"id\":\"packaging-synthetic-only\",\"t\":1,\"amount\":1,\"actual\":true}]",Encoding.UTF8,"application/json");
+    using(var response=await http.SendAsync(request))Require(response.IsSuccessStatusCode,"Synthetic journal write failed with protected install directory");
+   }
+   Require(File.Exists(Path.Combine(data,"events.ndjson")),"Journal must be written to application data");
+   Console.WriteLine("PASS explicitly synthetic ingestion writes journal in application data (not live capture)");
    NoRuntimeFilesInBundle();
    Console.WriteLine("PASS authenticated external service reuse, missing/mismatched token isolation and external ownership preservation");
   } finally {

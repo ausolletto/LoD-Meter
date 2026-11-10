@@ -126,7 +126,8 @@ namespace LoDMeter {
     // Bounded authenticated readiness, rather than assuming a fixed startup delay.
     for(int attempt=0;;attempt++) {
      try{await CaptureAuthentication.VerifyAsync(http,baseUrl,captureToken);break;}
-     catch(HttpRequestException){if(!owned||attempt>=39||serverProcess.HasExited)throw;await Task.Delay(100);}
+     catch(HttpRequestException){if(!owned||attempt>=39||serverProcess.HasExited)throw;}
+     await Task.Delay(100);
     }
    } finally {serviceGate.Release();}
   }
