@@ -1,5 +1,5 @@
-// OFFLINE PROTOTYPE ONLY. No Frida dependency, attach API, or production import.
-// A future approved revision may feed this from the ALREADY EXISTING HP callback.
+// Pure correlation core. Only the explicitly selected research adapter enables it.
+// No Frida dependency or attachment API. Production never imports this module.
 import {canonical} from '../../event-identity.mjs';
 import {hitRoutes} from '../../telemetry.mjs';
 export class TerminalCorrelation {

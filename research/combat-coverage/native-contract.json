@@ -1,0 +1,257 @@
+{
+  "schema": 1,
+  "phase": "combat-terminal-v1",
+  "baseContract": "../phase51/native-contract.json",
+  "baseContractCanonicalSha256": "f7fb1fa10535a63d173a0ddead21b4ff16699b3a27d86e6a0fb3965d3ea11c52",
+  "combatProvenance": true,
+  "observationMethods": [
+    "CombatDamagePipeline.Commit"
+  ],
+  "researchOnly": true,
+  "productionEnabled": false,
+  "methods": [
+    {
+      "className": "SimpleEnemy",
+      "name": "ProcessIncomingDamageHit",
+      "rva": "0x583950",
+      "isStatic": false,
+      "returns": "System.Single",
+      "parameters": [
+        "System.Single",
+        "System.Boolean",
+        "System.Boolean",
+        "UnityEngine.Color",
+        "System.Boolean",
+        "System.Nullable<UnityEngine.Vector3>",
+        "System.String"
+      ],
+      "prefix": [
+        72,
+        139,
+        196,
+        68,
+        136,
+        72,
+        32,
+        68,
+        136,
+        64,
+        24,
+        72,
+        137,
+        72,
+        8,
+        83
+      ],
+      "role": "existing-callback-extension"
+    },
+    {
+      "className": "SimpleEnemy",
+      "name": "Die",
+      "rva": "0x573340",
+      "isStatic": false,
+      "returns": "System.Void",
+      "parameters": [
+        "System.Boolean"
+      ],
+      "prefix": [
+        72,
+        137,
+        92,
+        36,
+        24,
+        85,
+        72,
+        131,
+        236,
+        64,
+        128,
+        61,
+        7,
+        224,
+        222,
+        3
+      ],
+      "role": "existing-callback-extension"
+    },
+    {
+      "className": "HeroUnit",
+      "name": "get_StatOwnerHeroId",
+      "rva": "0x527e80",
+      "isStatic": false,
+      "returns": "System.String",
+      "parameters": [],
+      "prefix": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        32,
+        128,
+        61,
+        40,
+        145,
+        227,
+        3,
+        0,
+        72,
+        139,
+        217
+      ],
+      "role": "read-only-identity-getter"
+    },
+    {
+      "className": "HeroUnit",
+      "name": "get_CachedHeroId",
+      "rva": "0x5277b0",
+      "isStatic": false,
+      "returns": "System.String",
+      "parameters": [],
+      "prefix": [
+        72,
+        139,
+        129,
+        104,
+        6,
+        0,
+        0,
+        195,
+        204,
+        204,
+        204,
+        204,
+        204,
+        204,
+        204,
+        204
+      ],
+      "role": "read-only-identity-getter"
+    },
+    {
+      "className": "CombatSkillDamageDebug",
+      "name": "get_CurrentAttacker",
+      "rva": "0xce3fd0",
+      "isStatic": true,
+      "returns": "HeroUnit",
+      "parameters": [],
+      "prefix": [
+        72,
+        129,
+        236,
+        136,
+        0,
+        0,
+        0,
+        128,
+        61,
+        22,
+        12,
+        104,
+        3,
+        0,
+        117,
+        43
+      ],
+      "role": "read-only-identity-getter"
+    }
+  ],
+  "fields": [
+    {
+      "className": "SimpleEnemy",
+      "name": "_currentHp",
+      "type": "System.Single",
+      "offset": 888
+    },
+    {
+      "className": "SimpleEnemy",
+      "name": "<IsDead>k__BackingField",
+      "type": "System.Boolean",
+      "offset": 880
+    },
+    {
+      "className": "SimpleEnemy",
+      "name": "_spawnSerial",
+      "type": "System.Int32",
+      "offset": 900
+    },
+    {
+      "className": "SimpleEnemy",
+      "name": "_lethalDamageAttacker",
+      "type": "HeroUnit",
+      "offset": 1368
+    }
+  ],
+  "guards": [
+    {
+      "rva": "0xcd6335",
+      "bytes": [
+        68,
+        15,
+        182,
+        78,
+        89,
+        68,
+        15,
+        182,
+        70,
+        88,
+        243,
+        15,
+        16,
+        78,
+        16,
+        232,
+        135,
+        114,
+        139,
+        255
+      ],
+      "note": "PreparedHit critical argument to HP terminal"
+    },
+    {
+      "rva": "0x5733d6",
+      "bytes": [
+        51,
+        201,
+        232,
+        243,
+        11,
+        119,
+        0,
+        72,
+        141,
+        139,
+        88,
+        5,
+        0,
+        0,
+        72,
+        137,
+        131,
+        88,
+        5,
+        0,
+        0,
+        72,
+        139,
+        208,
+        232,
+        237,
+        85,
+        224,
+        255,
+        198,
+        131,
+        112,
+        3,
+        0
+      ],
+      "note": "Die reads CurrentAttacker and stores lethal pointer"
+    }
+  ],
+  "limits": {
+    "maxTerminalScopes": 50000,
+    "maxCombatEvidence": 100000
+  }
+}

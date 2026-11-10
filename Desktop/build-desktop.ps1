@@ -1,7 +1,8 @@
 param(
     [string]$OutputDirectory,
     [string]$NodeExecutable = (Get-Command node -ErrorAction Stop).Source,
-    [switch]$NoArchive
+    [switch]$NoArchive,
+    [switch]$CombatResearch
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
@@ -10,7 +11,7 @@ New-Item -ItemType Directory -Path $buildTemp -Force | Out-Null
 $tempBefore=@{};foreach($key in @('TEMP','TMP','TMPDIR')){$tempBefore[$key]=[Environment]::GetEnvironmentVariable($key,'Process');[Environment]::SetEnvironmentVariable($key,$buildTemp,'Process')}
 try {
 $version = '0.6.1'
-if (-not $OutputDirectory) { $OutputDirectory = Join-Path $projectRoot "dist\LoD-Meter-$version-win-x64" }
+if (-not $OutputDirectory) { $OutputDirectory = Join-Path $projectRoot $(if($CombatResearch){"dist\LoD-Meter-combat-terminal-research-win-x64"}else{"dist\LoD-Meter-$version-win-x64"}) }
 $destination = [System.IO.Path]::GetFullPath($OutputDirectory)
 if (Test-Path -LiteralPath $destination) { throw 'Output already exists. Choose a new -OutputDirectory; existing recordings will never be erased by a build.' }
 $nodeVersion = (& $NodeExecutable --version).Trim()
@@ -54,6 +55,12 @@ Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') 
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_FAILED_CAPTURE_022B99EB.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase51\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase51.ps1')
+if($CombatResearch){
+ New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\combat-coverage') | Out-Null
+ foreach($researchFile in @('agent.js','adapter.mjs','observe.mjs','bundle.mjs','contract.mjs','terminal-correlation.mjs','native-contract.json','analyze.mjs')){Copy-Item -LiteralPath (Join-Path $projectRoot ('research\combat-coverage\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\combat-coverage')}
+ Copy-Item -LiteralPath (Join-Path $projectRoot 'research\combat-coverage\run-research.ps1') -Destination (Join-Path $destination 'Run-CombatResearch.ps1')
+ Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\COMBAT_TERMINAL_RESEARCH.md') -Destination $destination
+}
 Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null
 Copy-Item -LiteralPath (Join-Path $projectRoot 'samples\combat-first-200-events.ndjson'),(Join-Path $projectRoot 'samples\rift-profit-synthetic.ndjson') -Destination (Join-Path $app.FullName 'samples')
@@ -73,8 +80,12 @@ if ($smoke.ExitCode -ne 0) { throw 'Packaged application self-test failed; inspe
 if ($LASTEXITCODE -ne 0) { throw 'Packaged offline research-host self-test failed.' }
 & (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\phase52\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'phase52-validation.json') -Encoding utf8
 if ($LASTEXITCODE -ne 0) { throw 'Packaged Phase 5.2 offline self-test failed.' }
+if($CombatResearch){
+ & (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\combat-coverage\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'combat-research-validation.json') -Encoding utf8
+ if($LASTEXITCODE -ne 0){throw 'Combat research bundle self-test failed.'}
+}
 $frida = Get-Content -LiteralPath (Join-Path $projectRoot 'node_modules\frida\package.json') -Raw | ConvertFrom-Json
-$build = @{version=$version;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
+$build = @{combatResearchPackage=[bool]$CombatResearch;productionResearchEnabled=$false;version=$version;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
 $build | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $destination 'build-info.json') -Encoding utf8
 if (-not $NoArchive) { Compress-Archive -LiteralPath $destination -DestinationPath ($destination+'.zip') -CompressionLevel Optimal }
 Write-Output "Portable application: $executable"
