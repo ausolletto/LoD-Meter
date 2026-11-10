@@ -18,9 +18,9 @@ Next test: 2x2 test: Aura absent/present and Radiant absent/present at low/high 
 
 ### SYN-011 — Inferred
 
-Hen Gen element conversion plus Thunder Spirit Link and Shock-to-Paralysis can spread Lightning amplification across many attackers; conversion coverage must be verified separately for heroes, towers, Captains and summons.
+Hen Gen conversion plus Thunder Spirit Link and Shock-to-Paralysis is a candidate for shared Lightning amplification on eligible converted attackers. Native conversion excludes Captain type-2 slots; full outgoing damage-route coverage remains unverified.
 
-IDs: `{"heroIds":[1018],"skillGroups":[101801,101802],"otherSkillGroups":[20000457,20000418,20000427],"buffIds":[100006,100013]}`. Native references: `WeaponSkillSpecialRuntime.GetLightningLinkIncomingDamageMultiplier 0x95ae70`, `ParalysisBuffRuntime.TryApplyToShockedTarget 0xa1a080`, `ParalysisBuffRuntime.ApplyParalysisVulnerability 0xa19f10`.
+IDs: `{"heroIds":[1018],"skillGroups":[101801,101802],"otherSkillGroups":[20000457,20000418,20000427],"buffIds":[100006,100013]}`. Native references: `WeaponSkillSpecialRuntime.GetLightningLinkIncomingDamageMultiplier 0x95ae70`, `ParalysisBuffRuntime.TryApplyToShockedTarget 0xa1a080`, `ParalysisBuffRuntime.ApplyParalysisVulnerability 0xa19f10`, `StormTotemBuffRuntime.IsUltimateTarget 0xa1c2e0`, `StormTotemBuffRuntime.TryGetThunderElementOverride 0xa1c9c0`, `HeroUnit.GetEffectiveAttackElement 0x509080`.
 
 Requirements: Hen Gen active is unlocked and active. Attack actually resolves as Lightning, marked target remains valid. Paralysis requires Shock and successful application.
 
@@ -117,8 +117,8 @@ Next test: Use pairwise trigger matrix with attack-context IDs and true terminal
 - **Fully upgraded skills:** preserve maximum configured row and actual star operations separately. 53 entries exceed the simple base-plus-star-upgrade count (including auxiliary candidates). Native level resolver and other upgrade paths were not established. Do not equip table-level-3 passives in the optimizer solely because those rows exist. Per-entry details are in HERO_SKILL_COMPATIBILITY.json.
 - **Orange categories/carriers:** pool joins are confirmed configuration facts. Category-compatible hero IDs are candidate sets, not final runtime legality. No rarity-exclusive assumption is made for effects shared across pools.
 - **All 17 units:** row auras, shared enemy debuffs, global summon pools and recipient-filtered cooldown changes have different scopes. A global getter does not prove every unit or summon consumes it.
-- **Hen Gen:** own crit contribution cap is traced; accumulator updates, reset policy, mana waived during the active, and exact element conversion coverage are still open.
-- **Time Bard passive 100602:** configured same-row reduction is separate from the confirmed active's hero-only timer subtraction; verify its maximum level, stacking and row registration.
+- **Hen Gen:** accumulator/reset/waived-cost credit and slot eligibility are resolved in SYN-031–034. Still verify live event ordering, actual maximum level, every outgoing consumer and competing element overrides.
+- **Time Bard passive 100602:** selected-owner/row/stacking rules are resolved in SYN-035/036. Actual maximum level, refresh timing during formation changes and cast-throughput benefit still need verification.
 - **Thunder Mark 20000427:** verify hit counter ownership, friendly multi-source counting, copied hits, true-damage basis and boss cap.
 - **Freeze:** the slow-like classifier confirms Freeze 100011 and Chill 100005 plus keyword matches; verify application immunity, break/removal ordering, and whether other effects see the pre-removal state.
 - **Poison/Rend:** source snapshot, detonation cap/retention, true conversion, overcap stacks and extra resolutions need branch-specific tests.

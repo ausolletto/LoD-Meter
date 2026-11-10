@@ -1,15 +1,9 @@
-# Publication checkpoint — 2026-11-10
-
-See [RESEARCH_PUBLICATION.md](RESEARCH_PUBLICATION.md) for the current session index and exclusions. The preserved aggregate checkpoint below predates later session findings. Latest HR01: [session checkpoint](research/hr01-session-20261110/checkpoint.json), [report](research/hr01-session-20261110/REPORT.md), [Flame Gem result](research/hr01-session-20261110/flame-success-result.json). Other sessions remain separate and retain their own evidence labels.
-
----
-
 # Legend of Defenders research checkpoint
 
 Routine update 2026-11-10T00:58:01.866Z: all ten presets are now located in heroSelect.teams in both the current read-only save and project snapshot; all300 equipment references resolve. Fifteen requested labels have ID mappings via archived localization/current extracted keys. Thirty-eight test protocols are prepared, none executed. See ROUTINE_RESEARCH.md, TEST_MATRICES.md and their research JSON artifacts. Earlier not-located statements below are historical and superseded. HR01 native analysis/live experiments remain reserved for the higher-reasoning model. Previous checkpoint files are preserved at research/checkpoint-history/2026-11-10T00-58-01-866Z.
 
 
-Saved 2026-11-10T00:43:49.737Z. Resume directory: `C:\Users\<USER>\Documents\ChatGPT\Legend of Defenders`.
+Saved 2026-11-10T00:43:49.737Z. Resume directory: `C:\Users\theod\Documents\ChatGPT\Legend of Defenders`.
 
 Existing research is preserved. This checkpoint reuses extraction and validates its own files; no environment rebuild, extraction rerun, game attachment, model switch or expensive investigation occurred.
 

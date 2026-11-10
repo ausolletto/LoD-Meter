@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "validatedAt": "2026-11-10T01:57:13.234Z",
+  "status": "offline-proposal-checks-passed",
+  "nativeAdapterVerified": false,
+  "liveWorkPerformed": false,
+  "patchApplied": false,
+  "productionChanges": [],
+  "tests": {
+    "passed": 15,
+    "failed": 0,
+    "log": "tests.tap",
+    "execution": "Node built-in test runner; pure JavaScript mock adapter only"
+  },
+  "syntaxChecked": [
+    "build-plan.mjs",
+    "verify-proposal.mjs",
+    "research/hr02-telemetry-core.mjs",
+    "tests/hr02-telemetry.test.mjs"
+  ],
+  "bytePinnedSiteCount": 63,
+  "sourceReferences": [
+    {
+      "file": "research/hr02-evidence/native-context.json",
+      "sha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+    },
+    {
+      "file": "research/native-functions.json",
+      "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+    }
+  ],
+  "sourceLineAndInstructionOrdinalChecks": "passed for all sites",
+  "patch": {
+    "sha256": "7b615501e5a00d66fc17b937ffb762ef7aa802eb21f4058729fcfd74c76211e6",
+    "addFileCount": 5,
+    "destinations": [
+      {
+        "file": "research/hr02-telemetry-core.mjs",
+        "alreadyExistsInWorkspace": false
+      },
+      {
+        "file": "research/hr02-telemetry-plan.json",
+        "alreadyExistsInWorkspace": false
+      },
+      {
+        "file": "research/hr02-telemetry-adapter-contract.json",
+        "alreadyExistsInWorkspace": false
+      },
+      {
+        "file": "research/hr02-telemetry-README.md",
+        "alreadyExistsInWorkspace": false
+      },
+      {
+        "file": "tests/hr02-telemetry.test.mjs",
+        "alreadyExistsInWorkspace": false
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "file": "research/combat-research-agent.js",
+      "sha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+      "currentSha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+      "unchanged": true
+    },
+    {
+      "file": "live-agent.js",
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "currentSha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "unchanged": true
+    },
+    {
+      "file": "research/hr02-investigation/native-evidence.json",
+      "sha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642",
+      "currentSha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642",
+      "unchanged": true
+    },
+    {
+      "file": "research/hr02-investigation/native-metadata.json",
+      "sha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19",
+      "currentSha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19",
+      "unchanged": true
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-contract.json",
+      "sha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b",
+      "currentSha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b",
+      "unchanged": true
+    }
+  ],
+  "sharedInputChangesObserved": [],
+  "closeSitePairs": [
+    {
+      "first": "equipment-call",
+      "firstRva": "0x583cf9",
+      "second": "equipment-result",
+      "secondRva": "0x583cfe",
+      "byteDistance": 5
+    },
+    {
+      "first": "equipment-result",
+      "firstRva": "0x583cfe",
+      "second": "equipment-join",
+      "secondRva": "0x583d02",
+      "byteDistance": 4
+    },
+    {
+      "first": "weapon-hit-call",
+      "firstRva": "0x583e01",
+      "second": "weapon-hit-result",
+      "secondRva": "0x583e06",
+      "byteDistance": 5
+    },
+    {
+      "first": "weapon-hit-multiply",
+      "firstRva": "0x583e1f",
+      "second": "weapon-hit-after",
+      "secondRva": "0x583e23",
+      "byteDistance": 4
+    },
+    {
+      "first": "late-crit-result",
+      "firstRva": "0x583f68",
+      "second": "late-crit-after",
+      "secondRva": "0x583f6c",
+      "byteDistance": 4
+    },
+    {
+      "first": "lightning-link-call",
+      "firstRva": "0x583fcf",
+      "second": "lightning-link-result",
+      "secondRva": "0x583fd4",
+      "byteDistance": 5
+    },
+    {
+      "first": "lightning-link-result",
+      "firstRva": "0x583fd4",
+      "second": "lightning-link-after",
+      "secondRva": "0x583fd8",
+      "byteDistance": 4
+    },
+    {
+      "first": "falcon-call",
+      "firstRva": "0x584026",
+      "second": "falcon-result",
+      "secondRva": "0x58402b",
+      "byteDistance": 5
+    },
+    {
+      "first": "falcon-result",
+      "firstRva": "0x58402b",
+      "second": "falcon-join",
+      "secondRva": "0x58402f",
+      "byteDistance": 4
+    },
+    {
+      "first": "buff-a-call",
+      "firstRva": "0x5841fa",
+      "second": "buff-a-result",
+      "secondRva": "0x5841ff",
+      "byteDistance": 5
+    },
+    {
+      "first": "buff-b-call",
+      "firstRva": "0x584240",
+      "second": "buff-b-result",
+      "secondRva": "0x584245",
+      "byteDistance": 5
+    },
+    {
+      "first": "buff-byref-call",
+      "firstRva": "0x5842f5",
+      "second": "buff-byref-result",
+      "secondRva": "0x5842fa",
+      "byteDistance": 5
+    },
+    {
+      "first": "buff-byref-result",
+      "firstRva": "0x5842fa",
+      "second": "boss-clamp-call",
+      "secondRva": "0x584306",
+      "byteDistance": 12
+    },
+    {
+      "first": "boss-clamp-call",
+      "firstRva": "0x584306",
+      "second": "boss-clamp-result",
+      "secondRva": "0x58430b",
+      "byteDistance": 5
+    },
+    {
+      "first": "hp-subtract",
+      "firstRva": "0x5843aa",
+      "second": "hp-stored-before-clamp",
+      "secondRva": "0x5843b6",
+      "byteDistance": 12
+    },
+    {
+      "first": "hp-stored-before-clamp",
+      "firstRva": "0x5843b6",
+      "second": "hp-after-clamp",
+      "secondRva": "0x5843c3",
+      "byteDistance": 13
+    },
+    {
+      "first": "flying-multiply",
+      "firstRva": "0x5884ff",
+      "second": "flying-after",
+      "secondRva": "0x588503",
+      "byteDistance": 4
+    },
+    {
+      "first": "frozen-config-fallback",
+      "firstRva": "0x92aba7",
+      "second": "frozen-percent",
+      "secondRva": "0x92abaf",
+      "byteDistance": 8
+    },
+    {
+      "first": "frozen-multiply",
+      "firstRva": "0x92abc4",
+      "second": "frozen-applied-result",
+      "secondRva": "0x92abc8",
+      "byteDistance": 4
+    },
+    {
+      "first": "gaze-target-instance",
+      "firstRva": "0x97adbb",
+      "second": "gaze-mark-compare",
+      "secondRva": "0x97adc9",
+      "byteDistance": 14
+    },
+    {
+      "first": "gaze-multiply",
+      "firstRva": "0x97ae06",
+      "second": "gaze-applied-result",
+      "secondRva": "0x97ae0a",
+      "byteDistance": 4
+    }
+  ],
+  "closeSitesWarning": "Distances are diagnostics only, not a proof of valid detour footprints; no live registration is allowed by this report.",
+  "limitations": [
+    "No native adapter or ABI/hook validation",
+    "No runtime context/eligibility/config proof",
+    "Mock data is not game evidence",
+    "Partial coverage cannot resolve ownership or authorize mechanics corrections"
+  ]
+}

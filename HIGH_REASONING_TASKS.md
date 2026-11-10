@@ -3,7 +3,7 @@
 Routine update 2026-11-10T00:58:01.866Z: all ten presets are now located in heroSelect.teams in both the current read-only save and project snapshot; all300 equipment references resolve. Fifteen requested labels have ID mappings via archived localization/current extracted keys. Thirty-eight test protocols are prepared, none executed. See ROUTINE_RESEARCH.md, TEST_MATRICES.md and their research JSON artifacts. Earlier not-located statements below are historical and superseded. HR01 native analysis/live experiments remain reserved for the higher-reasoning model. Previous checkpoint files are preserved at research/checkpoint-history/2026-11-10T00-58-01-866Z.
 
 
-Checkpoint 2026-11-10T00:43:49.737Z. Project: `C:\Users\<USER>\Documents\ChatGPT\Legend of Defenders`.
+Checkpoint 2026-11-10T00:43:49.737Z. Project: `C:\Users\theod\Documents\ChatGPT\Legend of Defenders`.
 
 Do not switch models or launch these automatically. Reuse verified helpers and extraction. All addresses are build-relative RVAs for hashes in MECHANICS_EVIDENCE.json. Ten preset definitions were not located; impact is qualitative. CONFIRMED, INFERRED, UNVERIFIED and CONTRADICTED have separate meanings in the evidence ledger. Selected assembly below is navigation, not standalone complete dataflow proof.
 

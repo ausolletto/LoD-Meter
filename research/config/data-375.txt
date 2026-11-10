@@ -1,0 +1,632 @@
+[
+  {
+    "HeroId": "1001",
+    "ItemName": "烬铠术士",
+    "ItemRare": 3,
+    "HeroRepeat": "100101",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1002",
+    "ItemName": "火焰炮手",
+    "ItemRare": 2,
+    "HeroRepeat": "100201",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1003",
+    "ItemName": "剧毒专家",
+    "ItemRare": 1,
+    "HeroRepeat": "100301",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1004",
+    "ItemName": "炎灵侍者",
+    "ItemRare": 2,
+    "HeroRepeat": "100401",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1005",
+    "ItemName": "爆燃狂人",
+    "ItemRare": 1,
+    "HeroRepeat": "100501",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1006",
+    "ItemName": "时律乐师",
+    "ItemRare": 1,
+    "HeroRepeat": "100601",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1007",
+    "ItemName": "喵喵鼓手",
+    "ItemRare": 1,
+    "HeroRepeat": "100701",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1008",
+    "ItemName": "财喵主播",
+    "ItemRare": 1,
+    "HeroRepeat": "100801",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1009",
+    "ItemName": "灵喵DJ",
+    "ItemRare": 1,
+    "HeroRepeat": "100901",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1010",
+    "ItemName": "寒冰法师",
+    "ItemRare": 2,
+    "HeroRepeat": "101001",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1011",
+    "ItemName": "冰天使",
+    "ItemRare": 3,
+    "HeroRepeat": "101101",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1012",
+    "ItemName": "冰霜骸骨",
+    "ItemRare": 1,
+    "HeroRepeat": "101201",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1013",
+    "ItemName": "冰晶炮手",
+    "ItemRare": 2,
+    "HeroRepeat": "101301",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1014",
+    "ItemName": "冰龙之母",
+    "ItemRare": 3,
+    "HeroRepeat": "101401",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1015",
+    "ItemName": "海妖歌者",
+    "ItemRare": 2,
+    "HeroRepeat": "101501",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1016",
+    "ItemName": "引雷舞者",
+    "ItemRare": 1,
+    "HeroRepeat": "101601",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1017",
+    "ItemName": "雷光游侠",
+    "ItemRare": 2,
+    "HeroRepeat": "101701",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1018",
+    "ItemName": "发电鸡",
+    "ItemRare": 2,
+    "HeroRepeat": "101801",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1019",
+    "ItemName": "天劫游侠",
+    "ItemRare": 3,
+    "HeroRepeat": "101901",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1020",
+    "ItemName": "原子术士",
+    "ItemRare": 1,
+    "HeroRepeat": "102001",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1021",
+    "ItemName": "磁爆游侠",
+    "ItemRare": 3,
+    "HeroRepeat": "102101",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1022",
+    "ItemName": "疯狂博士",
+    "ItemRare": 3,
+    "HeroRepeat": "102201",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1023",
+    "ItemName": "猛毒妖精",
+    "ItemRare": 1,
+    "HeroRepeat": "102301",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 0
+  },
+  {
+    "HeroId": "1024",
+    "ItemName": "绯红玫瑰",
+    "ItemRare": 3,
+    "HeroRepeat": "102401",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1025",
+    "ItemName": "巫医",
+    "ItemRare": 1,
+    "HeroRepeat": "102501",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1026",
+    "ItemName": "沼泽恶魔",
+    "ItemRare": 2,
+    "HeroRepeat": "102601",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1027",
+    "ItemName": "龙蛇",
+    "ItemRare": 1,
+    "HeroRepeat": "102701",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 0
+  },
+  {
+    "HeroId": "1028",
+    "ItemName": "国王之盾",
+    "ItemRare": 2,
+    "HeroRepeat": "102801",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1029",
+    "ItemName": "神射手",
+    "ItemRare": 2,
+    "HeroRepeat": "102901",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "1030",
+    "ItemName": "蜂星女王",
+    "ItemRare": 1,
+    "HeroRepeat": "103001",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1031",
+    "ItemName": "武之巨人",
+    "ItemRare": 3,
+    "HeroRepeat": "103101",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "1032",
+    "ItemName": "神匠",
+    "ItemRare": 1,
+    "HeroRepeat": "103201",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "1033",
+    "ItemName": "月影杀手",
+    "ItemRare": 3,
+    "HeroRepeat": "103301",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "2001",
+    "ItemName": "烈焰塔",
+    "ItemRare": 1,
+    "HeroRepeat": "200101",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "2002",
+    "ItemName": "寒冰塔",
+    "ItemRare": 2,
+    "HeroRepeat": "200201",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "2003",
+    "ItemName": "雷霆塔",
+    "ItemRare": 1,
+    "HeroRepeat": "200301",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "2004",
+    "ItemName": "重炮塔",
+    "ItemRare": 1,
+    "HeroRepeat": "200401",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "2005",
+    "ItemName": "毒刺塔",
+    "ItemRare": 2,
+    "HeroRepeat": "200501",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "2006",
+    "ItemName": "荆棘塔",
+    "ItemRare": 2,
+    "HeroRepeat": "200601",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 4
+  },
+  {
+    "HeroId": "2007",
+    "ItemName": "古箭塔",
+    "ItemRare": 1,
+    "HeroRepeat": "200701",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "2008",
+    "ItemName": "火树塔",
+    "ItemRare": 2,
+    "HeroRepeat": "200801",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "2009",
+    "ItemName": "穿云塔",
+    "ItemRare": 2,
+    "HeroRepeat": "200901",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "2010",
+    "ItemName": "镜像塔",
+    "ItemRare": 1,
+    "HeroRepeat": "201001",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "2012",
+    "ItemName": "巨花塔",
+    "ItemRare": 3,
+    "HeroRepeat": "201201",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "2013",
+    "ItemName": "光合塔",
+    "ItemRare": 1,
+    "HeroRepeat": "201301",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "3001",
+    "ItemName": "太阳神",
+    "ItemRare": 3,
+    "HeroRepeat": "300101",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "3002",
+    "ItemName": "冰霜巨兽",
+    "ItemRare": 3,
+    "HeroRepeat": "300201",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 2
+  },
+  {
+    "HeroId": "3003",
+    "ItemName": "宙斯",
+    "ItemRare": 3,
+    "HeroRepeat": "300301",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "3004",
+    "ItemName": "毒血",
+    "ItemRare": 3,
+    "HeroRepeat": "300401",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "3005",
+    "ItemName": "天使长",
+    "ItemRare": 3,
+    "HeroRepeat": "300501",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "4001",
+    "ItemName": "急速宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400101",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4002",
+    "ItemName": "迅捷宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400201",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "4003",
+    "ItemName": "英雄宝石",
+    "ItemRare": 3,
+    "HeroRepeat": "400301",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4004",
+    "ItemName": "塔防宝石",
+    "ItemRare": 3,
+    "HeroRepeat": "400401",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "4005",
+    "ItemName": "矿山宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400501",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4006",
+    "ItemName": "金币宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400601",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4007",
+    "ItemName": "经验宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400701",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4008",
+    "ItemName": "生命宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400801",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4009",
+    "ItemName": "魔法宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "400901",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4010",
+    "ItemName": "回魔宝石",
+    "ItemRare": 1,
+    "HeroRepeat": "401001",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "4011",
+    "ItemName": "火焰宝石",
+    "ItemRare": 2,
+    "HeroRepeat": "401101",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "4012",
+    "ItemName": "雷电宝石",
+    "ItemRare": 2,
+    "HeroRepeat": "401201",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "4013",
+    "ItemName": "武器宝石",
+    "ItemRare": 2,
+    "HeroRepeat": "401301",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "4014",
+    "ItemName": "冰霜宝石",
+    "ItemRare": 2,
+    "HeroRepeat": "401401",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "4015",
+    "ItemName": "毒素宝石",
+    "ItemRare": 2,
+    "HeroRepeat": "401501",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 3
+  },
+  {
+    "HeroId": "4016",
+    "ItemName": "召唤宝石",
+    "ItemRare": 3,
+    "HeroRepeat": "401601",
+    "RepeatNum": 30,
+    "UltraHeroRepeat": "30",
+    "UltraRepeatNum": 6
+  },
+  {
+    "HeroId": "6001",
+    "ItemName": "破城弩车",
+    "ItemRare": 1,
+    "HeroRepeat": "600101",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "6002",
+    "ItemName": "炎龙重炮",
+    "ItemRare": 1,
+    "HeroRepeat": "600201",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "6003",
+    "ItemName": "电磁枪",
+    "ItemRare": 1,
+    "HeroRepeat": "600301",
+    "RepeatNum": 10,
+    "UltraHeroRepeat": "10",
+    "UltraRepeatNum": 1
+  },
+  {
+    "HeroId": "6004",
+    "ItemName": "冰晶炮",
+    "ItemRare": 2,
+    "HeroRepeat": "600401",
+    "RepeatNum": 20,
+    "UltraHeroRepeat": "20",
+    "UltraRepeatNum": 1
+  }
+]

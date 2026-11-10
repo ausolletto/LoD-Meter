@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-11-10T02:15:42.192Z",
+  "branch": "integration/hr02-conditional-diagnostics",
+  "integration": "Confirmed conditional research diagnostics only",
+  "productionChanges": 0,
+  "newOptimizerEligibleRules": 0,
+  "liveExperiments": 0,
+  "sourceInputsPreserved": true,
+  "archive": {
+    "paired": 12103,
+    "matches": 9958,
+    "failures": 2145,
+    "unpaired": 1865
+  },
+  "tests": {
+    "diagnostic": 13,
+    "telemetryMockBaseline": 15,
+    "reviewCounterexamples": 4,
+    "passed": 32,
+    "failed": 0,
+    "skipped": 0
+  },
+  "telemetryReview": {
+    "disposition": "Changes requested before any future activation; proposal remains unapplied and disabled.",
+    "findings": 4,
+    "archivedSites": 63,
+    "activationAuthorized": false
+  },
+  "unresolved": [
+    "near-double causes",
+    "Fire Mark attribution",
+    "per-hit eligibility",
+    "immediate callers",
+    "unpaired routes"
+  ],
+  "reference": "README.md"
+}

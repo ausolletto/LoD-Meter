@@ -1,0 +1,72 @@
+[
+  {
+    "ParamKey": "0",
+    "IntValue": 0,
+    "StringValue": "0"
+  },
+  {
+    "ParamKey": "castleMaxLevel",
+    "IntValue": 300,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "treasureEquipSlotCount",
+    "IntValue": 3,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "otherverseBossGroupCount",
+    "IntValue": 3,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockMonsterHouse",
+    "IntValue": 1,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockAchievement",
+    "IntValue": 0,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockBlacksmith",
+    "IntValue": 1,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockWorldTree",
+    "IntValue": 1,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockHandbook",
+    "IntValue": 0,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockShop",
+    "IntValue": 1,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockClimbTower",
+    "IntValue": 0,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlock3xSpeed",
+    "IntValue": 0,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "unlockCaptainSlot",
+    "IntValue": 1,
+    "StringValue": ""
+  },
+  {
+    "ParamKey": "talentMaxUnlockPoints",
+    "IntValue": 13,
+    "StringValue": ""
+  }
+]

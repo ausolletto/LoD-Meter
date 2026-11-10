@@ -1,0 +1,810 @@
+[
+  {
+    "ID": 0,
+    "Level": 0,
+    "Rarity": 0,
+    "LevelBonus": 0,
+    "SuccessRate": 0,
+    "CostResources": "0"
+  },
+  {
+    "ID": 1,
+    "Level": 1,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,1000"
+  },
+  {
+    "ID": 2,
+    "Level": 1,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,1500"
+  },
+  {
+    "ID": 3,
+    "Level": 1,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,2000;11,1"
+  },
+  {
+    "ID": 4,
+    "Level": 1,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,2500;12,1"
+  },
+  {
+    "ID": 5,
+    "Level": 1,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,3000;13,1"
+  },
+  {
+    "ID": 6,
+    "Level": 2,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,2000"
+  },
+  {
+    "ID": 7,
+    "Level": 2,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,3000"
+  },
+  {
+    "ID": 8,
+    "Level": 2,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,4000;11,1"
+  },
+  {
+    "ID": 9,
+    "Level": 2,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,5000;12,1"
+  },
+  {
+    "ID": 10,
+    "Level": 2,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,6000;13,1"
+  },
+  {
+    "ID": 11,
+    "Level": 3,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,6000"
+  },
+  {
+    "ID": 12,
+    "Level": 3,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,9000"
+  },
+  {
+    "ID": 13,
+    "Level": 3,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,12000;11,1"
+  },
+  {
+    "ID": 14,
+    "Level": 3,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,15000;12,1"
+  },
+  {
+    "ID": 15,
+    "Level": 3,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,18000;13,1"
+  },
+  {
+    "ID": 16,
+    "Level": 4,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,12000"
+  },
+  {
+    "ID": 17,
+    "Level": 4,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,18000"
+  },
+  {
+    "ID": 18,
+    "Level": 4,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,24000;11,1"
+  },
+  {
+    "ID": 19,
+    "Level": 4,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,30000;12,1"
+  },
+  {
+    "ID": 20,
+    "Level": 4,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 10000,
+    "CostResources": "1,36000;13,1"
+  },
+  {
+    "ID": 21,
+    "Level": 5,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 9500,
+    "CostResources": "1,20000"
+  },
+  {
+    "ID": 22,
+    "Level": 5,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 9500,
+    "CostResources": "1,30000"
+  },
+  {
+    "ID": 23,
+    "Level": 5,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 9500,
+    "CostResources": "1,40000;11,2"
+  },
+  {
+    "ID": 24,
+    "Level": 5,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 9500,
+    "CostResources": "1,50000;12,3"
+  },
+  {
+    "ID": 25,
+    "Level": 5,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 9500,
+    "CostResources": "1,60000;13,3"
+  },
+  {
+    "ID": 26,
+    "Level": 6,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 9000,
+    "CostResources": "1,30000"
+  },
+  {
+    "ID": 27,
+    "Level": 6,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 9000,
+    "CostResources": "1,45000"
+  },
+  {
+    "ID": 28,
+    "Level": 6,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 9000,
+    "CostResources": "1,60000;11,3"
+  },
+  {
+    "ID": 29,
+    "Level": 6,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 9000,
+    "CostResources": "1,75000;12,4"
+  },
+  {
+    "ID": 30,
+    "Level": 6,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 9000,
+    "CostResources": "1,90000;13,4"
+  },
+  {
+    "ID": 31,
+    "Level": 7,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 8500,
+    "CostResources": "1,42000"
+  },
+  {
+    "ID": 32,
+    "Level": 7,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 8500,
+    "CostResources": "1,63000"
+  },
+  {
+    "ID": 33,
+    "Level": 7,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 8500,
+    "CostResources": "1,84000;11,3"
+  },
+  {
+    "ID": 34,
+    "Level": 7,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 8500,
+    "CostResources": "1,105000;12,4"
+  },
+  {
+    "ID": 35,
+    "Level": 7,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 8500,
+    "CostResources": "1,126000;13,4"
+  },
+  {
+    "ID": 36,
+    "Level": 8,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 8000,
+    "CostResources": "1,56000"
+  },
+  {
+    "ID": 37,
+    "Level": 8,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 8000,
+    "CostResources": "1,84000"
+  },
+  {
+    "ID": 38,
+    "Level": 8,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 8000,
+    "CostResources": "1,112000;11,4"
+  },
+  {
+    "ID": 39,
+    "Level": 8,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 8000,
+    "CostResources": "1,140000;12,5"
+  },
+  {
+    "ID": 40,
+    "Level": 8,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 8000,
+    "CostResources": "1,168000;13,5"
+  },
+  {
+    "ID": 41,
+    "Level": 9,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 7500,
+    "CostResources": "1,72000"
+  },
+  {
+    "ID": 42,
+    "Level": 9,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 7500,
+    "CostResources": "1,108000"
+  },
+  {
+    "ID": 43,
+    "Level": 9,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 7500,
+    "CostResources": "1,144000;11,4"
+  },
+  {
+    "ID": 44,
+    "Level": 9,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 7500,
+    "CostResources": "1,180000;12,5"
+  },
+  {
+    "ID": 45,
+    "Level": 9,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 7500,
+    "CostResources": "1,216000;13,5"
+  },
+  {
+    "ID": 46,
+    "Level": 10,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 6500,
+    "CostResources": "1,90000"
+  },
+  {
+    "ID": 47,
+    "Level": 10,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 6500,
+    "CostResources": "1,135000"
+  },
+  {
+    "ID": 48,
+    "Level": 10,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 6500,
+    "CostResources": "1,180000;11,5"
+  },
+  {
+    "ID": 49,
+    "Level": 10,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 6500,
+    "CostResources": "1,225000;12,6"
+  },
+  {
+    "ID": 50,
+    "Level": 10,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 6500,
+    "CostResources": "1,270000;13,6"
+  },
+  {
+    "ID": 51,
+    "Level": 11,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 5500,
+    "CostResources": "1,110000"
+  },
+  {
+    "ID": 52,
+    "Level": 11,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 5500,
+    "CostResources": "1,165000"
+  },
+  {
+    "ID": 53,
+    "Level": 11,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 5500,
+    "CostResources": "1,220000;11,5"
+  },
+  {
+    "ID": 54,
+    "Level": 11,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 5500,
+    "CostResources": "1,275000;12,6"
+  },
+  {
+    "ID": 55,
+    "Level": 11,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 5500,
+    "CostResources": "1,330000;13,6"
+  },
+  {
+    "ID": 56,
+    "Level": 12,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 4500,
+    "CostResources": "1,132000"
+  },
+  {
+    "ID": 57,
+    "Level": 12,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 4500,
+    "CostResources": "1,198000"
+  },
+  {
+    "ID": 58,
+    "Level": 12,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 4500,
+    "CostResources": "1,264000;11,6"
+  },
+  {
+    "ID": 59,
+    "Level": 12,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 4500,
+    "CostResources": "1,330000;12,7"
+  },
+  {
+    "ID": 60,
+    "Level": 12,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 4500,
+    "CostResources": "1,396000;13,7"
+  },
+  {
+    "ID": 61,
+    "Level": 13,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 3500,
+    "CostResources": "1,156000"
+  },
+  {
+    "ID": 62,
+    "Level": 13,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 3500,
+    "CostResources": "1,234000"
+  },
+  {
+    "ID": 63,
+    "Level": 13,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 3500,
+    "CostResources": "1,312000;11,6"
+  },
+  {
+    "ID": 64,
+    "Level": 13,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 3500,
+    "CostResources": "1,390000;12,7"
+  },
+  {
+    "ID": 65,
+    "Level": 13,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 3500,
+    "CostResources": "1,468000;13,7"
+  },
+  {
+    "ID": 66,
+    "Level": 14,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 3000,
+    "CostResources": "1,182000"
+  },
+  {
+    "ID": 67,
+    "Level": 14,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 3000,
+    "CostResources": "1,273000"
+  },
+  {
+    "ID": 68,
+    "Level": 14,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 3000,
+    "CostResources": "1,364000;11,7"
+  },
+  {
+    "ID": 69,
+    "Level": 14,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 3000,
+    "CostResources": "1,455000;12,8"
+  },
+  {
+    "ID": 70,
+    "Level": 14,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 3000,
+    "CostResources": "1,546000;13,8"
+  },
+  {
+    "ID": 71,
+    "Level": 15,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 2500,
+    "CostResources": "1,210000"
+  },
+  {
+    "ID": 72,
+    "Level": 15,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 2500,
+    "CostResources": "1,315000"
+  },
+  {
+    "ID": 73,
+    "Level": 15,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 2500,
+    "CostResources": "1,420000;11,7"
+  },
+  {
+    "ID": 74,
+    "Level": 15,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 2500,
+    "CostResources": "1,525000;12,8"
+  },
+  {
+    "ID": 75,
+    "Level": 15,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 2500,
+    "CostResources": "1,630000;13,8"
+  },
+  {
+    "ID": 76,
+    "Level": 16,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 2000,
+    "CostResources": "1,240000"
+  },
+  {
+    "ID": 77,
+    "Level": 16,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 2000,
+    "CostResources": "1,360000"
+  },
+  {
+    "ID": 78,
+    "Level": 16,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 2000,
+    "CostResources": "1,480000;11,8"
+  },
+  {
+    "ID": 79,
+    "Level": 16,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 2000,
+    "CostResources": "1,600000;12,9"
+  },
+  {
+    "ID": 80,
+    "Level": 16,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 2000,
+    "CostResources": "1,720000;13,9"
+  },
+  {
+    "ID": 81,
+    "Level": 17,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 1500,
+    "CostResources": "1,272000"
+  },
+  {
+    "ID": 82,
+    "Level": 17,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 1500,
+    "CostResources": "1,408000"
+  },
+  {
+    "ID": 83,
+    "Level": 17,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 1500,
+    "CostResources": "1,544000;11,8"
+  },
+  {
+    "ID": 84,
+    "Level": 17,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 1500,
+    "CostResources": "1,680000;12,9"
+  },
+  {
+    "ID": 85,
+    "Level": 17,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 1500,
+    "CostResources": "1,816000;13,9"
+  },
+  {
+    "ID": 86,
+    "Level": 18,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 1000,
+    "CostResources": "1,306000"
+  },
+  {
+    "ID": 87,
+    "Level": 18,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 1000,
+    "CostResources": "1,459000"
+  },
+  {
+    "ID": 88,
+    "Level": 18,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 1000,
+    "CostResources": "1,612000;11,9"
+  },
+  {
+    "ID": 89,
+    "Level": 18,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 1000,
+    "CostResources": "1,765000;12,10"
+  },
+  {
+    "ID": 90,
+    "Level": 18,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 1000,
+    "CostResources": "1,918000;13,10"
+  },
+  {
+    "ID": 91,
+    "Level": 19,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 500,
+    "CostResources": "1,342000"
+  },
+  {
+    "ID": 92,
+    "Level": 19,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 500,
+    "CostResources": "1,513000"
+  },
+  {
+    "ID": 93,
+    "Level": 19,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 500,
+    "CostResources": "1,684000;11,9"
+  },
+  {
+    "ID": 94,
+    "Level": 19,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 500,
+    "CostResources": "1,855000;12,10"
+  },
+  {
+    "ID": 95,
+    "Level": 19,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 500,
+    "CostResources": "1,1026000;13,10"
+  },
+  {
+    "ID": 96,
+    "Level": 20,
+    "Rarity": 1,
+    "LevelBonus": 100,
+    "SuccessRate": 250,
+    "CostResources": "1,342000"
+  },
+  {
+    "ID": 97,
+    "Level": 20,
+    "Rarity": 2,
+    "LevelBonus": 100,
+    "SuccessRate": 250,
+    "CostResources": "1,513000"
+  },
+  {
+    "ID": 98,
+    "Level": 20,
+    "Rarity": 3,
+    "LevelBonus": 100,
+    "SuccessRate": 250,
+    "CostResources": "1,684000;11,9"
+  },
+  {
+    "ID": 99,
+    "Level": 20,
+    "Rarity": 4,
+    "LevelBonus": 100,
+    "SuccessRate": 250,
+    "CostResources": "1,855000;12,10"
+  },
+  {
+    "ID": 100,
+    "Level": 20,
+    "Rarity": 5,
+    "LevelBonus": 100,
+    "SuccessRate": 250,
+    "CostResources": "1,1026000;13,10"
+  }
+]

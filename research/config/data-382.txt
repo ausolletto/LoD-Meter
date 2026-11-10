@@ -1,0 +1,338 @@
+[
+  {
+    "id": "闪电链",
+    "idLocKey": "关键词_闪电链_id",
+    "Name": "闪电链",
+    "NameLocKey": "关键词_闪电链_Name",
+    "Desc": "会对随机的5名敌人造成伤害。",
+    "DescLocKey": "关键词_闪电链_Desc"
+  },
+  {
+    "id": "寒冷",
+    "idLocKey": "关键词_寒冷_id",
+    "Name": "寒冷",
+    "NameLocKey": "关键词_寒冷_Name",
+    "Desc": "让敌人减速50%",
+    "DescLocKey": "关键词_寒冷_Desc"
+  },
+  {
+    "id": "冰冻",
+    "idLocKey": "关键词_冰冻_id",
+    "Name": "冰冻",
+    "NameLocKey": "关键词_冰冻_Name",
+    "Desc": "冻结，无法移动，无法攻击。",
+    "DescLocKey": "关键词_冰冻_Desc"
+  },
+  {
+    "id": "感电",
+    "idLocKey": "关键词_感电_id",
+    "Name": "感电",
+    "NameLocKey": "关键词_感电_Name",
+    "Desc": "受到10次攻击后，会触发闪电链。",
+    "DescLocKey": "关键词_感电_Desc"
+  },
+  {
+    "id": "燃烧",
+    "idLocKey": "关键词_燃烧_id",
+    "Name": "燃烧",
+    "NameLocKey": "关键词_燃烧_Name",
+    "Desc": "持续损失最大生命值",
+    "DescLocKey": "关键词_燃烧_Desc"
+  },
+  {
+    "id": "中毒",
+    "idLocKey": "关键词_中毒_id",
+    "Name": "中毒",
+    "NameLocKey": "关键词_中毒_Name",
+    "Desc": "持续损失已损失的生命值",
+    "DescLocKey": "关键词_中毒_Desc"
+  },
+  {
+    "id": "撕裂",
+    "idLocKey": "关键词_撕裂_id",
+    "Name": "撕裂",
+    "NameLocKey": "关键词_撕裂_Name",
+    "Desc": "持续损失当前生命值",
+    "DescLocKey": "关键词_撕裂_Desc"
+  },
+  {
+    "id": "陨石",
+    "idLocKey": "关键词_陨石_id",
+    "Name": "陨石",
+    "NameLocKey": "关键词_陨石_Name",
+    "Desc": "陨石会从天而降，对目标及其周围敌人造成范围伤害。",
+    "DescLocKey": "关键词_陨石_Desc"
+  },
+  {
+    "id": "寒冰箭",
+    "idLocKey": "关键词_寒冰箭_id",
+    "Name": "寒冰箭",
+    "NameLocKey": "关键词_寒冰箭_Name",
+    "Desc": "具有冰天使50%攻击力的冰箭子弹",
+    "DescLocKey": "关键词_寒冰箭_Desc"
+  },
+  {
+    "id": "弱雷",
+    "idLocKey": "关键词_弱雷_id",
+    "Name": "弱雷",
+    "NameLocKey": "关键词_弱雷_Name",
+    "Desc": "收到雷属性伤害时，有5%概率无视50%雷属性抗性。",
+    "DescLocKey": "关键词_弱雷_Desc"
+  },
+  {
+    "id": "弱冰",
+    "idLocKey": "关键词_弱冰_id",
+    "Name": "弱冰",
+    "NameLocKey": "关键词_弱冰_Name",
+    "Desc": "收到冰属性伤害时，有5%概率无视50%冰属性抗性。",
+    "DescLocKey": "关键词_弱冰_Desc"
+  },
+  {
+    "id": "蜂毒",
+    "idLocKey": "关键词_蜂毒_id",
+    "Name": "蜂毒",
+    "NameLocKey": "关键词_蜂毒_Name",
+    "Desc": "10秒内大幅提升攻速，攻击力和暴击。随后，降低攻速和攻击力10秒。",
+    "DescLocKey": "关键词_蜂毒_Desc"
+  },
+  {
+    "id": "蜂王毒",
+    "idLocKey": "关键词_蜂王毒_id",
+    "Name": "蜂王毒",
+    "NameLocKey": "关键词_蜂王毒_Name",
+    "Desc": "10秒内大幅提升攻速，攻击力和暴击。随后，降低攻速和攻击力10秒。持续期间内，普攻会附带1层【中毒】。",
+    "DescLocKey": "关键词_蜂王毒_Desc"
+  },
+  {
+    "id": "蜂王蜜",
+    "idLocKey": "关键词_蜂王蜜_id",
+    "Name": "蜂王蜜",
+    "NameLocKey": "关键词_蜂王蜜_Name",
+    "Desc": "20秒内大幅提升攻速，攻击力和暴击。持续期间内，普攻会附带1层【中毒】。",
+    "DescLocKey": "关键词_蜂王蜜_Desc"
+  },
+  {
+    "id": "强化寒冰箭",
+    "idLocKey": "关键词_强化寒冰箭_id",
+    "Name": "强化寒冰箭",
+    "NameLocKey": "关键词_强化寒冰箭_Name",
+    "Desc": "具有冰天使100%攻击力的冰箭子弹",
+    "DescLocKey": "关键词_强化寒冰箭_Desc"
+  },
+  {
+    "id": "爆炸",
+    "idLocKey": "关键词_爆炸_id",
+    "Name": "爆炸",
+    "NameLocKey": "关键词_爆炸_Name",
+    "Desc": "对范围内的敌人造成50%的火属性伤害",
+    "DescLocKey": "关键词_爆炸_Desc"
+  },
+  {
+    "id": "强化爆炸",
+    "idLocKey": "关键词_强化爆炸_id",
+    "Name": "强化爆炸",
+    "NameLocKey": "关键词_强化爆炸_Name",
+    "Desc": "对范围内的敌人造成100%的火属性伤害",
+    "DescLocKey": "关键词_强化爆炸_Desc"
+  },
+  {
+    "id": "狂热",
+    "idLocKey": "关键词_狂热_id",
+    "Name": "狂热",
+    "NameLocKey": "关键词_狂热_Name",
+    "Desc": "场上拥有【燃烧】的敌人数量越多,火焰炮手的攻速越高,最多提升至100%",
+    "DescLocKey": "关键词_狂热_Desc"
+  },
+  {
+    "id": "混合毒素",
+    "idLocKey": "关键词_混合毒素_id",
+    "Name": "混合毒素",
+    "NameLocKey": "关键词_混合毒素_Name",
+    "Desc": "随机获得【减速】【眩晕】【冰冻】【中毒】【燃烧】【混乱】其中一种负面效果。",
+    "DescLocKey": "关键词_混合毒素_Desc"
+  },
+  {
+    "id": "恶魔幼体",
+    "idLocKey": "关键词_恶魔幼体_id",
+    "Name": "恶魔幼体",
+    "NameLocKey": "关键词_恶魔幼体_Name",
+    "Desc": "来自沼泽恶魔的分裂体，死亡时会对周围敌人造成100%毒属性伤害，并叠加3层毒素。",
+    "DescLocKey": "关键词_恶魔幼体_Desc"
+  },
+  {
+    "id": "即死",
+    "idLocKey": "关键词_即死_id",
+    "Name": "即死",
+    "NameLocKey": "关键词_即死_Name",
+    "Desc": "普通怪物会立刻死亡。首领怪物会扣除5%生命值。",
+    "DescLocKey": "关键词_即死_Desc"
+  },
+  {
+    "id": "冰球",
+    "idLocKey": "关键词_冰球_id",
+    "Name": "冰球",
+    "NameLocKey": "关键词_冰球_Name",
+    "Desc": "具有海妖歌者50%攻击力的冰球子弹",
+    "DescLocKey": "关键词_冰球_Desc"
+  },
+  {
+    "id": "雷云",
+    "idLocKey": "关键词_雷云_id",
+    "Name": "雷云",
+    "NameLocKey": "关键词_雷云_Name",
+    "Desc": "悬浮在空中的雷云，对经过的敌人造成雷属性伤害，并施加【感电】",
+    "DescLocKey": "关键词_雷云_Desc"
+  },
+  {
+    "id": "岩浆",
+    "idLocKey": "关键词_岩浆_id",
+    "Name": "岩浆",
+    "NameLocKey": "关键词_岩浆_Name",
+    "Desc": "地面变成了岩浆，对经过的敌人造成火属性伤害，并施加【燃烧】",
+    "DescLocKey": "关键词_岩浆_Desc"
+  },
+  {
+    "id": "冰柱",
+    "idLocKey": "关键词_冰柱_id",
+    "Name": "冰柱",
+    "NameLocKey": "关键词_冰柱_Name",
+    "Desc": "存活5秒，阻挡敌人前进，被击破或者消失后，对敌人造成50%冰属性伤害，并使自身周围的敌人获得【寒冷】",
+    "DescLocKey": "关键词_冰柱_Desc"
+  },
+  {
+    "id": "持久冰柱",
+    "idLocKey": "关键词_持久冰柱_id",
+    "Name": "持久冰柱",
+    "NameLocKey": "关键词_持久冰柱_Name",
+    "Desc": "存活10秒，阻挡敌人前进，被击破或者消失后，对敌人造成150%冰属性伤害，并使自身周围的敌人获得【寒冷】",
+    "DescLocKey": "关键词_持久冰柱_Desc"
+  },
+  {
+    "id": "无人机",
+    "idLocKey": "关键词_无人机_id",
+    "Name": "无人机",
+    "NameLocKey": "关键词_无人机_Name",
+    "Desc": "对敌人造成50%物理伤害，并施加1层【撕裂】，存在10秒",
+    "DescLocKey": "关键词_无人机_Desc"
+  },
+  {
+    "id": "强化无人机",
+    "idLocKey": "关键词_强化无人机_id",
+    "Name": "强化无人机",
+    "NameLocKey": "关键词_强化无人机_Name",
+    "Desc": "对敌人造成75%物理伤害，并施加2层【撕裂】，存在10秒",
+    "DescLocKey": "关键词_强化无人机_Desc"
+  },
+  {
+    "id": "火元素",
+    "idLocKey": "关键词_火元素_id",
+    "Name": "火元素",
+    "NameLocKey": "关键词_火元素_Name",
+    "Desc": "来自熔岩深处的元素体，死亡时会对周围敌人造成100%火属性伤害，并叠加2层【燃烧】。",
+    "DescLocKey": "关键词_火元素_Desc"
+  },
+  {
+    "id": "雷元素",
+    "idLocKey": "关键词_雷元素_id",
+    "Name": "雷元素",
+    "NameLocKey": "关键词_雷元素_Name",
+    "Desc": "来自万丈雷云的元素体，死亡时会对周围敌人造成150%雷属性伤害，并叠加3层【感电】。",
+    "DescLocKey": "关键词_雷元素_Desc"
+  },
+  {
+    "id": "毒元素",
+    "idLocKey": "关键词_毒元素_id",
+    "Name": "毒元素",
+    "NameLocKey": "关键词_毒元素_Name",
+    "Desc": "来自剧毒沼泽的元素体，死亡时会对周围敌人造成50%毒属性伤害，并叠加2层【中毒】。",
+    "DescLocKey": "关键词_毒元素_Desc"
+  },
+  {
+    "id": "冰元素",
+    "idLocKey": "关键词_冰元素_id",
+    "Name": "冰元素",
+    "NameLocKey": "关键词_冰元素_Name",
+    "Desc": "来自永冻冰渊的元素体，死亡时会对周围敌人造成50%冰属性伤害，并触发【冰冻】。",
+    "DescLocKey": "关键词_冰元素_Desc"
+  },
+  {
+    "id": "麻痹",
+    "idLocKey": "关键词_麻痹_id",
+    "Name": "麻痹",
+    "NameLocKey": "关键词_麻痹_Name",
+    "Desc": "目标无法行动且受到伤害增加30%，持续2秒",
+    "DescLocKey": "关键词_麻痹_Desc"
+  },
+  {
+    "id": "减速",
+    "idLocKey": "关键词_减速_id",
+    "Name": "减速",
+    "NameLocKey": "关键词_减速_Name",
+    "Desc": "移动速度降低50%",
+    "DescLocKey": "关键词_减速_Desc"
+  },
+  {
+    "id": "虚弱",
+    "idLocKey": "关键词_虚弱_id",
+    "Name": "虚弱",
+    "NameLocKey": "关键词_虚弱_Name",
+    "Desc": "攻击速度降低80%，移动速度降低20%，持续5秒",
+    "DescLocKey": "关键词_虚弱_Desc"
+  },
+  {
+    "id": "冰霜幼龙",
+    "idLocKey": "关键词_冰霜幼龙_id",
+    "Name": "冰霜幼龙",
+    "NameLocKey": "关键词_冰霜幼龙_Name",
+    "Desc": "攻击会造成100%的冰属性伤害，并施加【寒冷】，死亡时会造成小范围【冰冻】",
+    "DescLocKey": "关键词_冰霜幼龙_Desc"
+  },
+  {
+    "id": "骑兵",
+    "idLocKey": "关键词_骑兵_id",
+    "Name": "骑兵",
+    "NameLocKey": "关键词_骑兵_Name",
+    "Desc": "特殊标签，无其他作用",
+    "DescLocKey": "关键词_骑兵_Desc"
+  },
+  {
+    "id": "飞行",
+    "idLocKey": "关键词_飞行_id",
+    "Name": "飞行",
+    "NameLocKey": "关键词_飞行_Name",
+    "Desc": "特殊标签，部分单位无法对该标签的怪物造成伤害",
+    "DescLocKey": "关键词_飞行_Desc"
+  },
+  {
+    "id": "无视阻挡",
+    "idLocKey": "关键词_无视阻挡_id",
+    "Name": "无视阻挡",
+    "NameLocKey": "关键词_无视阻挡_Name",
+    "Desc": "该怪物不会被召唤物阻挡",
+    "DescLocKey": "关键词_无视阻挡_Desc"
+  },
+  {
+    "id": "恐惧",
+    "idLocKey": "关键词_恐惧_id",
+    "Name": "恐惧",
+    "NameLocKey": "关键词_恐惧_Name",
+    "Desc": "移动速度降低50%，并向回走，持续1秒。",
+    "DescLocKey": "关键词_恐惧_Desc"
+  },
+  {
+    "id": "强力持久冰柱",
+    "idLocKey": "关键词_强力持久冰柱_id",
+    "Name": "强力持久冰柱",
+    "NameLocKey": "关键词_强力持久冰柱_Name",
+    "Desc": "存活15秒，阻挡敌人前进，被击破或者消失后，对敌人造成150%冰属性伤害，并使自身周围的敌人获得【寒冷】",
+    "DescLocKey": "关键词_强力持久冰柱_Desc"
+  },
+  {
+    "id": "冰爆",
+    "idLocKey": "关键词_冰爆_id",
+    "Name": "冰爆",
+    "NameLocKey": "关键词_冰爆_Name",
+    "Desc": "寒冰箭命中后额外造成一次范围冰属性伤害。",
+    "DescLocKey": "关键词_冰爆_Desc"
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "Id": "1",
+    "Name": "岩浆",
+    "NameLocKey": "场域_1_Name",
+    "Radius": 10,
+    "Time": 5000,
+    "CastingFx": "",
+    "LoopFx": "岩浆",
+    "EndingFx": "",
+    "Interval": 500,
+    "EffectType": "伤害",
+    "EffectParam": "5",
+    "EffectType2": "加buff",
+    "EffectParam2": "100003"
+  },
+  {
+    "Id": "2",
+    "Name": "雷云法术场",
+    "NameLocKey": "场域_2_Name",
+    "Radius": 10,
+    "Time": 5000,
+    "CastingFx": "",
+    "LoopFx": "雷云法术场",
+    "EndingFx": "",
+    "Interval": 1000,
+    "EffectType": "伤害",
+    "EffectParam": "10",
+    "EffectType2": "加buff",
+    "EffectParam2": "100006"
+  },
+  {
+    "Id": "4",
+    "Name": "venommage_skillloop",
+    "NameLocKey": "场域_4_Name",
+    "Radius": 30,
+    "Time": 3000,
+    "CastingFx": "venommage_skillstart",
+    "LoopFx": "venommage_skillloop",
+    "EndingFx": "venommage_skillend",
+    "Interval": 1000,
+    "EffectType": "伤害",
+    "EffectParam": "20",
+    "EffectType2": "加buff",
+    "EffectParam2": "100007"
+  }
+]

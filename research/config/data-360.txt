@@ -1,0 +1,42 @@
+[
+  {
+    "Id": "1",
+    "groupId": "1",
+    "PathName": "任何地方都可以获得",
+    "PathNameLocKey": "产出途径_1_PathName",
+    "PathType": 1,
+    "PathParam": ""
+  },
+  {
+    "Id": "2",
+    "groupId": "1",
+    "PathName": "任何地方都不可以获得",
+    "PathNameLocKey": "产出途径_2_PathName",
+    "PathType": 1,
+    "PathParam": ""
+  },
+  {
+    "Id": "3",
+    "groupId": "1",
+    "PathName": "活动获取",
+    "PathNameLocKey": "产出途径_3_PathName",
+    "PathType": 1,
+    "PathParam": ""
+  },
+  {
+    "Id": "4",
+    "groupId": "2",
+    "PathName": "通关【种植园】2-1",
+    "PathNameLocKey": "产出途径_4_PathName",
+    "PathType": 2,
+    "PathParam": "20100"
+  },
+  {
+    "Id": "5",
+    "groupId": "3",
+    "PathName": "祈愿获取",
+    "PathNameLocKey": "产出途径_5_PathName",
+    "PathType": 3,
+    "PathParam": "Recruit"
+  }
+]

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "checkpointAt": "2026-11-10T01:33:04.709Z",
-  "projectRoot": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders",
+  "projectRoot": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders",
   "phase": "HR01_manual_contributor_observer_running",
   "automaticModelSwitch": false,
   "higherReasoningLaunched": false,
@@ -535,7 +535,7 @@
     ],
     "presets": {
       "count": 10,
-      "source": "C:\\Users\\<USER>\\AppData\\LocalLow\\PressStart\\Legend of Defenders\\gamedata\\save.sqlite",
+      "source": "C:\\Users\\theod\\AppData\\LocalLow\\PressStart\\Legend of Defenders\\gamedata\\save.sqlite",
       "logicalSnapshotSha256": "aa43c649e5e415c3c3d581642a2e439ea3f2328464cdebbb1e4dd79baa26ef16",
       "names": [
         "Rift AoE Rewards | Arc Solar Sustain TEST",
@@ -615,7 +615,7 @@
   "manualObserver": {
     "statusFile": "research/hr01-manual-active.json",
     "pid": 27316,
-    "directory": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-06-50-394Z",
+    "directory": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-06-50-394Z",
     "startedAt": "2026-11-10T01:06:51.228Z",
     "autoStopAt": "2026-11-10T01:36:51.228Z",
     "nextAction": "Preparing summon lifecycle observer; next unchanged-lineup combat run must include observed summon spawn and despawn."
@@ -642,14 +642,5 @@
       "evidence": "research/hr01-natural-damaged-test.json",
       "rosterChangeBlockedDuringCombat": true
     }
-  },
-  "publicationSupplements": {
-    "createdAt": "2026-11-10T02:15:07.532Z",
-    "mode": "Separate session evidence; not merged into earlier aggregate conclusions",
-    "hr01": "research/hr01-session-20261110/findings.json",
-    "synergies": "research/skills-synergies/SYNERGY_MATRIX.json",
-    "damageOrder": "research/hr02-investigation/evidence-ledger.json",
-    "gearDescriptionConflicts": "research/gear-description-conflicts/catalog.json",
-    "telemetryCoverage": "research/telemetry-coverage/coverage.json"
   }
 }

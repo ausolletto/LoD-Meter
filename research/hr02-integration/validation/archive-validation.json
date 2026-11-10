@@ -1,0 +1,118 @@
+{
+  "createdAt": "2026-11-10T02:06:09.934Z",
+  "status": "offline-diagnostic-validation-passed",
+  "paired": 12103,
+  "matches": 9958,
+  "failures": 2145,
+  "unpaired": 1865,
+  "allPayloadsAndSourceLinesVerified": true,
+  "optimizerEligibleCount": 0,
+  "liveExperiments": 0,
+  "nativeCalls": 0,
+  "hooksInstalled": 0,
+  "productionFilesChanged": 0,
+  "independentDpsValidation": false,
+  "unresolved": [
+    "near-double causes",
+    "Fire Mark attribution",
+    "per-hit eligibility",
+    "immediate callers",
+    "unpaired routes"
+  ],
+  "generated": [
+    {
+      "file": "generated/paired-diagnostics.ndjson",
+      "sha256": "1b9fc2ca42c6d269ec6ae4d41c2cde47f4dcbf698f681763f9cfbaf533525fc6"
+    },
+    {
+      "file": "generated/unpaired-diagnostics.ndjson",
+      "sha256": "3be47c46ae58f3680b395cbde3ffd8817552137bd7916b641179b85465dc420c"
+    }
+  ],
+  "sourceInputsPreserved": [
+    {
+      "file": "research/hr02-evidence/HR02_HANDOFF.md",
+      "sha256": "31a2d34fba524773630a471cad71ade7245890d271f1e6ad89294e031c3dfe48"
+    },
+    {
+      "file": "research/hr02-evidence/summary.json",
+      "sha256": "164ae1617e1c376cf947e1fb8c9f566dffe39c5870dfda9f2ecaba3e27815532"
+    },
+    {
+      "file": "research/hr02-evidence/groups.json",
+      "sha256": "358ea76e94d6d00d550717367e735d8fc60f8c21d341f6d1dae4bd7b45a6b271"
+    },
+    {
+      "file": "research/hr02-evidence/examples.json",
+      "sha256": "41d889a3708b901a9134f839eb19bbb959ca332e68bf9bd411a68078efbe6c1f"
+    },
+    {
+      "file": "research/hr02-evidence/archive-notes.json",
+      "sha256": "b846f21287f58d9b50f6c122d3f0240fab3c7acd598e92ce098c363954fbea51"
+    },
+    {
+      "file": "research/hr02-evidence/next-analysis.json",
+      "sha256": "cf2ce41bb9b5230fc94f22c999becb14c17881ee72837b34df27d56361459375"
+    },
+    {
+      "file": "research/hr02-evidence/native-context.json",
+      "sha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+    },
+    {
+      "file": "research/hr02-evidence/pairs.ndjson",
+      "sha256": "8145c4a1a722fd2433de5f8ed5fe9cb0b28edec47afad235cdc99711cde6cc64"
+    },
+    {
+      "file": "research/hr02-evidence/mismatches.ndjson",
+      "sha256": "156f888826023915dcbdd084a45c86f5f217696d64934354143238bd5a38f727"
+    },
+    {
+      "file": "research/hr02-evidence/unpaired-damage.ndjson",
+      "sha256": "594994e9ff0f2e4097eb5f983afd340a31aa155a71a447f95006d21fd881f3f8"
+    },
+    {
+      "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+      "sha256": "861203eb89a18dfafed9198bd7ec5b5708e0da24b0c3f41721d5e386f219dee4"
+    },
+    {
+      "file": "research/native-catalog.json",
+      "sha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4"
+    },
+    {
+      "file": "research/native-functions.json",
+      "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+    },
+    {
+      "file": "research/native-byte-validation.json",
+      "sha256": "b8015aecfe4dc927730ceca3f9c8e62faafefd0d9c02f654ceec2dcb78322b87"
+    },
+    {
+      "file": "research/combat-research-agent.js",
+      "sha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c"
+    },
+    {
+      "file": "research/resolved-callees.json",
+      "sha256": "3dfe7ce9f3bb6d35aced451ae3b3f26a06217237f6b0feccdcc581d52fe30edf"
+    },
+    {
+      "file": "live-agent.js",
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "file": "research/config/data-385.txt",
+      "sha256": "85ce25b6078ce98d690094c86cad9e62e4a2562d1e7962aa18e98df636cda722"
+    },
+    {
+      "file": "research/config/data-368.txt",
+      "sha256": "7c22c47f7c7ed67dc8627c8774f6c9dd4d041a68523a990ea42b342db1e87db9"
+    },
+    {
+      "file": "research/loaded-skill-config.json",
+      "sha256": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c"
+    },
+    {
+      "file": "research/data-config-manifest.json",
+      "sha256": "82cb37bcbd091bba017bfc08af7f4d39049e3ca6cbcd92eb75ec0d3c670090ea"
+    }
+  ]
+}

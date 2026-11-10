@@ -1,0 +1,951 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T02:07:25.780Z",
+  "disposition": "Changes requested before any future activation; proposal remains unapplied and disabled.",
+  "liveInstrumentationValidated": false,
+  "activationAuthorized": false,
+  "hr01InactivityAloneAuthorizesActivation": false,
+  "findings": [
+    {
+      "id": "TR-01",
+      "priority": "P1",
+      "status": "Confirmed",
+      "claimScope": "Static control flow and JavaScript-only counterexample; no live instrumentation claim",
+      "title": "Throwing detach loses cleanup/retry handles",
+      "trigger": "An owned listener detach() throws during dispose, or during rollback after partial installation.",
+      "evidence": [
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 192,
+          "needle": "state='stopped';for(const l of listeners.splice(0).reverse())l.detach();checkpoint();",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        },
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 184,
+          "needle": "for(const l of listeners.splice(0).reverse()){try{l.detach();}catch{stackErrors++;}}",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        }
+      ],
+      "reproduction": "review/counterexamples.test.mjs — dispose and rollback counterexamples",
+      "observed": "dispose attempts only the first throwing fake detach and removes all listener tokens. Retrying disposal cannot reach the remaining tokens. Rollback likewise discards failed tokens.",
+      "impact": "A future adapter failure can leave observation registrations without retained teardown handles. No real hooks exist in this review.",
+      "recommendation": "Attempt all owned detach operations, retain failed handles, and report failed/incomplete cleanup instead of stopped. Validate retry/teardown with throwing fake tokens.",
+      "gameIds": [],
+      "optimizerEligible": false,
+      "independentDps": false,
+      "activationAuthorized": false
+    },
+    {
+      "id": "TR-02",
+      "priority": "P2",
+      "status": "Confirmed",
+      "claimScope": "Mock sink failure and saved source behavior only",
+      "title": "Rejected capture-ready barrier still leaves ready=true",
+      "trigger": "The sink returns false for capture-ready and later accepts rows.",
+      "evidence": [
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 180,
+          "needle": "state='ready';publish({phase:'capture-ready'",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        },
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 26,
+          "needle": "if(adapter.emit(row)!==true)transportDrops++;",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        }
+      ],
+      "reproduction": "review/counterexamples.test.mjs — rejected readiness barrier",
+      "observed": "install returns with state ready, transportDrops=1 and subsequent accepted enter rows have captureReady=true despite no accepted barrier.",
+      "impact": "The documented separate reliable sink manifest remains essential. Consumers must reject missing/lost readiness barriers; ready=true alone is not the gate.",
+      "recommendation": "Specify and test readiness acknowledgment or a fail-closed/reliable barrier protocol before live activation. Keep drop counters and reliable final status requirements.",
+      "gameIds": [],
+      "optimizerEligible": false,
+      "independentDps": false,
+      "activationAuthorized": false
+    },
+    {
+      "id": "TR-03",
+      "priority": "P2",
+      "status": "Confirmed",
+      "claimScope": "Entry-only mock read failure, not native ABI behavior",
+      "title": "Stage exit can report incomplete=false after an entry read error",
+      "trigger": "snapshot catches an entry field/context error; that read succeeds at exit.",
+      "evidence": [
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 74,
+          "needle": "function failure(inv,site,error)",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        },
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 82,
+          "needle": "missing.push('debugContext');failure(inv,site,e);",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        },
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 140,
+          "needle": "loss,incomplete:frame.tainted",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        }
+      ],
+      "reproduction": "review/counterexamples.test.mjs — entry-only read failure",
+      "observed": "Enclosing hit is tainted, but the stage frame itself is not tainted by snapshot failure; its exit may report incomplete=false.",
+      "impact": "A per-stage consumer could mistake the exit for complete without joining entry/error rows. All coverage remains partial.",
+      "recommendation": "Propagate missing/error state to the owning stage as well as enclosing hits, or remove any ambiguity from incomplete semantics and validation gates.",
+      "gameIds": [],
+      "optimizerEligible": false,
+      "independentDps": false,
+      "activationAuthorized": false
+    },
+    {
+      "id": "TR-04",
+      "priority": "P2",
+      "status": "Confirmed",
+      "claimScope": "Data-contract compatibility only",
+      "title": "Proposed telemetry and diagnostic float encodings need an explicit reviewed conversion",
+      "trigger": "Passing proposal event floats directly to the isolated diagnostic module.",
+      "evidence": [
+        {
+          "source": "research/hr02-investigation/telemetry-proposal/research/hr02-telemetry-core.mjs",
+          "snapshot": "review/snapshot/research/hr02-telemetry-core.mjs",
+          "line": 10,
+          "needle": "return {bits:'0x'+bits.toString(16).padStart(8,'0')",
+          "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+        },
+        {
+          "snapshot": "src/terminal-stage-diagnostic.mjs",
+          "needle": "!Number.isInteger(input.bits)",
+          "sha256": "719c93656182416a6fff8d2bfed2cd6b8e302696aca40325d8687adab65018e2"
+        }
+      ],
+      "observed": "Telemetry emits hexadecimal string bits, null nonfinite values and a signed-zero special marker; diagnostics accept finite value plus uint32 numeric bits. Direct consumption fails closed.",
+      "impact": "No connection is installed. Conversion must preserve original bits and special values rather than silently coercing serialized negative zero or nonfinite values.",
+      "recommendation": "Define/test a separate conversion contract before any future wiring; leave unsupported representations incomplete and optimizerEligible=false.",
+      "gameIds": [],
+      "optimizerEligible": false,
+      "independentDps": false,
+      "activationAuthorized": false
+    }
+  ],
+  "scope": "Copied inert proposal, static native-archive checks and JavaScript-only fakes. No adapter activation, real hooks, game lookup, capture, or shared-file write.",
+  "offlineChecks": {
+    "upstreamMockTests": 15,
+    "newCounterexampleTests": 4,
+    "total": 19,
+    "passed": 19,
+    "failed": 0,
+    "skipped": 0,
+    "interpretation": "Four passing counterexample tests reproduce review issues; they do not establish safety."
+  },
+  "archivedSiteChecks": [
+    {
+      "id": "commit",
+      "rva": "0xcd60c0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 43205,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "process-hit",
+      "rva": "0x583950",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 28209,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "resolve",
+      "rva": "0x588330",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 23,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "pipeline",
+      "rva": "0x56e020",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 2595,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "incoming",
+      "rva": "0x8fe590",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 94844,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "tear",
+      "rva": "0xa10f70",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 42179,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "paralysis",
+      "rva": "0xa19f10",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 45766,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "missile-mark",
+      "rva": "0x8455c0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 46401,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "death-gaze",
+      "rva": "0x97ac30",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 47664,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "shared-positive-clamp",
+      "rva": "0x4ef640",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 41987,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "frozen",
+      "rva": "0x92a9c0",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 668715,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "debug-resolve",
+      "rva": "0x5b38e0",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 663338,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "commit-context-entered",
+      "rva": "0xcd62ae",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 44371,
+        "instructionOrdinal": 101,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "commit-context-restored",
+      "rva": "0xcd63e4",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 45131,
+        "instructionOrdinal": 172,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "equipment-call",
+      "rva": "0x583cf9",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30452,
+        "instructionOrdinal": 190,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "equipment-result",
+      "rva": "0x583cfe",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30464,
+        "instructionOrdinal": 191,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "equipment-join",
+      "rva": "0x583d02",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30474,
+        "instructionOrdinal": 192,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "weapon-hit-call",
+      "rva": "0x583e01",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31111,
+        "instructionOrdinal": 249,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "weapon-hit-result",
+      "rva": "0x583e06",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31123,
+        "instructionOrdinal": 250,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "weapon-hit-multiply",
+      "rva": "0x583e1f",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31172,
+        "instructionOrdinal": 254,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "weapon-hit-after",
+      "rva": "0x583e23",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31182,
+        "instructionOrdinal": 255,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "late-crit-test",
+      "rva": "0x583ed4",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31629,
+        "instructionOrdinal": 295,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "late-crit-result",
+      "rva": "0x583f68",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32043,
+        "instructionOrdinal": 335,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "late-crit-after",
+      "rva": "0x583f6c",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32053,
+        "instructionOrdinal": 336,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "late-crit-fallback",
+      "rva": "0x583f7c",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32088,
+        "instructionOrdinal": 339,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "lightning-link-call",
+      "rva": "0x583fcf",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32281,
+        "instructionOrdinal": 355,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "lightning-link-result",
+      "rva": "0x583fd4",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32293,
+        "instructionOrdinal": 356,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "lightning-link-after",
+      "rva": "0x583fd8",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32303,
+        "instructionOrdinal": 357,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "falcon-suppression-test",
+      "rva": "0x584002",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32409,
+        "instructionOrdinal": 364,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "falcon-call",
+      "rva": "0x584026",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32507,
+        "instructionOrdinal": 373,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "falcon-result",
+      "rva": "0x58402b",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32519,
+        "instructionOrdinal": 374,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "falcon-join",
+      "rva": "0x58402f",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32529,
+        "instructionOrdinal": 375,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "resolve-result",
+      "rva": "0x584093",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32776,
+        "instructionOrdinal": 397,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "flying-type",
+      "rva": "0x5883c5",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 407,
+        "instructionOrdinal": 29,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "transfer-result",
+      "rva": "0x588411",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 584,
+        "instructionOrdinal": 44,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "flying-percent-return",
+      "rva": "0x5884c9",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1064,
+        "instructionOrdinal": 84,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "flying-factor-join",
+      "rva": "0x5884ef",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1167,
+        "instructionOrdinal": 92,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "flying-multiply",
+      "rva": "0x5884ff",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1208,
+        "instructionOrdinal": 96,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "flying-after",
+      "rva": "0x588503",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1218,
+        "instructionOrdinal": 97,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-equipped-result",
+      "rva": "0x97accf",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48074,
+        "instructionOrdinal": 35,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-runtime-gate",
+      "rva": "0x97acfd",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48187,
+        "instructionOrdinal": 44,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-target-instance",
+      "rva": "0x97adbb",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48685,
+        "instructionOrdinal": 85,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-mark-compare",
+      "rva": "0x97adc9",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48716,
+        "instructionOrdinal": 87,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-percent-return",
+      "rva": "0x97adf0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48818,
+        "instructionOrdinal": 96,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-multiply",
+      "rva": "0x97ae06",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48875,
+        "instructionOrdinal": 100,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "gaze-applied-result",
+      "rva": "0x97ae0a",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48885,
+        "instructionOrdinal": 101,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "frozen-config-fallback",
+      "rva": "0x92aba7",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 669979,
+        "instructionOrdinal": 110,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "frozen-percent",
+      "rva": "0x92abaf",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 669998,
+        "instructionOrdinal": 111,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "frozen-multiply",
+      "rva": "0x92abc4",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 670047,
+        "instructionOrdinal": 114,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "frozen-applied-result",
+      "rva": "0x92abc8",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 670057,
+        "instructionOrdinal": 115,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-a-call",
+      "rva": "0x5841fa",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33683,
+        "instructionOrdinal": 482,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-a-result",
+      "rva": "0x5841ff",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33695,
+        "instructionOrdinal": 483,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-b-call",
+      "rva": "0x584240",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33852,
+        "instructionOrdinal": 497,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-b-result",
+      "rva": "0x584245",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33864,
+        "instructionOrdinal": 498,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-byref-call",
+      "rva": "0x5842f5",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34299,
+        "instructionOrdinal": 537,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "buff-byref-result",
+      "rva": "0x5842fa",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34311,
+        "instructionOrdinal": 538,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "boss-clamp-call",
+      "rva": "0x584306",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34341,
+        "instructionOrdinal": 541,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "boss-clamp-result",
+      "rva": "0x58430b",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34353,
+        "instructionOrdinal": 542,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "boss-ratio-result",
+      "rva": "0x58432d",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34437,
+        "instructionOrdinal": 549,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "boss-ratio-cap",
+      "rva": "0x584344",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34511,
+        "instructionOrdinal": 557,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "hp-subtract",
+      "rva": "0x5843aa",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34744,
+        "instructionOrdinal": 578,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "hp-stored-before-clamp",
+      "rva": "0x5843b6",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34768,
+        "instructionOrdinal": 580,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    },
+    {
+      "id": "hp-after-clamp",
+      "rva": "0x5843c3",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34800,
+        "instructionOrdinal": 583,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "archivedBytesMatch": true,
+      "liveAdapterValidated": false
+    }
+  ],
+  "patchMaterializationMatches": [
+    {
+      "file": "research/hr02-telemetry-core.mjs",
+      "sha256OfMaterializedSnapshot": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+    },
+    {
+      "file": "research/hr02-telemetry-plan.json",
+      "sha256OfMaterializedSnapshot": "06baf33ec8b8042c0403eadf88b2f80e46513c32a28cc03298648881cb581f3e"
+    },
+    {
+      "file": "research/hr02-telemetry-adapter-contract.json",
+      "sha256OfMaterializedSnapshot": "0e63b5a741807eb1bad478622221b3a2c3fef1f4e5d518976d406000f0e9d5d9"
+    },
+    {
+      "file": "research/hr02-telemetry-README.md",
+      "sha256OfMaterializedSnapshot": "3fc016e3d69f268e433c78ef0478d6b3f5179060c8e8bd993ae85ed36505b620"
+    },
+    {
+      "file": "tests/hr02-telemetry.test.mjs",
+      "sha256OfMaterializedSnapshot": "8c74c4aee3d43c174cee39ddcea0b0abb067519221973022195a7deb085c3c20"
+    }
+  ],
+  "knownUnresolved": [
+    "near-double causes",
+    "Fire Mark attribution",
+    "per-hit eligibility",
+    "immediate callers",
+    "unpaired routes",
+    "real XMM/context/lifetime adapter",
+    "site coexistence and state preservation",
+    "loaded config/mark/buff/talent and scope restoration",
+    "complete wrapper/interface coverage"
+  ],
+  "requiredFutureGates": [
+    "Address review findings.",
+    "Independently validate a memory-only adapter and reliable sink with synthetic native tests, without game activation.",
+    "Prove whole-set site coexistence and original-register/flags/ABI/lifecycle/unwind semantics.",
+    "Verify exact image/metadata/config/observer hashes and byte sites.",
+    "Obtain separate live authorization after HR01 is inactive; inactivity is not authorization.",
+    "Retain all matches/failures/unpaired/zero outcomes; no fitted multipliers or ownership inference."
+  ]
+}

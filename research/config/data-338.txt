@@ -1,0 +1,1202 @@
+[
+  {
+    "Id": 1,
+    "Level": 1,
+    "Content": 2,
+    "NeedExp": 100
+  },
+  {
+    "Id": 1,
+    "Level": 2,
+    "Content": 2,
+    "NeedExp": 200
+  },
+  {
+    "Id": 1,
+    "Level": 3,
+    "Content": 2,
+    "NeedExp": 400
+  },
+  {
+    "Id": 1,
+    "Level": 4,
+    "Content": 2,
+    "NeedExp": 500
+  },
+  {
+    "Id": 1,
+    "Level": 5,
+    "Content": 2,
+    "NeedExp": 600
+  },
+  {
+    "Id": 1,
+    "Level": 6,
+    "Content": 2,
+    "NeedExp": 700
+  },
+  {
+    "Id": 1,
+    "Level": 7,
+    "Content": 2,
+    "NeedExp": 900
+  },
+  {
+    "Id": 1,
+    "Level": 8,
+    "Content": 2,
+    "NeedExp": 1100
+  },
+  {
+    "Id": 1,
+    "Level": 9,
+    "Content": 2,
+    "NeedExp": 1300
+  },
+  {
+    "Id": 1,
+    "Level": 10,
+    "Content": 2,
+    "NeedExp": 1600
+  },
+  {
+    "Id": 1,
+    "Level": 11,
+    "Content": 2,
+    "NeedExp": 2000
+  },
+  {
+    "Id": 1,
+    "Level": 12,
+    "Content": 2,
+    "NeedExp": 2400
+  },
+  {
+    "Id": 1,
+    "Level": 13,
+    "Content": 2,
+    "NeedExp": 3000
+  },
+  {
+    "Id": 1,
+    "Level": 14,
+    "Content": 2,
+    "NeedExp": 3600
+  },
+  {
+    "Id": 1,
+    "Level": 15,
+    "Content": 2,
+    "NeedExp": 4400
+  },
+  {
+    "Id": 1,
+    "Level": 16,
+    "Content": 2,
+    "NeedExp": 5400
+  },
+  {
+    "Id": 1,
+    "Level": 17,
+    "Content": 2,
+    "NeedExp": 6600
+  },
+  {
+    "Id": 1,
+    "Level": 18,
+    "Content": 2,
+    "NeedExp": 8100
+  },
+  {
+    "Id": 1,
+    "Level": 19,
+    "Content": 2,
+    "NeedExp": 9900
+  },
+  {
+    "Id": 1,
+    "Level": 20,
+    "Content": 2,
+    "NeedExp": 12000
+  },
+  {
+    "Id": 1,
+    "Level": 21,
+    "Content": 2,
+    "NeedExp": 14700
+  },
+  {
+    "Id": 1,
+    "Level": 22,
+    "Content": 2,
+    "NeedExp": 18000
+  },
+  {
+    "Id": 1,
+    "Level": 23,
+    "Content": 2,
+    "NeedExp": 22000
+  },
+  {
+    "Id": 1,
+    "Level": 24,
+    "Content": 2,
+    "NeedExp": 26800
+  },
+  {
+    "Id": 1,
+    "Level": 25,
+    "Content": 2,
+    "NeedExp": 32800
+  },
+  {
+    "Id": 1,
+    "Level": 26,
+    "Content": 2,
+    "NeedExp": 40100
+  },
+  {
+    "Id": 1,
+    "Level": 27,
+    "Content": 2,
+    "NeedExp": 48900
+  },
+  {
+    "Id": 1,
+    "Level": 28,
+    "Content": 2,
+    "NeedExp": 59800
+  },
+  {
+    "Id": 1,
+    "Level": 29,
+    "Content": 2,
+    "NeedExp": 73100
+  },
+  {
+    "Id": 1,
+    "Level": 30,
+    "Content": 2,
+    "NeedExp": 89200
+  },
+  {
+    "Id": 1,
+    "Level": 31,
+    "Content": 2,
+    "NeedExp": 109000
+  },
+  {
+    "Id": 1,
+    "Level": 32,
+    "Content": 2,
+    "NeedExp": 133200
+  },
+  {
+    "Id": 1,
+    "Level": 33,
+    "Content": 2,
+    "NeedExp": 162800
+  },
+  {
+    "Id": 1,
+    "Level": 34,
+    "Content": 2,
+    "NeedExp": 198900
+  },
+  {
+    "Id": 1,
+    "Level": 35,
+    "Content": 2,
+    "NeedExp": 243000
+  },
+  {
+    "Id": 1,
+    "Level": 36,
+    "Content": 2,
+    "NeedExp": 296800
+  },
+  {
+    "Id": 1,
+    "Level": 37,
+    "Content": 2,
+    "NeedExp": 362700
+  },
+  {
+    "Id": 1,
+    "Level": 38,
+    "Content": 2,
+    "NeedExp": 443100
+  },
+  {
+    "Id": 1,
+    "Level": 39,
+    "Content": 2,
+    "NeedExp": 541300
+  },
+  {
+    "Id": 1,
+    "Level": 40,
+    "Content": 2,
+    "NeedExp": 661400
+  },
+  {
+    "Id": 1,
+    "Level": 41,
+    "Content": 2,
+    "NeedExp": 808000
+  },
+  {
+    "Id": 1,
+    "Level": 42,
+    "Content": 2,
+    "NeedExp": 987200
+  },
+  {
+    "Id": 1,
+    "Level": 43,
+    "Content": 2,
+    "NeedExp": 1206100
+  },
+  {
+    "Id": 1,
+    "Level": 44,
+    "Content": 2,
+    "NeedExp": 1473600
+  },
+  {
+    "Id": 1,
+    "Level": 45,
+    "Content": 2,
+    "NeedExp": 1800400
+  },
+  {
+    "Id": 1,
+    "Level": 46,
+    "Content": 2,
+    "NeedExp": 2199600
+  },
+  {
+    "Id": 1,
+    "Level": 47,
+    "Content": 2,
+    "NeedExp": 2687300
+  },
+  {
+    "Id": 1,
+    "Level": 48,
+    "Content": 2,
+    "NeedExp": 3283300
+  },
+  {
+    "Id": 1,
+    "Level": 49,
+    "Content": 2,
+    "NeedExp": 4011300
+  },
+  {
+    "Id": 1,
+    "Level": 50,
+    "Content": 2,
+    "NeedExp": 4900800
+  },
+  {
+    "Id": 2,
+    "Level": 1,
+    "Content": 4,
+    "NeedExp": 100
+  },
+  {
+    "Id": 2,
+    "Level": 2,
+    "Content": 4,
+    "NeedExp": 200
+  },
+  {
+    "Id": 2,
+    "Level": 3,
+    "Content": 4,
+    "NeedExp": 400
+  },
+  {
+    "Id": 2,
+    "Level": 4,
+    "Content": 4,
+    "NeedExp": 500
+  },
+  {
+    "Id": 2,
+    "Level": 5,
+    "Content": 4,
+    "NeedExp": 600
+  },
+  {
+    "Id": 2,
+    "Level": 6,
+    "Content": 4,
+    "NeedExp": 700
+  },
+  {
+    "Id": 2,
+    "Level": 7,
+    "Content": 4,
+    "NeedExp": 900
+  },
+  {
+    "Id": 2,
+    "Level": 8,
+    "Content": 4,
+    "NeedExp": 1100
+  },
+  {
+    "Id": 2,
+    "Level": 9,
+    "Content": 4,
+    "NeedExp": 1300
+  },
+  {
+    "Id": 2,
+    "Level": 10,
+    "Content": 4,
+    "NeedExp": 1600
+  },
+  {
+    "Id": 2,
+    "Level": 11,
+    "Content": 4,
+    "NeedExp": 2000
+  },
+  {
+    "Id": 2,
+    "Level": 12,
+    "Content": 4,
+    "NeedExp": 2400
+  },
+  {
+    "Id": 2,
+    "Level": 13,
+    "Content": 4,
+    "NeedExp": 3000
+  },
+  {
+    "Id": 2,
+    "Level": 14,
+    "Content": 4,
+    "NeedExp": 3600
+  },
+  {
+    "Id": 2,
+    "Level": 15,
+    "Content": 4,
+    "NeedExp": 4400
+  },
+  {
+    "Id": 2,
+    "Level": 16,
+    "Content": 4,
+    "NeedExp": 5400
+  },
+  {
+    "Id": 2,
+    "Level": 17,
+    "Content": 4,
+    "NeedExp": 6600
+  },
+  {
+    "Id": 2,
+    "Level": 18,
+    "Content": 4,
+    "NeedExp": 8100
+  },
+  {
+    "Id": 2,
+    "Level": 19,
+    "Content": 4,
+    "NeedExp": 9900
+  },
+  {
+    "Id": 2,
+    "Level": 20,
+    "Content": 4,
+    "NeedExp": 12000
+  },
+  {
+    "Id": 2,
+    "Level": 21,
+    "Content": 4,
+    "NeedExp": 14700
+  },
+  {
+    "Id": 2,
+    "Level": 22,
+    "Content": 4,
+    "NeedExp": 18000
+  },
+  {
+    "Id": 2,
+    "Level": 23,
+    "Content": 4,
+    "NeedExp": 22000
+  },
+  {
+    "Id": 2,
+    "Level": 24,
+    "Content": 4,
+    "NeedExp": 26800
+  },
+  {
+    "Id": 2,
+    "Level": 25,
+    "Content": 4,
+    "NeedExp": 32800
+  },
+  {
+    "Id": 2,
+    "Level": 26,
+    "Content": 4,
+    "NeedExp": 40100
+  },
+  {
+    "Id": 2,
+    "Level": 27,
+    "Content": 4,
+    "NeedExp": 48900
+  },
+  {
+    "Id": 2,
+    "Level": 28,
+    "Content": 4,
+    "NeedExp": 59800
+  },
+  {
+    "Id": 2,
+    "Level": 29,
+    "Content": 4,
+    "NeedExp": 73100
+  },
+  {
+    "Id": 2,
+    "Level": 30,
+    "Content": 4,
+    "NeedExp": 89200
+  },
+  {
+    "Id": 2,
+    "Level": 31,
+    "Content": 4,
+    "NeedExp": 109000
+  },
+  {
+    "Id": 2,
+    "Level": 32,
+    "Content": 4,
+    "NeedExp": 133200
+  },
+  {
+    "Id": 2,
+    "Level": 33,
+    "Content": 4,
+    "NeedExp": 162800
+  },
+  {
+    "Id": 2,
+    "Level": 34,
+    "Content": 4,
+    "NeedExp": 198900
+  },
+  {
+    "Id": 2,
+    "Level": 35,
+    "Content": 4,
+    "NeedExp": 243000
+  },
+  {
+    "Id": 2,
+    "Level": 36,
+    "Content": 4,
+    "NeedExp": 296800
+  },
+  {
+    "Id": 2,
+    "Level": 37,
+    "Content": 4,
+    "NeedExp": 362700
+  },
+  {
+    "Id": 2,
+    "Level": 38,
+    "Content": 4,
+    "NeedExp": 443100
+  },
+  {
+    "Id": 2,
+    "Level": 39,
+    "Content": 4,
+    "NeedExp": 541300
+  },
+  {
+    "Id": 2,
+    "Level": 40,
+    "Content": 4,
+    "NeedExp": 661400
+  },
+  {
+    "Id": 2,
+    "Level": 41,
+    "Content": 4,
+    "NeedExp": 808000
+  },
+  {
+    "Id": 2,
+    "Level": 42,
+    "Content": 4,
+    "NeedExp": 987200
+  },
+  {
+    "Id": 2,
+    "Level": 43,
+    "Content": 4,
+    "NeedExp": 1206100
+  },
+  {
+    "Id": 2,
+    "Level": 44,
+    "Content": 4,
+    "NeedExp": 1473600
+  },
+  {
+    "Id": 2,
+    "Level": 45,
+    "Content": 4,
+    "NeedExp": 1800400
+  },
+  {
+    "Id": 2,
+    "Level": 46,
+    "Content": 4,
+    "NeedExp": 2199600
+  },
+  {
+    "Id": 2,
+    "Level": 47,
+    "Content": 4,
+    "NeedExp": 2687300
+  },
+  {
+    "Id": 2,
+    "Level": 48,
+    "Content": 4,
+    "NeedExp": 3283300
+  },
+  {
+    "Id": 2,
+    "Level": 49,
+    "Content": 4,
+    "NeedExp": 4011300
+  },
+  {
+    "Id": 2,
+    "Level": 50,
+    "Content": 4,
+    "NeedExp": 4900800
+  },
+  {
+    "Id": 3,
+    "Level": 1,
+    "Content": 10,
+    "NeedExp": 100
+  },
+  {
+    "Id": 3,
+    "Level": 2,
+    "Content": 10,
+    "NeedExp": 200
+  },
+  {
+    "Id": 3,
+    "Level": 3,
+    "Content": 10,
+    "NeedExp": 400
+  },
+  {
+    "Id": 3,
+    "Level": 4,
+    "Content": 10,
+    "NeedExp": 500
+  },
+  {
+    "Id": 3,
+    "Level": 5,
+    "Content": 10,
+    "NeedExp": 600
+  },
+  {
+    "Id": 3,
+    "Level": 6,
+    "Content": 10,
+    "NeedExp": 700
+  },
+  {
+    "Id": 3,
+    "Level": 7,
+    "Content": 10,
+    "NeedExp": 900
+  },
+  {
+    "Id": 3,
+    "Level": 8,
+    "Content": 10,
+    "NeedExp": 1100
+  },
+  {
+    "Id": 3,
+    "Level": 9,
+    "Content": 10,
+    "NeedExp": 1300
+  },
+  {
+    "Id": 3,
+    "Level": 10,
+    "Content": 10,
+    "NeedExp": 1600
+  },
+  {
+    "Id": 3,
+    "Level": 11,
+    "Content": 10,
+    "NeedExp": 2000
+  },
+  {
+    "Id": 3,
+    "Level": 12,
+    "Content": 10,
+    "NeedExp": 2400
+  },
+  {
+    "Id": 3,
+    "Level": 13,
+    "Content": 10,
+    "NeedExp": 3000
+  },
+  {
+    "Id": 3,
+    "Level": 14,
+    "Content": 10,
+    "NeedExp": 3600
+  },
+  {
+    "Id": 3,
+    "Level": 15,
+    "Content": 10,
+    "NeedExp": 4400
+  },
+  {
+    "Id": 3,
+    "Level": 16,
+    "Content": 10,
+    "NeedExp": 5400
+  },
+  {
+    "Id": 3,
+    "Level": 17,
+    "Content": 10,
+    "NeedExp": 6600
+  },
+  {
+    "Id": 3,
+    "Level": 18,
+    "Content": 10,
+    "NeedExp": 8100
+  },
+  {
+    "Id": 3,
+    "Level": 19,
+    "Content": 10,
+    "NeedExp": 9900
+  },
+  {
+    "Id": 3,
+    "Level": 20,
+    "Content": 10,
+    "NeedExp": 12000
+  },
+  {
+    "Id": 3,
+    "Level": 21,
+    "Content": 10,
+    "NeedExp": 14700
+  },
+  {
+    "Id": 3,
+    "Level": 22,
+    "Content": 10,
+    "NeedExp": 18000
+  },
+  {
+    "Id": 3,
+    "Level": 23,
+    "Content": 10,
+    "NeedExp": 22000
+  },
+  {
+    "Id": 3,
+    "Level": 24,
+    "Content": 10,
+    "NeedExp": 26800
+  },
+  {
+    "Id": 3,
+    "Level": 25,
+    "Content": 10,
+    "NeedExp": 32800
+  },
+  {
+    "Id": 3,
+    "Level": 26,
+    "Content": 10,
+    "NeedExp": 40100
+  },
+  {
+    "Id": 3,
+    "Level": 27,
+    "Content": 10,
+    "NeedExp": 48900
+  },
+  {
+    "Id": 3,
+    "Level": 28,
+    "Content": 10,
+    "NeedExp": 59800
+  },
+  {
+    "Id": 3,
+    "Level": 29,
+    "Content": 10,
+    "NeedExp": 73100
+  },
+  {
+    "Id": 3,
+    "Level": 30,
+    "Content": 10,
+    "NeedExp": 89200
+  },
+  {
+    "Id": 3,
+    "Level": 31,
+    "Content": 10,
+    "NeedExp": 109000
+  },
+  {
+    "Id": 3,
+    "Level": 32,
+    "Content": 10,
+    "NeedExp": 133200
+  },
+  {
+    "Id": 3,
+    "Level": 33,
+    "Content": 10,
+    "NeedExp": 162800
+  },
+  {
+    "Id": 3,
+    "Level": 34,
+    "Content": 10,
+    "NeedExp": 198900
+  },
+  {
+    "Id": 3,
+    "Level": 35,
+    "Content": 10,
+    "NeedExp": 243000
+  },
+  {
+    "Id": 3,
+    "Level": 36,
+    "Content": 10,
+    "NeedExp": 296800
+  },
+  {
+    "Id": 3,
+    "Level": 37,
+    "Content": 10,
+    "NeedExp": 362700
+  },
+  {
+    "Id": 3,
+    "Level": 38,
+    "Content": 10,
+    "NeedExp": 443100
+  },
+  {
+    "Id": 3,
+    "Level": 39,
+    "Content": 10,
+    "NeedExp": 541300
+  },
+  {
+    "Id": 3,
+    "Level": 40,
+    "Content": 10,
+    "NeedExp": 661400
+  },
+  {
+    "Id": 3,
+    "Level": 41,
+    "Content": 10,
+    "NeedExp": 808000
+  },
+  {
+    "Id": 3,
+    "Level": 42,
+    "Content": 10,
+    "NeedExp": 987200
+  },
+  {
+    "Id": 3,
+    "Level": 43,
+    "Content": 10,
+    "NeedExp": 1206100
+  },
+  {
+    "Id": 3,
+    "Level": 44,
+    "Content": 10,
+    "NeedExp": 1473600
+  },
+  {
+    "Id": 3,
+    "Level": 45,
+    "Content": 10,
+    "NeedExp": 1800400
+  },
+  {
+    "Id": 3,
+    "Level": 46,
+    "Content": 10,
+    "NeedExp": 2199600
+  },
+  {
+    "Id": 3,
+    "Level": 47,
+    "Content": 10,
+    "NeedExp": 2687300
+  },
+  {
+    "Id": 3,
+    "Level": 48,
+    "Content": 10,
+    "NeedExp": 3283300
+  },
+  {
+    "Id": 3,
+    "Level": 49,
+    "Content": 10,
+    "NeedExp": 4011300
+  },
+  {
+    "Id": 3,
+    "Level": 50,
+    "Content": 10,
+    "NeedExp": 4900800
+  },
+  {
+    "Id": 4,
+    "Level": 1,
+    "Content": 20,
+    "NeedExp": 100
+  },
+  {
+    "Id": 4,
+    "Level": 2,
+    "Content": 20,
+    "NeedExp": 200
+  },
+  {
+    "Id": 4,
+    "Level": 3,
+    "Content": 20,
+    "NeedExp": 400
+  },
+  {
+    "Id": 4,
+    "Level": 4,
+    "Content": 20,
+    "NeedExp": 500
+  },
+  {
+    "Id": 4,
+    "Level": 5,
+    "Content": 20,
+    "NeedExp": 600
+  },
+  {
+    "Id": 4,
+    "Level": 6,
+    "Content": 20,
+    "NeedExp": 700
+  },
+  {
+    "Id": 4,
+    "Level": 7,
+    "Content": 20,
+    "NeedExp": 900
+  },
+  {
+    "Id": 4,
+    "Level": 8,
+    "Content": 20,
+    "NeedExp": 1100
+  },
+  {
+    "Id": 4,
+    "Level": 9,
+    "Content": 20,
+    "NeedExp": 1300
+  },
+  {
+    "Id": 4,
+    "Level": 10,
+    "Content": 20,
+    "NeedExp": 1600
+  },
+  {
+    "Id": 4,
+    "Level": 11,
+    "Content": 20,
+    "NeedExp": 2000
+  },
+  {
+    "Id": 4,
+    "Level": 12,
+    "Content": 20,
+    "NeedExp": 2400
+  },
+  {
+    "Id": 4,
+    "Level": 13,
+    "Content": 20,
+    "NeedExp": 3000
+  },
+  {
+    "Id": 4,
+    "Level": 14,
+    "Content": 20,
+    "NeedExp": 3600
+  },
+  {
+    "Id": 4,
+    "Level": 15,
+    "Content": 20,
+    "NeedExp": 4400
+  },
+  {
+    "Id": 4,
+    "Level": 16,
+    "Content": 20,
+    "NeedExp": 5400
+  },
+  {
+    "Id": 4,
+    "Level": 17,
+    "Content": 20,
+    "NeedExp": 6600
+  },
+  {
+    "Id": 4,
+    "Level": 18,
+    "Content": 20,
+    "NeedExp": 8100
+  },
+  {
+    "Id": 4,
+    "Level": 19,
+    "Content": 20,
+    "NeedExp": 9900
+  },
+  {
+    "Id": 4,
+    "Level": 20,
+    "Content": 20,
+    "NeedExp": 12000
+  },
+  {
+    "Id": 4,
+    "Level": 21,
+    "Content": 20,
+    "NeedExp": 14700
+  },
+  {
+    "Id": 4,
+    "Level": 22,
+    "Content": 20,
+    "NeedExp": 18000
+  },
+  {
+    "Id": 4,
+    "Level": 23,
+    "Content": 20,
+    "NeedExp": 22000
+  },
+  {
+    "Id": 4,
+    "Level": 24,
+    "Content": 20,
+    "NeedExp": 26800
+  },
+  {
+    "Id": 4,
+    "Level": 25,
+    "Content": 20,
+    "NeedExp": 32800
+  },
+  {
+    "Id": 4,
+    "Level": 26,
+    "Content": 20,
+    "NeedExp": 40100
+  },
+  {
+    "Id": 4,
+    "Level": 27,
+    "Content": 20,
+    "NeedExp": 48900
+  },
+  {
+    "Id": 4,
+    "Level": 28,
+    "Content": 20,
+    "NeedExp": 59800
+  },
+  {
+    "Id": 4,
+    "Level": 29,
+    "Content": 20,
+    "NeedExp": 73100
+  },
+  {
+    "Id": 4,
+    "Level": 30,
+    "Content": 20,
+    "NeedExp": 89200
+  },
+  {
+    "Id": 4,
+    "Level": 31,
+    "Content": 20,
+    "NeedExp": 109000
+  },
+  {
+    "Id": 4,
+    "Level": 32,
+    "Content": 20,
+    "NeedExp": 133200
+  },
+  {
+    "Id": 4,
+    "Level": 33,
+    "Content": 20,
+    "NeedExp": 162800
+  },
+  {
+    "Id": 4,
+    "Level": 34,
+    "Content": 20,
+    "NeedExp": 198900
+  },
+  {
+    "Id": 4,
+    "Level": 35,
+    "Content": 20,
+    "NeedExp": 243000
+  },
+  {
+    "Id": 4,
+    "Level": 36,
+    "Content": 20,
+    "NeedExp": 296800
+  },
+  {
+    "Id": 4,
+    "Level": 37,
+    "Content": 20,
+    "NeedExp": 362700
+  },
+  {
+    "Id": 4,
+    "Level": 38,
+    "Content": 20,
+    "NeedExp": 443100
+  },
+  {
+    "Id": 4,
+    "Level": 39,
+    "Content": 20,
+    "NeedExp": 541300
+  },
+  {
+    "Id": 4,
+    "Level": 40,
+    "Content": 20,
+    "NeedExp": 661400
+  },
+  {
+    "Id": 4,
+    "Level": 41,
+    "Content": 20,
+    "NeedExp": 808000
+  },
+  {
+    "Id": 4,
+    "Level": 42,
+    "Content": 20,
+    "NeedExp": 987200
+  },
+  {
+    "Id": 4,
+    "Level": 43,
+    "Content": 20,
+    "NeedExp": 1206100
+  },
+  {
+    "Id": 4,
+    "Level": 44,
+    "Content": 20,
+    "NeedExp": 1473600
+  },
+  {
+    "Id": 4,
+    "Level": 45,
+    "Content": 20,
+    "NeedExp": 1800400
+  },
+  {
+    "Id": 4,
+    "Level": 46,
+    "Content": 20,
+    "NeedExp": 2199600
+  },
+  {
+    "Id": 4,
+    "Level": 47,
+    "Content": 20,
+    "NeedExp": 2687300
+  },
+  {
+    "Id": 4,
+    "Level": 48,
+    "Content": 20,
+    "NeedExp": 3283300
+  },
+  {
+    "Id": 4,
+    "Level": 49,
+    "Content": 20,
+    "NeedExp": 4011300
+  },
+  {
+    "Id": 4,
+    "Level": 50,
+    "Content": 20,
+    "NeedExp": 4900800
+  }
+]

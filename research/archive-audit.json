@@ -1,17 +1,17 @@
 {
   "archives": [
     {
-      "file": "C:/Users/<USER>/Desktop/GameAssembly.dll",
+      "file": "C:/Users/theod/Desktop/GameAssembly.dll",
       "sha256": "4c11b8e8b8f1d9536c57fbcd011fc1c564153eee00af27c99a1a143c1efe549f",
       "role": "older binary; offsets must not transfer without matching build"
     },
     {
-      "file": "C:/Users/<USER>/Desktop/global-metadata.dat",
+      "file": "C:/Users/theod/Desktop/global-metadata.dat",
       "sha256": "38fee6ff59ba38099578ca41ef85ff990692c0f1811acc9b10ab6dfe116d329e",
       "role": "older binary; offsets must not transfer without matching build"
     },
     {
-      "file": "C:/Users/<USER>/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json",
+      "file": "C:/Users/theod/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json",
       "sha256": "26e71ce155374a15e9d069ede23b2a61f0b0626d52567073814b53f56294d50e",
       "role": "prior research/input; not proof of mechanics"
     },

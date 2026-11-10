@@ -1,0 +1,112 @@
+[
+  {
+    "Id": 1,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "60",
+    "Reward": "2,100",
+    "DropId": "",
+    "DropIcon": "",
+    "TitleKey": ""
+  },
+  {
+    "Id": 2,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "90",
+    "Reward": "",
+    "DropId": "4055,1",
+    "DropIcon": "9",
+    "TitleKey": ""
+  },
+  {
+    "Id": 3,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "120",
+    "Reward": "2,300",
+    "DropId": "",
+    "DropIcon": "",
+    "TitleKey": ""
+  },
+  {
+    "Id": 4,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "180",
+    "Reward": "2,500",
+    "DropId": "",
+    "DropIcon": "",
+    "TitleKey": ""
+  },
+  {
+    "Id": 5,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "240",
+    "Reward": "2,1000",
+    "DropId": "",
+    "DropIcon": "",
+    "TitleKey": ""
+  },
+  {
+    "Id": 8,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "360",
+    "Reward": "",
+    "DropId": "4058,1",
+    "DropIcon": "34",
+    "TitleKey": "OnlineReward_TenThousandSalesTitle"
+  },
+  {
+    "Id": 6,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "600",
+    "Reward": "",
+    "DropId": "4056,1",
+    "DropIcon": "9",
+    "TitleKey": ""
+  },
+  {
+    "Id": 7,
+    "GroupId": 1,
+    "Name": 0,
+    "MonsterName": "2400",
+    "Reward": "",
+    "DropId": "4057,1",
+    "DropIcon": "34",
+    "TitleKey": ""
+  },
+  {
+    "Id": 9,
+    "GroupId": 2,
+    "Name": 0,
+    "MonsterName": "360",
+    "Reward": "",
+    "DropId": "4058,1",
+    "DropIcon": "34",
+    "TitleKey": "Update_Title"
+  },
+  {
+    "Id": 10,
+    "GroupId": 3,
+    "Name": 0,
+    "MonsterName": "360",
+    "Reward": "",
+    "DropId": "4058,1",
+    "DropIcon": "34",
+    "TitleKey": "Update_Title"
+  },
+  {
+    "Id": 11,
+    "GroupId": 4,
+    "Name": 0,
+    "MonsterName": "360",
+    "Reward": "",
+    "DropId": "4058,1",
+    "DropIcon": "34",
+    "TitleKey": "Update_Title"
+  }
+]

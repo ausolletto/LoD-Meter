@@ -1,5 +1,5 @@
 {
-  "dataDir": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z",
+  "dataDir": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z",
   "productionAgent": true,
   "isolatedPort": 18767,
   "observationalOnly": true,
@@ -31,7 +31,7 @@
   "replayTotalsEqual": true,
   "hooks": {
     "startedAt": "2026-11-10T00:30:38.676Z",
-    "sessionFile": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z\\capture-2026-11-10T00-30-36-287Z.ndjson",
+    "sessionFile": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\research\\production-check-2026-11-10T00-30-36-037Z\\capture-2026-11-10T00-30-36-287Z.ndjson",
     "attached": 24,
     "attributionHooks": {
       "installed": [

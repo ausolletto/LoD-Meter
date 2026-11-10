@@ -1,0 +1,50 @@
+[
+  {
+    "AtrriId": 1,
+    "Name": "防御力",
+    "NameLocKey": "图鉴属性_1_Name",
+    "Icon": "受暴击伤害",
+    "isQianfen": "固定值",
+    "AtrriParam": 5,
+    "DiamondCost": 100,
+    "CostIncrease": 1,
+    "GoldCost": 0,
+    "GoldCostIncrease": ""
+  },
+  {
+    "AtrriId": 2,
+    "Name": "属性抗性",
+    "NameLocKey": "图鉴属性_2_Name",
+    "Icon": "火属性抗性",
+    "isQianfen": "千分比",
+    "AtrriParam": 5,
+    "DiamondCost": 100,
+    "CostIncrease": 1,
+    "GoldCost": 0,
+    "GoldCostIncrease": ""
+  },
+  {
+    "AtrriId": 3,
+    "Name": "伤害穿透",
+    "NameLocKey": "图鉴属性_3_Name",
+    "Icon": "火属性抗性",
+    "isQianfen": "千分比",
+    "AtrriParam": 100,
+    "DiamondCost": 10000,
+    "CostIncrease": 10000,
+    "GoldCost": 0,
+    "GoldCostIncrease": ""
+  },
+  {
+    "AtrriId": 4,
+    "Name": "伤害穿透",
+    "NameLocKey": "图鉴属性_4_Name",
+    "Icon": "火属性抗性",
+    "isQianfen": "千分比",
+    "AtrriParam": 10,
+    "DiamondCost": 0,
+    "CostIncrease": 0,
+    "GoldCost": 1000000,
+    "GoldCostIncrease": "1000000*10^floor(Level/10)"
+  }
+]

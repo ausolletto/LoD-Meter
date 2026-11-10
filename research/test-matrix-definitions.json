@@ -1,0 +1,1436 @@
+{
+  "schemaVersion": 1,
+  "scope": "Public definition subset; private owned-item candidate setups intentionally omitted.",
+  "originalSource": "research/test-matrices.json",
+  "originalSha256": "234c4fd38e80ad245f093b96cb4994b323960b637d6c44789e13c05703bff68f",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "cases": [
+    {
+      "id": "CASTLE-01",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Single deployed hero contribution",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "One known flat/HP%-roll carrier deployed versus benched",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-02",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Second hero and carrier swap",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Add a second known contributor; swap equivalent gear carrier",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-03",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Tower contributor eligibility",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "One tower carrying known shared affixes versus its absence",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-04",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Captain and cannon eligibility",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Captain and cannon tested separately against same baseline",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-05",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Summon lifecycle eligibility",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Spawn/despawn exactly one summon; observe registration rather than ownership",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-06",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "General versus melee/ranged branch",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Fixed raw source; separate plain melee and ranged attackers",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-07",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Elite/Boss precedence",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Ranged elite/boss versus ordinary ranged; unequal special pools",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-08",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Diminishing returns and high points",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Known point changes including penalties, zero and large pools",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-09",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Fractional rounding and tiny hits",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Fractional contributions and small raw hits at fixed HP",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "CASTLE-10",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Castle defense",
+      "assignedTo": "higher-reasoning HR01",
+      "title": "Full-preset contributor audit",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Read contributors for each saved preset one at a time, without equating saved membership to deployment",
+      "preconditions": [
+        "HR01 remains reserved; no live trial run in routine phase",
+        "Record exact preset index, roster, equipment IDs and build hashes",
+        "Disable or separately log recovery/shields and all other damage sources"
+      ],
+      "requiredSignals": [
+        "contributor keys and source class",
+        "Total and EquipmentTotal before/after",
+        "Castle base/max/current HP",
+        "incoming raw/final damage",
+        "attacker numeric ID and classification flags",
+        "selected special pool and mitigation rates",
+        "all nested damage/heal/shield calls and float intermediates"
+      ],
+      "discriminator": "Compare existing documented helper with exact caller flags/contributor deltas. Determine missing classification/rounding; do not re-prove the helper from descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-01",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Single critical basic hit",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Depleted HP, one crit-HP affix, one target",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-02",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Noncritical and skill controls",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Same carrier: noncrit basic versus crit ultimate",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-03",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "AoE frequency",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "One basic attack with one versus three targets",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-04",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Same versus fresh volley",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Compare shared-volley child and new root attack",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-05",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Flat and percentage recovery pieces",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Flat only, percent only, then both",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-06",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Multiple affixes and copies",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "One item versus two items; one versus two carriers",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-07",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Rapid Fire child",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000428
+      ],
+      "change": "Group20000428 equipped versus absent",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-08",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Chain child",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Explicit chain source versus original projectile",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-09",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Ice Rift child",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Record suppression/copy guards on additional hit",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-10",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Summon critical control",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Two owners and identical summon type; retain owner/source",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-11",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Tower basic hit",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Tower carrier isolated from hero damage",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-12",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Cannon basic hit",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Cannon carrier isolated; inspect eligibility before assuming gear support",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-13",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Immune, miss and zero damage",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Same attack on immune/missed target with unchanged resource state",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-14",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Cap-limited and full-resource requests",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Depleted, near-full and full resource with identical request",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-15",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Mana spend and regen overlap",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Track cast spending and passive regen independently of on-hit recovery",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RESTORE-16",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "HP/MP restoration",
+      "assignedTo": "higher-reasoning HR04",
+      "title": "Auto skill and delayed effects",
+      "status": "prepared-not-executed",
+      "gameIds": [],
+      "change": "Record parent context through automatic ultimate and delayed proc",
+      "preconditions": [
+        "Positive HP trial requires safely depleted Castle HP; current recorded sample only had zero HP recovery",
+        "Use known affix IDs from preset catalog; never silently change the original save",
+        "Keep resource-spending and passive regen context observable"
+      ],
+      "requiredSignals": [
+        "fired/resolved/projectile-hit timestamps",
+        "root attack ID, child ID, volley and restore-state identity",
+        "normal/direct/copy/summon flags",
+        "CanTriggerEquipmentNormalAttackRestore and suppression guards",
+        "criticalHealApplied/percentManaApplied before/after",
+        "equipment UID, roll IDs, requested piece amounts",
+        "terminal Heal/RestoreMP actual before/after deltas",
+        "unit/system ActorKey and item note",
+        "passive regen and resource spend logged separately"
+      ],
+      "discriminator": "Count resolver checks, allowed invocations, per-item requests and actual terminal deltas separately. Test whether shared latches suppress percentage/crit pieces while flat pieces repeat.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.crit-formula-latch",
+        "restore.shared-volley-state",
+        "restore.live-terminal-events"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-01",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Radiant Combat and Time Bard",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000465,
+        1006,
+        100601
+      ],
+      "change": "One effect, the other, both, neither; hold crit rate and attack cadence constant; include failed/busy casts.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "One effect, the other, both, neither; hold crit rate and attack cadence constant; include failed/busy casts.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-02",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Command Aura and Hen Gen",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000441,
+        1018,
+        101801
+      ],
+      "change": "Four-way on/off plus same/different row and hero/tower carriers; record effective Attack/Crit pools rather than descriptions.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "Four-way on/off plus same/different row and hero/tower carriers; record effective Attack/Crit pools rather than descriptions.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-03",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Thunder Mark and Spirit Link",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000427,
+        20000457,
+        100013
+      ],
+      "change": "Each alone, both, then separate friendly lightning sources; count mark stack, true component and paralysis application.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "Each alone, both, then separate friendly lightning sources; count mark stack, true component and paralysis application.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-04",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Paralyzing Strike eligibility",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000418,
+        100006,
+        100013
+      ],
+      "change": "Shock absent/present; normal/bonus/chain paths; track attempts and actual status application.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "Shock absent/present; normal/bonus/chain paths; track attempts and actual status application.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-05",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Moonlit Reverie and Rend",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000507,
+        100008
+      ],
+      "change": "No Rend, below cap, at cap; Physical versus other carrier; distinguish extra ticks from extra stacks.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "No Rend, below cap, at cap; Physical versus other carrier; distinguish extra ticks from extra stacks.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-06",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Fire/Poison interactions",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        100003,
+        100007
+      ],
+      "change": "One status at a time then paired; detonation/no detonation; retain per-stack source, tick and true-conversion contexts.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "One status at a time then paired; detonation/no detonation; retain per-stack source, tick and true-conversion contexts.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-07",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Summon Frenzy duplicate stacking",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000513
+      ],
+      "change": "One/two copies, same/two carriers; observe spawn stats, post-spawn changes and damage routes.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "One/two copies, same/two carriers; observe spawn stats, post-spawn changes and damage routes.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-08",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "Advanced Summoning with Frenzy",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000513,
+        20000514,
+        3005
+      ],
+      "change": "Each alone/both, one/two carriers; count/lifetime/replacement boundaries and Archangel range/expiry.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "Each alone/both, one/two carriers; count/lifetime/replacement boundaries and Archangel range/expiry.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "GEAR-09",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Orange/support interactions",
+      "assignedTo": "higher-reasoning HR05/HR06/HR08",
+      "title": "General retrigger matrix",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        20000428
+      ],
+      "change": "Bonus, chain, copied and automatic hits tested separately for each named group; do not infer a universal recursion rule.",
+      "preconditions": [
+        "Single-variable setup first",
+        "Only genuinely owned gear from resolved UID catalog; report unsupported setup rather than inventing an item"
+      ],
+      "requiredSignals": [
+        "effective stat pools",
+        "event dispatch fired/resolved/direct/copy",
+        "source/parent IDs",
+        "eligibility check, scheduled child and actual activation",
+        "cooldown timer writes and ICD state",
+        "status/summon state before/after",
+        "actual HP/resource delta"
+      ],
+      "discriminator": "Bonus, chain, copied and automatic hits tested separately for each named group; do not infer a universal recursion rule.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "gear.recursion"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RIFT-Fallen-Angel",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Rift farming",
+      "assignedTo": "higher-reasoning HR09",
+      "title": "Fallen Angel",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        9017,
+        97004
+      ],
+      "change": "Identify actual dungeon/monster pair first; compare Mirror/Solar absent/present and separate elapsed-time versus kill/award counts",
+      "preconditions": [
+        "Do not treat same English name as same entity",
+        "Preserve mode, BossBuff and dungeon ID; raw Time/BossTime units and caller semantics are not newly verified",
+        "Do not assert non-lethal safety or auto-run a farming setup"
+      ],
+      "requiredSignals": [
+        "item2 inventory mutations and reason codes",
+        "enemy death/award parent IDs",
+        "Mirror2010 copied-skill owner",
+        "Solar2013 groups201301/201302 context",
+        "boss HP and invulnerability",
+        "elapsed clock and terminal victory/defeat",
+        "adds killed versus boss damage"
+      ],
+      "discriminator": "Separate add-death reward, boss reward, elapsed-time and victory-only award paths. Stratify time windows before/after60 seconds without assuming a rate change.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "rift.nonlethal-diamonds"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RIFT-Pirate-King",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Rift farming",
+      "assignedTo": "higher-reasoning HR09",
+      "title": "Pirate King",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        9021,
+        9022,
+        9023
+      ],
+      "change": "Identify actual dungeon/monster pair first; compare Mirror/Solar absent/present and separate elapsed-time versus kill/award counts",
+      "preconditions": [
+        "Do not treat same English name as same entity",
+        "Preserve mode, BossBuff and dungeon ID; raw Time/BossTime units and caller semantics are not newly verified",
+        "Do not assert non-lethal safety or auto-run a farming setup"
+      ],
+      "requiredSignals": [
+        "item2 inventory mutations and reason codes",
+        "enemy death/award parent IDs",
+        "Mirror2010 copied-skill owner",
+        "Solar2013 groups201301/201302 context",
+        "boss HP and invulnerability",
+        "elapsed clock and terminal victory/defeat",
+        "adds killed versus boss damage"
+      ],
+      "discriminator": "Separate add-death reward, boss reward, elapsed-time and victory-only award paths. Stratify time windows before/after60 seconds without assuming a rate change.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "rift.nonlethal-diamonds"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    },
+    {
+      "id": "RIFT-Prime-Demon",
+      "gameIdNamespace": "Mixed explicit hero, monster, buff or skill-group IDs; see title and references. Empty for global/affix-dependent trials.",
+      "area": "Rift farming",
+      "assignedTo": "higher-reasoning HR09",
+      "title": "Prime Demon",
+      "status": "prepared-not-executed",
+      "gameIds": [
+        9024,
+        9025,
+        9026
+      ],
+      "change": "Identify actual dungeon/monster pair first; compare Mirror/Solar absent/present and separate elapsed-time versus kill/award counts",
+      "preconditions": [
+        "Do not treat same English name as same entity",
+        "Preserve mode, BossBuff and dungeon ID; raw Time/BossTime units and caller semantics are not newly verified",
+        "Do not assert non-lethal safety or auto-run a farming setup"
+      ],
+      "requiredSignals": [
+        "item2 inventory mutations and reason codes",
+        "enemy death/award parent IDs",
+        "Mirror2010 copied-skill owner",
+        "Solar2013 groups201301/201302 context",
+        "boss HP and invulnerability",
+        "elapsed clock and terminal victory/defeat",
+        "adds killed versus boss damage"
+      ],
+      "discriminator": "Separate add-death reward, boss reward, elapsed-time and victory-only award paths. Stratify time windows before/after60 seconds without assuming a rate change.",
+      "expectedResult": null,
+      "observedResult": null,
+      "evidenceFindingIds": [
+        "rift.nonlethal-diamonds"
+      ],
+      "instrumentationReady": false,
+      "acceptance": "Retain every trial including zero/miss/immune/failed calls. Resolve context and source identity; do not fit predictions to observed output.",
+      "presetCandidatesOmittedForPrivacy": true
+    }
+  ]
+}

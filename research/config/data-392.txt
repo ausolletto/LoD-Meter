@@ -1,0 +1,380 @@
+[
+  {
+    "Id": 1,
+    "MonsterID": 99001,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 2,
+    "MonsterID": 99002,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 3,
+    "MonsterID": 99003,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 4,
+    "MonsterID": 99004,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 5,
+    "MonsterID": 99005,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 6,
+    "MonsterID": 99006,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 7,
+    "MonsterID": 99007,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 8,
+    "MonsterID": 99008,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 9,
+    "MonsterID": 99009,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 10,
+    "MonsterID": 99010,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 11,
+    "MonsterID": 98001,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 12,
+    "MonsterID": 98002,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 13,
+    "MonsterID": 98003,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 14,
+    "MonsterID": 98004,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 15,
+    "MonsterID": 98005,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 16,
+    "MonsterID": 98006,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 17,
+    "MonsterID": 98007,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 18,
+    "MonsterID": 98008,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 19,
+    "MonsterID": 98009,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 20,
+    "MonsterID": 98010,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 21,
+    "MonsterID": 97001,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 22,
+    "MonsterID": 97002,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 23,
+    "MonsterID": 97003,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 24,
+    "MonsterID": 97004,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 25,
+    "MonsterID": 97005,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 26,
+    "MonsterID": 97006,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 27,
+    "MonsterID": 97007,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 28,
+    "MonsterID": 97008,
+    "KillCondition": 100000,
+    "KillCondition2": 100000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 29,
+    "MonsterID": 97009,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 30,
+    "MonsterID": 97010,
+    "KillCondition": 1000,
+    "KillCondition2": 1000,
+    "DownDef": 1,
+    "DownMagicDef": 1,
+    "CanWeak": 1
+  },
+  {
+    "Id": 31,
+    "MonsterID": 9012,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 32,
+    "MonsterID": 9013,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 33,
+    "MonsterID": 9014,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 34,
+    "MonsterID": 9015,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 35,
+    "MonsterID": 9016,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 36,
+    "MonsterID": 9017,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 37,
+    "MonsterID": 9018,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 38,
+    "MonsterID": 9021,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 39,
+    "MonsterID": 9024,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 43,
+    "MonsterID": 9009,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 44,
+    "MonsterID": 9010,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  },
+  {
+    "Id": 45,
+    "MonsterID": 9011,
+    "KillCondition": -1,
+    "KillCondition2": 0,
+    "DownDef": 0,
+    "DownMagicDef": 0,
+    "CanWeak": 0
+  }
+]
