@@ -4,6 +4,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {Meter} from './engine-live.mjs';
+import {dataPath,historyPath} from './app-paths.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 
 // One server owns this journal. Do not share it with another writer.
@@ -36,7 +37,7 @@ function appendBatch(journal, batch, io) {
   } finally { io.closeSync(fd); }
 }
 
-export function startMeter({port=8765,token=process.env.LOD_METER_TOKEN||crypto.randomBytes(24).toString('hex'),journal=path.join(root,'events.ndjson'),journalIO=fs}={}) {
+export function startMeter({port=8765,token=process.env.LOD_METER_TOKEN||crypto.randomBytes(24).toString('hex'),journal=dataPath('events.ndjson'),journalIO=fs}={}) {
   const m=new Meter();
   let connected=false,lastReceived=0,recoveryRequired=false;
   const server=http.createServer(async(req,res)=>{
@@ -49,7 +50,7 @@ export function startMeter({port=8765,token=process.env.LOD_METER_TOKEN||crypto.
       return send(200,{service:'lod-meter',authenticated:true});
     }
     if(req.method==='GET'&&req.url==='/api/state')return send(200,{connected:!recoveryRequired&&connected&&Date.now()-lastReceived<5000,...m.snapshot()});
-    if(req.method==='GET'&&req.url==='/api/history')return send(200,JSON.parse(fs.readFileSync(path.join(root,'saved-history.json'),'utf8')));
+    if(req.method==='GET'&&req.url==='/api/history')return send(200,JSON.parse(fs.readFileSync(historyPath(),'utf8')));
     if(req.method==='GET'&&req.url==='/'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(fs.readFileSync(path.join(root,'index.html')));}
     if(req.method==='POST'&&req.url==='/api/events') {
       if(req.headers.authorization!=='Bearer '+token)return send(401,{error:'Unauthorized'});

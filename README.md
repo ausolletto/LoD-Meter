@@ -165,3 +165,43 @@ it does not open WinForms or attach to the game. CI also replays the existing
 sample in strict and legacy ordering modes and compares output. Compiled files
 are placed in the runner's temporary directory. Interactive Windows lifecycle
 and live-game validation remain separate manual checks.
+
+## Phase 3 Windows ZIP packaging
+
+The Windows x64 package workflow builds the existing WinForms source, bundles
+Node 22.23.4 and locked Windows production dependencies (including the native
+Frida binding), then tests a ZIP extracted into a path containing spaces and
+Unicode. It publishes only the validated ZIP as the `LoD-Meter-windows-x64` Actions
+artifact for 14 days; it does not create a release. Launch `LoD_Meter.exe` directly.
+The native window starts the local viewer service without opening a browser or
+automatically starting game capture. Bundled `runtime/node.exe` takes precedence
+over system Node. Both the original Desktop layout and the extracted layout work.
+
+Runtime writes now use `%LOCALAPPDATA%\LoD-Meter` (override with an absolute
+`LOD_METER_DATA_DIR`). The service journal, collector raw logs/config/status/stop
+control, desktop diagnostics and newly discovered runtime catalog use that data
+directory. Assets load relative to the application, independently of working
+directory. Capture uses an application-data catalog if present and otherwise the
+bundled catalog; game hash verification is unchanged. Saved reports similarly
+prefer application-data reports, then the existing read-only asset. The historical
+`viewer-server.mjs` entry point delegates to the same service and data paths.
+
+The packaged README includes installation, capture, migration and troubleshooting.
+Private saved history and real capture excerpts are excluded from the ZIP, with
+an explicitly empty history asset for a fresh installation. Repository reports,
+capture samples and catalog remain untouched. `node migrate-data.mjs <old-folder>`
+copies historical recordings/logs into a dated application-data imports directory,
+and copies reports only if no destination report exists. It does not delete
+originals, merge journal sessions, migrate tokens or silently trust an old catalog.
+The desktop can still read legacy configuration beside the app when reusing an
+existing service, but all newly generated state belongs in application data.
+
+Windows packaging checks load Frida's actual Windows x64 native binding without
+attaching, verify every content hash and required asset, exclude game/private
+files, replay the existing sample using bundled Node, start the real extracted
+WinForms executable with a different working directory and restricted PATH,
+verify service readiness/authentication, close the real window and check owned
+service shutdown, and verify externally owned services survive app shutdown even
+with missing or mismatched credentials. The install tree is denied writes for
+lifecycle checks. Interactive UI, real collector stop/detach and game comparisons
+still require manual Windows validation; CI does not claim live capture success.

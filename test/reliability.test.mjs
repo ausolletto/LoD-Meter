@@ -174,3 +174,17 @@ test('unrelated listener, redirects and probe failures cannot trigger service re
   fs.writeFileSync(options.configFile,JSON.stringify({url:'http://example.com',token:'test-only'}));
   assert.throws(()=>readCaptureConfig({configFile:options.configFile,env:{}}),/configuration/);
 });
+test('application data paths and copy-only history migration preserve originals',async t=>{
+  const {dataDirectory}=await import('../app-paths.mjs');const {migrateData}=await import('../migrate-data.mjs');
+  const temp=fs.mkdtempSync(path.join(os.tmpdir(),'lod-migrate-'));t.after(()=>fs.rmSync(temp,{recursive:true,force:true}));
+  const source=path.join(temp,'old'),dest=path.join(temp,'data');fs.mkdirSync(source);
+  assert.equal(dataDirectory({LOD_METER_DATA_DIR:dest}),dest);
+  assert.equal(dataDirectory({LOCALAPPDATA:temp}),path.join(temp,'LoD-Meter'));
+  fs.writeFileSync(path.join(source,'events.ndjson'),'preserved bytes\n');fs.writeFileSync(path.join(source,'capture-config.json'),'private-token-not-imported');
+  fs.writeFileSync(path.join(source,'saved-history.json'),JSON.stringify({battles:[{displayTitle:'existing'}]}));
+  const result=migrateData(source,dest);assert.equal(result.copied,2);
+  assert.equal(fs.readFileSync(path.join(source,'events.ndjson'),'utf8'),'preserved bytes\n');
+  assert.equal(fs.readFileSync(path.join(result.archive,'events.ndjson'),'utf8'),'preserved bytes\n');
+  assert.equal(fs.existsSync(path.join(result.archive,'capture-config.json')),false);
+  assert.equal(JSON.parse(fs.readFileSync(path.join(dest,'saved-history.json'))).battles[0].displayTitle,'existing');
+});

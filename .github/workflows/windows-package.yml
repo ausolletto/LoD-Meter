@@ -1,0 +1,41 @@
+name: Windows x64 package
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.4'
+          architecture: x64
+          cache: npm
+      - name: Run source regression tests
+        run: npm test
+      - name: Build existing app with Windows x64 production dependencies
+        shell: pwsh
+        run: ./packaging/build.ps1 -Destination "$env:RUNNER_TEMP/staging/LoD-Meter"
+      - name: Create and extract distributable ZIP
+        shell: pwsh
+        run: |
+          $zip = Join-Path $env:RUNNER_TEMP 'LoD-Meter-windows-x64.zip'
+          Compress-Archive -Path "$env:RUNNER_TEMP/staging/LoD-Meter/*" -DestinationPath $zip
+          Expand-Archive $zip -DestinationPath "$env:RUNNER_TEMP/Extracted LoD Ω"
+      - name: Validate real extracted package without game attachment
+        shell: pwsh
+        run: ./packaging/validate.ps1 -Bundle "$env:RUNNER_TEMP/Extracted LoD Ω" -Scratch "$env:RUNNER_TEMP/package-smoke"
+      - name: Upload validated Windows x64 ZIP
+        uses: actions/upload-artifact@v4
+        with:
+          name: LoD-Meter-windows-x64
+          path: ${{ runner.temp }}/LoD-Meter-windows-x64.zip
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
