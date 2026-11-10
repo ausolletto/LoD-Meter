@@ -43,6 +43,7 @@ namespace LoDMeter {
      if(!window.effectReportSummary.Text.Contains("not been captured"))throw new InvalidOperationException("Missing CC evidence was not shown as unavailable.");
      window.compactToggle.Checked=true;window.compactToggle.Checked=false;
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
+     window.CheckFarmingReport(report);
      if(Environment.GetEnvironmentVariable("LOD_RENDER_PREVIEW")=="1"){
       var previewRecording=Environment.GetEnvironmentVariable("LOD_RENDER_RECORDING");if(!String.IsNullOrEmpty(previewRecording)){window.state=window.ReadReplayFile(previewRecording).GetAwaiter().GetResult();window.replayName=Path.GetFileName(previewRecording);window.Render();}
       window.StartPosition=FormStartPosition.Manual;window.Location=new Point(-32000,-32000);window.ShowInTaskbar=false;window.Show();window.timer.Stop();Application.DoEvents();
