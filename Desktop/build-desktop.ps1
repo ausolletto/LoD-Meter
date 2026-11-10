@@ -30,6 +30,7 @@ $runtime = New-Item -ItemType Directory -Path (Join-Path $destination 'runtime')
 $notices = New-Item -ItemType Directory -Path (Join-Path $destination 'licenses')
 $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
+ 'capture-lifecycle.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs','money.mjs','rift-profit.mjs',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
  'simulator.mjs','combat-mechanics.mjs','castle-mechanics.mjs','mechanics.mjs','mechanics-database.json','predict.mjs','prepare-model.mjs','desktop-check.mjs',

@@ -1,0 +1,30 @@
+{
+  "runtime": {
+    "node": "v22.21.0",
+    "architecture": "x64",
+    "frida": true,
+    "cancellableConstructed": true,
+    "assetRoot": "dist/LoD-Meter-phase4-test-win-x64-v4/app",
+    "gameAttached": false
+  },
+  "nativeReplayDamage": 211815796,
+  "nativeReplayUnitRows": 11,
+  "damageBreakdownUnitRows": 11,
+  "sourceAndElementViews": true,
+  "missingControlOutcomesUnavailable": true,
+  "compactModeSwitch": true,
+  "riftSyntheticNetDiamonds": "40",
+  "riftMissingCoverageUnavailable": true,
+  "farmingSyntheticReplay": true,
+  "farmingUnavailableResources": true,
+  "farmingCompactMode": true,
+  "captureFailureLabels": true,
+  "ownedCollectorStopped": true,
+  "unrelatedProcessPreserved": true,
+  "stoppedRecordingReplayed": true,
+  "nativeWindowConstructed": true,
+  "bundledNodeResolved": true,
+  "systemNodeRequired": false,
+  "gameAttached": false,
+  "passed": true
+}

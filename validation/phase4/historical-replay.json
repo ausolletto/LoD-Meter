@@ -1,0 +1,66 @@
+{
+  "events": 2600347,
+  "recordings": [
+    {
+      "file": "capture-2026-11-10T12-13-09-188Z.ndjson",
+      "sha256": "7849bc26cd37d1ce179eaef79e39171a7f6534fbe396e4225d80987ff61565b3",
+      "events": 1226639,
+      "comparedFields": [
+        "totalDamage",
+        "duration",
+        "dps",
+        "totalKills",
+        "unattributedKills",
+        "killsPerMinute",
+        "unattributedDamage",
+        "unknownOwnershipDamage",
+        "roundingResidualDamage",
+        "units",
+        "mechanics",
+        "damageBreakdown",
+        "procReports",
+        "controlReports",
+        "hpRestored",
+        "mpRestored",
+        "quality"
+      ],
+      "totalDamage": 1111485719952.356,
+      "duration": 573.3430000001099,
+      "dps": 1938605197.852146,
+      "kills": 15220,
+      "installedBaselineEqual": true,
+      "fileReplayEqual": true
+    },
+    {
+      "file": "capture-2026-11-09T22-33-36-152Z.ndjson",
+      "sha256": "4e3d90c53cf7fa0654fc91db391c4c85353bc9a1dbdf063f497e3adb28a8ff25",
+      "events": 1373708,
+      "comparedFields": [
+        "totalDamage",
+        "duration",
+        "dps",
+        "totalKills",
+        "unattributedKills",
+        "killsPerMinute",
+        "unattributedDamage",
+        "unknownOwnershipDamage",
+        "roundingResidualDamage",
+        "units",
+        "mechanics",
+        "damageBreakdown",
+        "procReports",
+        "controlReports",
+        "hpRestored",
+        "mpRestored",
+        "quality"
+      ],
+      "totalDamage": 1213510194349.0186,
+      "duration": 795.4069999998901,
+      "dps": 1525646862.9886162,
+      "kills": 19209,
+      "installedBaselineEqual": true,
+      "fileReplayEqual": true
+    }
+  ],
+  "gameAttached": false
+}

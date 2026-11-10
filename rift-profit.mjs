@@ -31,7 +31,17 @@ export function validateRift(e){
 export class RiftProfit {
  constructor(){this.sessionId=null;this.events=new Map();this.transactions=new Map();this.missions=new Map();this.damage=[];this.pauses=[];this.losses=[];}
  clone(){const copy=new RiftProfit();Object.assign(copy,structuredClone(this));return copy;}
+ validateRelated(e){
+  if(!['damage','loss','pause'].includes(e.kind))return;
+  if(e.sessionId&&this.sessionId&&e.sessionId!==this.sessionId)throw Error('Rift session changed; start a new recording');
+  if(e.kind==='damage'&&e.riftMissionId&&e.targetVerified===true){
+   const mission=this.missions.get(e.riftMissionId);
+   if(!mission?.start)throw Error('Boss damage requires an existing mission');
+   if(mission.settle)throw Error('Boss damage after mission settlement');
+  }
+ }
  ingest(e){
+  this.validateRelated(e);
   if(e.kind==='loss'&&e.count>0){this.losses.push(e.t);return;}
   if(e.kind==='damage'&&e.riftMissionId&&e.targetVerified===true){this.damage.push({...e});return;}
   if(e.kind==='pause'){this.pauses.push({...e});return;}

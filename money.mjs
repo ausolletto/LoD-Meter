@@ -8,6 +8,6 @@ function parts(v){
 function format(n,scale){const negative=n<0n;n=negative?-n:n;let s=n.toString().padStart(scale+1,'0');if(scale)s=(s.slice(0,-scale)+'.'+s.slice(-scale)).replace(/\.?0+$/,'');return (negative&&n?'-':'')+s;}
 export function add(a,b){const x=parts(a),y=parts(b),s=Math.max(x.scale,y.scale);return format(x.n*10n**BigInt(s-x.scale)+y.n*10n**BigInt(s-y.scale),s);}
 export const sum=values=>values.reduce(add,'0');
-export function safeNumber(v){const n=Number(v);return Number.isFinite(n)&&Math.abs(n)<=Number.MAX_SAFE_INTEGER?n:null;}
+export function safeNumber(v){const n=Number(v);return Number.isFinite(n)&&Math.abs(n)<=Number.MAX_SAFE_INTEGER&&add(v,-n)==='0'?n:null;}
 export function rate(amount,seconds,multiplier=60){if(!(seconds>0))return null;const a=parts(amount),t=parts(seconds);const numerator=a.n*BigInt(multiplier)*10n**BigInt(t.scale),denominator=t.n*10n**BigInt(a.scale);return {numerator:numerator.toString(),denominator:denominator.toString(),decimal:format(numerator*1000000n/denominator,6)};}
 export function validateAmount(v){if(typeof v==='string'){if(int64(v)<0n)throw Error('Negative reward');}else if(typeof v!=='number'||!Number.isFinite(v)||v<0||v>Number.MAX_SAFE_INTEGER)throw Error('Unsafe reward number');}

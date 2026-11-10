@@ -1,0 +1,200 @@
+
+> lod-combat-meter@0.6.1 test:diagnostics
+> node --test research/hr02-integration/tests/terminal-stage-diagnostic.test.mjs research/hr02-integration/review/counterexamples.test.mjs research/hr02-integration/review/snapshot/tests/hr02-telemetry.test.mjs
+
+TAP version 13
+# Subtest: counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+ok 1 - counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+  ---
+  duration_ms: 3.9671
+  type: 'test'
+  ...
+# Subtest: counterexample: dispose stops at first throwing fake detach and loses retry tokens
+ok 2 - counterexample: dispose stops at first throwing fake detach and loses retry tokens
+  ---
+  duration_ms: 0.6136
+  type: 'test'
+  ...
+# Subtest: counterexample: failed install rollback also discards failed-detach tokens
+ok 3 - counterexample: failed install rollback also discards failed-detach tokens
+  ---
+  duration_ms: 0.2707
+  type: 'test'
+  ...
+# Subtest: counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+ok 4 - counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+  ---
+  duration_ms: 1.0087
+  type: 'test'
+  ...
+# Subtest: import/factory/default activation are inert
+ok 5 - import/factory/default activation are inert
+  ---
+  duration_ms: 1.9126
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 6 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.3929
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 7 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.502
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 8 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 0.9002
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 9 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 2.9413
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 10 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 1.2896
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 11 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 0.7975
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 12 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.5313
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 13 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 0.8422
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 14 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 1.7259
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 15 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 0.7938
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 16 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.4084
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 17 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.2571
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 18 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.4395
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 19 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.3761
+  type: 'test'
+  ...
+# Subtest: positive-only minimum preserves nonpositive float values and negative zero
+ok 20 - positive-only minimum preserves nonpositive float values and negative zero
+  ---
+  duration_ms: 2.1799
+  type: 'test'
+  ...
+# Subtest: both image and metadata identities are mandatory on every numeric diagnostic
+ok 21 - both image and metadata identities are mandatory on every numeric diagnostic
+  ---
+  duration_ms: 0.7313
+  type: 'test'
+  ...
+# Subtest: readiness, byte/ABI checks, loss and identity gates fail closed
+ok 22 - readiness, byte/ABI checks, loss and identity gates fail closed
+  ---
+  duration_ms: 0.4999
+  type: 'test'
+  ...
+# Subtest: missing or residual-derived eligibility, fallback and raw config units are rejected
+ok 23 - missing or residual-derived eligibility, fallback and raw config units are rejected
+  ---
+  duration_ms: 0.2412
+  type: 'test'
+  ...
+# Subtest: route, boundary and observed bypass state must be explicit
+ok 24 - route, boundary and observed bypass state must be explicit
+  ---
+  duration_ms: 0.3408
+  type: 'test'
+  ...
+# Subtest: synthetic conditional order is Death Gaze then positive minimum then frozen
+ok 25 - synthetic conditional order is Death Gaze then positive minimum then frozen
+  ---
+  duration_ms: 1.0019
+  type: 'test'
+  ...
+# Subtest: no default amplification and nonpositive bonus/input do not acquire effects
+ok 26 - no default amplification and nonpositive bonus/input do not acquire effects
+  ---
+  duration_ms: 0.3027
+  type: 'test'
+  ...
+# Subtest: fitted corrections and magnitude/cohort ownership inputs are prohibited
+ok 27 - fitted corrections and magnitude/cohort ownership inputs are prohibited
+  ---
+  duration_ms: 1.0217
+  type: 'test'
+  ...
+# Subtest: float32 raw bits, overflow and unvalidated subnormals fail closed
+ok 28 - float32 raw bits, overflow and unvalidated subnormals fail closed
+  ---
+  duration_ms: 0.4497
+  type: 'test'
+  ...
+# Subtest: HP write uses immediate operands and float32 subtraction, never exclusive whole-hit damage
+ok 29 - HP write uses immediate operands and float32 subtraction, never exclusive whole-hit damage
+  ---
+  duration_ms: 0.4582
+  type: 'test'
+  ...
+# Subtest: only Confirmed allowlisted scoped rules are available; triggers/references remain intact
+ok 30 - only Confirmed allowlisted scoped rules are available; triggers/references remain intact
+  ---
+  duration_ms: 2.5598
+  type: 'test'
+  ...
+# Subtest: classification preserves recorded/prepared nulls and never invents a caller or owner
+ok 31 - classification preserves recorded/prepared nulls and never invents a caller or owner
+  ---
+  duration_ms: 0.2814
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 132.7529
