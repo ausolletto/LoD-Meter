@@ -54,7 +54,7 @@ test('ordering across and within batches, equal times and old duplicates',async 
 });
 test('partial journal failure rolls back bytes, leaves memory unchanged and fails closed',async t=>{
   let fail=false;
-  const io={...fs,writeSync(fd,bytes,offset,length){if(fail){fs.writeSync(fd,bytes,offset,Math.min(7,length));throw Error('simulated disk failure');}return fs.writeSync(fd,bytes,offset,length);}};
+  const io={...fs,writeSync(fd,bytes,offset,length,position){if(fail){fs.writeSync(fd,bytes,offset,Math.min(7,length),position);throw Error('simulated disk failure');}return fs.writeSync(fd,bytes,offset,length,position);}};
   const f=await fixture(t,io);
   assert.equal((await f.post([hit()])).status,200);const before=f.meter.snapshot(),bytes=fs.readFileSync(f.journal);
   fail=true;assert.equal((await f.post([hit('two',2)])).status,503);
@@ -64,7 +64,7 @@ test('partial journal failure rolls back bytes, leaves memory unchanged and fail
 test('open, fsync and rollback failures never publish staged state',async t=>{
   for(const failure of ['openSync','fsyncSync','ftruncateSync']) {
     const io={...fs};io[failure]=()=>{throw Error('simulated I/O failure');};
-    if(failure==='ftruncateSync')io.writeSync=(fd,bytes)=>{fs.writeSync(fd,bytes,0,5);throw Error('partial');};
+    if(failure==='ftruncateSync')io.writeSync=(fd,bytes,offset,length,position)=>{fs.writeSync(fd,bytes,offset,5,position);throw Error('partial');};
     const f=await fixture(t,io);const before=f.meter.snapshot();
     assert.equal((await f.post([hit()])).status,503);assert.deepEqual(f.meter.snapshot(),before);
     assert.equal((await f.post([hit()])).status,503);

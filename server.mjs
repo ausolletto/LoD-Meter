@@ -8,7 +8,11 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 
 // One server owns this journal. Do not share it with another writer.
 function appendBatch(journal, batch, io) {
-  const fd=io.openSync(journal,'a+',0o600);
+  // Windows append-only handles cannot reliably truncate on rollback.
+  // Single-writer ownership lets us append at explicit offsets with an r+ handle.
+  let fd;
+  try {fd=io.openSync(journal,'r+');}
+  catch(error) {if(error.code!=='ENOENT')throw error;fd=io.openSync(journal,'wx+',0o600);}
   let size;
   try {
     size=io.fstatSync(fd).size;
@@ -20,7 +24,7 @@ function appendBatch(journal, batch, io) {
     const bytes=Buffer.from(batch.map(e=>JSON.stringify(e)).join('\n')+'\n');
     let offset=0;
     while(offset<bytes.length) {
-      const written=io.writeSync(fd,bytes,offset,bytes.length-offset);
+      const written=io.writeSync(fd,bytes,offset,bytes.length-offset,size+offset);
       if(written<=0) throw Error('Short journal write');
       offset+=written;
     }
