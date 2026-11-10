@@ -47,7 +47,7 @@ namespace LoDMeter {
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
      window.CheckFarmingReport(report);
      window.CheckDiagnosticsReport(report);
-     window.CheckCombatReport(report);
+     window.CheckCombatReport(report);window.CheckOfflineStartup(report);
      if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
      report["captureFailureLabels"]=true;
      window.CheckOwnedProcessStop(report);

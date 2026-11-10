@@ -17,7 +17,7 @@ using System.Windows.Forms;
 
 namespace LoDMeter {
  static class Program {
-  [STAThread] static void Main(string[] args) { if(args.Length==2&&args[0]=="--self-test"){Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);MeterWindow.RunPackageCheck(args[1]);return;}bool created;using(var instance=new System.Threading.Mutex(true,@"Local\LoDMeter.Desktop",out created)){if(!created){MessageBox.Show("LoD Meter is already open.","LoD Meter");return;}Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);try{Application.Run(new MeterWindow(args.Length==2&&args[0]=="--data-dir"?args[1]:null));}catch(Exception ex){MessageBox.Show(ex.Message,"LoD Meter could not open",MessageBoxButtons.OK,MessageBoxIcon.Error);}} }
+  [STAThread] static void Main(string[] args) { if(args.Length==2&&args[0]=="--self-test"){Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);MeterWindow.RunPackageCheck(args[1]);return;}bool created;using(var instance=new System.Threading.Mutex(true,@"Local\LoDMeter.Desktop",out created)){if(!created){MessageBox.Show("LoD Meter is already open.","LoD Meter");return;}Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);try{var options=OfflineStartupOptions.Parse(args);Application.Run(new MeterWindow(options.DataDirectory,options.SaveFile,options.Recording));}catch(Exception ex){MessageBox.Show(ex.Message,"LoD Meter could not open",MessageBoxButtons.OK,MessageBoxIcon.Error);}} }
  }
  public partial class MeterWindow : Form {
   readonly string root;
@@ -40,7 +40,7 @@ namespace LoDMeter {
   readonly string baseUrl;
 
   public MeterWindow():this(null) {}
-  public MeterWindow(string dataDirectory) {
+  public MeterWindow(string dataDirectory,string startupSave=null,string startupReplay=null) {
    root=LocateAppRoot();dataRoot=Path.GetFullPath(dataDirectory??Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"Data"));Directory.CreateDirectory(dataRoot);baseUrl="http://127.0.0.1:"+ReservePort();
    Text="LoD Meter"; BackColor=bg; ForeColor=text; Font=new Font("Segoe UI",10); MinimumSize=new Size(1050,700); Size=new Size(1180,850); StartPosition=FormStartPosition.CenterScreen;
    try { var raw=json.Deserialize<Dictionary<string,object>>(File.ReadAllText(Path.Combine(root,"unit-names.json")));foreach(var kv in raw)names[kv.Key]=Convert.ToString(kv.Value); } catch {}
@@ -56,7 +56,7 @@ namespace LoDMeter {
    recovery=Box();AddTab(tabs,"Recovery",recovery);AddDiagnosticsReport(tabs);
    var historyPanel=new TableLayoutPanel { Dock=DockStyle.Fill,RowCount=2,ColumnCount=1 };historyPanel.RowStyles.Add(new RowStyle(SizeType.Absolute,40));historyPanel.RowStyles.Add(new RowStyle(SizeType.Percent,100));historyChoice=new ComboBox { Dock=DockStyle.Fill,DropDownStyle=ComboBoxStyle.DropDownList,BackColor=panel,ForeColor=text };historyDetails=Box();historyChoice.SelectedIndexChanged+=(s,e)=>RenderHistory();historyPanel.Controls.Add(historyChoice,0,0);historyPanel.Controls.Add(historyDetails,0,1);AddTab(tabs,"History",historyPanel);
    var bottom=new FlowLayoutPanel { Dock=DockStyle.Fill,FlowDirection=FlowDirection.TopDown,WrapContents=false };footer=new Label { AutoSize=true,ForeColor=muted,Text="Experimental capture · lethal-attacker credit does not prove Kill Gold ownership." };processLabel=new Label { AutoSize=true,ForeColor=muted,Text="Capture is independent of the game save and targeting settings." };bottom.Controls.Add(footer);bottom.Controls.Add(processLabel);shell.Controls.Add(bottom,0,4);
-   timer.Tick+=async(s,e)=>await Poll();Shown+=async(s,e)=>{LoadDesktopSettings();timer.Start();await Poll();LoadHistory();};FormClosing+=HandleClosing;
+   timer.Tick+=async(s,e)=>await Poll();Shown+=async(s,e)=>{LoadDesktopSettings();try{await OpenStartupFiles(startupSave,startupReplay);}catch(Exception ex){lastCaptureError="Offline load failed: "+ex.Message;MessageBox.Show(this,lastCaptureError,"Offline files could not open",MessageBoxButtons.OK,MessageBoxIcon.Error);}timer.Start();await Poll();LoadHistory();};FormClosing+=HandleClosing;
   }
   Button Button(string title) { return new Button { Text=title,AutoSize=false,Width=130,Height=35,FlatStyle=FlatStyle.Flat,BackColor=panel,ForeColor=text,Margin=new Padding(5) }; }
   TextBox Box() { return new TextBox { Dock=DockStyle.Fill,Multiline=true,ReadOnly=true,ScrollBars=ScrollBars.Vertical,BackColor=panel,ForeColor=text,BorderStyle=BorderStyle.None,Font=new Font("Consolas",10) }; }
