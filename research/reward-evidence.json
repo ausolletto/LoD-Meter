@@ -176,5 +176,22 @@
     "Living-boss Rift awards and mode IDs (HR09 explicitly unverified)",
     "Treasure Realm terminal reward/context mapping",
     "Authoritative pause events and deferred drop provenance"
-  ]
+  ],
+  "localVerification": {
+    "date": "2026-11-10",
+    "status": "static-verified-runtime-unverified-disabled",
+    "report": "docs/NATIVE_REWARD_VERIFICATION_20261110.md",
+    "evidence": "research/native-reward-verification/offline-verification.json",
+    "resolvedStatic": {
+      "0x7297e0": "BackpackManager.Add (wrapper)",
+      "0x729e60": "BackpackManager.GetCount (balance query)",
+      "0x729710": "BackpackManager.AddStackableItem: accepted Int64 return after dictionary update",
+      "goldBatch": "CoinGrantUtil.FlushPendingCoinGoldInternal 0x7c9e00 bypasses BackpackManager.Add",
+      "exp": "GrantExpRewards stores CastleData.castleExp Int64 at +0x18"
+    },
+    "nativeTransactionsObserved": 0,
+    "nativeTransactionId": "not identified; collector occurrence IDs are diagnostic only",
+    "approvalRequiredBeforeAttach": true,
+    "rewardEmittersEnabled": false
+  }
 }

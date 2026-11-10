@@ -1,0 +1,122 @@
+{
+  "createdAt": "2026-11-10T12:27:29.441Z",
+  "note": "Baseline taken during this read-only investigation, before any proposed observer attach. No historical files rewritten.",
+  "files": [
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\capture.mjs",
+      "appendAllowed": false,
+      "bytes": 4863,
+      "sha256": "9f400314ba63591cab36759dfc3b44079a3686646fccf50758d79bdcb14fc620"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\live-agent.js",
+      "appendAllowed": false,
+      "bytes": 14210,
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\attribution-hooks.js",
+      "appendAllowed": false,
+      "bytes": 15086,
+      "sha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\defense-agent.js",
+      "appendAllowed": false,
+      "bytes": 2873,
+      "sha256": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\recovery-hooks.js",
+      "appendAllowed": false,
+      "bytes": 2719,
+      "sha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\recording.mjs",
+      "appendAllowed": false,
+      "bytes": 635,
+      "sha256": "0327bc57641db071d7008c97e829c65275148eb7dbecedd90b2b116420a15174"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\runtime-catalog.json",
+      "appendAllowed": false,
+      "bytes": 526488,
+      "sha256": "45b0605bc549811445913a42e992954c949821d2922df04922951611b63fa4ee"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\capture.mjs",
+      "appendAllowed": false,
+      "bytes": 5025,
+      "sha256": "b5672bcf4afe54f0033836fcd40099a677920a8792394410acba73386d19f49c"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\live-agent.js",
+      "appendAllowed": false,
+      "bytes": 14249,
+      "sha256": "1ae75e9626cc5bd845c1cbf6a0a5e860b4ab4faae53e77c7b434d0798e9693b5"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\attribution-hooks.js",
+      "appendAllowed": false,
+      "bytes": 15157,
+      "sha256": "4dfe405f77704c668fb2870967290d323faaa9dfb57a5bde167848ed47815cc7"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\defense-agent.js",
+      "appendAllowed": false,
+      "bytes": 2907,
+      "sha256": "27bb4a86b677ec6107524660425d8e1609dda06328c9c65e726413ecfbfa6991"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\recovery-hooks.js",
+      "appendAllowed": false,
+      "bytes": 2719,
+      "sha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\recording.mjs",
+      "appendAllowed": false,
+      "bytes": 644,
+      "sha256": "f8cf7982470fdf862d152b65b68123fcf860bb51e050a183197aa4b06177b4c5"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\app\\runtime-catalog.json",
+      "appendAllowed": false,
+      "bytes": 547214,
+      "sha256": "f2d1912979a5cf462d013f641d96b0e9c55970bd4a25b66dc3d2d4a51ade717d"
+    },
+    {
+      "path": "C:/Users/theod/Desktop/LoD-Meter-0.6.1-win-x64/LoD Meter.exe",
+      "appendAllowed": false,
+      "bytes": 69632,
+      "sha256": "3de41cc0872ad7f83800187b701c31e488b32f305df92ca02838c2543864a2bb"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\capture-2026-11-09T22-33-36-152Z.ndjson",
+      "appendAllowed": true,
+      "bytes": 323981344,
+      "sha256": "4e3d90c53cf7fa0654fc91db391c4c85353bc9a1dbdf063f497e3adb28a8ff25"
+    },
+    {
+      "path": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders\\events.ndjson",
+      "appendAllowed": true,
+      "bytes": 300080244,
+      "sha256": "6574347dca4a08918604d824aafa8405608cc6465f96c493defe85afbed99172"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\Data\\capture-2026-11-10T12-13-09-188Z.ndjson",
+      "appendAllowed": true,
+      "bytes": 389980917,
+      "sha256": "7849bc26cd37d1ce179eaef79e39171a7f6534fbe396e4225d80987ff61565b3"
+    },
+    {
+      "path": "C:\\Users\\theod\\Desktop\\LoD-Meter-0.6.1-win-x64\\Data\\events.ndjson",
+      "appendAllowed": true,
+      "bytes": 389981130,
+      "sha256": "af6b2973e41838e3e217239dbadeb865630025d27543d0eb6ec7359f2c6149a7"
+    }
+  ],
+  "verifiedAt": "2026-11-10T12:29:44.856Z",
+  "result": "all recorded bytes unchanged; append-only growth allowed for recordings"
+}

@@ -1,3 +1,5 @@
 # Recording digests describe exact captured bytes on every checkout platform.
 # In particular, Windows core.autocrlf must not rewrite the real-event fixture.
 *.ndjson -text
+# The offline-verification report hashes these frozen JSON evidence files.
+research/native-reward-verification/*.json text eol=lf

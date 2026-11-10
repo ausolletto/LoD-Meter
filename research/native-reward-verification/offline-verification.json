@@ -1,0 +1,1407 @@
+{
+  "status": "static-disk-verification-passed; native-runtime-unverified",
+  "checkedAt": "2026-11-10T12:30:18.895Z",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "sourceHashes": {
+    "native-offline.json": "ec995f4f41d2d6c1dab2be12b815879a1952c914b51b92f612a1f21af129cf9e",
+    "targeted-symbols.json": "d16439bc3bfdb86a00b5f78a5b5c695fff69cb38bf7ff94844704658844febff",
+    "catalog-excerpt.json": "a1342ec6aeda6a1eaec40eeb92d7ad8e85d06c5c87ee76e408e6c18a14209be4"
+  },
+  "methods": [
+    {
+      "class": "SimpleEnemy",
+      "name": "GrantGoldRewards",
+      "rva": "0x57c4c0",
+      "instructions": 369,
+      "bytesVerified": 1719,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "SimpleEnemy",
+      "name": "GrantExpRewards",
+      "rva": "0x57c100",
+      "instructions": 214,
+      "bytesVerified": 947,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "WaveSpawner",
+      "name": "GrantVictoryDiamondNow",
+      "rva": "0x5eee80",
+      "instructions": 57,
+      "bytesVerified": 247,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "count",
+          "typeIndex": 30185,
+          "metadataDefinitionFileOffset": 9969000,
+          "type": "System.Int32"
+        }
+      ]
+    },
+    {
+      "class": "BackpackManager",
+      "name": "GetCount",
+      "rva": "0x729e60",
+      "instructions": 39,
+      "bytesVerified": 139,
+      "static": false,
+      "returns": "System.Int64",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10002264,
+          "type": "System.String"
+        }
+      ]
+    },
+    {
+      "class": "BackpackManager",
+      "name": "Add",
+      "rva": "0x7297e0",
+      "instructions": 9,
+      "bytesVerified": 38,
+      "static": false,
+      "returns": "System.Int32",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10002744,
+          "type": "System.String"
+        },
+        {
+          "name": "addCount",
+          "typeIndex": 30160,
+          "metadataDefinitionFileOffset": 10002756,
+          "type": "System.Int32"
+        },
+        {
+          "name": "rng",
+          "typeIndex": 33672,
+          "metadataDefinitionFileOffset": 10002768,
+          "type": "unresolved type index 33672"
+        },
+        {
+          "name": "isCraft",
+          "typeIndex": 23785,
+          "metadataDefinitionFileOffset": 10002780,
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "class": "SaveManager",
+      "name": "RequestSaveDeferred",
+      "rva": "0x61a970",
+      "instructions": 4,
+      "bytesVerified": 11,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "SaveManager",
+      "name": "get_Castle",
+      "rva": "0x61c560",
+      "instructions": 145,
+      "bytesVerified": 618,
+      "static": false,
+      "returns": "CastleData",
+      "parameters": []
+    },
+    {
+      "class": "WarehouseData",
+      "name": "AllowedGain",
+      "rva": "0x629720",
+      "instructions": 32,
+      "bytesVerified": 123,
+      "static": true,
+      "returns": "System.Int64",
+      "parameters": [
+        {
+          "name": "current",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9975180,
+          "type": "System.Int64"
+        },
+        {
+          "name": "requested",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9975192,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "UIEventHandeler",
+      "name": "CallExpChangedEvent",
+      "rva": "0x68d1d0",
+      "instructions": 24,
+      "bytesVerified": 90,
+      "static": true,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "exp",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9976380,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddInternal",
+      "rva": "0x728880",
+      "instructions": 219,
+      "bytesVerified": 871,
+      "static": false,
+      "returns": "System.Int32",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10002840,
+          "type": "System.String"
+        },
+        {
+          "name": "addCount",
+          "typeIndex": 30160,
+          "metadataDefinitionFileOffset": 10002852,
+          "type": "System.Int32"
+        },
+        {
+          "name": "rng",
+          "typeIndex": 33664,
+          "metadataDefinitionFileOffset": 10002864,
+          "type": "System.Random"
+        },
+        {
+          "name": "isCraft",
+          "typeIndex": 23761,
+          "metadataDefinitionFileOffset": 10002876,
+          "type": "System.Boolean"
+        },
+        {
+          "name": "applyGoldBonuses",
+          "typeIndex": 23761,
+          "metadataDefinitionFileOffset": 10002888,
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "class": "CoinDrop",
+      "name": "Init",
+      "rva": "0x7c80e0",
+      "instructions": 21,
+      "bytesVerified": 86,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "amount",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 10011060,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "DemoDiamondLimit",
+      "name": "AllowedGain",
+      "rva": "0x67bbe0",
+      "instructions": 60,
+      "bytesVerified": 219,
+      "static": true,
+      "returns": "System.Int64",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 9975300,
+          "type": "System.String"
+        },
+        {
+          "name": "current",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9975312,
+          "type": "System.Int64"
+        },
+        {
+          "name": "requested",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9975324,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddEquipInstancesInternal",
+      "rva": "0x7283d0",
+      "instructions": 212,
+      "bytesVerified": 923,
+      "static": false,
+      "returns": "System.Int32",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10002516,
+          "type": "System.String"
+        },
+        {
+          "name": "count",
+          "typeIndex": 30160,
+          "metadataDefinitionFileOffset": 10002528,
+          "type": "System.Int32"
+        },
+        {
+          "name": "rng",
+          "typeIndex": 33664,
+          "metadataDefinitionFileOffset": 10002540,
+          "type": "System.Random"
+        },
+        {
+          "name": "notifyForge",
+          "typeIndex": 23761,
+          "metadataDefinitionFileOffset": 10002552,
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddStackableItem",
+      "rva": "0x729710",
+      "instructions": 52,
+      "bytesVerified": 202,
+      "static": false,
+      "returns": "System.Int64",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10002672,
+          "type": "System.String"
+        },
+        {
+          "name": "addCount",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 10002684,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "CoinDrop",
+      "name": "Init",
+      "rva": "0x7c7df0",
+      "instructions": 165,
+      "bytesVerified": 717,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10010940,
+          "type": "System.String"
+        },
+        {
+          "name": "amount",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 10010952,
+          "type": "System.Int64"
+        },
+        {
+          "name": "poolKeyOverride",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10010964,
+          "type": "System.String"
+        }
+      ]
+    },
+    {
+      "class": "CoinDrop",
+      "name": "BeginSpawnBounce",
+      "rva": "0x7c7240",
+      "instructions": 150,
+      "bytesVerified": 671,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "CoinDrop",
+      "name": "GrantAndRecycle",
+      "rva": "0x7c7a20",
+      "instructions": 217,
+      "bytesVerified": 963,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "CastleGainVisualUtil",
+      "name": "ShowItemGain",
+      "rva": "0x7c1c70",
+      "instructions": 66,
+      "bytesVerified": 294,
+      "static": true,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "itemId",
+          "typeIndex": 36121,
+          "metadataDefinitionFileOffset": 10010340,
+          "type": "System.String"
+        },
+        {
+          "name": "count",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 10010352,
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "class": "EnemyDropManager",
+      "name": "ShowBattleGoldGain",
+      "rva": "0x59b540",
+      "instructions": 200,
+      "bytesVerified": 866,
+      "static": false,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "amount",
+          "typeIndex": 30200,
+          "metadataDefinitionFileOffset": 9955656,
+          "type": "System.Int64"
+        },
+        {
+          "name": "sfxWorldPos",
+          "typeIndex": 39055,
+          "metadataDefinitionFileOffset": 9955668,
+          "type": "UnityEngine.Vector3"
+        },
+        {
+          "name": "playCoinSfx",
+          "typeIndex": 23785,
+          "metadataDefinitionFileOffset": 9955680,
+          "type": "System.Boolean"
+        },
+        {
+          "name": "useAbsoluteSessionTotal",
+          "typeIndex": 23785,
+          "metadataDefinitionFileOffset": 9955692,
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "class": "CoinGrantUtil",
+      "name": "TryFlushPendingCoinGoldIfReady",
+      "rva": "0x7ca150",
+      "instructions": 38,
+      "bytesVerified": 171,
+      "static": true,
+      "returns": "System.Void",
+      "parameters": []
+    },
+    {
+      "class": "CoinGrantUtil",
+      "name": "FlushPendingCoinGoldInternal",
+      "rva": "0x7c9e00",
+      "instructions": 134,
+      "bytesVerified": 629,
+      "static": true,
+      "returns": "System.Void",
+      "parameters": []
+    }
+  ],
+  "extraSymbols": [
+    {
+      "class": "UIEventHandeler",
+      "name": "CallGoldChangedEvent",
+      "rva": "0x68d500",
+      "static": true,
+      "returns": "System.Void",
+      "parameters": [
+        {
+          "name": "gold",
+          "type": "System.Int64"
+        }
+      ],
+      "prefix": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        32,
+        128,
+        61,
+        193,
+        68,
+        205,
+        3,
+        0,
+        72,
+        139,
+        217
+      ]
+    }
+  ],
+  "literals": [
+    {
+      "rva": "0x41498c0",
+      "usage": "0xa0000e33",
+      "index": 1817,
+      "value": "1"
+    },
+    {
+      "rva": "0x4156390",
+      "usage": "0xa000100b",
+      "index": 2053,
+      "value": "2"
+    }
+  ],
+  "typeAnchors": {
+    "5582": {
+      "type": "System.Action<InstancedSpriteAnimatorBridge>",
+      "basis": "SimpleEnemy.ForEachBodyTintBridge parameter 0",
+      "metadataOffset": 4038976
+    },
+    "5632": {
+      "type": "System.Action<SimpleEnemy>",
+      "basis": "SimpleEnemy.ConfigureRuntimeDamageTarget parameter 1",
+      "metadataOffset": 4034152
+    },
+    "5633": {
+      "type": "System.Action<SimpleEnemy>",
+      "basis": "SimpleEnemy._runtimeDamageTargetDeathCallback",
+      "metadataOffset": 11827452
+    },
+    "5867": {
+      "type": "System.Action<System.Single,System.String>",
+      "basis": "WaveSpawner.PrewarmWaveMonstersForAtlasAsync parameter 0",
+      "metadataOffset": 4076776
+    },
+    "7225": {
+      "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.HashSet<System.Int32>>",
+      "basis": "WaveSpawner.AddMonsterIdsFromGroupString parameter 1",
+      "metadataOffset": 4076920
+    },
+    "7290": {
+      "type": "System.Collections.Generic.Dictionary<System.Int32,System.Int32>",
+      "basis": "CastleData.attributeLevelMap",
+      "metadataOffset": 11842344
+    },
+    "7455": {
+      "type": "System.Collections.Generic.Dictionary<SpawnTowerPreview,System.Single>",
+      "basis": "WaveSpawner._towerNextSpawnTime",
+      "metadataOffset": 11836980
+    },
+    "7564": {
+      "type": "System.Collections.Generic.Dictionary<System.String,System.Int32>",
+      "basis": "SimpleEnemy.BuildSpecialBuffDisplayIndices return",
+      "metadataOffset": 4032712
+    },
+    "7570": {
+      "type": "System.Collections.Generic.Dictionary<System.String,System.Int32>",
+      "basis": "SimpleEnemy.SpecialBuffDisplayIndices",
+      "metadataOffset": 11824452
+    },
+    "7575": {
+      "type": "System.Collections.Generic.Dictionary<System.String,System.Int64>",
+      "basis": "WaveSpawner._cowStageIncome",
+      "metadataOffset": 11837160
+    },
+    "7602": {
+      "type": "System.Collections.Generic.Dictionary<System.String,System.Single>",
+      "basis": "CastleData.attributeValueMap",
+      "metadataOffset": 11842356
+    },
+    "7830": {
+      "type": "System.Collections.Generic.Dictionary<SpriteAnimSet.Clip,CombatAttackCadence.Clip>",
+      "basis": "SimpleEnemy._normalCadenceClips",
+      "metadataOffset": 11823360
+    },
+    "8784": {
+      "type": "System.Func<System.Boolean>",
+      "basis": "WaveSpawner.ObserveOtherverseRewardPanel parameter 1",
+      "metadataOffset": 4074292
+    },
+    "9902": {
+      "type": "System.Collections.Generic.HashSet<System.Int32>",
+      "basis": "WaveSpawner.AddMonsterIdsFromGroupString parameter 2",
+      "metadataOffset": 4076920
+    },
+    "9931": {
+      "type": "System.Collections.Generic.HashSet<SimpleEnemy>",
+      "basis": "WaveSpawner._cowStageEnemies",
+      "metadataOffset": 11837208
+    },
+    "9945": {
+      "type": "System.Collections.Generic.HashSet<System.String>",
+      "basis": "SimpleEnemy.SpecialBuffHideNumberBuffIds",
+      "metadataOffset": 11824332
+    },
+    "13150": {
+      "type": "System.Collections.Generic.IReadOnlyList<MainLevelConfigRow>",
+      "basis": "WaveSpawner.GetLoopMainLevelRows return",
+      "metadataOffset": 4078252
+    },
+    "13166": {
+      "type": "System.Collections.Generic.IReadOnlyList<SpawnTowerPreview>",
+      "basis": "WaveSpawner.get_SpawnTowerPreviews return",
+      "metadataOffset": 4072564
+    },
+    "14047": {
+      "type": "System.Collections.Generic.List<System.ValueTuple<System.String,System.Int32>>",
+      "basis": "WaveSpawner.ParseItemGain return",
+      "metadataOffset": 4077388
+    },
+    "14049": {
+      "type": "System.Collections.Generic.List<System.ValueTuple<System.String,System.Int32>>",
+      "basis": "SimpleEnemy._specialBuffActiveCache",
+      "metadataOffset": 11824416
+    },
+    "14191": {
+      "type": "System.Collections.Generic.List<UnityEngine.Component>",
+      "basis": "SimpleEnemy._specialBuffBindingScratch",
+      "metadataOffset": 11824392
+    },
+    "14251": {
+      "type": "System.Collections.Generic.List<EquipmentInstanceData>",
+      "basis": "WaveSpawner.BuildBossRewardEquipInstances return",
+      "metadataOffset": 4075084
+    },
+    "14257": {
+      "type": "System.Collections.Generic.List<EquipmentInstanceData>",
+      "basis": "WaveSpawner.ShowBossVictoryPanel parameter 3",
+      "metadataOffset": 4074256
+    },
+    "14399": {
+      "type": "System.Collections.Generic.List<InstancedSpriteAnimatorBridge>",
+      "basis": "SimpleEnemy._poolFadeBridgesScratch",
+      "metadataOffset": 11826372
+    },
+    "14408": {
+      "type": "System.Collections.Generic.List<System.Int32>",
+      "basis": "WaveSpawner.ParseGroupString return",
+      "metadataOffset": 4078576
+    },
+    "14409": {
+      "type": "System.Collections.Generic.List<System.Int32>",
+      "basis": "WaveSpawner.bossGroups",
+      "metadataOffset": 11838060
+    },
+    "14412": {
+      "type": "System.Collections.Generic.List<System.Int32>",
+      "basis": "CastleData.claimedOrcTokenMilestones",
+      "metadataOffset": 11842296
+    },
+    "14460": {
+      "type": "System.Collections.Generic.List<MainLevelConfigRow>",
+      "basis": "WaveSpawner._loopMainLevelRowsCache",
+      "metadataOffset": 11838276
+    },
+    "14500": {
+      "type": "System.Collections.Generic.List<MonsterGroupConfigRow>",
+      "basis": "WaveSpawner.GetAllNormalCandidates return",
+      "metadataOffset": 4077208
+    },
+    "14682": {
+      "type": "System.Collections.Generic.List<SpawnTowerPreview>",
+      "basis": "WaveSpawner._spawnTowerPreviews",
+      "metadataOffset": 11836968
+    },
+    "14810": {
+      "type": "System.Collections.Generic.List<UnityEngine.Transform>",
+      "basis": "WaveSpawner.CoFollowCustomPath parameter 1",
+      "metadataOffset": 4076740
+    },
+    "15162": {
+      "type": "System.Collections.Generic.List<SimpleEnemy.SpecialBuffNodeBinding>",
+      "basis": "SimpleEnemy._specialBuffNodeBindings",
+      "metadataOffset": 11824368
+    },
+    "15163": {
+      "type": "System.Collections.Generic.List<SimpleEnemy.SpecialBuffUiRuntime>",
+      "basis": "SimpleEnemy._specialBuffRuntimes",
+      "metadataOffset": 11824344
+    },
+    "15910": {
+      "type": "System.Nullable<UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.GameObject>>",
+      "basis": "SimpleEnemy._animHandle",
+      "metadataOffset": 11824656
+    },
+    "16062": {
+      "type": "System.Nullable<UnityEngine.Vector3>",
+      "basis": "SimpleEnemy.ProcessIncomingDamageHit parameter 5",
+      "metadataOffset": 4043656
+    },
+    "16065": {
+      "type": "System.Nullable<UnityEngine.Vector3>",
+      "basis": "SimpleEnemy.DealDamageToCastleAndKarma parameter 3",
+      "metadataOffset": 4035880
+    },
+    "17171": {
+      "type": "System.Threading.Tasks.Task<System.Int32>",
+      "basis": "WaveSpawner.RegisterAllSpriteAnimFramesToAtlasAsync return",
+      "metadataOffset": 4077064
+    },
+    "19237": {
+      "type": "System.Collections.Generic.List<MonsterGroupConfigRow>&",
+      "basis": "WaveSpawner.TryPickRandomMonsterGroup parameter 2",
+      "metadataOffset": 4077136
+    },
+    "19661": {
+      "type": "UnityEngine.Bounds&",
+      "basis": "SimpleEnemy.TryGetBodySpriteBounds parameter 0",
+      "metadataOffset": 4046752
+    },
+    "19838": {
+      "type": "HealthBarSprite&",
+      "basis": "SimpleEnemy.TryBuildRuntimeHealthBarFromRoot parameter 1",
+      "metadataOffset": 4035592
+    },
+    "19881": {
+      "type": "InstancedSpriteAnimatorBridge&",
+      "basis": "SimpleEnemy.PrepareSpecialBuffAnimNode parameter 2",
+      "metadataOffset": 4034908
+    },
+    "19882": {
+      "type": "InstancedSpriteSingle&",
+      "basis": "SimpleEnemy.PrepareSpecialBuffAnimNode parameter 1",
+      "metadataOffset": 4034908
+    },
+    "19888": {
+      "type": "System.Int32&",
+      "basis": "WaveSpawner.TryGetLoopStageId parameter 1",
+      "metadataOffset": 4078144
+    },
+    "19967": {
+      "type": "MonsterRuntimeStats&",
+      "basis": "WaveSpawner.TryGetCurrentMonsterRuntimeStats parameter 1",
+      "metadataOffset": 4078288
+    },
+    "20104": {
+      "type": "SimpleEnemy&",
+      "basis": "WaveSpawner.TrySpawnOneInEternalRun parameter 2",
+      "metadataOffset": 4077712
+    },
+    "20107": {
+      "type": "System.Single&",
+      "basis": "SimpleEnemy.TryGetBuffEffectValue parameter 3",
+      "metadataOffset": 4040992
+    },
+    "20122": {
+      "type": "SpriteAnimPlayer&",
+      "basis": "SimpleEnemy.PrepareSpecialBuffAnimNode parameter 4",
+      "metadataOffset": 4034908
+    },
+    "20123": {
+      "type": "SpriteAnimSet&",
+      "basis": "SimpleEnemy.PrepareSpecialBuffAnimNode parameter 3",
+      "metadataOffset": 4034908
+    },
+    "20157": {
+      "type": "System.String&",
+      "basis": "WaveSpawner.TryStartOtherverseDungeon parameter 1",
+      "metadataOffset": 4074148
+    },
+    "20273": {
+      "type": "UnityEngine.Vector3&",
+      "basis": "SimpleEnemy.ApplyCharmChaseWorldMovement parameter 4",
+      "metadataOffset": 4038292
+    },
+    "20275": {
+      "type": "UnityEngine.Vector3&",
+      "basis": "SimpleEnemy.GetPathAnchors parameter 3",
+      "metadataOffset": 4044952
+    },
+    "20372": {
+      "type": "CombatAttackCadence.Cycle&",
+      "basis": "SimpleEnemy.CombatAttackCadence.ISource.BeginAttackCycle parameter 0",
+      "metadataOffset": 4032460
+    },
+    "20373": {
+      "type": "CombatAttackCadence.Event&",
+      "basis": "SimpleEnemy.CombatAttackCadence.ISource.DispatchAttackEvent parameter 0",
+      "metadataOffset": 4032496
+    },
+    "20515": {
+      "type": "SimpleEnemy.<>c__DisplayClass526_0&",
+      "basis": "SimpleEnemy.<FindCharmMeleeTargetOnRight>g__ConsiderRight|526_0 parameter 1",
+      "metadataOffset": 4047508
+    },
+    "20516": {
+      "type": "SimpleEnemy.<>c__DisplayClass527_0&",
+      "basis": "SimpleEnemy.<FindCharmMeleeTargetOnLeft>g__ConsiderLeft|527_0 parameter 1",
+      "metadataOffset": 4047544
+    },
+    "20550": {
+      "type": "WaveSpawner.<>c__DisplayClass276_0&",
+      "basis": "WaveSpawner.<RegisterAllSpriteAnimFramesToAtlasAsync>g__TryRegisterSprite|276_0 parameter 1",
+      "metadataOffset": 4079152
+    },
+    "21263": {
+      "type": "System.Boolean[]",
+      "basis": "SimpleEnemy._charmSavedIncludeHierarchyFlipPerBridge",
+      "metadataOffset": 11827272
+    },
+    "21321": {
+      "type": "System.Char[]",
+      "basis": "WaveSpawner.PrewarmGroupSplitters",
+      "metadataOffset": 11838540
+    },
+    "21338": {
+      "type": "UnityEngine.Color[]",
+      "basis": "SimpleEnemy._poolFadeBridgeBaseTints",
+      "metadataOffset": 11826360
+    },
+    "21558": {
+      "type": "InstancedSpriteAnimatorBridge[]",
+      "basis": "SimpleEnemy._bodyTintMembership",
+      "metadataOffset": 11826384
+    },
+    "21577": {
+      "type": "System.Int32[]",
+      "basis": "SimpleEnemy._specialBuffStackCounts",
+      "metadataOffset": 11824428
+    },
+    "21866": {
+      "type": "System.String[]",
+      "basis": "SimpleEnemy.SpecialBuffBaseIconBuffIds",
+      "metadataOffset": 11824308
+    },
+    "21867": {
+      "type": "System.String[]",
+      "basis": "SimpleEnemy.SpecialBuffDisplayOrderBuffIds",
+      "metadataOffset": 11824320
+    },
+    "21946": {
+      "type": "UnityEngine.Transform[]",
+      "basis": "SimpleEnemy._hitOverridePointsCached",
+      "metadataOffset": 11826312
+    },
+    "22103": {
+      "type": "BuffReceiver.BuffRuntime[]",
+      "basis": "SimpleEnemy._specialBuffExpiringLayers",
+      "metadataOffset": 11824440
+    },
+    "22520": {
+      "type": "System.Action",
+      "basis": "WaveSpawner.ShowBossVictoryPanel parameter 4",
+      "metadataOffset": 4074256
+    },
+    "23761": {
+      "type": "System.Boolean",
+      "basis": "WaveSpawner.<CollectAllPossibleWaveMonsterIds>b__270_0 return",
+      "metadataOffset": 4079116
+    },
+    "23762": {
+      "type": "System.Boolean",
+      "basis": "WaveSpawner._failBackAppliedThisDefeat",
+      "metadataOffset": 11838528
+    },
+    "23767": {
+      "type": "System.Boolean",
+      "basis": "CastleData.mainlineBlueprintProgressInitialized",
+      "metadataOffset": 11842332
+    },
+    "23771": {
+      "type": "System.Boolean",
+      "basis": "WaveSpawner.InWave",
+      "metadataOffset": 11837760
+    },
+    "23785": {
+      "type": "System.Boolean",
+      "basis": "WaveSpawner.RefreshWaveDebugUI parameter 7",
+      "metadataOffset": 4078108
+    },
+    "23787": {
+      "type": "System.Boolean",
+      "basis": "SimpleEnemy.enableLethalKillFlash",
+      "metadataOffset": 11826744
+    },
+    "23802": {
+      "type": "BossHealthBarView",
+      "basis": "SimpleEnemy._bossHealthBarView",
+      "metadataOffset": 11824260
+    },
+    "23880": {
+      "type": "BuffConfigRow",
+      "basis": "SimpleEnemy.TryGetBuffEffectValue parameter 0",
+      "metadataOffset": 4040992
+    },
+    "23888": {
+      "type": "BuffReceiver",
+      "basis": "SimpleEnemy.RecalcAttackSpeedFromBuffs parameter 0",
+      "metadataOffset": 4040956
+    },
+    "23889": {
+      "type": "BuffReceiver",
+      "basis": "SimpleEnemy._buffReceiver",
+      "metadataOffset": 11824944
+    },
+    "23892": {
+      "type": "BuffReceiver",
+      "basis": "SimpleEnemy.RecalculateBuffAdjustedCombatStats parameter 0",
+      "metadataOffset": 4040884
+    },
+    "23930": {
+      "type": "BulletConfigRow",
+      "basis": "SimpleEnemy.FireConfiguredBulletAtCastle parameter 0",
+      "metadataOffset": 4045060
+    },
+    "24230": {
+      "type": "CastleBase",
+      "basis": "SimpleEnemy.GetCastleCached return",
+      "metadataOffset": 4035916
+    },
+    "24231": {
+      "type": "CastleBase",
+      "basis": "SimpleEnemy._castleCache",
+      "metadataOffset": 11827128
+    },
+    "24242": {
+      "type": "CastleData",
+      "basis": "CastleData by-value type definition",
+      "metadataOffset": 13861020
+    },
+    "24518": {
+      "type": "CoinDrop",
+      "basis": "WaveSpawner.OnVictoryDiamondArrived parameter 0",
+      "metadataOffset": 4076596
+    },
+    "24591": {
+      "type": "UnityEngine.Color",
+      "basis": "SimpleEnemy.CoKillFlashThenRunDieEffects parameter 0",
+      "metadataOffset": 4043872
+    },
+    "24592": {
+      "type": "UnityEngine.Color",
+      "basis": "SimpleEnemy._hitFlashPeakColorRuntime",
+      "metadataOffset": 11826636
+    },
+    "24601": {
+      "type": "UnityEngine.Color",
+      "basis": "SimpleEnemy.UltimateAimPreviewTintColor",
+      "metadataOffset": 11827056
+    },
+    "24711": {
+      "type": "CombatAttackCadence",
+      "basis": "SimpleEnemy._normalCadence",
+      "metadataOffset": 11823348
+    },
+    "25109": {
+      "type": "UnityEngine.Coroutine",
+      "basis": "SimpleEnemy.TryStartDieCoroutine return",
+      "metadataOffset": 4044124
+    },
+    "25110": {
+      "type": "UnityEngine.Coroutine",
+      "basis": "WaveSpawner._otherverseAutoReplayWaitCo",
+      "metadataOffset": 11837640
+    },
+    "25120": {
+      "type": "CowStageConfigRow",
+      "basis": "WaveSpawner.TryStartCowStage parameter 0",
+      "metadataOffset": 4072960
+    },
+    "25121": {
+      "type": "CowStageConfigRow",
+      "basis": "WaveSpawner._cowStageConfig",
+      "metadataOffset": 11837136
+    },
+    "25122": {
+      "type": "CowStageData",
+      "basis": "WaveSpawner.TryStartCowStage parameter 1",
+      "metadataOffset": 4072960
+    },
+    "25123": {
+      "type": "CowStageData",
+      "basis": "CastleData.cowStage",
+      "metadataOffset": 11842260
+    },
+    "26045": {
+      "type": "System.Double",
+      "basis": "WaveSpawner._cowStageEndTime",
+      "metadataOffset": 11837196
+    },
+    "26874": {
+      "type": "EnemySkillRuntimeDriver",
+      "basis": "SimpleEnemy.GetEnemySkillDriver return",
+      "metadataOffset": 4042216
+    },
+    "26875": {
+      "type": "EnemySkillRuntimeDriver",
+      "basis": "SimpleEnemy._enemySkillDriver",
+      "metadataOffset": 11825988
+    },
+    "28201": {
+      "type": "GameEndPanel",
+      "basis": "WaveSpawner.<WaveOnceCore>b__252_0 parameter 0",
+      "metadataOffset": 4079080
+    },
+    "28202": {
+      "type": "GameEndPanel",
+      "basis": "WaveSpawner._otherverseDefeatCountdownPanel",
+      "metadataOffset": 11837652
+    },
+    "28216": {
+      "type": "UnityEngine.GameObject",
+      "basis": "WaveSpawner.RegisterAllSpriteAnimFramesToAtlasAsync parameter 0",
+      "metadataOffset": 4077064
+    },
+    "28217": {
+      "type": "UnityEngine.GameObject",
+      "basis": "SimpleEnemy._charmLoveFx",
+      "metadataOffset": 11827248
+    },
+    "28219": {
+      "type": "UnityEngine.GameObject",
+      "basis": "WaveSpawner.otherverseBossPrefab",
+      "metadataOffset": 11837832
+    },
+    "28713": {
+      "type": "HealthBarSprite",
+      "basis": "SimpleEnemy.ResolveSpecialBuffUiHostBar return",
+      "metadataOffset": 4034476
+    },
+    "28714": {
+      "type": "HealthBarSprite",
+      "basis": "SimpleEnemy._specialBuffHostBar",
+      "metadataOffset": 11827464
+    },
+    "28715": {
+      "type": "HealthBarSprite",
+      "basis": "SimpleEnemy.healthBar",
+      "metadataOffset": 11825220
+    },
+    "28821": {
+      "type": "HeroUnit",
+      "basis": "SimpleEnemy._lethalDamageAttacker",
+      "metadataOffset": 11827008
+    },
+    "28828": {
+      "type": "HeroUnit",
+      "basis": "SimpleEnemy.GetEffectiveElementResist01 parameter 1",
+      "metadataOffset": 4040308
+    },
+    "28960": {
+      "type": "HitPointAnchor",
+      "basis": "SimpleEnemy._hitPointAnchorCached",
+      "metadataOffset": 11826204
+    },
+    "29201": {
+      "type": "IDamageable",
+      "basis": "SimpleEnemy.BeginAttack parameter 0",
+      "metadataOffset": 4044844
+    },
+    "29202": {
+      "type": "IDamageable",
+      "basis": "SimpleEnemy._attackTarget",
+      "metadataOffset": 11825676
+    },
+    "29281": {
+      "type": "System.Collections.IEnumerator",
+      "basis": "WaveSpawner.CoScheduledEnemySkillSpawn return",
+      "metadataOffset": 4077568
+    },
+    "30105": {
+      "type": "InstancedSpriteAnimatorBridge",
+      "basis": "SimpleEnemy.RefreshSpecialBuffBridgeVisual parameter 0",
+      "metadataOffset": 4035340
+    },
+    "30115": {
+      "type": "InstancedSpriteLoopBridge",
+      "basis": "SimpleEnemy._towerMuzzleBridge",
+      "metadataOffset": 11824032
+    },
+    "30120": {
+      "type": "InstancedSpriteSingle",
+      "basis": "SimpleEnemy.IsHealthBarGpuInstancedSprite parameter 0",
+      "metadataOffset": 4041712
+    },
+    "30160": {
+      "type": "System.Int32",
+      "basis": "WaveSpawner.<CollectAllPossibleWaveMonsterIds>b__270_0 parameter 0",
+      "metadataOffset": 4079116
+    },
+    "30161": {
+      "type": "System.Int32",
+      "basis": "WaveSpawner._towerEnrageLevel",
+      "metadataOffset": 11838468
+    },
+    "30166": {
+      "type": "System.Int32",
+      "basis": "CastleData.mainlineBlueprintWaveRemainder",
+      "metadataOffset": 11842320
+    },
+    "30167": {
+      "type": "System.Int32",
+      "basis": "SimpleEnemy.s_lethalKillFlashStartedThisFrame",
+      "metadataOffset": 11826804
+    },
+    "30175": {
+      "type": "System.Int32",
+      "basis": "SimpleEnemy.SpecialBuffRadialFillAmountId",
+      "metadataOffset": 11824488
+    },
+    "30185": {
+      "type": "System.Int32",
+      "basis": "WaveSpawner.TrySpawnOneForTutorial parameter 1",
+      "metadataOffset": 4077748
+    },
+    "30186": {
+      "type": "System.Int32",
+      "basis": "WaveSpawner.VictoryDiamondCount",
+      "metadataOffset": 11837940
+    },
+    "30200": {
+      "type": "System.Int64",
+      "basis": "SimpleEnemy.GetGoldRewardPreview return",
+      "metadataOffset": 4044916
+    },
+    "30204": {
+      "type": "System.Int64",
+      "basis": "CastleData.castleExp",
+      "metadataOffset": 11842164
+    },
+    "31365": {
+      "type": "MainLevelConfigRow",
+      "basis": "WaveSpawner._currentLevelConfig",
+      "metadataOffset": 11838228
+    },
+    "31502": {
+      "type": "UnityEngine.MaterialPropertyBlock",
+      "basis": "SimpleEnemy._specialBuffRadialMpb",
+      "metadataOffset": 11824500
+    },
+    "31959": {
+      "type": "MonsterBase",
+      "basis": "SimpleEnemy.ApplyHandbookWeakness parameter 0",
+      "metadataOffset": 4042432
+    },
+    "31960": {
+      "type": "MonsterBase",
+      "basis": "SimpleEnemy._monsterBase",
+      "metadataOffset": 11825748
+    },
+    "31964": {
+      "type": "MonsterConfigRow",
+      "basis": "WaveSpawner.GetSpawnRightOffsetRuler parameter 0",
+      "metadataOffset": 4077928
+    },
+    "31973": {
+      "type": "MonsterGroupConfigRow",
+      "basis": "WaveSpawner.GetFocusXYWorldPos parameter 0",
+      "metadataOffset": 4077856
+    },
+    "31979": {
+      "type": "MonsterRuntimeStats",
+      "basis": "WaveSpawner.GetRuntimeStatsWithCurrentLevelModifiers return",
+      "metadataOffset": 4078360
+    },
+    "32447": {
+      "type": "System.Object",
+      "basis": "SimpleEnemy.TryGetMonsterIdFromMonsterBase parameter 0",
+      "metadataOffset": 4046644
+    },
+    "32656": {
+      "type": "OtherverseDungeonConfigRow",
+      "basis": "WaveSpawner.TryStartOtherverseDungeon parameter 0",
+      "metadataOffset": 4074148
+    },
+    "33183": {
+      "type": "PoolManager",
+      "basis": "SimpleEnemy.CoPoolFadeRecycle parameter 0",
+      "metadataOffset": 4040164
+    },
+    "33188": {
+      "type": "PoolRecycleReason",
+      "basis": "SimpleEnemy.TryBeginPoolRecycle parameter 3",
+      "metadataOffset": 4040128
+    },
+    "33400": {
+      "type": "Unity.Profiling.ProfilerMarker",
+      "basis": "SimpleEnemy.MeleeFireProfile",
+      "metadataOffset": 11827896
+    },
+    "33571": {
+      "type": "UnityEngine.Quaternion",
+      "basis": "SimpleEnemy._healthBarDefaultLocalRot",
+      "metadataOffset": 11824152
+    },
+    "33664": {
+      "type": "System.Random",
+      "basis": "SimpleEnemy.TryGrantExtraDropByGroup parameter 1",
+      "metadataOffset": 4044592
+    },
+    "35229": {
+      "type": "SimpleEnemy",
+      "basis": "WaveSpawner.ApplyCurrentTowerEnrage parameter 0",
+      "metadataOffset": 4078972
+    },
+    "35230": {
+      "type": "SimpleEnemy",
+      "basis": "SimpleEnemy._runtimeBossPartOwner",
+      "metadataOffset": 11827440
+    },
+    "35233": {
+      "type": "SimpleEnemy",
+      "basis": "SimpleEnemy.ConfigureRuntimeDamageTarget parameter 2",
+      "metadataOffset": 4034152
+    },
+    "35251": {
+      "type": "System.Single",
+      "basis": "WaveSpawner.ResolveLevelRateMultiplier return",
+      "metadataOffset": 4078396
+    },
+    "35252": {
+      "type": "System.Single",
+      "basis": "WaveSpawner._nextTowerEnrageTickAt",
+      "metadataOffset": 11838504
+    },
+    "35253": {
+      "type": "System.Single",
+      "basis": "SimpleEnemy.BlindRecoveryUntil",
+      "metadataOffset": 11827728
+    },
+    "35256": {
+      "type": "System.Single",
+      "basis": "WaveSpawner.absorbDelayAfterPanelClose",
+      "metadataOffset": 11837868
+    },
+    "35271": {
+      "type": "System.Single",
+      "basis": "WaveSpawner.RefreshWaveDebugUI parameter 8",
+      "metadataOffset": 4078108
+    },
+    "35272": {
+      "type": "System.Single",
+      "basis": "WaveSpawner.WaveSpawnIntervalSec",
+      "metadataOffset": 11838552
+    },
+    "35275": {
+      "type": "System.Single",
+      "basis": "SimpleEnemy.CharmApproachStopRulerMax",
+      "metadataOffset": 11827692
+    },
+    "35358": {
+      "type": "SkillConfigRow",
+      "basis": "SimpleEnemy.ResolveBoomSummonMaxHpDamageRatio parameter 0",
+      "metadataOffset": 4040632
+    },
+    "35611": {
+      "type": "SpawnTowerPreview",
+      "basis": "WaveSpawner.SpawnTowerSummonMonster parameter 0",
+      "metadataOffset": 4076704
+    },
+    "35674": {
+      "type": "UnityEngine.Sprite",
+      "basis": "WaveSpawner.<RegisterAllSpriteAnimFramesToAtlasAsync>g__TryRegisterSprite|276_0 parameter 0",
+      "metadataOffset": 4079152
+    },
+    "35681": {
+      "type": "SpriteAnimPlayer",
+      "basis": "SimpleEnemy.FindAnimPlayerByExactName return",
+      "metadataOffset": 4046212
+    },
+    "35682": {
+      "type": "SpriteAnimPlayer",
+      "basis": "SimpleEnemy._ghostDragonSkillVfxPlayer",
+      "metadataOffset": 11824728
+    },
+    "35686": {
+      "type": "SpriteAnimSet",
+      "basis": "SimpleEnemy.ApplySpecialBuffClipToGpu parameter 0",
+      "metadataOffset": 4035304
+    },
+    "35739": {
+      "type": "UnityEngine.SpriteRenderer",
+      "basis": "SimpleEnemy.GetBodySpriteRenderer return",
+      "metadataOffset": 4046788
+    },
+    "35740": {
+      "type": "UnityEngine.SpriteRenderer",
+      "basis": "SimpleEnemy._towerMuzzleRenderer",
+      "metadataOffset": 11824020
+    },
+    "35741": {
+      "type": "UnityEngine.SpriteRenderer",
+      "basis": "SimpleEnemy.dissolveRenderer",
+      "metadataOffset": 11826012
+    },
+    "36121": {
+      "type": "System.String",
+      "basis": "WaveSpawner.RaiseBuffEvent parameter 1",
+      "metadataOffset": 4078756
+    },
+    "36122": {
+      "type": "System.String",
+      "basis": "WaveSpawner._towerAppliedEnemyDebuffId",
+      "metadataOffset": 11838576
+    },
+    "36126": {
+      "type": "System.String",
+      "basis": "CastleData.supporterRewardItemId",
+      "metadataOffset": 11842224
+    },
+    "36141": {
+      "type": "System.String",
+      "basis": "WaveSpawner.HandleForceQuit parameter 1",
+      "metadataOffset": 4075552
+    },
+    "36143": {
+      "type": "System.String",
+      "basis": "WaveSpawner.VictoryDiamondItemId",
+      "metadataOffset": 11837928
+    },
+    "36149": {
+      "type": "System.Text.StringBuilder",
+      "basis": "SimpleEnemy.ResolveIncomingDamageAmount parameter 1",
+      "metadataOffset": 4043548
+    },
+    "36376": {
+      "type": "SummonUnit",
+      "basis": "SimpleEnemy.TriggerBoomBySummonBlock parameter 0",
+      "metadataOffset": 4040596
+    },
+    "36377": {
+      "type": "SummonUnit",
+      "basis": "SimpleEnemy._blockSummon",
+      "metadataOffset": 11827080
+    },
+    "36553": {
+      "type": "TMPro.TMP_Text",
+      "basis": "SimpleEnemy.enemyDetailText",
+      "metadataOffset": 11825136
+    },
+    "36799": {
+      "type": "System.Threading.Tasks.Task",
+      "basis": "WaveSpawner.WaitForWarmupReadyAsync return",
+      "metadataOffset": 4077028
+    },
+    "37440": {
+      "type": "TowerConfigRow",
+      "basis": "WaveSpawner.ApplyTowerGlobalBuffs parameter 0",
+      "metadataOffset": 4078612
+    },
+    "37441": {
+      "type": "TowerConfigRow",
+      "basis": "WaveSpawner._currentTowerRow",
+      "metadataOffset": 11837424
+    },
+    "37487": {
+      "type": "UnityEngine.Transform",
+      "basis": "WaveSpawner.GetSpawnRightOffsetWorld parameter 1",
+      "metadataOffset": 4077964
+    },
+    "37488": {
+      "type": "UnityEngine.Transform",
+      "basis": "WaveSpawner.prewarmSpawnPoint",
+      "metadataOffset": 11838132
+    },
+    "37491": {
+      "type": "UnityEngine.Transform",
+      "basis": "SimpleEnemy.muzzle",
+      "metadataOffset": 11825256
+    },
+    "39055": {
+      "type": "UnityEngine.Vector3",
+      "basis": "WaveSpawner.GetSpawnPosition return",
+      "metadataOffset": 4077892
+    },
+    "39056": {
+      "type": "UnityEngine.Vector3",
+      "basis": "SimpleEnemy._charmSavedAnimLocalScale",
+      "metadataOffset": 11827320
+    },
+    "39059": {
+      "type": "UnityEngine.Vector3",
+      "basis": "SimpleEnemy.fixedWorldPos",
+      "metadataOffset": 11824824
+    },
+    "39069": {
+      "type": "UnityEngine.Vector3",
+      "basis": "WaveSpawner.OnOtherverseBossDead parameter 0",
+      "metadataOffset": 4073680
+    },
+    "39291": {
+      "type": "System.Void",
+      "basis": "CastleData..ctor return",
+      "metadataOffset": 4085704
+    },
+    "39363": {
+      "type": "WaveSpawner",
+      "basis": "WaveSpawner.set_Instance parameter 0",
+      "metadataOffset": 4073428
+    },
+    "39366": {
+      "type": "WaveSpawner",
+      "basis": "WaveSpawner.<Instance>k__BackingField",
+      "metadataOffset": 11837748
+    },
+    "41736": {
+      "type": "BuffEventHandeler.BuffTargetMask",
+      "basis": "WaveSpawner.RaiseBuffEvent parameter 2",
+      "metadataOffset": 4078756
+    },
+    "41737": {
+      "type": "BuffEventHandeler.BuffTargetMask",
+      "basis": "WaveSpawner._towerEnemyMask",
+      "metadataOffset": 11838600
+    },
+    "41744": {
+      "type": "BuffReceiver.BuffRuntime",
+      "basis": "SimpleEnemy.OnBuffStatChanged parameter 1",
+      "metadataOffset": 4040848
+    },
+    "41747": {
+      "type": "BuffReceiver.BuffRuntime",
+      "basis": "SimpleEnemy.ApplySpecialBuffRadialFill parameter 2",
+      "metadataOffset": 4035520
+    },
+    "41754": {
+      "type": "BuffReceiver.StatChangePhase",
+      "basis": "SimpleEnemy.OnBuffStatChanged parameter 6",
+      "metadataOffset": 4040848
+    },
+    "42712": {
+      "type": "DynamicSpriteTextureArrayAtlas.BossAtlasLease",
+      "basis": "WaveSpawner._bossAtlasLease",
+      "metadataOffset": 11838516
+    },
+    "46534": {
+      "type": "SimpleEnemy.SpecialBuffUiRuntime",
+      "basis": "SimpleEnemy.SetSpecialBuffRadialFill parameter 0",
+      "metadataOffset": 4035556
+    },
+    "47452": {
+      "type": "TreasureDartSweepDamage.HitFxLease",
+      "basis": "SimpleEnemy.TreasureDartHitFx",
+      "metadataOffset": 11823480
+    }
+  },
+  "runtimeTransactionsObserved": 0,
+  "rewardEmittersEnabled": false
+}

@@ -1,5 +1,10 @@
 # Live Farming Tracker: evidence and local validation gate
 
+Local continuation: [10 November 2026 static verification and proposed diagnostic](NATIVE_REWARD_VERIFICATION_20261110.md).
+Both installed build hashes match. Add/GetCount, stackable accepted returns,
+batched Gold's bypass and castle EXP's inline store have static evidence.
+No new game attach or native reward emission has occurred; all runtime gates below remain in force.
+
 This feature extends the **0.6.1** application; it does not replace its meter,
 recording format, replay engine or WinForms shell. **Native reward capture is
 unverified and disabled.** No reward interceptors are installed by this change.
