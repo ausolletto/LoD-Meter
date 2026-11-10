@@ -1,4 +1,5 @@
-// Loaded only by the explicit Phase 5.1 host. No native writes or replacements.
+// Explicit research host only. Observational callbacks; Frida patches entrypoints
+// for interception. Never writes game state or replaces game return values.
 function preparePhase51(api,config){
  const {game,ap,classes,method,field,type,attach,life,heroId,now,emit}=api;
  let active=false,stopped=false,serial=0,evidenceCount=0;
@@ -13,7 +14,7 @@ function preparePhase51(api,config){
  function push(map,id,value){const s=stack(map,id);if(s.length>=config.limits.maxDepth)throw Error('Native scope depth limit');s.push(value);return value;}
  function pop(map,id,value){if(stack(map,id).pop()!==value)throw Error('Native scope mismatch');}
  function record(e){if(++evidenceCount>config.limits.maxEvidence)throw Error('Native evidence limit');emit({kind:'capability',metric:'phase51_research_evidence',available:false,t:now(),nativeEvidence:e});}
- function checkBytes(){for(const g of [...config.methods.map(m=>({rva:m.rva,bytes:m.prefix})),...config.guards]){const bytes=new Uint8Array(game.base.add(g.rva).readByteArray(g.bytes.length));if(g.bytes.some((v,i)=>v!==bytes[i]))throw Error('Native byte mismatch at '+g.rva);}}
+ function checkBytes(){for(const g of [...config.methods.map(m=>({rva:m.rva,bytes:m.prefix})),...config.guards]){const bytes=Array.from(new Uint8Array(game.base.add(g.rva).readByteArray(g.bytes.length)));if(g.bytes.some((v,i)=>v!==bytes[i])){const evidence={type:'phase51-byte-check',phase:'before-install',rva:g.rva,expected:g.bytes,observed:bytes};send(evidence);throw Error('Native byte mismatch at '+g.rva+' expected='+JSON.stringify(g.bytes)+' observed='+JSON.stringify(bytes));}}}
  // Resolve and verify EVERY signature and guard before installing ANY listener.
  const returns=new NativeFunction(game.getExportByName('il2cpp_method_get_return_type'),'pointer',['pointer']);
  const fieldType=new NativeFunction(game.getExportByName('il2cpp_field_get_type'),'pointer',['pointer']);
@@ -21,7 +22,8 @@ function preparePhase51(api,config){
  for(const spec of config.methods){const m=method(spec.className,spec.name,spec.parameters);if(rva(m.address)!==spec.rva||m.static!==spec.isStatic||type(returns(m.m))!==spec.returns)throw Error('Native ABI mismatch: '+spec.className+'.'+spec.name);resolved.set(spec.className+'.'+spec.name,m);}
  for(const f of config.fields){const handle=ap.field(classes.get(f.className),Memory.allocUtf8String(f.name));if(handle.isNull()||field(f.className,f.name)!==f.offset||type(fieldType(handle))!==f.type)throw Error('Native field mismatch: '+f.name);}
  checkBytes();
- const hook=(name,callbacks)=>{const wrapped={};for(const [key,fn] of Object.entries(callbacks))wrapped[key]=guard(fn);attach(resolved.get(name),wrapped);};
+ const planned=[];let installationAttempted=false,installed=false;
+ const hook=(name,callbacks)=>{const wrapped={};for(const [key,fn] of Object.entries(callbacks))wrapped[key]=guard(fn);planned.push({name,wrapped});};
  hook('CombatDamagePipeline.Commit',{
   onEnter(args){const p=args[0],critical=p.add(88).readU8();if(critical>1)throw Error('Invalid native crit boolean');this.f=push(prepared,this.threadId,{attackId:identifier(),target:p.readPointer().toString(),sourceOwner:heroId(p.add(8).readPointer()),critical:critical===1,caller:rva(this.returnAddress),entries:0,damageEvents:[]});},
   onLeave(){if(this.f){pop(prepared,this.threadId,this.f);for(const {frame,event} of this.f.damageEvents)emit(decorateDamage(frame,event));this.f.damageEvents=[];}}
@@ -52,15 +54,17 @@ function preparePhase51(api,config){
  }
  let deadline;
  return {
-  enable(){if(stopped)throw Error('Research observer already stopped');active=true;deadline=setTimeout(()=>{active=false;send({type:'phase51-stop',reason:'duration-limit'});},config.limits.seconds*1000);},
+  install(){if(installationAttempted||stopped)throw Error('Research installation cannot be repeated');installationAttempted=true;for(const {name,wrapped} of planned)attach(resolved.get(name),wrapped);installed=true;},
+  enable(){if(stopped||!installed)throw Error('Research observer not installed or already stopped');active=true;deadline=setTimeout(()=>{active=false;send({type:'phase51-stop',reason:'duration-limit'});},config.limits.seconds*1000);},
   beginHp(frame){if(!active)return;const p=stack(prepared,Process.getCurrentThreadId()).at(-1);if(!p)return;frame.phase51=p;frame.phase51Thread=Process.getCurrentThreadId();p.entries++;},
   captureDamage(frame,event){
    if(!active||!frame.phase51){emit(event);return;}
-   if(frame.phase51.damageEvents.length>=config.limits.maxDepth)throw Error('Buffered HP evidence limit');
-   frame.phase51.damageEvents.push({frame,event});
+   const p=frame.phase51,unsupported=e=>({...e,nativeCrit:{supported:false,reason:'Buffered HP evidence limit'}});
+   if(p.overflow){emit(unsupported(event));return;}
+   if(p.damageEvents.length>=config.limits.maxDepth){p.overflow=true;for(const row of p.damageEvents)emit(unsupported(row.event));p.damageEvents=[];emit(unsupported(event));emit({kind:'loss',count:1,note:'Buffered HP evidence limit; HP retained, crit scope invalid; stop required'});return;}
+   p.damageEvents.push({frame,event});
   },
   stop(){if(stopped)return;active=false;stopped=true;clearTimeout(deadline);let open=0;for(const frames of prepared.values())for(const p of frames){open++;for(const {event} of p.damageEvents)emit({...event,nativeCrit:{supported:false,reason:'PreparedHit did not return before stop'}});p.damageEvents=[];}for(const frames of stacks.values())open+=frames.length;if(open)emit({kind:'loss',count:open,note:'Research stopped with open native scopes; accepted HP retained, unresolved commits excluded'});},
-  verifyRestored(){Interceptor.flush();checkBytes();},
   summary(){return {researchOnly:true,methods:config.methods.length,byteRanges:config.guards.length,criticalRoutes:['normal call site 0x54174e only'],goldCoverage:'partial; Cow and deferred ownership unresolved'};}
  };
 }

@@ -41,7 +41,7 @@ export class CaptureLifecycle {
   }
   checkpoint(){this.storage?.monitor();if(fs.existsSync(path.join(this.options.dataDir,'capture-stop-'+this.options.sessionId+'.request')))this.requestStop();if(this.outcome)throw Error(this.outcome.reason);}
   noteCleanup(label,error){this.cleanupConfirmed=false;this.requestStop('incomplete',label+': '+error.message);}
-  async cleanupStep(label,operation){try{await this.bounded(label,operation,this.options.cleanupMs);}catch(error){this.noteCleanup(label,error);}}
+  async cleanupStep(label,operation){this.cleanupStages??=[];try{await this.bounded(label,operation,this.options.cleanupMs);this.cleanupStages.push({stage:label,ok:true});return true;}catch(error){this.cleanupStages.push({stage:label,ok:false,error:error.message});this.noteCleanup(label,error);return false;}}
   async pump(){
     if(this.deliveryTerminal)return;
     if(this.pumping)return this.pumping;
@@ -91,7 +91,7 @@ export class CaptureLifecycle {
       if(a.initialize)await this.bounded('Native binding initialization',()=>a.initialize());this.checkpoint();
       this.lease=await this.bounded('Observer lease',()=>a.acquireLease(),o.startupMs,{late:lease=>lease.release()});this.checkpoint();
       const verified=await this.bounded('Game preflight',()=>a.preflight());this.checkpoint();
-      this.verified=verified;this.manifest.update({target:verified.target,verifiedFiles:verified.files});
+      this.verified=verified;this.manifest.update({target:verified.target,verifiedFiles:verified.files,cleanupConfirmed:false});
       this.viewer=(a.startViewer??startMeter)({port:o.port,journal:journalFile,sessionId:o.sessionId,io:this.storage?.io??fs,onFailure:error=>{this.deliveryTerminal=true;this.requestStop('fatal','Viewer journal failure: '+error.message);}});
       if(this.viewer.ready)await this.bounded('Viewer startup',()=>this.viewer.ready);
       else await this.bounded('Viewer startup',()=>new Promise((resolve,reject)=>{this.viewer.server.once('listening',resolve);this.viewer.server.once('error',reject);}));
@@ -131,7 +131,12 @@ export class CaptureLifecycle {
       this.cleaning=true;for(const timer of this.timers)clearInterval(timer);
       if(this.script&&this.startAttempted&&!this.detached&&!this.stopCalled){this.stopCalled=true;await this.cleanupStep('Agent stop',async()=>{if(await this.script.exports.stop()!==true)throw Error('Agent stop was not acknowledged');});}
       // Unload before final drain: stop or unload may flush one last event batch.
-      if(this.script&&!this.detached)await this.cleanupStep('Agent unload',cancel=>this.script.unload(cancel));
+      let agentUnloaded=!this.script;
+      if(this.script&&!this.detached)agentUnloaded=await this.cleanupStep('Agent unload',cancel=>this.script.unload(cancel));
+      if(this.script&&a.verifyRestored){
+        if(agentUnloaded&&this.probe&&!this.detached)await this.cleanupStep('Native restoration',async()=>{this.restoration=await a.verifyRestored(this.verified,this.probe);this.manifest?.update({restoration:this.restoration});if(this.restoration?.ok!==true)throw Error('Native restoration mismatch: '+JSON.stringify(this.restoration));});
+        else this.noteCleanup('Native restoration',Error('Cannot verify after failed unload or process detach'));
+      }
       if(this.probe&&!this.detached)await this.cleanupStep('Identity unload',cancel=>this.probe.unload(cancel));
       if(this.session&&!this.detached)await this.cleanupStep('Session detach',async cancel=>{await this.session.detach(cancel);if(this.session.isDetached&&!this.session.isDetached())throw Error('Detach was not confirmed');});
       this.rawClosed=true;
@@ -150,7 +155,7 @@ export class CaptureLifecycle {
       if(!this.outcome)this.requestStop('fatal','Collector ended without an outcome');
       const complete=this.observationStarted&&this.cleanupConfirmed&&this.errors.length===0&&this.pending.length===0&&['completed','stopped_by_user'].includes(this.outcome.status);
       if(!complete&&['completed','stopped_by_user'].includes(this.outcome.status))this.requestStop('incomplete','Capture did not finish with confirmed cleanup and delivery');
-      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed,...(this.storage?{storage:this.storage.snapshot()}:{} ),...(this.journalConsistency?{journalConsistency:this.journalConsistency}:{})};
+      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed,cleanupStages:this.cleanupStages??[],...(this.restoration?{restoration:this.restoration}:{}),...(this.storage?{storage:this.storage.snapshot()}:{} ),...(this.journalConsistency?{journalConsistency:this.journalConsistency}:{})};
       try{this.manifest?.update(final);writeJsonAtomic(path.join(o.dataDir,'live-status.json'),{sessionId:o.sessionId,sessionFile:rawFile,...final});}
       catch(error){this.noteCleanup('Final manifest write',error);final.status='incomplete';final.complete=false;final.error=error.message;try{this.manifest?.update(final);}catch{}}
       // Never relinquish the cooperative lease while native cleanup is uncertain.

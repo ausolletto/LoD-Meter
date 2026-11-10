@@ -85,4 +85,30 @@ export async function acquireObserverLease({port=39617}={}){
 // Verification-only bootstrap. No Interceptor, native calls, memory writes or
 // game logic. Loaded-module file hashes are checked by the host before it loads
 // the preserved observational agent.
-export const identityAgent=`rpc.exports={identity(){return {pid:Process.id,arch:Process.arch,platform:Process.platform,path:Process.mainModule.path,modules:Process.enumerateModules().map(m=>({name:m.name,path:m.path,base:m.base.toString(),size:m.size}))};}};`;
+export const identityAgent=`rpc.exports={identity(){return {pid:Process.id,arch:Process.arch,platform:Process.platform,path:Process.mainModule.path,modules:Process.enumerateModules().map(m=>({name:m.name,path:m.path,base:m.base.toString(),size:m.size}))};},readCode(ranges){if(!Array.isArray(ranges)||ranges.length>4096)throw Error('Invalid code ranges');const game=Process.getModuleByName('GameAssembly.dll');return ranges.map(r=>{const offset=Number(r.rva);if(!/^0x[0-9a-f]+$/i.test(r.rva)||!Number.isSafeInteger(offset)||!Number.isInteger(r.length)||r.length<1||r.length>64||offset+r.length>game.size)throw Error('Invalid code range');return {rva:r.rva,observed:Array.from(new Uint8Array(game.base.add(offset).readByteArray(r.length)))};});}};`;
+
+// Durable manifests survive collector exit; a released TCP lease is not proof
+// of native cleanup. Use the same history root for all cooperating collectors.
+export function captureHistoryRoot(dataDir){
+  if(process.env.LOD_CAPTURE_HISTORY_ROOT)return path.resolve(process.env.LOD_CAPTURE_HISTORY_ROOT);
+  let p=path.resolve(dataDir);for(;;){if(path.basename(p).toLowerCase()==='recordings')return p;const parent=path.dirname(p);if(parent===p)break;p=parent;}
+  return path.resolve(dataDir);
+}
+export function assertPriorCleanup(target,root){
+  let count=0;const pending=[{dir:root,depth:0}];
+  while(pending.length){const {dir,depth}=pending.pop();if(!fs.existsSync(dir))continue;
+    for(const entry of fs.readdirSync(dir,{withFileTypes:true})){
+      if(++count>20000)throw Error('Capture history inventory limit; cannot verify prior cleanup');
+      const file=path.join(dir,entry.name);
+      if(entry.isDirectory()&&depth<3)pending.push({dir:file,depth:depth+1});
+      if(!entry.isFile()||!/^capture-.*\.ndjson\.session\.json$/.test(entry.name))continue;
+      if(fs.statSync(file).size>1024*1024)throw Error('Capture manifest exceeds safety limit: '+file);
+      let m;try{m=JSON.parse(fs.readFileSync(file,'utf8'));}catch{throw Error('Cannot verify prior capture manifest: '+file);}
+      if(m.cleanupConfirmed===true||!m.target)continue;
+      if(!m.target.path||samePath(m.target.path,target.path)){
+        if(!m.target.startedAt||!target.startedAt||m.target.startedAt===target.startedAt)throw Error('Prior capture cleanup unconfirmed; restart the game before any attachment. Session '+m.sessionId+'; '+file);
+      }
+    }
+  }
+  return {historyRoot:path.resolve(root),priorCleanupClear:true};
+}
