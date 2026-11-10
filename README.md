@@ -1,5 +1,7 @@
 # Current development update (2026-11-10)
 
+Version 0.5.0 adds reference-style expandable damage reports, per-effect activity, compact/always-on-top controls, and captured Castle/Boss DR. CC landing and immunity require confirmed outcome events; proc checks are never substituted for those events. Old recordings retain their totals and show unavailable defense until a defense observation exists.
+
 Portable Windows app: build with `powershell -NoProfile -ExecutionPolicy Bypass -File Desktop/build-desktop.ps1`, or download the ZIP artifact from the Windows desktop package workflow. Extract the complete ZIP and open `LoD Meter.exe`. Node/Frida are bundled; recordings and settings stay under `Data/` beside the EXE. The existing desktop source is extended with game-folder selection, isolated start/stop, recording access and replay. See [Desktop/README.txt](Desktop/README.txt).
 
 This working copy preserves the supplied application and captures. See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) for the repository audit and staged plan, [SIMULATOR.md](SIMULATOR.md) for the partial prediction model, and [EVENT_SCHEMA.md](EVENT_SCHEMA.md) for evidence requirements.
