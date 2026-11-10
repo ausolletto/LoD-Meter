@@ -1,0 +1,24 @@
+{
+  "file": "research/poison-validation-1794272473906.ndjson",
+  "damageEvents": 13319,
+  "oldTotal": 17032234202.59375,
+  "newTotal": 17032234202.59375,
+  "oldUnknown": 791709814.6875,
+  "newUnknown": 721819418.453125,
+  "recovered": 69890396.234375,
+  "allocatedHits": 8,
+  "creditedAmount": 69890396.234375,
+  "remainingUnallocated": 3792282.015625,
+  "rejectedTicks": 0,
+  "loss": [],
+  "owners": [
+    "1024",
+    "1010",
+    "6002",
+    "1031",
+    "6003",
+    "1007",
+    "1006",
+    "1014"
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T01:39:34.878Z",
+  "scope": "Only selected existing sample fixtures; absent fields here do not prove absence in all recordings. Synthetic schema unit tests are not counted as observed events.",
+  "samples": [
+    {
+      "file": "samples/live-restoration-events.json",
+      "sha256": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845",
+      "scope": "event-excerpt",
+      "records": 1223,
+      "byKind": {
+        "damage": 200,
+        "death": 50,
+        "capability": 19,
+        "proc": 100,
+        "recovery": 854
+      },
+      "fields": {
+        "damage.id": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.t": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.kind": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.amount": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.actual": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.ownerId": {
+          "present": 200,
+          "nonNull": 199,
+          "zero": 0
+        },
+        "damage.ownerBasis": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.attributionReason": {
+          "present": 200,
+          "nonNull": 1,
+          "zero": 0
+        },
+        "damage.element": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.source": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.enemyLifeId": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.basis": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.threadId": {
+          "present": 200,
+          "nonNull": 200,
+          "zero": 0
+        },
+        "damage.researchTraceId": {
+          "present": 200,
+          "nonNull": 184,
+          "zero": 0
+        },
+        "death.id": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.t": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.kind": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.enemyLifeId": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.ownerId": {
+          "present": 50,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "death.creditConfirmed": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.creditBasis": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "death.rewardCreditVerified": {
+          "present": 50,
+          "nonNull": 50,
+          "zero": 0
+        },
+        "capability.id": {
+          "present": 19,
+          "nonNull": 19,
+          "zero": 0
+        },
+        "capability.t": {
+          "present": 19,
+          "nonNull": 19,
+          "zero": 0
+        },
+        "capability.kind": {
+          "present": 19,
+          "nonNull": 19,
+          "zero": 0
+        },
+        "capability.metric": {
+          "present": 19,
+          "nonNull": 19,
+          "zero": 0
+        },
+        "capability.available": {
+          "present": 19,
+          "nonNull": 19,
+          "zero": 0
+        },
+        "proc.id": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.t": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.kind": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.ownerId": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.proc": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.stage": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.meaning": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.count": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 0
+        },
+        "proc.damage": {
+          "present": 100,
+          "nonNull": 100,
+          "zero": 97
+        },
+        "proc.activationConfirmed": {
+          "present": 3,
+          "nonNull": 3,
+          "zero": 0
+        },
+        "recovery.id": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.t": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.kind": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.resource": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.amount": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 250
+        },
+        "recovery.actual": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.ownerId": {
+          "present": 854,
+          "nonNull": 583,
+          "zero": 0
+        },
+        "recovery.ownerBasis": {
+          "present": 854,
+          "nonNull": 583,
+          "zero": 0
+        },
+        "recovery.sourceActorKey": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.sourceNote": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.sourceDisplayName": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.basis": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.threadId": {
+          "present": 854,
+          "nonNull": 854,
+          "zero": 0
+        },
+        "recovery.researchTraceId": {
+          "present": 854,
+          "nonNull": 583,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "file": "samples/live-mechanics-snapshots.json",
+      "sha256": "9f0685b870acede73db37e75a22c0f602e56275d8b70c11dc060a99e429b7739",
+      "scope": "selected-research-snapshots",
+      "records": 43,
+      "byKind": {
+        "research": 43
+      },
+      "fields": {
+        "research.id": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.t": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.kind": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.phase": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.target": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.ownerId": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.skillKind": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 43
+        },
+        "research.passiveBaseOnly": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.displayOnly": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.traceId": {
+          "present": 43,
+          "nonNull": 7,
+          "zero": 0
+        },
+        "research.multipliers": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.independentInputs": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.snapshot": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.targetInputs": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.threadId": {
+          "present": 43,
+          "nonNull": 43,
+          "zero": 0
+        },
+        "research.researchTraceId": {
+          "present": 43,
+          "nonNull": 7,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "file": "samples/poison-credits-verified.ndjson",
+      "sha256": "9f7863b97a230ee7342b534508bd1bec168428cd926e8c3a43eead84bda3c027",
+      "scope": "selected-archived-fixture",
+      "records": 8,
+      "byKind": {
+        "damage": 8
+      },
+      "fields": {
+        "damage.id": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.t": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.kind": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.amount": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.actual": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.ownerId": {
+          "present": 8,
+          "nonNull": 0,
+          "zero": 0
+        },
+        "damage.ownerBasis": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.attributionReason": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.element": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.source": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.enemyLifeId": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.basis": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.allocations": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        },
+        "damage.poisonCredit": {
+          "present": 8,
+          "nonNull": 8,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "file": "samples/captain-ownership-verified.ndjson",
+      "sha256": "9c563e62dbbd3d241793d009fecbda1dec33bffdab72e34cba81e7f87b341403",
+      "scope": "selected-archived-fixture",
+      "records": 34,
+      "byKind": {
+        "damage": 34
+      },
+      "fields": {
+        "damage.id": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.t": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.kind": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.amount": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.baselineOwnerId": {
+          "present": 34,
+          "nonNull": 0,
+          "zero": 0
+        },
+        "damage.actual": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.ownerId": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.ownerBasis": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.attributionReason": {
+          "present": 34,
+          "nonNull": 0,
+          "zero": 0
+        },
+        "damage.element": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.source": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.enemyLifeId": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        },
+        "damage.basis": {
+          "present": 34,
+          "nonNull": 34,
+          "zero": 0
+        }
+      }
+    },
+    {
+      "file": "samples/poison-residual-ownerless.ndjson",
+      "sha256": "fab112e26b0fd8a8f2e649e53160ef4a25fc4f1f3e6eb48d5475bc845cfdc57e",
+      "scope": "selected-archived-fixture",
+      "records": 15,
+      "byKind": {
+        "research": 15
+      },
+      "fields": {
+        "research.id": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.t": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.kind": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.phase": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.receiver": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.hits": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.credits": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        },
+        "research.shares": {
+          "present": 15,
+          "nonNull": 15,
+          "zero": 0
+        }
+      }
+    }
+  ]
+}

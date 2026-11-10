@@ -1,0 +1,3 @@
+1 0x95f5b0 movaps xmm0, xmm1 [research/native-functions.json:105294]
+2 0x95f5b3 ret [research/native-functions.json:105303]
+3 0x95f5b4 int3 [research/native-functions.json:105310]

@@ -1,0 +1,11 @@
+import fs from 'node:fs';import crypto from 'node:crypto';
+const manifests=['research/config-manifest.json','research/data-config-manifest.json'].flatMap(p=>JSON.parse(fs.readFileSync(p)));
+const keep=manifests.filter(m=>/Config$|^OtherSkillConfig$|^RepeatBouns$|^EquipFumo$|^EquipXilian$/.test(m.name));
+const tables={};for(const m of keep){try{tables[m.name]=JSON.parse(fs.readFileSync(m.file,'utf8'));}catch{}}
+fs.writeFileSync('research/config-tables.json',JSON.stringify({sources:keep,tables},null,2));
+const pathInside=p=>fs.realpathSync(p).startsWith(fs.realpathSync('research/config')+'\\');for(const m of manifests.filter(m=>!keep.includes(m))){if(fs.existsSync(m.file)&&pathInside(m.file))fs.unlinkSync(m.file);}
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const paths=['C:/Users/<USER>/Desktop/GameAssembly.dll','C:/Users/<USER>/Desktop/global-metadata.dat','C:/Users/<USER>/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json','data/game-data.json','runtime-catalog.json','live-agent.js','simulator.mjs'];
+const archive=paths.filter(p=>fs.existsSync(p)).map(file=>({file,sha256:sha(file),role:/dll|dat$/.test(file)?'older binary; offsets must not transfer without matching build':'prior research/input; not proof of mechanics'}));
+const old=JSON.parse(fs.readFileSync(paths[2]));const actual=[...tables.SkillConfig,...tables.OtherSkillConfig];const index=new Map(actual.map(r=>[String(r.GroupId)+":"+r.Id,r]));let compared=0,differences=[];for(const rows of Object.values(old.skillLevels||{}))for(const r of rows){const a=index.get(String(r.GroupId)+":"+r.Id);compared++;if(!a||['EffectParam','EffectType','CD','InitCD','CostMp'].some(k=>r[k]!==a[k]))differences.push({table:Number(r.GroupId)>=20000000?'OtherSkillConfig':'SkillConfig',id:Number(r.Id),groupId:r.GroupId,fields:Object.fromEntries(['EffectParam','EffectType','CD','InitCD','CostMp'].filter(k=>r[k]!==a?.[k]).map(k=>[k,{wiki:r[k]??null,packaged:a?.[k]??null}]))});}
+fs.writeFileSync('research/archive-audit.json',JSON.stringify({archives:archive,skillRowsCompared:compared,differences,conclusion:'Matching wiki values establish export agreement only. Native execution and activation semantics require separate evidence.'},null,2));console.log({tables:Object.keys(tables),compared,differences:differences.length});

@@ -1,0 +1,19 @@
+{
+  "file": "research/poison-residual-1794273361938.ndjson",
+  "originFile": "research/poison-origin-1794273448854.ndjson",
+  "ticks": 15,
+  "actualHpLoss": 118615744,
+  "validatedCredits": 110877507.6875,
+  "residualDamage": 7738236.3125,
+  "positiveResidualTicks": 15,
+  "positiveTicksWithNullHeroAndSummon": 15,
+  "rejectedCreditSets": 0,
+  "sourceReadErrors": 0,
+  "creationSamples": 30,
+  "creationWithNullAttacker": 30,
+  "lossEvents": [],
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  }
+}

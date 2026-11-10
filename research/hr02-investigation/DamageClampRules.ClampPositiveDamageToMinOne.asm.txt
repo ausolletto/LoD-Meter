@@ -1,0 +1,8 @@
+1 0x4ef640 movaps xmm2, xmm0 [research/hr02-evidence/native-context.json:41987]
+2 0x4ef643 xorps xmm1, xmm1 [research/hr02-evidence/native-context.json:41996]
+3 0x4ef646 comiss xmm1, xmm2 [research/hr02-evidence/native-context.json:42005]
+4 0x4ef649 jae 0x7fff94aff657 -> 0x4ef657 [research/hr02-evidence/native-context.json:42014]
+5 0x4ef64b movss xmm0, dword ptr [rip + 0x2f2757d] CONST {"rva":"0x3416bd0","f32":1,"i32":1065353216} [research/hr02-evidence/native-context.json:42023]
+6 0x4ef653 maxss xmm0, xmm2 [research/hr02-evidence/native-context.json:42042]
+7 0x4ef657 ret [research/hr02-evidence/native-context.json:42052]
+8 0x4ef658 int3 [research/hr02-evidence/native-context.json:42059]

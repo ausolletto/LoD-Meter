@@ -1,0 +1,18 @@
+{
+  "taskId": "HR01",
+  "status": "ready",
+  "reason": "Previous trial lacked exact equip ID and native gate results; no7003 spawn captured.",
+  "steps": [
+    "Finish or leave combat.",
+    "Replace Gilded Coin Pouch with the UI item named Flame Gem.",
+    "Wait10seconds outside combat, open its details, and leave it equipped.",
+    "Report the exact effect text, including percentage. Do not start another battle yet."
+  ],
+  "observer": {
+    "statusFile": "research/hr01-session-20261110/flame-observer-status.json",
+    "pid": 35280,
+    "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T02-01-29-609Z.ndjson",
+    "autoStopAt": "2026-11-10T02:21:29.610Z",
+    "mode": "treasure identity and gate checks"
+  }
+}

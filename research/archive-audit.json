@@ -1,0 +1,165 @@
+{
+  "archives": [
+    {
+      "file": "C:/Users/<USER>/Desktop/GameAssembly.dll",
+      "sha256": "4c11b8e8b8f1d9536c57fbcd011fc1c564153eee00af27c99a1a143c1efe549f",
+      "role": "older binary; offsets must not transfer without matching build"
+    },
+    {
+      "file": "C:/Users/<USER>/Desktop/global-metadata.dat",
+      "sha256": "38fee6ff59ba38099578ca41ef85ff990692c0f1811acc9b10ab6dfe116d329e",
+      "role": "older binary; offsets must not transfer without matching build"
+    },
+    {
+      "file": "C:/Users/<USER>/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json",
+      "sha256": "26e71ce155374a15e9d069ede23b2a61f0b0626d52567073814b53f56294d50e",
+      "role": "prior research/input; not proof of mechanics"
+    },
+    {
+      "file": "data/game-data.json",
+      "sha256": "ffa5d46f8fede57ded5985fe1f51386fab43fb2974def5436b26ae955d1ba00b",
+      "role": "prior research/input; not proof of mechanics"
+    },
+    {
+      "file": "runtime-catalog.json",
+      "sha256": "216acd3f92058268752ed38116d2f21504932929b3e18691740faf78e24af038",
+      "role": "prior research/input; not proof of mechanics"
+    },
+    {
+      "file": "live-agent.js",
+      "sha256": "066d31ec15890204fc7c8c0582a77246a70d6995b62f1136265393952ded64b3",
+      "role": "prior research/input; not proof of mechanics"
+    },
+    {
+      "file": "simulator.mjs",
+      "sha256": "52c2c1e1764451640e58e7eed06b116f887e4068ab7586f112d1078f46d04b6b",
+      "role": "prior research/input; not proof of mechanics"
+    }
+  ],
+  "skillRowsCompared": 995,
+  "differences": [
+    {
+      "table": "SkillConfig",
+      "id": 109,
+      "groupId": 100601,
+      "fields": {
+        "CD": {
+          "wiki": 30000,
+          "packaged": 45000
+        }
+      }
+    },
+    {
+      "table": "SkillConfig",
+      "id": 110,
+      "groupId": 100601,
+      "fields": {
+        "CD": {
+          "wiki": 30000,
+          "packaged": 45000
+        }
+      }
+    },
+    {
+      "table": "SkillConfig",
+      "id": 764,
+      "groupId": 100601,
+      "fields": {
+        "CD": {
+          "wiki": 30000,
+          "packaged": 45000
+        }
+      }
+    },
+    {
+      "table": "SkillConfig",
+      "id": 144,
+      "groupId": 101401,
+      "fields": {
+        "CD": {
+          "wiki": 15000,
+          "packaged": 20000
+        },
+        "InitCD": {
+          "wiki": 5000,
+          "packaged": 6000
+        }
+      }
+    },
+    {
+      "table": "SkillConfig",
+      "id": 145,
+      "groupId": 101401,
+      "fields": {
+        "CD": {
+          "wiki": 15000,
+          "packaged": 20000
+        },
+        "InitCD": {
+          "wiki": 5000,
+          "packaged": 6000
+        }
+      }
+    },
+    {
+      "table": "SkillConfig",
+      "id": 780,
+      "groupId": 101401,
+      "fields": {
+        "CD": {
+          "wiki": 15000,
+          "packaged": 20000
+        },
+        "InitCD": {
+          "wiki": 5000,
+          "packaged": 6000
+        }
+      }
+    },
+    {
+      "table": "OtherSkillConfig",
+      "id": 226,
+      "groupId": 20000512,
+      "fields": {
+        "EffectParam": {
+          "wiki": "200000",
+          "packaged": "20000"
+        }
+      }
+    },
+    {
+      "table": "OtherSkillConfig",
+      "id": 91,
+      "groupId": 30000021,
+      "fields": {
+        "EffectParam": {
+          "wiki": "1",
+          "packaged": "10"
+        }
+      }
+    },
+    {
+      "table": "OtherSkillConfig",
+      "id": 120,
+      "groupId": 30000062,
+      "fields": {
+        "EffectParam": {
+          "wiki": "500",
+          "packaged": "1000"
+        }
+      }
+    },
+    {
+      "table": "OtherSkillConfig",
+      "id": 168,
+      "groupId": 40000045,
+      "fields": {
+        "EffectParam": {
+          "wiki": "100",
+          "packaged": "10"
+        }
+      }
+    }
+  ],
+  "conclusion": "Matching wiki values establish export agreement only. Native execution and activation semantics require separate evidence."
+}

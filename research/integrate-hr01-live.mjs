@@ -1,0 +1,3 @@
+import fs from 'node:fs';import {applyHr01Live} from './hr01-live-findings.mjs';
+fs.mkdirSync('research/hr01-live-before',{recursive:true});for(const p of ['mechanics-database.json','RESEARCH_CHECKPOINT.md','RESEARCH_PROGRESS.json','MECHANICS_EVIDENCE.json','HIGH_REASONING_TASKS.md'])if(!fs.existsSync('research/hr01-live-before/'+p))fs.copyFileSync(p,'research/hr01-live-before/'+p);
+let p='research/hr01-findings.mjs',s=fs.readFileSync(p,'utf8');if(!s.includes('applyHr01Live')){s="import {applyHr01Live} from './hr01-live-findings.mjs';\n"+s;s=s.replace('return db;','return applyHr01Live(db);');fs.writeFileSync(p,s);}const db=applyHr01Live(JSON.parse(fs.readFileSync('mechanics-database.json')));fs.writeFileSync('mechanics-database.json',JSON.stringify(db,null,2));

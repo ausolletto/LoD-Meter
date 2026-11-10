@@ -1,0 +1,2077 @@
+{
+  "at": "2026-11-10T01:33:04.709Z",
+  "windowStart": "2026-11-10T01:28:58.072Z",
+  "windowEnd": "2026-11-10T01:33:01.054Z",
+  "windowScope": "From protocol checkpoint through capture read; user trial timestamps not separately marked.",
+  "operatorReport": "60-second combat test complete; healing kept Castle at full HP.",
+  "status": "inconclusive_no_damaged_maxhp_transition",
+  "source": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-06-50-394Z/events.ndjson",
+  "readBytes": 354221152,
+  "readPrefixSha256": "ef7c40d46b4a77f7e3577c2bad9276276f157489ed1693785f60c0858ff151ff",
+  "counts": {
+    "hpUpdates": 112,
+    "belowFullHpUpdates": 10,
+    "maxHpChanges": 16,
+    "qualifying": 0,
+    "belowFullSnapshots": 3
+  },
+  "damagedUpdates": [
+    {
+      "seq": 158707,
+      "at": "2026-11-10T01:29:53.960Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17165314,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17165314,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 159897,
+      "at": "2026-11-10T01:30:03.958Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17278266,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17278266,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 165915,
+      "at": "2026-11-10T01:30:56.892Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17139642,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17139642,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 166470,
+      "at": "2026-11-10T01:31:01.879Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17806890,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17806890,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 167072,
+      "at": "2026-11-10T01:31:06.946Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17728886,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17728886,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 168046,
+      "at": "2026-11-10T01:31:15.374Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17273160,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17273160,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 168836,
+      "at": "2026-11-10T01:31:21.867Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17809890,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17809890,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 173879,
+      "at": "2026-11-10T01:32:05.718Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16964044,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16964044,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 175051,
+      "at": "2026-11-10T01:32:15.716Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17294182,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 306.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17294182,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 176905,
+      "at": "2026-11-10T01:32:33.132Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17612148,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17612148,
+          "maxHp": 17872232
+        }
+      }
+    }
+  ],
+  "maxHpChanges": [
+    {
+      "seq": 152716,
+      "at": "2026-11-10T01:29:01.825Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 152719,
+      "at": "2026-11-10T01:29:01.833Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 152979,
+      "at": "2026-11-10T01:29:03.986Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 152982,
+      "at": "2026-11-10T01:29:03.994Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 160889,
+      "at": "2026-11-10T01:30:12.226Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 160892,
+      "at": "2026-11-10T01:30:12.233Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 161157,
+      "at": "2026-11-10T01:30:14.424Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 161160,
+      "at": "2026-11-10T01:30:14.433Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 169023,
+      "at": "2026-11-10T01:31:23.411Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 169026,
+      "at": "2026-11-10T01:31:23.416Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 169306,
+      "at": "2026-11-10T01:31:25.743Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 169309,
+      "at": "2026-11-10T01:31:25.750Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 177216,
+      "at": "2026-11-10T01:32:35.609Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 177219,
+      "at": "2026-11-10T01:32:35.615Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    },
+    {
+      "seq": 177479,
+      "at": "2026-11-10T01:32:37.787Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2036.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      }
+    },
+    {
+      "seq": 177482,
+      "at": "2026-11-10T01:32:37.796Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17624718,
+          "maxHp": 17624718
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 2066.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 281.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1798.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 261.5485534667969,
+          "bossDmgReducePctPoints": 374.1999816894531,
+          "meleeDmgReducePctPoints": 119.5999984741211,
+          "rangedDmgReducePctPoints": 374.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17872232,
+          "maxHp": 17872232
+        }
+      }
+    }
+  ],
+  "qualifying": []
+}

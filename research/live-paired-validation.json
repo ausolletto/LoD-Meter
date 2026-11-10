@@ -1,0 +1,371 @@
+{
+  "file": "research/combat-probe-2026-11-10T00-17-31-842Z.ndjson",
+  "scope": "Snapshot-conditioned direct-hit comparison, not full equipped-team DPS or stochastic crit prediction",
+  "counts": {
+    "雷": {
+      "count": 372,
+      "matched": 7,
+      "maxRelativeError": 20194.112654320987
+    },
+    "物理": {
+      "count": 115,
+      "matched": 0,
+      "maxRelativeError": 8999.122462344467
+    }
+  },
+  "supportedProfile": {
+    "elements": [
+      "火",
+      "雷",
+      "毒"
+    ],
+    "count": 372,
+    "matched": 7,
+    "failed": 365
+  },
+  "unresolvedExamples": [
+    {
+      "snapshot": {
+        "id": "1794269852666:1999",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "damage-snapshot",
+        "target": "0x28f7b7f7800",
+        "normalSkillRowId": "54",
+        "ownerId": "6003",
+        "skillKind": 0,
+        "passiveBaseOnly": false,
+        "displayOnly": false,
+        "traceId": "trace-304",
+        "multipliers": [
+          {
+            "source": "Talent(263)",
+            "label": "天赋-全域减免",
+            "percentPoints": 5,
+            "currentForValidation": 721664.9375,
+            "returnRva": "0x54ac1a"
+          }
+        ],
+        "independentInputs": {
+          "percentPoints": 0,
+          "flat": 0,
+          "remainingElementMultiplier": 0.3999999761581421,
+          "penetration01": 0.09000000357627869,
+          "preMitigationForValidation": 757748.125
+        },
+        "snapshot": {
+          "targetName": null,
+          "targetIsDead": false,
+          "element": "雷",
+          "baseAtk": 24182.25,
+          "attackFlatTotal": 24182.25,
+          "attackPower": 71731.796875,
+          "damageBonusMul": 2.690000057220459,
+          "attackPowerPctSum": 196.62994384765625,
+          "damageBonusPctSum": 169,
+          "elementDamagePctSum": 274,
+          "elementDamageMul": 3.740000009536743,
+          "damageAfterElementBonus": 721664.9375,
+          "skillDamageCoef": 1,
+          "normalAttackRateBonusMul": 1,
+          "damageMultiplier": 1,
+          "damageAfterBonus": 192958.53125,
+          "baseDamageBeforeMitigation": 721664.9375,
+          "afterResistDamage": 721664.9375,
+          "finalDamage": 163963.28125,
+          "independentTrueDamage": 0,
+          "baseCritRate01": 0,
+          "addCritRate01": 0.5,
+          "critRate01": 0.5,
+          "baseCritMul": 1.5,
+          "critMul": 4.470000267028809,
+          "isCritical": false,
+          "targetDefense": 2165,
+          "defenseMul": 0.3159557580947876,
+          "explain": "",
+          "captureTermsForExplain": false
+        },
+        "targetInputs": {
+          "resist01": 0.6000000238418579,
+          "penetration01": 0.09000000357627869,
+          "hp": 31948938,
+          "maxHp": 56694412
+        },
+        "threadId": 22492,
+        "researchTraceId": "trace-304",
+        "predictedFromInputs": 163963.29686571466
+      },
+      "hit": {
+        "id": "1794269852666:2001",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "traceId": "trace-304",
+        "hp": 31948938,
+        "incomingVulnerabilityMultiplier": 1,
+        "frozenMultiplier": 1,
+        "threadId": 22492,
+        "researchTraceId": "trace-304"
+      },
+      "projectile": {
+        "id": "1794269852666:2000",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "projectile-input",
+        "traceId": "trace-304",
+        "combinedMultiplier": 163963.28125,
+        "threadId": 22492,
+        "researchTraceId": "trace-304"
+      },
+      "damage": {
+        "id": "1794269852666:2002",
+        "t": 1167155.515,
+        "kind": "damage",
+        "amount": 221350,
+        "actual": true,
+        "ownerId": "6003",
+        "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+        "attributionReason": null,
+        "element": "雷",
+        "source": "normal",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "basis": "observed HP removed; nested same-target losses excluded",
+        "threadId": 22492,
+        "researchTraceId": "trace-304"
+      },
+      "predictedActual": 31948938,
+      "matched": false,
+      "error": 143.336742715157
+    },
+    {
+      "snapshot": {
+        "id": "1794269852666:2018",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "damage-snapshot",
+        "target": "0x28f7b7f7800",
+        "normalSkillRowId": "54",
+        "ownerId": "6003",
+        "skillKind": 0,
+        "passiveBaseOnly": false,
+        "displayOnly": false,
+        "traceId": "trace-310",
+        "multipliers": [
+          {
+            "source": "Talent(263)",
+            "label": "天赋-全域减免",
+            "percentPoints": 5,
+            "currentForValidation": 3225842.5,
+            "returnRva": "0x54ac1a"
+          }
+        ],
+        "independentInputs": {
+          "percentPoints": 0,
+          "flat": 0,
+          "remainingElementMultiplier": 0.3999999761581421,
+          "penetration01": 0.09000000357627869,
+          "preMitigationForValidation": 3387134.5
+        },
+        "snapshot": {
+          "targetName": null,
+          "targetIsDead": false,
+          "element": "雷",
+          "baseAtk": 24182.25,
+          "attackFlatTotal": 24182.25,
+          "attackPower": 71731.796875,
+          "damageBonusMul": 2.690000057220459,
+          "attackPowerPctSum": 196.62994384765625,
+          "damageBonusPctSum": 169,
+          "elementDamagePctSum": 274,
+          "elementDamageMul": 3.740000009536743,
+          "damageAfterElementBonus": 721664.9375,
+          "skillDamageCoef": 1,
+          "normalAttackRateBonusMul": 1,
+          "damageMultiplier": 1,
+          "damageAfterBonus": 192958.53125,
+          "baseDamageBeforeMitigation": 721664.9375,
+          "afterResistDamage": 721664.9375,
+          "finalDamage": 732915.9375,
+          "independentTrueDamage": 0,
+          "baseCritRate01": 0,
+          "addCritRate01": 0.5,
+          "critRate01": 0.5,
+          "baseCritMul": 1.5,
+          "critMul": 4.470000267028809,
+          "isCritical": true,
+          "targetDefense": 2165,
+          "defenseMul": 0.3159557580947876,
+          "explain": "",
+          "captureTermsForExplain": false
+        },
+        "targetInputs": {
+          "resist01": 0.6000000238418579,
+          "penetration01": 0.09000000357627869,
+          "hp": 31727588,
+          "maxHp": 56694412
+        },
+        "threadId": 22492,
+        "researchTraceId": "trace-310",
+        "predictedFromInputs": 732915.9807726683
+      },
+      "hit": {
+        "id": "1794269852666:2020",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "traceId": "trace-310",
+        "hp": 31727588,
+        "incomingVulnerabilityMultiplier": 1,
+        "frozenMultiplier": 1,
+        "threadId": 22492,
+        "researchTraceId": "trace-310"
+      },
+      "projectile": {
+        "id": "1794269852666:2019",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "projectile-input",
+        "traceId": "trace-310",
+        "combinedMultiplier": 732915.9375,
+        "threadId": 22492,
+        "researchTraceId": "trace-310"
+      },
+      "damage": {
+        "id": "1794269852666:2024",
+        "t": 1167155.515,
+        "kind": "damage",
+        "amount": 989436,
+        "actual": true,
+        "ownerId": "6003",
+        "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+        "attributionReason": null,
+        "element": "雷",
+        "source": "normal",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "basis": "observed HP removed; nested same-target losses excluded",
+        "threadId": 22492,
+        "researchTraceId": "trace-310"
+      },
+      "predictedActual": 31727588,
+      "matched": false,
+      "error": 31.06633678176254
+    },
+    {
+      "snapshot": {
+        "id": "1794269852666:2040",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "damage-snapshot",
+        "target": "0x28f7b7f7800",
+        "normalSkillRowId": "54",
+        "ownerId": "6003",
+        "skillKind": 0,
+        "passiveBaseOnly": false,
+        "displayOnly": false,
+        "traceId": "trace-317",
+        "multipliers": [
+          {
+            "source": "Talent(263)",
+            "label": "天赋-全域减免",
+            "percentPoints": 5,
+            "currentForValidation": 721664.9375,
+            "returnRva": "0x54ac1a"
+          }
+        ],
+        "independentInputs": {
+          "percentPoints": 0,
+          "flat": 0,
+          "remainingElementMultiplier": 0.3999999761581421,
+          "penetration01": 0.09000000357627869,
+          "preMitigationForValidation": 757748.125
+        },
+        "snapshot": {
+          "targetName": null,
+          "targetIsDead": false,
+          "element": "雷",
+          "baseAtk": 24182.25,
+          "attackFlatTotal": 24182.25,
+          "attackPower": 71731.796875,
+          "damageBonusMul": 2.690000057220459,
+          "attackPowerPctSum": 196.62994384765625,
+          "damageBonusPctSum": 169,
+          "elementDamagePctSum": 274,
+          "elementDamageMul": 3.740000009536743,
+          "damageAfterElementBonus": 721664.9375,
+          "skillDamageCoef": 1,
+          "normalAttackRateBonusMul": 1,
+          "damageMultiplier": 1,
+          "damageAfterBonus": 192958.53125,
+          "baseDamageBeforeMitigation": 721664.9375,
+          "afterResistDamage": 721664.9375,
+          "finalDamage": 163963.28125,
+          "independentTrueDamage": 0,
+          "baseCritRate01": 0,
+          "addCritRate01": 0.5,
+          "critRate01": 0.5,
+          "baseCritMul": 1.5,
+          "critMul": 4.470000267028809,
+          "isCritical": false,
+          "targetDefense": 2165,
+          "defenseMul": 0.3159557580947876,
+          "explain": "",
+          "captureTermsForExplain": false
+        },
+        "targetInputs": {
+          "resist01": 0.6000000238418579,
+          "penetration01": 0.09000000357627869,
+          "hp": 30738152,
+          "maxHp": 56694412
+        },
+        "threadId": 22492,
+        "researchTraceId": "trace-317",
+        "predictedFromInputs": 163963.29686571466
+      },
+      "hit": {
+        "id": "1794269852666:2042",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "traceId": "trace-317",
+        "hp": 30738152,
+        "incomingVulnerabilityMultiplier": 1,
+        "frozenMultiplier": 1,
+        "threadId": 22492,
+        "researchTraceId": "trace-317"
+      },
+      "projectile": {
+        "id": "1794269852666:2041",
+        "t": 1167155.515,
+        "kind": "research",
+        "phase": "projectile-input",
+        "traceId": "trace-317",
+        "combinedMultiplier": 163963.28125,
+        "threadId": 22492,
+        "researchTraceId": "trace-317"
+      },
+      "damage": {
+        "id": "1794269852666:2043",
+        "t": 1167155.515,
+        "kind": "damage",
+        "amount": 221350,
+        "actual": true,
+        "ownerId": "6003",
+        "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+        "attributionReason": null,
+        "element": "雷",
+        "source": "normal",
+        "enemyLifeId": "0x28f7b7f7800:262:0",
+        "basis": "observed HP removed; nested same-target losses excluded",
+        "threadId": 22492,
+        "researchTraceId": "trace-317"
+      },
+      "predictedActual": 30738152,
+      "matched": false,
+      "error": 137.86673593855883
+    }
+  ],
+  "sampleFile": "samples/live-mechanics-pairs.json"
+}

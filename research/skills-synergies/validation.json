@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "status": "Confirmed",
+  "scope": "Artifact consistency and source/binary identity; not live behavioral validation.",
+  "checks": [
+    {
+      "name": "All requested JSON documents parse; source pointers and native range endpoints resolve",
+      "passed": true
+    },
+    {
+      "name": "Finding IDs are unique, statuses valid, and required evidence fields present",
+      "passed": true
+    },
+    {
+      "name": "All nonblank character rows covered exactly once",
+      "passed": true
+    },
+    {
+      "name": "Every skill maximum matches configuration, raw levels match source, and star operations are exact",
+      "passed": true
+    },
+    {
+      "name": "All linked special-effect groups and category/pool joins are represented",
+      "passed": true
+    },
+    {
+      "name": "Every mapped main/substat attribute belongs to its equipment pool",
+      "passed": true
+    },
+    {
+      "name": "Combination references resolve; no numerical DPS rank emitted",
+      "passed": true
+    },
+    {
+      "name": "Numerical IDs resolve in their declared namespaces",
+      "passed": true
+    },
+    {
+      "name": "Every referenced native instruction still matches the same on-disk build",
+      "passed": true
+    },
+    {
+      "name": "Catalog finding joins and native references match the finalized matrix",
+      "passed": true
+    }
+  ],
+  "summary": {
+    "checks": 10,
+    "sourcePointers": 2740,
+    "nativeRanges": 66,
+    "uniqueNativeFunctions": 57,
+    "nativeBytesCompared": 36691,
+    "heroes": 71,
+    "skillEntries": 195,
+    "gearEffects": 98,
+    "findings": 30,
+    "combinations": 12
+  },
+  "liveExperimentsExecuted": 0
+}

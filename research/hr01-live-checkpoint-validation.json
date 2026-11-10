@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-10T01:04:12.916Z",
+  "summary": {
+    "total": 59,
+    "statuses": {
+      "confirmed": 42,
+      "inferred": 6,
+      "unverified": 11
+    }
+  },
+  "unrelatedFindingsPreserved": true,
+  "jsonValid": [
+    "mechanics-database.json",
+    "MECHANICS_EVIDENCE.json",
+    "RESEARCH_PROGRESS.json"
+  ],
+  "tests": {
+    "passed": 56,
+    "failed": 0,
+    "output": "research/hr01-live-tests.tap"
+  },
+  "hashes": {
+    "mechanics-database.json": "3c33f6ebda6b838b7bae1bd62fd882a075c9f200328538f117203a5b0370a2eb",
+    "MECHANICS_EVIDENCE.json": "5eb3ac0143c5cf3b2c9675dee487b4db7ed56698d032de396a6d782036dbd217",
+    "RESEARCH_PROGRESS.json": "07b10736e21802e0828fcb46cad51ad34be1665c0efc3ff8bd54a0e0e9ab5cb7",
+    "castle-mechanics.mjs": "cda7b628439d3e3531c8cb91e4bc2044b115830ba410cc7f50bb6b8c620c2fba",
+    "mechanics.mjs": "397ccfd41dd22a64020f14f1aca568b45c5367ed001d255ab1e41987501abe84",
+    "research/HR01_LIVE_RESULT.md": "03f56db64947209fcf22253dea68027016b4102b62198437fa8353341c998cf1"
+  }
+}

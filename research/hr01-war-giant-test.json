@@ -1,0 +1,652 @@
+{
+  "unit": {
+    "id": 1031,
+    "name": "War Giant"
+  },
+  "source": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-06-50-394Z/events.ndjson",
+  "readPrefixSha256": "8eefe19ed46789d03a3268c9774c90ed66c14aa12385c6ceb332717471230e81",
+  "readBytes": 56536590,
+  "observerErrors": [],
+  "scope": "User-controlled same-hero/same-slot bench and redeploy, no gear changes. Confirms this equipped hero, not every unit class.",
+  "remove": {
+    "seq": 13292,
+    "at": "2026-11-10T01:08:51.145Z",
+    "thread": 23504,
+    "kind": "contributor",
+    "action": "RemoveContributor",
+    "key": -14846,
+    "name": null,
+    "bonus": null,
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1870.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1602.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 16255135,
+        "maxHp": 16255135
+      }
+    }
+  },
+  "set": {
+    "seq": 16209,
+    "at": "2026-11-10T01:09:14.255Z",
+    "thread": 23504,
+    "kind": "contributor",
+    "action": "SetEquipmentContributor",
+    "key": -355710,
+    "name": "Hero_War Giant",
+    "bonus": {
+      "hpFlat": 0,
+      "hpPctPoints": 100,
+      "mpFlat": 0,
+      "mpPctPoints": 0,
+      "dmgReducePctPoints": 22,
+      "bossDmgReducePctPoints": 30,
+      "meleeDmgReducePctPoints": 0,
+      "rangedDmgReducePctPoints": 30,
+      "onHitHpFlat": 0,
+      "onHitMpFlat": 0,
+      "onHitMpPctPoints": 0,
+      "onHitGoldFlat": 0
+    },
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1870.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1602.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 16255135,
+        "maxHp": 16255135
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    }
+  },
+  "release": {
+    "seq": 13293,
+    "at": "2026-11-10T01:08:51.146Z",
+    "thread": 23504,
+    "kind": "lifecycle",
+    "action": "ReleaseGlobalBonusContributions",
+    "unit": {
+      "object": "0x2014b2eee70",
+      "heroId": "1031",
+      "heroName": "War Giant",
+      "preview": false,
+      "equipmentResolver": "0x2014b1a6380",
+      "enableEquipSnapshot": true,
+      "key": -14846
+    },
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1870.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1602.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 329.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 16255135,
+        "maxHp": 16255135
+      }
+    },
+    "unitAfter": {
+      "object": "0x2014b2eee70",
+      "heroId": "1031",
+      "heroName": "War Giant",
+      "preview": false,
+      "equipmentResolver": "0x2014b1a6380",
+      "enableEquipSnapshot": true,
+      "key": 0
+    }
+  },
+  "previews": [
+    {
+      "seq": 10910,
+      "at": "2026-11-10T01:08:31.250Z",
+      "thread": 23504,
+      "kind": "lifecycle",
+      "action": "PushCastleHpBonus",
+      "unit": {
+        "object": "0x2012ddcbd20",
+        "heroId": "1031",
+        "heroName": "War Giant",
+        "preview": true,
+        "equipmentResolver": "0x2014b33f0e0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      },
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "unitAfter": {
+        "object": "0x2012ddcbd20",
+        "heroId": "1031",
+        "heroName": "War Giant",
+        "preview": true,
+        "equipmentResolver": "0x2014b33f0e0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      }
+    },
+    {
+      "seq": 15470,
+      "at": "2026-11-10T01:09:08.126Z",
+      "thread": 23504,
+      "kind": "lifecycle",
+      "action": "PushCastleHpBonus",
+      "unit": {
+        "object": "0x201300b9bd0",
+        "heroId": "1031",
+        "heroName": "War Giant",
+        "preview": true,
+        "equipmentResolver": "0x20130333b60",
+        "enableEquipSnapshot": true,
+        "key": 0
+      },
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1870.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1602.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16255135,
+          "maxHp": 16255135
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1870.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1602.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16255135,
+          "maxHp": 16255135
+        }
+      },
+      "unitAfter": {
+        "object": "0x201300b9bd0",
+        "heroId": "1031",
+        "heroName": "War Giant",
+        "preview": true,
+        "equipmentResolver": "0x20130333b60",
+        "enableEquipSnapshot": true,
+        "key": 0
+      }
+    }
+  ],
+  "relatedHpUpdates": [
+    {
+      "seq": 13291,
+      "at": "2026-11-10T01:08:51.145Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1870.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1602.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1870.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1602.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 329.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16255135,
+          "maxHp": 16255135
+        }
+      }
+    },
+    {
+      "seq": 16208,
+      "at": "2026-11-10T01:09:14.255Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 16255135,
+          "maxHp": 16255135
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      }
+    }
+  ],
+  "checks": {
+    "exactRemoval": true,
+    "exactRestoration": true,
+    "totalsRestored": true,
+    "newInstanceContributorKey": true,
+    "previewsDoNotAddEquipment": true
+  },
+  "limitations": [
+    "Castle was at full HP; damaged-HP ratio preservation not tested.",
+    "Other unit classes remain pending."
+  ]
+}

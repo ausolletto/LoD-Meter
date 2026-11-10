@@ -1,0 +1,1183 @@
+{
+  "schemaVersion": 1,
+  "status": "Confirmed",
+  "scope": "Scoped symbol identity from metadata token to Assembly-CSharp module method pointer; no runtime behavior inferred.",
+  "binaryPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/GameAssembly.dll",
+  "metadataPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat",
+  "binarySha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadataSha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "metadataVersion": 31,
+  "layout": {
+    "typeDefinitionSize": 88,
+    "methodDefinitionSize": 36,
+    "methodTokenOffset": 24
+  },
+  "module": {
+    "rva": "0x35710d0",
+    "methodCount": 23096,
+    "pointerArrayRva": "0x4074a10"
+  },
+  "classes": [
+    {
+      "name": "StormTotemBuffRuntime",
+      "metadataTypeIndex": 214,
+      "metadataDefinitionFileOffset": 13827492,
+      "methods": [
+        {
+          "name": "IsUltimateBuff",
+          "rva": "0xa1c250",
+          "metadataMethodIndex": 2055,
+          "metadataDefinitionFileOffset": 3937312,
+          "metadataToken": "0x6000808",
+          "nativePointerFileOffset": 67594824,
+          "nextModuleMethodRva": "0xa1c2e0"
+        },
+        {
+          "name": "IsPassiveTurretBuff",
+          "rva": "0xa1bf70",
+          "metadataMethodIndex": 2056,
+          "metadataDefinitionFileOffset": 3937348,
+          "metadataToken": "0x6000809",
+          "nativePointerFileOffset": 67594832,
+          "nextModuleMethodRva": "0xa1bfe0"
+        },
+        {
+          "name": "IsStormTotemBuff",
+          "rva": "0xa1c1e0",
+          "metadataMethodIndex": 2057,
+          "metadataDefinitionFileOffset": 3937384,
+          "metadataToken": "0x600080a",
+          "nativePointerFileOffset": 67594840,
+          "nextModuleMethodRva": "0xa1c250"
+        },
+        {
+          "name": "ResolveUltimateGrantBuffId",
+          "rva": "0xa1c7f0",
+          "metadataMethodIndex": 2058,
+          "metadataDefinitionFileOffset": 3937420,
+          "metadataToken": "0x600080b",
+          "nativePointerFileOffset": 67594848,
+          "nextModuleMethodRva": "0xa1c930"
+        },
+        {
+          "name": "ResolveUltimateDurationSeconds",
+          "rva": "0xa1c6e0",
+          "metadataMethodIndex": 2059,
+          "metadataDefinitionFileOffset": 3937456,
+          "metadataToken": "0x600080c",
+          "nativePointerFileOffset": 67594856,
+          "nextModuleMethodRva": "0xa1c7f0"
+        },
+        {
+          "name": "GetRuntimeRowIfNeeded",
+          "rva": "0xa1b7b0",
+          "metadataMethodIndex": 2060,
+          "metadataDefinitionFileOffset": 3937492,
+          "metadataToken": "0x600080d",
+          "nativePointerFileOffset": 67594864,
+          "nextModuleMethodRva": "0xa1bc80"
+        },
+        {
+          "name": "TryGetThunderElementOverride",
+          "rva": "0xa1c9c0",
+          "metadataMethodIndex": 2061,
+          "metadataDefinitionFileOffset": 3937528,
+          "metadataToken": "0x600080e",
+          "nativePointerFileOffset": 67594872,
+          "nextModuleMethodRva": "0xa1ca30"
+        },
+        {
+          "name": "ShouldIgnoreSkillMpCost",
+          "rva": "0xa1c930",
+          "metadataMethodIndex": 2062,
+          "metadataDefinitionFileOffset": 3937564,
+          "metadataToken": "0x600080f",
+          "nativePointerFileOffset": 67594880,
+          "nextModuleMethodRva": "0xa1c9c0"
+        },
+        {
+          "name": "GetUltimateLightningResistNeglectPercentPoints",
+          "rva": "0xa1bc80",
+          "metadataMethodIndex": 2063,
+          "metadataDefinitionFileOffset": 3937600,
+          "metadataToken": "0x6000810",
+          "nativePointerFileOffset": 67594888,
+          "nextModuleMethodRva": "0xa1bde0"
+        },
+        {
+          "name": "GetActiveUltimateBuffId",
+          "rva": "0xa1b590",
+          "metadataMethodIndex": 2064,
+          "metadataDefinitionFileOffset": 3937636,
+          "metadataToken": "0x6000811",
+          "nativePointerFileOffset": 67594896,
+          "nextModuleMethodRva": "0xa1b7b0"
+        },
+        {
+          "name": "IsActiveTurretSlot",
+          "rva": "0xa1bea0",
+          "metadataMethodIndex": 2065,
+          "metadataDefinitionFileOffset": 3937672,
+          "metadataToken": "0x6000812",
+          "nativePointerFileOffset": 67594904,
+          "nextModuleMethodRva": "0xa1bf70"
+        },
+        {
+          "name": "IsActiveHeroSlot",
+          "rva": "0xa1bde0",
+          "metadataMethodIndex": 2066,
+          "metadataDefinitionFileOffset": 3937708,
+          "metadataToken": "0x6000813",
+          "nativePointerFileOffset": 67594912,
+          "nextModuleMethodRva": "0xa1bea0"
+        },
+        {
+          "name": "IsUltimateTarget",
+          "rva": "0xa1c2e0",
+          "metadataMethodIndex": 2067,
+          "metadataDefinitionFileOffset": 3937744,
+          "metadataToken": "0x6000814",
+          "nativePointerFileOffset": 67594920,
+          "nextModuleMethodRva": "0xa1c3c0"
+        },
+        {
+          "name": "ReadPermillePercentPoints",
+          "rva": "0xa1c510",
+          "metadataMethodIndex": 2068,
+          "metadataDefinitionFileOffset": 3937780,
+          "metadataToken": "0x6000815",
+          "nativePointerFileOffset": 67594928,
+          "nextModuleMethodRva": "0xa1c5f0"
+        },
+        {
+          "name": "ResolveHeroBuffTargetWorld",
+          "rva": "0xa1c5f0",
+          "metadataMethodIndex": 2069,
+          "metadataDefinitionFileOffset": 3937816,
+          "metadataToken": "0x6000816",
+          "nativePointerFileOffset": 67594936,
+          "nextModuleMethodRva": "0xa1c6e0"
+        },
+        {
+          "name": "IsSameDeployedHero",
+          "rva": "0xa1bfe0",
+          "metadataMethodIndex": 2070,
+          "metadataDefinitionFileOffset": 3937852,
+          "metadataToken": "0x6000817",
+          "nativePointerFileOffset": 67594944,
+          "nextModuleMethodRva": "0xa1c1e0"
+        },
+        {
+          "name": "CollectUltimateBuffTargets",
+          "rva": "0xa1b030",
+          "metadataMethodIndex": 2071,
+          "metadataDefinitionFileOffset": 3937888,
+          "metadataToken": "0x6000818",
+          "nativePointerFileOffset": 67594952,
+          "nextModuleMethodRva": "0xa1b350"
+        },
+        {
+          "name": "ReadPermilleAsPercentPoints",
+          "rva": "0xa1c3c0",
+          "metadataMethodIndex": 2072,
+          "metadataDefinitionFileOffset": 3937924,
+          "metadataToken": "0x6000819",
+          "nativePointerFileOffset": 67594960,
+          "nextModuleMethodRva": "0xa1c510"
+        },
+        {
+          "name": "CreateFallbackRow",
+          "rva": "0xa1b350",
+          "metadataMethodIndex": 2073,
+          "metadataDefinitionFileOffset": 3937960,
+          "metadataToken": "0x600081a",
+          "nativePointerFileOffset": 67594968,
+          "nextModuleMethodRva": "0xa1b590"
+        },
+        {
+          "name": "<CollectUltimateBuffTargets>g__TryAdd|22_0",
+          "rva": "0xa1ca30",
+          "metadataMethodIndex": 2074,
+          "metadataDefinitionFileOffset": 3937996,
+          "metadataToken": "0x600081b",
+          "nativePointerFileOffset": 67594976,
+          "nextModuleMethodRva": "0xa1cbb0"
+        }
+      ]
+    },
+    {
+      "name": "HeroSlot",
+      "metadataTypeIndex": 359,
+      "metadataDefinitionFileOffset": 13840252,
+      "methods": [
+        {
+          "name": "GetCurrentDisplayUnit",
+          "rva": "0xcfc700",
+          "metadataMethodIndex": 3268,
+          "metadataDefinitionFileOffset": 3980980,
+          "metadataToken": "0x6000cc5",
+          "nativePointerFileOffset": 67604528,
+          "nextModuleMethodRva": "0xcfc870"
+        },
+        {
+          "name": "CollectSameRowHeroSlots",
+          "rva": "0xcfa190",
+          "metadataMethodIndex": 3376,
+          "metadataDefinitionFileOffset": 3984868,
+          "metadataToken": "0x6000d31",
+          "nativePointerFileOffset": 67605392,
+          "nextModuleMethodRva": "0xcfa480"
+        }
+      ]
+    },
+    {
+      "name": "UIEventHandeler",
+      "metadataTypeIndex": 664,
+      "metadataDefinitionFileOffset": 13867092,
+      "methods": [
+        {
+          "name": "add_WaveStartedEvent",
+          "rva": "0x68fbb0",
+          "metadataMethodIndex": 6643,
+          "metadataDefinitionFileOffset": 4102480,
+          "metadataToken": "0x60019f4",
+          "nativePointerFileOffset": 67631528,
+          "nextModuleMethodRva": "0x68fc90"
+        },
+        {
+          "name": "remove_WaveStartedEvent",
+          "rva": "0x691830",
+          "metadataMethodIndex": 6644,
+          "metadataDefinitionFileOffset": 4102516,
+          "metadataToken": "0x60019f5",
+          "nativePointerFileOffset": 67631536,
+          "nextModuleMethodRva": "0x691910"
+        },
+        {
+          "name": "add_WaveEndedEvent",
+          "rva": "0x68f9f0",
+          "metadataMethodIndex": 6645,
+          "metadataDefinitionFileOffset": 4102552,
+          "metadataToken": "0x60019f6",
+          "nativePointerFileOffset": 67631544,
+          "nextModuleMethodRva": "0x68fad0"
+        },
+        {
+          "name": "remove_WaveEndedEvent",
+          "rva": "0x691670",
+          "metadataMethodIndex": 6646,
+          "metadataDefinitionFileOffset": 4102588,
+          "metadataToken": "0x60019f7",
+          "nativePointerFileOffset": 67631552,
+          "nextModuleMethodRva": "0x691750"
+        }
+      ]
+    },
+    {
+      "name": "State",
+      "metadataTypeIndex": 1232,
+      "metadataDefinitionFileOffset": 13917076,
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": "0x451a40",
+          "metadataMethodIndex": 11802,
+          "metadataDefinitionFileOffset": 4288204,
+          "metadataToken": "0x6002e1b",
+          "nativePointerFileOffset": 67672800,
+          "nextModuleMethodRva": "0x45c7f0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_101402",
+      "metadataTypeIndex": 1233,
+      "metadataDefinitionFileOffset": 13917164,
+      "methods": [
+        {
+          "name": "Tick",
+          "rva": "0x87c490",
+          "metadataMethodIndex": 11793,
+          "metadataDefinitionFileOffset": 4287880,
+          "metadataToken": "0x6002e12",
+          "nativePointerFileOffset": 67672728,
+          "nextModuleMethodRva": "0x87c7c0"
+        },
+        {
+          "name": "ResetForNewBattle",
+          "rva": "0x87c360",
+          "metadataMethodIndex": 11794,
+          "metadataDefinitionFileOffset": 4287916,
+          "metadataToken": "0x6002e13",
+          "nativePointerFileOffset": 67672736,
+          "nextModuleMethodRva": "0x87c3d0"
+        },
+        {
+          "name": "Reset",
+          "rva": "0x87c3d0",
+          "metadataMethodIndex": 11795,
+          "metadataDefinitionFileOffset": 4287952,
+          "metadataToken": "0x6002e14",
+          "nativePointerFileOffset": 67672744,
+          "nextModuleMethodRva": "0x87c490"
+        },
+        {
+          "name": "OnHeroDisabled",
+          "rva": "0x87c1e0",
+          "metadataMethodIndex": 11796,
+          "metadataDefinitionFileOffset": 4287988,
+          "metadataToken": "0x6002e15",
+          "nativePointerFileOffset": 67672752,
+          "nextModuleMethodRva": "0x87c230"
+        },
+        {
+          "name": "IsUnlocked",
+          "rva": "0x87c160",
+          "metadataMethodIndex": 11797,
+          "metadataDefinitionFileOffset": 4288024,
+          "metadataToken": "0x6002e16",
+          "nativePointerFileOffset": 67672760,
+          "nextModuleMethodRva": "0x87c1e0"
+        },
+        {
+          "name": "TrySpawn",
+          "rva": "0x87c7c0",
+          "metadataMethodIndex": 11798,
+          "metadataDefinitionFileOffset": 4288060,
+          "metadataToken": "0x6002e17",
+          "nativePointerFileOffset": 67672768,
+          "nextModuleMethodRva": "0x87cb90"
+        },
+        {
+          "name": "GetIntervalSeconds",
+          "rva": "0x87bfe0",
+          "metadataMethodIndex": 11799,
+          "metadataDefinitionFileOffset": 4288096,
+          "metadataToken": "0x6002e18",
+          "nativePointerFileOffset": 67672776,
+          "nextModuleMethodRva": "0x87c160"
+        },
+        {
+          "name": "ParseMilliseconds",
+          "rva": "0x87c230",
+          "metadataMethodIndex": 11800,
+          "metadataDefinitionFileOffset": 4288132,
+          "metadataToken": "0x6002e19",
+          "nativePointerFileOffset": 67672784,
+          "nextModuleMethodRva": "0x87c360"
+        },
+        {
+          "name": ".cctor",
+          "rva": "0x87cb90",
+          "metadataMethodIndex": 11801,
+          "metadataDefinitionFileOffset": 4288168,
+          "metadataToken": "0x6002e1a",
+          "nativePointerFileOffset": 67672792,
+          "nextModuleMethodRva": "0x87cc20"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_102801",
+      "metadataTypeIndex": 1240,
+      "metadataDefinitionFileOffset": 13917780,
+      "methods": [
+        {
+          "name": "Fire",
+          "rva": "0x87f2c0",
+          "metadataMethodIndex": 11822,
+          "metadataDefinitionFileOffset": 4288924,
+          "metadataToken": "0x6002e2f",
+          "nativePointerFileOffset": 67672960,
+          "nextModuleMethodRva": "0x87f8d0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_102802",
+      "metadataTypeIndex": 1241,
+      "metadataDefinitionFileOffset": 13917868,
+      "methods": [
+        {
+          "name": "GetSummonAttackMultiplier",
+          "rva": "0x8800c0",
+          "metadataMethodIndex": 11835,
+          "metadataDefinitionFileOffset": 4289392,
+          "metadataToken": "0x6002e3c",
+          "nativePointerFileOffset": 67673064,
+          "nextModuleMethodRva": "0x880240"
+        }
+      ]
+    },
+    {
+      "name": "<Co_ArrivalFxThenBuff>d__7",
+      "metadataTypeIndex": 1242,
+      "metadataDefinitionFileOffset": 13917956,
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": "0x45e5b0",
+          "metadataMethodIndex": 11853,
+          "metadataDefinitionFileOffset": 4290040,
+          "metadataToken": "0x6002e4e",
+          "nativePointerFileOffset": 67673208,
+          "nextModuleMethodRva": "0x46fc10"
+        },
+        {
+          "name": "System.IDisposable.Dispose",
+          "rva": "0x4458b0",
+          "metadataMethodIndex": 11854,
+          "metadataDefinitionFileOffset": 4290076,
+          "metadataToken": "0x6002e4f",
+          "nativePointerFileOffset": 67673216,
+          "nextModuleMethodRva": "0x448600"
+        },
+        {
+          "name": "MoveNext",
+          "rva": "0x888d30",
+          "metadataMethodIndex": 11855,
+          "metadataDefinitionFileOffset": 4290112,
+          "metadataToken": "0x6002e50",
+          "nativePointerFileOffset": 67673224,
+          "nextModuleMethodRva": "0x888fd0"
+        },
+        {
+          "name": "System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 11856,
+          "metadataDefinitionFileOffset": 4290148,
+          "metadataToken": "0x6002e51",
+          "nativePointerFileOffset": 67673232,
+          "nextModuleMethodRva": "0x45e5b0"
+        },
+        {
+          "name": "System.Collections.IEnumerator.Reset",
+          "rva": "0x888fd0",
+          "metadataMethodIndex": 11857,
+          "metadataDefinitionFileOffset": 4290184,
+          "metadataToken": "0x6002e52",
+          "nativePointerFileOffset": 67673240,
+          "nextModuleMethodRva": "0x889010"
+        },
+        {
+          "name": "System.Collections.IEnumerator.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 11858,
+          "metadataDefinitionFileOffset": 4290220,
+          "metadataToken": "0x6002e53",
+          "nativePointerFileOffset": 67673248,
+          "nextModuleMethodRva": "0x45e5b0"
+        }
+      ]
+    },
+    {
+      "name": "<Co_FlyBulletThenArrivalBuff>d__6",
+      "metadataTypeIndex": 1243,
+      "metadataDefinitionFileOffset": 13918044,
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": "0x45e5b0",
+          "metadataMethodIndex": 11859,
+          "metadataDefinitionFileOffset": 4290256,
+          "metadataToken": "0x6002e54",
+          "nativePointerFileOffset": 67673256,
+          "nextModuleMethodRva": "0x46fc10"
+        },
+        {
+          "name": "System.IDisposable.Dispose",
+          "rva": "0x4458b0",
+          "metadataMethodIndex": 11860,
+          "metadataDefinitionFileOffset": 4290292,
+          "metadataToken": "0x6002e55",
+          "nativePointerFileOffset": 67673264,
+          "nextModuleMethodRva": "0x448600"
+        },
+        {
+          "name": "MoveNext",
+          "rva": "0x889010",
+          "metadataMethodIndex": 11861,
+          "metadataDefinitionFileOffset": 4290328,
+          "metadataToken": "0x6002e56",
+          "nativePointerFileOffset": 67673272,
+          "nextModuleMethodRva": "0x889450"
+        },
+        {
+          "name": "System.Collections.Generic.IEnumerator<System.Object>.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 11862,
+          "metadataDefinitionFileOffset": 4290364,
+          "metadataToken": "0x6002e57",
+          "nativePointerFileOffset": 67673280,
+          "nextModuleMethodRva": "0x45e5b0"
+        },
+        {
+          "name": "System.Collections.IEnumerator.Reset",
+          "rva": "0x889450",
+          "metadataMethodIndex": 11863,
+          "metadataDefinitionFileOffset": 4290400,
+          "metadataToken": "0x6002e58",
+          "nativePointerFileOffset": 67673288,
+          "nextModuleMethodRva": "0x889490"
+        },
+        {
+          "name": "System.Collections.IEnumerator.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 11864,
+          "metadataDefinitionFileOffset": 4290436,
+          "metadataToken": "0x6002e59",
+          "nativePointerFileOffset": 67673296,
+          "nextModuleMethodRva": "0x45e5b0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_101801",
+      "metadataTypeIndex": 1244,
+      "metadataDefinitionFileOffset": 13918132,
+      "methods": [
+        {
+          "name": "Fire",
+          "rva": "0x87d320",
+          "metadataMethodIndex": 11839,
+          "metadataDefinitionFileOffset": 4289536,
+          "metadataToken": "0x6002e40",
+          "nativePointerFileOffset": 67673096,
+          "nextModuleMethodRva": "0x87db00"
+        },
+        {
+          "name": "Co_FlyBulletThenArrivalBuff",
+          "rva": "0x87cf80",
+          "metadataMethodIndex": 11840,
+          "metadataDefinitionFileOffset": 4289572,
+          "metadataToken": "0x6002e41",
+          "nativePointerFileOffset": 67673104,
+          "nextModuleMethodRva": "0x87d070"
+        },
+        {
+          "name": "Co_ArrivalFxThenBuff",
+          "rva": "0x87ceb0",
+          "metadataMethodIndex": 11841,
+          "metadataDefinitionFileOffset": 4289608,
+          "metadataToken": "0x6002e42",
+          "nativePointerFileOffset": 67673112,
+          "nextModuleMethodRva": "0x87cf80"
+        },
+        {
+          "name": "ApplyBuffToHero",
+          "rva": "0x87cc20",
+          "metadataMethodIndex": 11842,
+          "metadataDefinitionFileOffset": 4289644,
+          "metadataToken": "0x6002e43",
+          "nativePointerFileOffset": 67673120,
+          "nextModuleMethodRva": "0x87ceb0"
+        },
+        {
+          "name": "SpawnVisualBullet",
+          "rva": "0x87e290",
+          "metadataMethodIndex": 11843,
+          "metadataDefinitionFileOffset": 4289680,
+          "metadataToken": "0x6002e44",
+          "nativePointerFileOffset": 67673128,
+          "nextModuleMethodRva": "0x87e5b0"
+        },
+        {
+          "name": "FinalizeVisualSkillBullet",
+          "rva": "0x87d2a0",
+          "metadataMethodIndex": 11844,
+          "metadataDefinitionFileOffset": 4289716,
+          "metadataToken": "0x6002e45",
+          "nativePointerFileOffset": 67673136,
+          "nextModuleMethodRva": "0x87d320"
+        },
+        {
+          "name": "ResolveBulletSpeed",
+          "rva": "0x87de60",
+          "metadataMethodIndex": 11845,
+          "metadataDefinitionFileOffset": 4289752,
+          "metadataToken": "0x6002e46",
+          "nativePointerFileOffset": 67673144,
+          "nextModuleMethodRva": "0x87df60"
+        },
+        {
+          "name": "EstimateNonLoopDuration",
+          "rva": "0x87d070",
+          "metadataMethodIndex": 11846,
+          "metadataDefinitionFileOffset": 4289788,
+          "metadataToken": "0x6002e47",
+          "nativePointerFileOffset": 67673152,
+          "nextModuleMethodRva": "0x87d170"
+        },
+        {
+          "name": "EstimateSkillBulletFlightSeconds",
+          "rva": "0x87d170",
+          "metadataMethodIndex": 11847,
+          "metadataDefinitionFileOffset": 4289824,
+          "metadataToken": "0x6002e48",
+          "nativePointerFileOffset": 67673160,
+          "nextModuleMethodRva": "0x87d2a0"
+        },
+        {
+          "name": "ForceRecycleSkillBullet",
+          "rva": "0x87db00",
+          "metadataMethodIndex": 11848,
+          "metadataDefinitionFileOffset": 4289860,
+          "metadataToken": "0x6002e49",
+          "nativePointerFileOffset": 67673168,
+          "nextModuleMethodRva": "0x87dd10"
+        },
+        {
+          "name": "ResolveCoroutineHost",
+          "rva": "0x87df60",
+          "metadataMethodIndex": 11849,
+          "metadataDefinitionFileOffset": 4289896,
+          "metadataToken": "0x6002e4a",
+          "nativePointerFileOffset": 67673176,
+          "nextModuleMethodRva": "0x87e040"
+        },
+        {
+          "name": "RegisterPoolKeys",
+          "rva": "0x87dd10",
+          "metadataMethodIndex": 11850,
+          "metadataDefinitionFileOffset": 4289932,
+          "metadataToken": "0x6002e4b",
+          "nativePointerFileOffset": 67673184,
+          "nextModuleMethodRva": "0x87de60"
+        },
+        {
+          "name": "SpawnFromPool",
+          "rva": "0x87e040",
+          "metadataMethodIndex": 11851,
+          "metadataDefinitionFileOffset": 4289968,
+          "metadataToken": "0x6002e4c",
+          "nativePointerFileOffset": 67673192,
+          "nextModuleMethodRva": "0x87e290"
+        },
+        {
+          "name": ".cctor",
+          "rva": "0x87e5b0",
+          "metadataMethodIndex": 11852,
+          "metadataDefinitionFileOffset": 4290004,
+          "metadataToken": "0x6002e4d",
+          "nativePointerFileOffset": 67673200,
+          "nextModuleMethodRva": "0x87e640"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_101802",
+      "metadataTypeIndex": 1245,
+      "metadataDefinitionFileOffset": 13918220,
+      "methods": [
+        {
+          "name": "SyncAllTurretsFromField",
+          "rva": "0x87eef0",
+          "metadataMethodIndex": 11865,
+          "metadataDefinitionFileOffset": 4290472,
+          "metadataToken": "0x6002e5a",
+          "nativePointerFileOffset": 67673304,
+          "nextModuleMethodRva": "0x87f190"
+        },
+        {
+          "name": "SyncFromOwner",
+          "rva": "0x87f190",
+          "metadataMethodIndex": 11866,
+          "metadataDefinitionFileOffset": 4290508,
+          "metadataToken": "0x6002e5b",
+          "nativePointerFileOffset": 67673312,
+          "nextModuleMethodRva": "0x87f220"
+        },
+        {
+          "name": "ClearAllSyncedTurrets",
+          "rva": "0x87e740",
+          "metadataMethodIndex": 11867,
+          "metadataDefinitionFileOffset": 4290544,
+          "metadataToken": "0x6002e5c",
+          "nativePointerFileOffset": 67673320,
+          "nextModuleMethodRva": "0x87e7b0"
+        },
+        {
+          "name": "OnOwnerDisabled",
+          "rva": "0x87edc0",
+          "metadataMethodIndex": 11868,
+          "metadataDefinitionFileOffset": 4290580,
+          "metadataToken": "0x6002e5d",
+          "nativePointerFileOffset": 67673328,
+          "nextModuleMethodRva": "0x87ee80"
+        },
+        {
+          "name": "NotifyManaSpent",
+          "rva": "0x87ec00",
+          "metadataMethodIndex": 11869,
+          "metadataDefinitionFileOffset": 4290616,
+          "metadataToken": "0x6002e5e",
+          "nativePointerFileOffset": 67673336,
+          "nextModuleMethodRva": "0x87edc0"
+        },
+        {
+          "name": "GetLightningDamageBonusPercentPoints",
+          "rva": "0x87e960",
+          "metadataMethodIndex": 11870,
+          "metadataDefinitionFileOffset": 4290652,
+          "metadataToken": "0x6002e5f",
+          "nativePointerFileOffset": 67673344,
+          "nextModuleMethodRva": "0x87eb30"
+        },
+        {
+          "name": "GetCritRatePercentPoints",
+          "rva": "0x87e7b0",
+          "metadataMethodIndex": 11871,
+          "metadataDefinitionFileOffset": 4290688,
+          "metadataToken": "0x6002e60",
+          "nativePointerFileOffset": 67673352,
+          "nextModuleMethodRva": "0x87e960"
+        },
+        {
+          "name": "ShouldGuaranteeCrit",
+          "rva": "0x4a14b0",
+          "metadataMethodIndex": 11872,
+          "metadataDefinitionFileOffset": 4290724,
+          "metadataToken": "0x6002e61",
+          "nativePointerFileOffset": 67673360,
+          "nextModuleMethodRva": "0x4a16d0"
+        },
+        {
+          "name": "IsPassiveOwner",
+          "rva": "0x87eb30",
+          "metadataMethodIndex": 11873,
+          "metadataDefinitionFileOffset": 4290760,
+          "metadataToken": "0x6002e62",
+          "nativePointerFileOffset": 67673368,
+          "nextModuleMethodRva": "0x87ec00"
+        },
+        {
+          "name": "ResetRuntime",
+          "rva": "0x87e740",
+          "metadataMethodIndex": 11874,
+          "metadataDefinitionFileOffset": 4290796,
+          "metadataToken": "0x6002e63",
+          "nativePointerFileOffset": 67673376,
+          "nextModuleMethodRva": "0x87e7b0"
+        },
+        {
+          "name": "BootWaveHooks",
+          "rva": "0x87e640",
+          "metadataMethodIndex": 11875,
+          "metadataDefinitionFileOffset": 4290832,
+          "metadataToken": "0x6002e64",
+          "nativePointerFileOffset": 67673384,
+          "nextModuleMethodRva": "0x87e740"
+        },
+        {
+          "name": "OnWaveStarted",
+          "rva": "0x87ee80",
+          "metadataMethodIndex": 11876,
+          "metadataDefinitionFileOffset": 4290868,
+          "metadataToken": "0x6002e65",
+          "nativePointerFileOffset": 67673392,
+          "nextModuleMethodRva": "0x87eef0"
+        },
+        {
+          "name": "OnWaveEnded",
+          "rva": "0x87e740",
+          "metadataMethodIndex": 11877,
+          "metadataDefinitionFileOffset": 4290904,
+          "metadataToken": "0x6002e66",
+          "nativePointerFileOffset": 67673400,
+          "nextModuleMethodRva": "0x87e7b0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_101601",
+      "metadataTypeIndex": 1305,
+      "metadataDefinitionFileOffset": 13923500,
+      "methods": [
+        {
+          "name": "Fire",
+          "rva": "0x892ef0",
+          "metadataMethodIndex": 12293,
+          "metadataDefinitionFileOffset": 4305880,
+          "metadataToken": "0x6003006",
+          "nativePointerFileOffset": 67676728,
+          "nextModuleMethodRva": "0x8937a0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_100602",
+      "metadataTypeIndex": 1308,
+      "metadataDefinitionFileOffset": 13923764,
+      "methods": [
+        {
+          "name": "SyncFromOwner",
+          "rva": "0x8905d0",
+          "metadataMethodIndex": 12321,
+          "metadataDefinitionFileOffset": 4306888,
+          "metadataToken": "0x6003022",
+          "nativePointerFileOffset": 67676952,
+          "nextModuleMethodRva": "0x890680"
+        },
+        {
+          "name": "SyncAllFromField",
+          "rva": "0x890260",
+          "metadataMethodIndex": 12322,
+          "metadataDefinitionFileOffset": 4306924,
+          "metadataToken": "0x6003023",
+          "nativePointerFileOffset": 67676960,
+          "nextModuleMethodRva": "0x8905d0"
+        },
+        {
+          "name": "OnOwnerDisabled",
+          "rva": "0x8900f0",
+          "metadataMethodIndex": 12323,
+          "metadataDefinitionFileOffset": 4306960,
+          "metadataToken": "0x6003024",
+          "nativePointerFileOffset": 67676968,
+          "nextModuleMethodRva": "0x8901a0"
+        },
+        {
+          "name": "ClearAll",
+          "rva": "0x8900b0",
+          "metadataMethodIndex": 12324,
+          "metadataDefinitionFileOffset": 4306996,
+          "metadataToken": "0x6003025",
+          "nativePointerFileOffset": 67676976,
+          "nextModuleMethodRva": "0x8900f0"
+        },
+        {
+          "name": "ApplyToHero",
+          "rva": "0x88fd40",
+          "metadataMethodIndex": 12325,
+          "metadataDefinitionFileOffset": 4307032,
+          "metadataToken": "0x6003026",
+          "nativePointerFileOffset": 67676984,
+          "nextModuleMethodRva": "0x88fe30"
+        },
+        {
+          "name": "ClearAffected",
+          "rva": "0x88fe30",
+          "metadataMethodIndex": 12326,
+          "metadataDefinitionFileOffset": 4307068,
+          "metadataToken": "0x6003027",
+          "nativePointerFileOffset": 67676992,
+          "nextModuleMethodRva": "0x8900b0"
+        },
+        {
+          "name": "TryResolveBestPassive",
+          "rva": "0x890680",
+          "metadataMethodIndex": 12327,
+          "metadataDefinitionFileOffset": 4307104,
+          "metadataToken": "0x6003028",
+          "nativePointerFileOffset": 67677000,
+          "nextModuleMethodRva": "0x890930"
+        },
+        {
+          "name": "ParsePermilleToPercentPoints",
+          "rva": "0x8901a0",
+          "metadataMethodIndex": 12328,
+          "metadataDefinitionFileOffset": 4307140,
+          "metadataToken": "0x6003029",
+          "nativePointerFileOffset": 67677008,
+          "nextModuleMethodRva": "0x890260"
+        },
+        {
+          "name": ".cctor",
+          "rva": "0x890930",
+          "metadataMethodIndex": 12329,
+          "metadataDefinitionFileOffset": 4307176,
+          "metadataToken": "0x600302a",
+          "nativePointerFileOffset": 67677016,
+          "nextModuleMethodRva": "0x890a20"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_103101",
+      "metadataTypeIndex": 1311,
+      "metadataDefinitionFileOffset": 13924028,
+      "methods": [
+        {
+          "name": "SpawnConfiguredSummons",
+          "rva": "0x898eb0",
+          "metadataMethodIndex": 12333,
+          "metadataDefinitionFileOffset": 4307320,
+          "metadataToken": "0x600302e",
+          "nativePointerFileOffset": 67677048,
+          "nextModuleMethodRva": "0x899400"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_102601",
+      "metadataTypeIndex": 1326,
+      "metadataDefinitionFileOffset": 13925348,
+      "methods": [
+        {
+          "name": "ResolveUltimateDamageMultiplier",
+          "rva": "0x8bb630",
+          "metadataMethodIndex": 12436,
+          "metadataDefinitionFileOffset": 4311028,
+          "metadataToken": "0x6003095",
+          "nativePointerFileOffset": 67677872,
+          "nextModuleMethodRva": "0x8bb710"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_100401",
+      "metadataTypeIndex": 1358,
+      "metadataDefinitionFileOffset": 13928164,
+      "methods": [
+        {
+          "name": "SpawnFireElement",
+          "rva": "0x8b1020",
+          "metadataMethodIndex": 12641,
+          "metadataDefinitionFileOffset": 4318408,
+          "metadataToken": "0x6003162",
+          "nativePointerFileOffset": 67679512,
+          "nextModuleMethodRva": "0x8b1580"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_100402",
+      "metadataTypeIndex": 1359,
+      "metadataDefinitionFileOffset": 13928252,
+      "methods": [
+        {
+          "name": "GetBonusPercentPoints",
+          "rva": "0x8b1960",
+          "metadataMethodIndex": 12659,
+          "metadataDefinitionFileOffset": 4319056,
+          "metadataToken": "0x6003174",
+          "nativePointerFileOffset": 67679656,
+          "nextModuleMethodRva": "0x8b1b20"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_101201",
+      "metadataTypeIndex": 1366,
+      "metadataDefinitionFileOffset": 13928868,
+      "methods": [
+        {
+          "name": "Fire",
+          "rva": "0x8b8250",
+          "metadataMethodIndex": 12695,
+          "metadataDefinitionFileOffset": 4320352,
+          "metadataToken": "0x6003198",
+          "nativePointerFileOffset": 67679944,
+          "nextModuleMethodRva": "0x8b87d0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_103001",
+      "metadataTypeIndex": 1392,
+      "metadataDefinitionFileOffset": 13931156,
+      "methods": [
+        {
+          "name": "SpawnDrones",
+          "rva": "0x8eea20",
+          "metadataMethodIndex": 12842,
+          "metadataDefinitionFileOffset": 4325644,
+          "metadataToken": "0x600322b",
+          "nativePointerFileOffset": 67681120,
+          "nextModuleMethodRva": "0x8ef080"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillCommandBanner40000077",
+      "metadataTypeIndex": 1631,
+      "metadataDefinitionFileOffset": 13952188,
+      "methods": [
+        {
+          "name": "TryProcOnCastleDamaged",
+          "rva": "0x94b860",
+          "metadataMethodIndex": 14165,
+          "metadataDefinitionFileOffset": 4373272,
+          "metadataToken": "0x6003756",
+          "nativePointerFileOffset": 67691704,
+          "nextModuleMethodRva": "0x94bba0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillIceGem30000035",
+      "metadataTypeIndex": 1635,
+      "metadataDefinitionFileOffset": 13952540,
+      "methods": [
+        {
+          "name": "IsEquipped",
+          "rva": "0x94e150",
+          "metadataMethodIndex": 14178,
+          "metadataDefinitionFileOffset": 4373740,
+          "metadataToken": "0x6003763",
+          "nativePointerFileOffset": 67691808,
+          "nextModuleMethodRva": "0x94e1b0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillConscriptionHorn30000017",
+      "metadataTypeIndex": 1636,
+      "metadataDefinitionFileOffset": 13952628,
+      "methods": [
+        {
+          "name": "SummonSoldiers",
+          "rva": "0x94be00",
+          "metadataMethodIndex": 14187,
+          "metadataDefinitionFileOffset": 4374064,
+          "metadataToken": "0x600376c",
+          "nativePointerFileOffset": 67691880,
+          "nextModuleMethodRva": "0x94bff0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillDemonWhisper30000059",
+      "metadataTypeIndex": 1638,
+      "metadataDefinitionFileOffset": 13952804,
+      "methods": [
+        {
+          "name": "GetSummonLifetimeExtraSeconds",
+          "rva": "0x94c490",
+          "metadataMethodIndex": 14199,
+          "metadataDefinitionFileOffset": 4374496,
+          "metadataToken": "0x6003778",
+          "nativePointerFileOffset": 67691976,
+          "nextModuleMethodRva": "0x94c510"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillPlagueRat30000041",
+      "metadataTypeIndex": 1652,
+      "metadataDefinitionFileOffset": 13954036,
+      "methods": [
+        {
+          "name": "IsEquipped",
+          "rva": "0x982020",
+          "metadataMethodIndex": 14258,
+          "metadataDefinitionFileOffset": 4376620,
+          "metadataToken": "0x60037b3",
+          "nativePointerFileOffset": 67692448,
+          "nextModuleMethodRva": "0x982080"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillFireElementResonance30000028",
+      "metadataTypeIndex": 1654,
+      "metadataDefinitionFileOffset": 13954212,
+      "methods": [
+        {
+          "name": "IsEquipped",
+          "rva": "0x97d130",
+          "metadataMethodIndex": 14292,
+          "metadataDefinitionFileOffset": 4377844,
+          "metadataToken": "0x60037d5",
+          "nativePointerFileOffset": 67692720,
+          "nextModuleMethodRva": "0x97d190"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillThunderGem30000063",
+      "metadataTypeIndex": 1675,
+      "metadataDefinitionFileOffset": 13956060,
+      "methods": [
+        {
+          "name": "IsEquipped",
+          "rva": "0x9862e0",
+          "metadataMethodIndex": 14401,
+          "metadataDefinitionFileOffset": 4381768,
+          "metadataToken": "0x6003842",
+          "nativePointerFileOffset": 67693592,
+          "nextModuleMethodRva": "0x986340"
+        }
+      ]
+    },
+    {
+      "name": "<EnumerateFriendlyHeroUnits>d__419",
+      "metadataTypeIndex": 1724,
+      "metadataDefinitionFileOffset": 13960372,
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": "0x4f4fa0",
+          "metadataMethodIndex": 14774,
+          "metadataDefinitionFileOffset": 4395196,
+          "metadataToken": "0x60039b7",
+          "nativePointerFileOffset": 67696576,
+          "nextModuleMethodRva": "0x4f4fd0"
+        },
+        {
+          "name": "System.IDisposable.Dispose",
+          "rva": "0x4458b0",
+          "metadataMethodIndex": 14775,
+          "metadataDefinitionFileOffset": 4395232,
+          "metadataToken": "0x60039b8",
+          "nativePointerFileOffset": 67696584,
+          "nextModuleMethodRva": "0x448600"
+        },
+        {
+          "name": "MoveNext",
+          "rva": "0x989210",
+          "metadataMethodIndex": 14776,
+          "metadataDefinitionFileOffset": 4395268,
+          "metadataToken": "0x60039b9",
+          "nativePointerFileOffset": 67696592,
+          "nextModuleMethodRva": "0x989410"
+        },
+        {
+          "name": "System.Collections.Generic.IEnumerator<HeroUnit>.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 14777,
+          "metadataDefinitionFileOffset": 4395304,
+          "metadataToken": "0x60039ba",
+          "nativePointerFileOffset": 67696600,
+          "nextModuleMethodRva": "0x45e5b0"
+        },
+        {
+          "name": "System.Collections.IEnumerator.Reset",
+          "rva": "0x9894a0",
+          "metadataMethodIndex": 14778,
+          "metadataDefinitionFileOffset": 4395340,
+          "metadataToken": "0x60039bb",
+          "nativePointerFileOffset": 67696608,
+          "nextModuleMethodRva": "0x9894e0"
+        },
+        {
+          "name": "System.Collections.IEnumerator.get_Current",
+          "rva": "0x45e480",
+          "metadataMethodIndex": 14779,
+          "metadataDefinitionFileOffset": 4395376,
+          "metadataToken": "0x60039bc",
+          "nativePointerFileOffset": 67696616,
+          "nextModuleMethodRva": "0x45e5b0"
+        },
+        {
+          "name": "System.Collections.Generic.IEnumerable<HeroUnit>.GetEnumerator",
+          "rva": "0x989410",
+          "metadataMethodIndex": 14780,
+          "metadataDefinitionFileOffset": 4395412,
+          "metadataToken": "0x60039bd",
+          "nativePointerFileOffset": 67696624,
+          "nextModuleMethodRva": "0x9894a0"
+        },
+        {
+          "name": "System.Collections.IEnumerable.GetEnumerator",
+          "rva": "0x989410",
+          "metadataMethodIndex": 14781,
+          "metadataDefinitionFileOffset": 4395448,
+          "metadataToken": "0x60039be",
+          "nativePointerFileOffset": 67696632,
+          "nextModuleMethodRva": "0x9894a0"
+        }
+      ]
+    }
+  ]
+}

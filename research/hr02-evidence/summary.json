@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T01:23:54.211Z",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "sourceSha256": "861203eb89a18dfafed9198bd7ec5b5708e0da24b0c3f41721d5e386f219dee4",
+  "originalComparison": "research/commit-pair-validation.json",
+  "totals": {
+    "damageEvents": 13968,
+    "paired": 12103,
+    "matched": 9958,
+    "mismatched": 2145,
+    "unpaired": 1865,
+    "lossEvents": 0,
+    "ambiguousRepeatedKey": 0,
+    "enemyLifetimeMismatches": 0,
+    "threadMismatches": 0,
+    "chronologyFailures": 0,
+    "unknownImmediateCallerReturnRva": 12103,
+    "nearestCallerScopeUnobserved": 425,
+    "pairedActualDamage": 14334656967.859375,
+    "allActualDamage": 18719036109.685547
+  },
+  "eventKinds": {
+    "damage": 13968,
+    "death": 251,
+    "capability": 19,
+    "research": 87483,
+    "proc": 4102,
+    "recovery": 854
+  },
+  "formula": "predicted=min(hit.hp, max(1, prepared.damage * incomingVulnerabilityMultiplier) * frozenMultiplier)",
+  "tolerance": "abs(predicted-actual)<=max(8 HP, actual*1e-5)",
+  "classification": "observational terminal-model diagnostic; not a new confirmed mechanic",
+  "caveats": [
+    "This reproduces the archived preliminary terminal model exactly, including its unconditional max(1,...). It is not a newly verified universal formula.",
+    "Prepared native damage is an INPUT. Agreement here is not independent equipped-team DPS prediction.",
+    "Incoming/frozen multipliers were observer helper evaluations at input1, not necessarily a complete final target-stage model. Death Gaze/other routes may be absent.",
+    "The legacy pairing rule takes the latest earlier hit-input for trace ID and enemy lifetime. Repeated-key/chronology diagnostics are retained, not silently filtered.",
+    "Damage source and element can reflect inherited debug context. Keep prepared fields separate; null is not filled from observed damage.",
+    "Caller grouping is nearest enclosing HOOKED scope, not a captured direct return address. Nested Commit means direct native caller remains unknown.",
+    "No crit, gear, summon or status origin is assigned from damage magnitude or ratio. Near-double patterns are descriptive only.",
+    "Unpaired positive damage is separate from mismatched modeled pairs; absence of a pair is not proof of omitted capture.",
+    "Older raw files and analyses remain unchanged. No current game, HR01 observer, HR01 directory or checkpoint is accessed by this builder."
+  ],
+  "computeSnapshotCallsitesUnassociated": [
+    {
+      "returnAddressRva": null,
+      "count": 5145,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    },
+    {
+      "returnAddressRva": "0x552a1e",
+      "count": 1024,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    },
+    {
+      "returnAddressRva": "0x540b05",
+      "count": 951,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    },
+    {
+      "returnAddressRva": "0x551893",
+      "count": 254,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    },
+    {
+      "returnAddressRva": "0x5518ef",
+      "count": 254,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    },
+    {
+      "returnAddressRva": "0x544eef",
+      "count": 454,
+      "meaning": "ComputeHeroSkillDamage wrapper return RVA, not linked to a terminal hit in this package."
+    }
+  ]
+}

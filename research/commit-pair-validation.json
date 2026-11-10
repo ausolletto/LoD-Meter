@@ -1,0 +1,134 @@
+{
+  "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "callsites": {
+    "null": 5145,
+    "0x552a1e": 1024,
+    "0x540b05": 951,
+    "0x551893": 254,
+    "0x5518ef": 254,
+    "0x544eef": 454
+  },
+  "count": 12103,
+  "matched": 9958,
+  "byFlags": {
+    "null:false:false": {
+      "count": 3312,
+      "matched": 2367
+    },
+    "冰:false:false": {
+      "count": 3157,
+      "matched": 2438
+    },
+    "火:false:false": {
+      "count": 5634,
+      "matched": 5153
+    }
+  },
+  "fail": [
+    {
+      "predicted": 1223920.3312410924,
+      "actual": 5544360,
+      "prepared": {
+        "id": "1794270232302:149",
+        "t": 1167535.015,
+        "kind": "research",
+        "phase": "prepared-hit",
+        "traceId": "commit-34",
+        "parentTraceId": "trace-33",
+        "function": "CombatDamagePipeline.Commit",
+        "enemyLifeId": "0x28c01a0d000:359:0",
+        "ownerId": null,
+        "damage": 784564.3125,
+        "element": null,
+        "critical": false,
+        "normal": false,
+        "equipmentApplied": false,
+        "threadId": 22492,
+        "researchTraceId": "commit-34"
+      },
+      "hit": {
+        "id": "1794270232302:150",
+        "t": 1167535.015,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28c01a0d000:359:0",
+        "traceId": "commit-34",
+        "hp": 41194924,
+        "incomingVulnerabilityMultiplier": 1.2999999523162842,
+        "frozenMultiplier": 1.2000000476837158,
+        "threadId": 22492,
+        "researchTraceId": "commit-34"
+      }
+    },
+    {
+      "predicted": 133605.9818181116,
+      "actual": 267208,
+      "prepared": {
+        "id": "1794270232302:580",
+        "t": 1167535.031,
+        "kind": "research",
+        "phase": "prepared-hit",
+        "traceId": "commit-156",
+        "parentTraceId": "trace-153",
+        "function": "CombatDamagePipeline.Commit",
+        "enemyLifeId": "0x28e40420800:302:0",
+        "ownerId": "1010",
+        "damage": 102773.8359375,
+        "element": "冰",
+        "critical": false,
+        "normal": false,
+        "equipmentApplied": false,
+        "threadId": 22492,
+        "researchTraceId": "commit-156"
+      },
+      "hit": {
+        "id": "1794270232302:581",
+        "t": 1167535.031,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28e40420800:302:0",
+        "traceId": "commit-156",
+        "hp": 74013224,
+        "incomingVulnerabilityMultiplier": 1.2999999523162842,
+        "frozenMultiplier": 1,
+        "threadId": 22492,
+        "researchTraceId": "commit-156"
+      }
+    },
+    {
+      "predicted": 133605.9818181116,
+      "actual": 267208,
+      "prepared": {
+        "id": "1794270232302:585",
+        "t": 1167535.031,
+        "kind": "research",
+        "phase": "prepared-hit",
+        "traceId": "commit-157",
+        "parentTraceId": "trace-153",
+        "function": "CombatDamagePipeline.Commit",
+        "enemyLifeId": "0x28e3f469800:285:0",
+        "ownerId": "1010",
+        "damage": 102773.8359375,
+        "element": "冰",
+        "critical": false,
+        "normal": false,
+        "equipmentApplied": false,
+        "threadId": 22492,
+        "researchTraceId": "commit-157"
+      },
+      "hit": {
+        "id": "1794270232302:586",
+        "t": 1167535.031,
+        "kind": "research",
+        "phase": "hit-input",
+        "enemyLifeId": "0x28e3f469800:285:0",
+        "traceId": "commit-157",
+        "hp": 74179088,
+        "incomingVulnerabilityMultiplier": 1.2999999523162842,
+        "frozenMultiplier": 1,
+        "threadId": 22492,
+        "researchTraceId": "commit-157"
+      }
+    }
+  ]
+}

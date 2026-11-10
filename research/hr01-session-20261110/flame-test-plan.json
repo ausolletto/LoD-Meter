@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "taskId": "HR01",
+  "testId": "HR01-flame-gem-7003",
+  "preparedAt": "2026-11-10T01:53:59.294Z",
+  "status": "completed_inconclusive_source_activation_not_observed",
+  "compatibility": {
+    "buildHashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "inventorySnapshotSha256": "4ce9c32239231b065a187860c51e8a155214f4fe27a884bda8f2850cf58564e7"
+  },
+  "selection": {
+    "treasureId": 31,
+    "name": "Flame Gem",
+    "configName": "火焰宝石",
+    "skillGroupId": 30000031,
+    "otherSkillRowId": 100,
+    "summonId": 7003,
+    "unlocked": true,
+    "currentlyEquipped": false,
+    "equipmentScope": "Global treasure slot; no hero carrier or talent respec required by this handler.",
+    "replace": {
+      "treasureId": 2,
+      "name": "Gilded Coin Pouch",
+      "displaySlot": 5,
+      "savedArrayIndex": 4
+    },
+    "unchangedTreasures": [
+      10,
+      50,
+      55,
+      39
+    ],
+    "unchanged": "All hero/captain/tower gear, lineup, talent preset and other treasures. Keep current Archangel Ever Faith setup."
+  },
+  "inventoryAudit": {
+    "equipmentItems": 4002,
+    "ownedSummonModifierGroups": [
+      {
+        "groupId": 20000513,
+        "name": "Summon Frenzy",
+        "itemCount": 10
+      },
+      {
+        "groupId": 20000514,
+        "name": "Advanced Summoning",
+        "itemCount": 6
+      },
+      {
+        "groupId": 20000485,
+        "name": "Summon Boost",
+        "itemCount": 42
+      },
+      {
+        "groupId": 20000486,
+        "name": "Summon",
+        "itemCount": 39
+      }
+    ],
+    "talentNodesCheckedAcrossPresets": 543,
+    "matchingTalentSummonRows": 0,
+    "limitation": "No directly linked elemental-spawn source found among scanned saved gear skill groups and talent-node skill joins. This is a configuration inventory search, not proof every native/hardcoded talent route is absent."
+  },
+  "nativeTrigger": {
+    "status": "confirmed",
+    "scope": "Inspected battle-start handler; actual firing/queue completion in the test remains to be observed.",
+    "function": "TreasureSkillFireGem30000031.OnBattleStarted",
+    "rva": "0x97d1f0",
+    "conditions": [
+      "TreasureManager exists and byte at manager+0x28 is nonzero.",
+      "TryGetEquippedSlot(31,out slot)0x816620 returns true.",
+      "Both FireGem static guard bytes at+0 and+1 are zero.",
+      "Referenced battle-state static byte at+8 is nonzero; semantic field name is not independently resolved here."
+    ],
+    "action": "Set pending guard byte+1; queue group30000031 through EnqueueOpeningSummons0x5c5cb0.",
+    "requestedCount": "1+max(0,PassiveSkillDispatcher.GetGlobalSummonCountBonus())",
+    "countCall": "0x97d35c -> 0x8fd880",
+    "queueCall": "0x97d4bb -> 0x5c5cb0",
+    "reset": "ResetForNewBattle0x97d4f0 clears both guard bytes.",
+    "configTarget": "OtherSkillConfig row100 GroupId30000031 SummonerId7003; hardcoded fallback string and eventual live row are to be captured."
+  },
+  "steps": [
+    "Finish or leave current combat.",
+    "In Treasures, replace Gilded Coin Pouch (ID2, currently fifth slot) with Flame Gem (ID31). Leave the other four treasures unchanged.",
+    "Wait5seconds outside combat with Flame Gem equipped.",
+    "Start a fresh ordinary battle of the same type used before; let it run60seconds. Keep lineup, unit gear and talents unchanged.",
+    "Note whether Fire Elementals appeared and whether there were multiple; exact count is not required to match1 because global summon count bonuses remain active.",
+    "Leave or finish combat, restore Gilded Coin Pouch in the same treasure slot, and wait5seconds.",
+    "Report completion and any missing spawn or unexpected UI restriction."
+  ],
+  "observer": {
+    "statusFile": "research/hr01-session-20261110/flame-observer-status.json",
+    "pid": 17188,
+    "captureFile": "research/hr01-session-20261110/flame-test-2026-11-10T01-51-43-692Z.ndjson",
+    "autoStopAt": "2026-11-10T02:11:43.693Z",
+    "scope": "Read-only HR01 component/caller/contributor probe; saves and DPS captures untouched."
+  },
+  "successCriteria": [
+    "Actual group30000031 opening request and summon7003 initialization captured.",
+    "Summon7003 component samples and sourceHero identity recorded, including null source if ownerless.",
+    "Pair caller and contributor pools around spawn; do not confuse treasure-swap effects with summon contribution.",
+    "Capture a disable/recycle or record lifetime coverage still missing."
+  ],
+  "findingsToResolve": [
+    "castle.summon-global-eligibility for this new route only",
+    "Whether sourceHero is null and how Castle equipment eligibility differs from hero-origin profiles"
+  ],
+  "knownConflicts": [
+    "The English label comes from archived localization; numeric IDs and native code determine the test source.",
+    "Owned gear called Summon/Advanced Summoning is described as modifying count, not a proven new elemental-spawn trigger. Do not substitute it for Flame Gem.",
+    "A new battle is requested to exercise the guarded opening handler; simply equipping during an existing battle is not equivalent.",
+    "User reports fire-damage-only tooltip; native queue and7003 spawn were absent in the trial. Do not repeat this combat protocol until item identity and gate results are checked."
+  ],
+  "validation": {
+    "inventoryAndSlotAssertionsPassed": true,
+    "nativeInstructionBytesChecked": 757,
+    "nativeByteMismatches": [],
+    "observerReady": true
+  },
+  "result": "research/hr01-session-20261110/flame-trial-result.json"
+}

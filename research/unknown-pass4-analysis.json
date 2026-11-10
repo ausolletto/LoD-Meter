@@ -1,0 +1,215 @@
+{
+  "file": "research/unknown-pass4-1794275194249.ndjson",
+  "diagnosticTicks": 38,
+  "groups": {
+    "classified with rounding remainder": {
+      "ticks": 8,
+      "damage": 1.828125
+    },
+    "grouped raw sum differs from native denominator": {
+      "ticks": 8,
+      "damage": 5959063.953125
+    },
+    "other numeric guard": {
+      "ticks": 12,
+      "damage": 10600669.03125
+    }
+  },
+  "examples": {
+    "classified with rounding remainder": {
+      "id": "1794275194254:6333",
+      "t": 1172498.156,
+      "kind": "research",
+      "phase": "unknown-pass4",
+      "amount": 12620956,
+      "allocations": [
+        {
+          "ownerId": "6002",
+          "amount": 7365158
+        },
+        {
+          "ownerId": "1010",
+          "amount": 1053823.5
+        },
+        {
+          "ownerId": "6003",
+          "amount": 3155305.5
+        }
+      ],
+      "credits": [
+        {
+          "ownerId": "6002",
+          "receiver": "0x20186cb2dc0",
+          "amount": 7365158,
+          "caller": "0xa104c0",
+          "rawTotal": 8875497,
+          "actualReturn": 12620956
+        },
+        {
+          "ownerId": "1010",
+          "receiver": "0x20186cb2dc0",
+          "amount": 1053823.5,
+          "caller": "0xa104c0",
+          "rawTotal": 8875497,
+          "actualReturn": 12620956
+        },
+        {
+          "ownerId": "6003",
+          "receiver": "0x20186cb2dc0",
+          "amount": 3155305.5,
+          "caller": "0xa104c0",
+          "rawTotal": 8875497,
+          "actualReturn": 12620956
+        }
+      ],
+      "shares": [
+        {
+          "runtime": "0x20270a67e00",
+          "ownerId": "6002",
+          "contribution": 5179436.5,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x2027044f230",
+          "ownerId": "1010",
+          "contribution": 741085.4375,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x202707b8bd0",
+          "ownerId": "6003",
+          "contribution": 2218921,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x2027018d310",
+          "ownerId": null,
+          "contribution": 736053.75,
+          "ownerless": true,
+          "verifiedMist": true
+        }
+      ],
+      "result": {
+        "mechanicId": "poison-mist-defense",
+        "amount": 1046668.375,
+        "verified": true,
+        "evidence": {
+          "rawTotal": 8875497,
+          "actualHpReturn": 12620956,
+          "contributions": [
+            {
+              "runtime": "0x2027018d310",
+              "raw": 736053.75
+            }
+          ],
+          "knownSharesMatchNativeCredits": true,
+          "formula": "binary32(binary32(raw / rawTotal) * actualHpReturn)"
+        },
+        "basis": "all ownerless poison layers observed newly created within TalentSkillPoisonMistDefense146; weak runtime identity; native share formula and HP-loss reconciliation"
+      }
+    },
+    "grouped raw sum differs from native denominator": {
+      "id": "1794275194254:8400",
+      "t": 1172499.203,
+      "kind": "research",
+      "phase": "unknown-pass4",
+      "amount": 11671702,
+      "allocations": [
+        {
+          "ownerId": "1010",
+          "amount": 5312159
+        },
+        {
+          "ownerId": "1024",
+          "amount": 5306456.5
+        }
+      ],
+      "credits": [
+        {
+          "ownerId": "1010",
+          "receiver": "0x20187234840",
+          "amount": 5312159,
+          "caller": "0xa104c0",
+          "rawTotal": 6283732.5,
+          "actualReturn": 11671702
+        },
+        {
+          "ownerId": "1024",
+          "receiver": "0x20187234840",
+          "amount": 5306456.5,
+          "caller": "0xa104c0",
+          "rawTotal": 6283732.5,
+          "actualReturn": 11671702
+        }
+      ],
+      "shares": [
+        {
+          "runtime": "0x20270177e00",
+          "ownerId": "1010",
+          "contribution": 2859924.5,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x2026fdc7b60",
+          "ownerId": "1024",
+          "contribution": 2856854.5,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x2026d205c40",
+          "ownerId": null,
+          "contribution": 566953.1875,
+          "ownerless": true,
+          "verifiedMist": true
+        }
+      ],
+      "result": null
+    },
+    "other numeric guard": {
+      "id": "1794275194254:9326",
+      "t": 1172499.546,
+      "kind": "research",
+      "phase": "unknown-pass4",
+      "amount": 3908148,
+      "allocations": [
+        {
+          "ownerId": "1010",
+          "amount": 3262971.5
+        }
+      ],
+      "credits": [
+        {
+          "ownerId": "1010",
+          "receiver": "0x201872340b0",
+          "amount": 3262971.5,
+          "caller": "0xa104c0",
+          "rawTotal": 2651030,
+          "actualReturn": 3908148
+        }
+      ],
+      "shares": [
+        {
+          "runtime": "0x2026d1623f0",
+          "ownerId": "1010",
+          "contribution": 2213384.75,
+          "ownerless": false,
+          "verifiedMist": false
+        },
+        {
+          "runtime": "0x2026cf91a10",
+          "ownerId": null,
+          "contribution": 437645.3125,
+          "ownerless": true,
+          "verifiedMist": true
+        }
+      ],
+      "result": null
+    }
+  },
+  "lossEvents": []
+}

@@ -1,0 +1,902 @@
+{
+  "unit": {
+    "id": 2013,
+    "name": "Solar"
+  },
+  "source": "C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\research\\hr01-manual\\2026-11-10T01-06-50-394Z/events.ndjson",
+  "readPrefixSha256": "bbb4366efe5437f9000af8f0c9862909e848bd57777005fbb9b13b93fe3b18d8",
+  "readBytes": 131680543,
+  "scope": "User-controlled same Solar/same slot bench and redeploy with no other changes, as reported by user.",
+  "remove": {
+    "seq": 41794,
+    "at": "2026-11-10T01:13:03.789Z",
+    "thread": 23504,
+    "kind": "contributor",
+    "action": "RemoveContributor",
+    "key": -13678,
+    "name": null,
+    "bonus": null,
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1744.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1476.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 15217222,
+        "maxHp": 15217222
+      }
+    }
+  },
+  "set": {
+    "seq": 44907,
+    "at": "2026-11-10T01:13:28.488Z",
+    "thread": 23504,
+    "kind": "contributor",
+    "action": "SetEquipmentContributor",
+    "key": -581082,
+    "name": "Hero_Solar",
+    "bonus": {
+      "hpFlat": 0,
+      "hpPctPoints": 225.8000030517578,
+      "mpFlat": 0,
+      "mpPctPoints": 0,
+      "dmgReducePctPoints": 22,
+      "bossDmgReducePctPoints": 29.899999618530273,
+      "meleeDmgReducePctPoints": 15,
+      "rangedDmgReducePctPoints": 29.899999618530273,
+      "onHitHpFlat": 0,
+      "onHitMpFlat": 0,
+      "onHitMpPctPoints": 0,
+      "onHitGoldFlat": 0
+    },
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1744.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1476.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 15217222,
+        "maxHp": 15217222
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    }
+  },
+  "release": {
+    "seq": 41795,
+    "at": "2026-11-10T01:13:03.789Z",
+    "thread": 23504,
+    "kind": "lifecycle",
+    "action": "ReleaseGlobalBonusContributions",
+    "unit": {
+      "object": "0x2014a5bd690",
+      "heroId": "2013",
+      "heroName": "Solar",
+      "preview": false,
+      "equipmentResolver": "0x2014b1a6e00",
+      "enableEquipSnapshot": true,
+      "key": -13678
+    },
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1744.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1476.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 15217222,
+        "maxHp": 15217222
+      }
+    },
+    "unitAfter": {
+      "object": "0x2014a5bd690",
+      "heroId": "2013",
+      "heroName": "Solar",
+      "preview": false,
+      "equipmentResolver": "0x2014b1a6e00",
+      "enableEquipSnapshot": true,
+      "key": 0
+    }
+  },
+  "push": {
+    "seq": 44908,
+    "at": "2026-11-10T01:13:28.488Z",
+    "thread": 23504,
+    "kind": "lifecycle",
+    "action": "PushCastleHpBonus",
+    "unit": {
+      "object": "0x2012cc46150",
+      "heroId": "2013",
+      "heroName": "Solar",
+      "preview": false,
+      "equipmentResolver": "0x2012dd1dd20",
+      "enableEquipSnapshot": true,
+      "key": -581082
+    },
+    "before": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1744.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 255.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1476.4000244140625,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 235.54855346679688,
+        "bossDmgReducePctPoints": 329.29998779296875,
+        "meleeDmgReducePctPoints": 89.5999984741211,
+        "rangedDmgReducePctPoints": 329.29998779296875,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 15217222,
+        "maxHp": 15217222
+      }
+    },
+    "after": {
+      "manager": "0x20117922a80",
+      "total": {
+        "hpFlat": 0,
+        "hpPctPoints": 1970.199951171875,
+        "mpFlat": 0,
+        "mpPctPoints": 20,
+        "dmgReducePctPoints": 277.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "equipment": {
+        "hpFlat": 0,
+        "hpPctPoints": 1702.2000732421875,
+        "mpFlat": 0,
+        "mpPctPoints": 0,
+        "dmgReducePctPoints": 257.5485534667969,
+        "bossDmgReducePctPoints": 359.1999816894531,
+        "meleeDmgReducePctPoints": 104.5999984741211,
+        "rangedDmgReducePctPoints": 359.1999816894531,
+        "onHitHpFlat": 0,
+        "onHitMpFlat": 20.233333587646484,
+        "onHitMpPctPoints": 2,
+        "onHitGoldFlat": 0
+      },
+      "castle": {
+        "pointer": "0x2014a955a50",
+        "hp": 17080184,
+        "maxHp": 17080184
+      }
+    },
+    "unitAfter": {
+      "object": "0x2012cc46150",
+      "heroId": "2013",
+      "heroName": "Solar",
+      "preview": false,
+      "equipmentResolver": "0x2012dd1dd20",
+      "enableEquipSnapshot": true,
+      "key": -581082
+    }
+  },
+  "previews": [
+    {
+      "seq": 39629,
+      "at": "2026-11-10T01:12:45.728Z",
+      "thread": 23504,
+      "kind": "lifecycle",
+      "action": "PushCastleHpBonus",
+      "unit": {
+        "object": "0x2012eb8ba80",
+        "heroId": "2013",
+        "heroName": "Solar",
+        "preview": true,
+        "equipmentResolver": "0x2012d0db2a0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      },
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "unitAfter": {
+        "object": "0x2012eb8ba80",
+        "heroId": "2013",
+        "heroName": "Solar",
+        "preview": true,
+        "equipmentResolver": "0x2012d0db2a0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      }
+    },
+    {
+      "seq": 44720,
+      "at": "2026-11-10T01:13:26.983Z",
+      "thread": 23504,
+      "kind": "lifecycle",
+      "action": "PushCastleHpBonus",
+      "unit": {
+        "object": "0x2012cc462a0",
+        "heroId": "2013",
+        "heroName": "Solar",
+        "preview": true,
+        "equipmentResolver": "0x2012dd1dee0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      },
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1744.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1476.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 15217222,
+          "maxHp": 15217222
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1744.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1476.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 15217222,
+          "maxHp": 15217222
+        }
+      },
+      "unitAfter": {
+        "object": "0x2012cc462a0",
+        "heroId": "2013",
+        "heroName": "Solar",
+        "preview": true,
+        "equipmentResolver": "0x2012dd1dee0",
+        "enableEquipSnapshot": true,
+        "key": 0
+      }
+    }
+  ],
+  "relatedHpUpdates": [
+    {
+      "seq": 41793,
+      "at": "2026-11-10T01:13:03.789Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1744.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1476.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1744.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 255.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1476.4000244140625,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 235.54855346679688,
+          "bossDmgReducePctPoints": 329.29998779296875,
+          "meleeDmgReducePctPoints": 89.5999984741211,
+          "rangedDmgReducePctPoints": 329.29998779296875,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 15217222,
+          "maxHp": 15217222
+        }
+      }
+    },
+    {
+      "seq": 44906,
+      "at": "2026-11-10T01:13:28.488Z",
+      "thread": 23504,
+      "kind": "hp-update",
+      "fillToFull": false,
+      "before": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 15217222,
+          "maxHp": 15217222
+        }
+      },
+      "after": {
+        "manager": "0x20117922a80",
+        "total": {
+          "hpFlat": 0,
+          "hpPctPoints": 1970.199951171875,
+          "mpFlat": 0,
+          "mpPctPoints": 20,
+          "dmgReducePctPoints": 277.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "equipment": {
+          "hpFlat": 0,
+          "hpPctPoints": 1702.2000732421875,
+          "mpFlat": 0,
+          "mpPctPoints": 0,
+          "dmgReducePctPoints": 257.5485534667969,
+          "bossDmgReducePctPoints": 359.1999816894531,
+          "meleeDmgReducePctPoints": 104.5999984741211,
+          "rangedDmgReducePctPoints": 359.1999816894531,
+          "onHitHpFlat": 0,
+          "onHitMpFlat": 20.233333587646484,
+          "onHitMpPctPoints": 2,
+          "onHitGoldFlat": 0
+        },
+        "castle": {
+          "pointer": "0x2014a955a50",
+          "hp": 17080184,
+          "maxHp": 17080184
+        }
+      }
+    }
+  ],
+  "deltas": {
+    "total": {
+      "hpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "hpPctPoints": {
+        "removed": 225.7999267578125,
+        "added": 225.7999267578125,
+        "rawContribution": 225.8000030517578,
+        "tolerance": 0.0001220703125
+      },
+      "mpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "mpPctPoints": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 0.0000019073486328125
+      },
+      "dmgReducePctPoints": {
+        "removed": 22,
+        "added": 22,
+        "rawContribution": 22,
+        "tolerance": 0.000030517578125
+      },
+      "bossDmgReducePctPoints": {
+        "removed": 29.899993896484375,
+        "added": 29.899993896484375,
+        "rawContribution": 29.899999618530273,
+        "tolerance": 0.000030517578125
+      },
+      "meleeDmgReducePctPoints": {
+        "removed": 15,
+        "added": 15,
+        "rawContribution": 15,
+        "tolerance": 0.00000762939453125
+      },
+      "rangedDmgReducePctPoints": {
+        "removed": 29.899993896484375,
+        "added": 29.899993896484375,
+        "rawContribution": 29.899999618530273,
+        "tolerance": 0.000030517578125
+      },
+      "onHitHpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "onHitMpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 0.0000019073486328125
+      },
+      "onHitMpPctPoints": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 2.384185791015625e-7
+      },
+      "onHitGoldFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      }
+    },
+    "equipment": {
+      "hpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "hpPctPoints": {
+        "removed": 225.800048828125,
+        "added": 225.800048828125,
+        "rawContribution": 225.8000030517578,
+        "tolerance": 0.0001220703125
+      },
+      "mpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "mpPctPoints": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "dmgReducePctPoints": {
+        "removed": 22,
+        "added": 22,
+        "rawContribution": 22,
+        "tolerance": 0.000030517578125
+      },
+      "bossDmgReducePctPoints": {
+        "removed": 29.899993896484375,
+        "added": 29.899993896484375,
+        "rawContribution": 29.899999618530273,
+        "tolerance": 0.000030517578125
+      },
+      "meleeDmgReducePctPoints": {
+        "removed": 15,
+        "added": 15,
+        "rawContribution": 15,
+        "tolerance": 0.00000762939453125
+      },
+      "rangedDmgReducePctPoints": {
+        "removed": 29.899993896484375,
+        "added": 29.899993896484375,
+        "rawContribution": 29.899999618530273,
+        "tolerance": 0.000030517578125
+      },
+      "onHitHpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      },
+      "onHitMpFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 0.0000019073486328125
+      },
+      "onHitMpPctPoints": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 2.384185791015625e-7
+      },
+      "onHitGoldFlat": {
+        "removed": 0,
+        "added": 0,
+        "rawContribution": 0,
+        "tolerance": 1.401298464324817e-45
+      }
+    }
+  },
+  "observerErrors": [],
+  "checks": {
+    "symmetricTransitions": true,
+    "totalsRestoredExactly": true,
+    "newInstanceContributorKey": true,
+    "previewsDoNotAddContribution": true,
+    "onlyTwoEquipmentChangesInWindow": true,
+    "rawContributionWithinOneAggregateUlp": true
+  },
+  "limitations": [
+    "Observed equipped Solar only; not universal tower eligibility.",
+    "Full HP only; damaged-Castle ratio behavior remains untested.",
+    "Raw bonus and aggregate deltas differ at binary32 precision; exact summation order is not established by this test.",
+    "Other Solar-named refreshes on key -13836 have no equipment delta and are not this tested contributor."
+  ]
+}

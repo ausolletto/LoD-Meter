@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "file": "research/hr02-investigation/analyze.mjs",
+      "bytes": 11658,
+      "sha256": "754202210541023ce2b31326216df396b51d82cc1beeda665197710959df1c0c"
+    },
+    {
+      "file": "research/hr02-investigation/build-findings.mjs",
+      "bytes": 17532,
+      "sha256": "c2872260381da8249e79dff9be675e9be8238a8314a7d61a91bfe2509af7c131"
+    },
+    {
+      "file": "research/hr02-investigation/claim-native-ranges.json",
+      "bytes": 8834,
+      "sha256": "5970a765305dc5eb2a0eb828aa865292663db6e6fcf75603b2daa15a02f7c423"
+    },
+    {
+      "file": "research/hr02-investigation/CombatDamagePipeline.Commit.asm.txt",
+      "bytes": 21541,
+      "sha256": "184c158987722b49e45410c663ecef8dcce3d32b951dc4d7b7be9aa2dceec37f"
+    },
+    {
+      "file": "research/hr02-investigation/CombatSkillDamageDebug.BeginResolvedDamageCopy.asm.txt",
+      "bytes": 1966,
+      "sha256": "cba5c1d5997d1d0e171bd426ac0ad8ab710dc0e8bb34fca7e15734ab65bfc4bd"
+    },
+    {
+      "file": "research/hr02-investigation/config-evidence.json",
+      "bytes": 7260,
+      "sha256": "27984a643b418944c7f10bbf25506038209effc2b9d31cde7236922eac50d986"
+    },
+    {
+      "file": "research/hr02-investigation/DamageClampRules.ClampPositiveDamageToMinOne.asm.txt",
+      "bytes": 697,
+      "sha256": "5f0a392257b719987255bd11d4ffffc5d4d7211ac6e177480faa612c78d235fb"
+    },
+    {
+      "file": "research/hr02-investigation/DamageClampRules.ClampPositiveHealToMinOne.asm.txt",
+      "bytes": 697,
+      "sha256": "c4b27f3872d09c066aec94317abeb70115c045e45678bac5c7775517edbf1023"
+    },
+    {
+      "file": "research/hr02-investigation/ElementDebuffDamageRuntime.ApplyTearVulnerability.asm.txt",
+      "bytes": 8806,
+      "sha256": "2a237051d38cfb32efaf6f774b865a0709048279f58b2db88f6a11a2d25bfd6f"
+    },
+    {
+      "file": "research/hr02-investigation/evidence-ledger.json",
+      "bytes": 46841,
+      "sha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea"
+    },
+    {
+      "file": "research/hr02-investigation/evidence-ledger.schema.json",
+      "bytes": 1296,
+      "sha256": "e030b2caa737fda0d5af74f1095ea6ce1f890245806bf7f0d24ec2fb565f21d8"
+    },
+    {
+      "file": "research/hr02-investigation/FINDINGS.md",
+      "bytes": 8844,
+      "sha256": "4b81ea1638b960ead068cf48232363e4cae2a9b3df114dcdacf59c4e2562e4a3"
+    },
+    {
+      "file": "research/hr02-investigation/HeroStatSystem.ApplyIceRiftAdditionalHit.asm.txt",
+      "bytes": 22341,
+      "sha256": "dec18335b183725326b17ceee80651ff074455ffc5ee999a3302c32ad5ecd88c"
+    },
+    {
+      "file": "research/hr02-investigation/HeroStatSystem.ApplyNormalAttackDamageFromProjectile.asm.txt",
+      "bytes": 184963,
+      "sha256": "5c06f37bec8af9242b5f06754706f9ceed22bd3a327fbd05bf592253da65fcd3"
+    },
+    {
+      "file": "research/hr02-investigation/HeroStatSystem.GetCritDamageMultiplierSnapshotForElement.asm.txt",
+      "bytes": 26182,
+      "sha256": "cb04880b689277bcd6914bf5cc28b7322d9ac043ee2f16fccdd7b56ab5fd3dd5"
+    },
+    {
+      "file": "research/hr02-investigation/input-manifest.json",
+      "bytes": 3497,
+      "sha256": "ab77babf7bfdef5aa67024c31e7806593a8358eda8960aa63c67a3f1de78b611"
+    },
+    {
+      "file": "research/hr02-investigation/native-evidence.json",
+      "bytes": 1389838,
+      "sha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642"
+    },
+    {
+      "file": "research/hr02-investigation/native-metadata.json",
+      "bytes": 17610,
+      "sha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19"
+    },
+    {
+      "file": "research/hr02-investigation/normal-fire-audit.ndjson",
+      "bytes": 279208,
+      "sha256": "c9cfbeff7df8add6f2713f44da584a243051859742471399dddcc5765fc6a641"
+    },
+    {
+      "file": "research/hr02-investigation/offline-tests.json",
+      "bytes": 9971,
+      "sha256": "2ae14c1ba92750e000ad20e0901cc1b213b897f7dd4c9dda28c506cac95c37e2"
+    },
+    {
+      "file": "research/hr02-investigation/offline-tests.log",
+      "bytes": 9971,
+      "sha256": "2ae14c1ba92750e000ad20e0901cc1b213b897f7dd4c9dda28c506cac95c37e2"
+    },
+    {
+      "file": "research/hr02-investigation/pair-audit.ndjson",
+      "bytes": 9126056,
+      "sha256": "e83014d184a27a0486de8a72175b547c43c181ea556d3af73f8e2a5cdbde2a01"
+    },
+    {
+      "file": "research/hr02-investigation/ParalysisBuffRuntime.ApplyParalysisVulnerability.asm.txt",
+      "bytes": 5461,
+      "sha256": "9ffbeda40c82bd029ff658b9dbcd0e3e0b68b138cab3c7622a78ae4de6774372"
+    },
+    {
+      "file": "research/hr02-investigation/partitions.json",
+      "bytes": 26623,
+      "sha256": "8bd8e7e5134ac61cc2804ae0f0add9a4f4c2a385cb24ee7e5351329800706297"
+    },
+    {
+      "file": "research/hr02-investigation/PassiveSkillDispatcher.ModifyIncomingDamage.asm.txt",
+      "bytes": 3427,
+      "sha256": "3e163d6123a1565f37bc67979c9362d3c9f7869308dca140f7fc2c9d22e238e7"
+    },
+    {
+      "file": "research/hr02-investigation/PlannerTableCombatRuntime.ApplyMissileMarkVulnerability.asm.txt",
+      "bytes": 10768,
+      "sha256": "610f590d29aa8bdca040111258fdf9ad3762236dce120dc7faccac0bdb1a5792"
+    },
+    {
+      "file": "research/hr02-investigation/proposal-tests.tap",
+      "bytes": 1161,
+      "sha256": "78bf5f892cb87a71c7ae44fa46bf0c50a1d36d8813401193df5b22d18582bf32"
+    },
+    {
+      "file": "research/hr02-investigation/proposed/research/terminal-stage-diagnostic.mjs",
+      "bytes": 3230,
+      "sha256": "bf9c8b34ebf617c131ef982aabc90724d3dc39c12dbddc1b4e15ef0176a0d4c1"
+    },
+    {
+      "file": "research/hr02-investigation/proposed/tests/terminal-stage-diagnostic.test.mjs",
+      "bytes": 2568,
+      "sha256": "b14b7076f1c4fb3db361e1e85b438bce393de8d917a7494b1f4c705d09448850"
+    },
+    {
+      "file": "research/hr02-investigation/proposed-integration.patch",
+      "bytes": 6278,
+      "sha256": "c16781ea140c1f69bff66866e450eead082b7bc2d5d4cdf8615bfecd41557232"
+    },
+    {
+      "file": "research/hr02-investigation/SimpleEnemy.ApplyIncomingDamagePipeline.asm.txt",
+      "bytes": 4058,
+      "sha256": "3762d2b226eeb7cc297d261f1e663380059b2f26b837d776efbfd886e239316b"
+    },
+    {
+      "file": "research/hr02-investigation/SimpleEnemy.ProcessIncomingDamageHit.asm.txt",
+      "bytes": 116567,
+      "sha256": "264505ae4e2a8c4e57c6b223136cff09c6fbeeee1b91f06d361a4e5b2b49ad74"
+    },
+    {
+      "file": "research/hr02-investigation/SimpleEnemy.ResolveIncomingDamageAmount.asm.txt",
+      "bytes": 21702,
+      "sha256": "55c1f0b2e5ad0b8a6873a97afce2b4d7113fa052bb03f4e83482f55fcae394da"
+    },
+    {
+      "file": "research/hr02-investigation/SimpleEnemyIncomingDamageDebug.Resolve.asm.txt",
+      "bytes": 41474,
+      "sha256": "3c30898af834d6a0e11163218ddbcdd43e0a902113f484bef035fcb1c8735fc0"
+    },
+    {
+      "file": "research/hr02-investigation/TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen.asm.txt",
+      "bytes": 10600,
+      "sha256": "ce0f155f9dd931e037808f79b386f653609bf0125641633c22dd054cdb8bebb5"
+    },
+    {
+      "file": "research/hr02-investigation/target-contrasts.json",
+      "bytes": 376030,
+      "sha256": "b66156c15bc174bb380d2f06557969fa8812590679afb30876b2e3ebdcba18b0"
+    },
+    {
+      "file": "research/hr02-investigation/telemetry-contract.json",
+      "bytes": 9061,
+      "sha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b"
+    },
+    {
+      "file": "research/hr02-investigation/TELEMETRY_AND_VALIDATION.md",
+      "bytes": 7500,
+      "sha256": "9b5c5ba2a3b45db10b881899f27776bcd0135fd63acc3ffc759dfa38c266fe74"
+    },
+    {
+      "file": "research/hr02-investigation/TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked.asm.txt",
+      "bytes": 11540,
+      "sha256": "bbc029823761fe028ed2612905c1718465d8c9800ac5ff772b9cd9a915ba1b33"
+    },
+    {
+      "file": "research/hr02-investigation/unpaired-audit.ndjson",
+      "bytes": 922972,
+      "sha256": "1520cb74c4261419ed6b539cb1044bc0418a1d39c682594cb00b0997b45f39f4"
+    },
+    {
+      "file": "research/hr02-investigation/validation.json",
+      "bytes": 1188,
+      "sha256": "de9f1e10aae05a1de18850b53491deb8f5262b1dfce71328b19573ab9a558096"
+    },
+    {
+      "file": "research/hr02-investigation/verify.mjs",
+      "bytes": 6709,
+      "sha256": "2aed86b1c125b0d201b46e13b9c0d6285b4282ac6ceb73c340f4ec96242368c3"
+    },
+    {
+      "file": "research/hr02-investigation/WeaponSkillSpecialRuntime.ModifyIncomingDamage.asm.txt",
+      "bytes": 180,
+      "sha256": "20a8ebffe7756e7f917f8a0eb88d80a680ed84db7de6f8be958392b019d55cec"
+    }
+  ]
+}
