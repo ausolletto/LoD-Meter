@@ -1,0 +1,11 @@
+import fs from 'node:fs';import os from 'node:os';import path from 'node:path';import {openJournal} from '../journal.mjs';import {ResearchLifecycle} from '../research/phase51/observe.mjs';import {ResearchAdapter} from '../research/phase52/adapter.mjs';import {contract} from '../research/phase52/observe.mjs';
+const S='00000000-0000-0000-0000-000000000052';
+function signal(){const handlers=new Set();return {connect:fn=>handlers.add(fn),disconnect:fn=>handlers.delete(fn),emit:(...args)=>{for(const fn of handlers)fn(...args);}};}
+export function setup(t,{batch=[],error=null,restorationError=false,rawFailure=false,backlog=false,preflightFailure=null}={}){
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-phase51-'));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));let instance,scripts=0;const calls={attach:0,stop:0,detach:0,release:0};
+ const agent={message:signal(),load:async()=>{},unload:async()=>{},exports:{start:async()=>{agent.message.emit({type:'send',payload:{type:'events',events:batch}});if(error)agent.message.emit({type:'send',payload:{type:'phase51-fatal',error}});return {research:true};},stop:async()=>{calls.stop++;if(restorationError)throw Error('Native restoration mismatch');return true;}}};
+ const probe={message:signal(),load:async()=>{},unload:async()=>{},exports:{identity:async()=>({})}},session={detached:signal(),createScript:async()=>++scripts===1?probe:agent,detach:async()=>{calls.detach++;}};
+ const adapters={acquireLease:async()=>({release:async()=>{calls.release++;}}),preflight:async()=>{if(preflightFailure)throw Error(preflightFailure);return {target:{pid:1},files:{}};},attach:async()=>{calls.attach++;return session;},verifyAttached:async()=>({}),startViewer:opts=>{const writer=openJournal(opts.journal,{sessionId:opts.sessionId});return {writer,ready:Promise.resolve(),url:'fake',close:async()=>writer.close()};},deliver:async(v,events)=>{if(backlog&&events.length)throw Error('fake receiver down');v.writer.append(events);},...(rawFailure?{openRaw:()=>{throw Error('Injected disk failure');}}:{})};
+ instance=new ResearchLifecycle({researchAdapter:ResearchAdapter,researchContract:contract,dataDir:dir,sessionId:S,agentFiles:[],hashes:{},agentSource:'FAKE, NEVER EVALUATED',durationMs:10,pumpMs:2,cleanupMs:100,drainMs:10,maxPending:backlog?1:100},adapters);
+ return {instance,calls,dir};
+}
