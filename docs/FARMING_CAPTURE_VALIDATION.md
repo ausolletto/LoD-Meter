@@ -134,3 +134,11 @@ or recording migration occurs.
 `npm test` covers these rules. Windows packaging self-tests replay an explicitly
 synthetic award through the actual desktop binding, verify unsupported currencies,
 projections and compact mode; they do not claim game capture validation.
+
+## Terminal research follow-up
+
+See [terminal reward research](REWARD_TERMINAL_RESEARCH.md) for pinned caller
+excerpts, the newly identified key-`"1"` Gold contexts sharing `0x7297e0` with the
+key-`"2"` diamond path, archive coverage limits, the minimal telemetry plan and an
+optional metadata-only Windows inspection tool. Terminal bodies/actual amounts
+remain unresolved, so no resource capability or native reward hook is enabled.

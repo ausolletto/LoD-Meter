@@ -176,5 +176,23 @@
     "Living-boss Rift awards and mode IDs (HR09 explicitly unverified)",
     "Treasure Realm terminal reward/context mapping",
     "Authoritative pause events and deferred drop provenance"
-  ]
+  ],
+  "terminalFollowup": {
+    "status": "unverified-disabled",
+    "analysis": "research/reward-terminal-analysis.json",
+    "excerpts": "research/reward-terminal-excerpts.json",
+    "plan": "docs/REWARD_TERMINAL_RESEARCH.md",
+    "sharedCandidate": "0x7297e0",
+    "recordedRequestKeys": {
+      "normalAttackGoldContext": "1",
+      "victoryDiamondContext": "2"
+    },
+    "actualResourceMappingVerified": false,
+    "terminalBodiesAvailableInArchive": false,
+    "goldPreviewType": "System.Int64",
+    "observedGoldFallbackRequestWidth": "32-bit register; not a declared sink type",
+    "expAmountType": null,
+    "optionalTool": "research/inspect-reward-commits.mjs (metadata/disassembly only; no hooks)",
+    "nativeRewardsEnabled": false
+  }
 }
