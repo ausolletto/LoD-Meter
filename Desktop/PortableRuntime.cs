@@ -160,6 +160,9 @@ namespace LoDMeter {
   ProcessStartInfo NodeInfo(string script,string extraArguments) {
    var psi=new ProcessStartInfo {FileName=FindNode(),Arguments="\""+Path.Combine(root,script)+"\""+extraArguments,WorkingDirectory=root,UseShellExecute=false,CreateNoWindow=true,WindowStyle=ProcessWindowStyle.Hidden,RedirectStandardOutput=true,RedirectStandardError=true};
    psi.EnvironmentVariables["LOD_DATA_DIR"]=dataRoot;psi.EnvironmentVariables["LOD_GAME_ROOT"]=gamePath.Text;
+   var childTemp=Path.Combine(dataRoot,"runtime-temp");Directory.CreateDirectory(childTemp);
+   psi.EnvironmentVariables["TEMP"]=childTemp;psi.EnvironmentVariables["TMP"]=childTemp;psi.EnvironmentVariables["TMPDIR"]=childTemp;
+   psi.EnvironmentVariables["NODE_DISABLE_COMPILE_CACHE"]="1";
    psi.EnvironmentVariables["LOD_VIEWER_PORT"]=new Uri(baseUrl).Port.ToString();
    if(!String.IsNullOrEmpty(ownedSessionId))psi.EnvironmentVariables["LOD_CAPTURE_SESSION_ID"]=ownedSessionId;
    psi.EnvironmentVariables["LOD_PARENT_PID"]=Process.GetCurrentProcess().Id.ToString();
@@ -169,7 +172,7 @@ namespace LoDMeter {
    var p=new Process {StartInfo=NodeInfo(file,""),EnableRaisingEvents=true};
    DataReceivedEventHandler logger=(s,e)=>{
     if(e.Data==null)return;
-    try{File.AppendAllText(Path.Combine(dataRoot,"desktop-capture.log"),DateTime.Now.ToString("s")+" "+e.Data+Environment.NewLine);}catch{}
+    try{var log=Path.Combine(dataRoot,"desktop-capture-"+ownedSessionId+".log");var line=DateTime.Now.ToString("s")+" "+e.Data+Environment.NewLine;if((File.Exists(log)?new FileInfo(log).Length:0)+System.Text.Encoding.UTF8.GetByteCount(line)>4*1024*1024){lastCaptureError="Desktop diagnostic log limit reached; further console output omitted. Capture journals are separate.";return;}File.AppendAllText(log,line);}catch{lastCaptureError="Desktop diagnostic log write failed; inspect the capture manifest.";}
     if(e.Data.IndexOf("Error",StringComparison.OrdinalIgnoreCase)>=0||e.Data.IndexOf("Unable to access",StringComparison.OrdinalIgnoreCase)>=0)lastCaptureError=e.Data;
    };
    p.OutputDataReceived+=logger;p.ErrorDataReceived+=logger;p.Start();p.BeginOutputReadLine();p.BeginErrorReadLine();return p;
@@ -185,7 +188,7 @@ namespace LoDMeter {
     // capture.mjs creates its own authenticated server. Starting a second server
     // here would produce an unrelated token and break ingestion.
     captureProcess=Spawn("capture.mjs",true);await Task.Delay(1200);
-    if(captureProcess.HasExited)throw new InvalidOperationException(lastCaptureError.Length>0?lastCaptureError+"\r\nSee Data/desktop-capture.log. If the game runs elevated, run the meter with matching privileges.":"The collector stopped. See Data/desktop-capture.log for details.");
+    if(captureProcess.HasExited)throw new InvalidOperationException(lastCaptureError.Length>0?lastCaptureError+"\r\nSee the session desktop-capture log in the recording folder. If the game runs elevated, run the meter with matching privileges.":"The collector stopped. See Data/desktop-capture.log for details.");
    }catch(Exception ex){lastCaptureError=ex.Message;MessageBox.Show(this,ex.Message,"Could not start capture",MessageBoxButtons.OK,MessageBoxIcon.Error);}
    finally{operationPending=false;UpdateManagedControls();}
    await Poll();

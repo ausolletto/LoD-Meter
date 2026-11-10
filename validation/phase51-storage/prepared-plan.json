@@ -1,0 +1,170 @@
+{
+  "sessionId": "b388ce86-fb69-4c59-b485-7f046f7ecbc3",
+  "output": "G:\\LoD-Meter\\Recordings\\Current\\phase51-b388ce86-fb69-4c59-b485-7f046f7ecbc3",
+  "temp": "G:\\LoD-Meter\\Temp\\phase51-b388ce86-fb69-4c59-b485-7f046f7ecbc3",
+  "storagePolicy": {
+    "minFreeBytes": 2147483648,
+    "maxSessionBytes": 536870912,
+    "maxTempBytes": 134217728,
+    "reserveBytes": 16777216
+  },
+  "storageVolumes": [
+    {
+      "path": "G:\\LoD-Meter\\Recordings\\Current\\phase51-b388ce86-fb69-4c59-b485-7f046f7ecbc3",
+      "volume": 1924261877,
+      "availableBytes": 253665759232
+    },
+    {
+      "path": "G:\\LoD-Meter\\Temp\\phase51-b388ce86-fb69-4c59-b485-7f046f7ecbc3",
+      "volume": 1924261877,
+      "availableBytes": 253665759232
+    },
+    {
+      "path": "C:\\Windows",
+      "volume": 1984270837,
+      "availableBytes": 27398696960
+    }
+  ],
+  "seconds": 60,
+  "maxEvents": 150000,
+  "maxEvidence": 25000,
+  "guardRanges": 1497,
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "agentSha256": "7b83008ab6a0f9ba9fa65c6a5483a008ac5f6e7fb4adeaa52f92d2eddadffa04",
+  "hooks": [
+    {
+      "class": "CombatDamagePipeline",
+      "name": "Commit",
+      "rva": "0xcd60c0",
+      "parameters": [
+        "CombatDamagePipeline.PreparedHit&"
+      ],
+      "returns": "System.Single",
+      "static": true
+    },
+    {
+      "class": "BackpackManager",
+      "name": "Add",
+      "rva": "0x7297e0",
+      "parameters": [
+        "System.String",
+        "System.Int32",
+        "System.Random",
+        "System.Boolean"
+      ],
+      "returns": "System.Int32",
+      "static": false
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddInternal",
+      "rva": "0x728880",
+      "parameters": [
+        "System.String",
+        "System.Int32",
+        "System.Random",
+        "System.Boolean",
+        "System.Boolean"
+      ],
+      "returns": "System.Int32",
+      "static": false
+    },
+    {
+      "class": "BackpackManager",
+      "name": "AddStackableItem",
+      "rva": "0x729710",
+      "parameters": [
+        "System.String",
+        "System.Int64"
+      ],
+      "returns": "System.Int64",
+      "static": false
+    },
+    {
+      "class": "CoinGrantUtil",
+      "name": "FlushPendingCoinGoldInternal",
+      "rva": "0x7c9e00",
+      "parameters": [],
+      "returns": "System.Void",
+      "static": true
+    },
+    {
+      "class": "CoinDrop",
+      "name": "GrantAndRecycle",
+      "rva": "0x7c7a20",
+      "parameters": [],
+      "returns": "System.Void",
+      "static": false
+    },
+    {
+      "class": "WarehouseData",
+      "name": "AllowedGain",
+      "rva": "0x629720",
+      "parameters": [
+        "System.Int64",
+        "System.Int64"
+      ],
+      "returns": "System.Int64",
+      "static": true
+    },
+    {
+      "class": "UIEventHandeler",
+      "name": "CallGoldChangedEvent",
+      "rva": "0x68d500",
+      "parameters": [
+        "System.Int64"
+      ],
+      "returns": "System.Void",
+      "static": true
+    },
+    {
+      "class": "TalentRewardBonusRuntime",
+      "name": "ApplyInboundGold",
+      "rva": "0xc8cc20",
+      "parameters": [
+        "System.Int64",
+        "System.String"
+      ],
+      "returns": "System.Int64",
+      "static": true
+    },
+    {
+      "class": "CowStageManager",
+      "name": "TryStageCowCombatGold",
+      "rva": "0x6969d0",
+      "parameters": [
+        "SimpleEnemy",
+        "System.Int32"
+      ],
+      "returns": "System.Boolean",
+      "static": true
+    }
+  ],
+  "productionEnabled": false,
+  "gameAttached": false,
+  "ready": false,
+  "preflightErrors": [
+    "Existing instrumentation module detected; restart the game without external observers before capture"
+  ],
+  "target": {
+    "pid": 19872,
+    "startedAt": "2026-11-10T14:37:29.5001140Z",
+    "path": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders.exe",
+    "assembly": {
+      "path": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\GameAssembly.dll",
+      "name": "GameAssembly.dll",
+      "size": 77500416,
+      "base": "0x7fffd6850000"
+    },
+    "knownInstrumentation": [
+      "MonoDataCollector64.dll"
+    ]
+  },
+  "availablePorts": [
+    39617,
+    "ephemeral viewer"
+  ]
+}

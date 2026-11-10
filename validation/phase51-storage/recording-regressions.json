@@ -1,0 +1,182 @@
+{
+  "historical": [
+    {
+      "file": "G:/LoD-Meter/Applications/lodmeter v1/Data/capture-2026-11-10T12-13-09-188Z.ndjson",
+      "events": 1226639,
+      "sha256": "7849bc26cd37d1ce179eaef79e39171a7f6534fbe396e4225d80987ff61565b3",
+      "comparedFields": [
+        "totalDamage",
+        "duration",
+        "dps",
+        "totalKills",
+        "unattributedKills",
+        "killsPerMinute",
+        "unattributedDamage",
+        "unknownOwnershipDamage",
+        "roundingResidualDamage",
+        "units",
+        "mechanics",
+        "damageBreakdown",
+        "procReports",
+        "controlReports",
+        "hpRestored",
+        "mpRestored",
+        "quality"
+      ],
+      "baselineEqual": true,
+      "totalDamage": 1111485719952.356,
+      "dps": 1938605197.852146,
+      "kills": 15220
+    },
+    {
+      "file": "G:/LoD-Meter/Workspace/capture-2026-11-09T22-33-36-152Z.ndjson",
+      "events": 1373708,
+      "sha256": "4e3d90c53cf7fa0654fc91db391c4c85353bc9a1dbdf063f497e3adb28a8ff25",
+      "comparedFields": [
+        "totalDamage",
+        "duration",
+        "dps",
+        "totalKills",
+        "unattributedKills",
+        "killsPerMinute",
+        "unattributedDamage",
+        "unknownOwnershipDamage",
+        "roundingResidualDamage",
+        "units",
+        "mechanics",
+        "damageBreakdown",
+        "procReports",
+        "controlReports",
+        "hpRestored",
+        "mpRestored",
+        "quality"
+      ],
+      "baselineEqual": true,
+      "totalDamage": 1213510194349.0186,
+      "dps": 1525646862.9886162,
+      "kills": 19209
+    }
+  ],
+  "gameAttached": false,
+  "approved": {
+    "events": 51221,
+    "sha256": "396eada33402441e825d574882422f05c60eb3c40f6716d3b49e3b8b299d7ec5",
+    "rawJournalByteIdentical": true,
+    "replayEqual": true,
+    "damage": 169077013092.80078,
+    "dps": 2753428216.996932,
+    "kills": 2203
+  },
+  "incomplete": {
+    "sessionId": "6f2b91a8-d356-4db0-8d94-2ab4939d0d51",
+    "status": "incomplete",
+    "complete": false,
+    "rawJournalByteIdentical": false,
+    "replayEquivalent": false,
+    "wireReplayEquivalent": true,
+    "wireError": null,
+    "events": 21588,
+    "rawSha256": "c78a4cae757c0b187f4ece2b0078da13d139ad7420538c8c5d2b1eb589a67cf4",
+    "wireSha256": "6ffdd140d94e945f2c786aceacbf50ce2e0a7a130debdb8b8d9d3ab65d7d4894",
+    "damage": 31581438143.25,
+    "dps": 1862881976.2453942,
+    "kills": 381,
+    "observed": {
+      "criticalKnownHits": 2158,
+      "criticalHits": 2156,
+      "goldAcceptedExact": "142096013600",
+      "goldSources": [
+        {
+          "source": "kill",
+          "observedExact": "142047103264",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        },
+        {
+          "source": "basic_attack",
+          "observedExact": "48910336",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        },
+        {
+          "source": "mining",
+          "observedExact": "0",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        },
+        {
+          "source": "demon_tower",
+          "observedExact": "0",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        },
+        {
+          "source": "other",
+          "observedExact": "0",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        },
+        {
+          "source": "unknown",
+          "observedExact": "0",
+          "complete": false,
+          "totalExact": null,
+          "perMinute": null,
+          "perHour": null
+        }
+      ],
+      "goldRecipients": [
+        {
+          "ownerId": null,
+          "source": "basic_attack",
+          "observedExact": "48910336",
+          "coverage": "verified observed contribution; owner totals may be incomplete"
+        },
+        {
+          "ownerId": null,
+          "source": "kill",
+          "observedExact": "142047103264",
+          "coverage": "verified observed contribution; owner totals may be incomplete"
+        }
+      ],
+      "duplicateNativeDeliveries": 0,
+      "cowHandled": 0,
+      "cowFallback": 1982,
+      "pendingCallbacks": 431,
+      "rejectedStackable": 0
+    },
+    "acceptedGoldByPath": [
+      {
+        "terminal": "stackable-return",
+        "wrapperReturn": "0x542536",
+        "commits": 1889,
+        "acceptedGold": "48910336"
+      },
+      {
+        "terminal": "stackable-return",
+        "wrapperReturn": "0x541dbd",
+        "commits": 92,
+        "acceptedGold": "142047103264"
+      }
+    ],
+    "unavailable": [
+      "crit routes other than the pinned normal call site",
+      "complete Gold income rates",
+      "per-hero Gold ownership",
+      "Cow stage-to-final-commit identity",
+      "deferred generation-time/source partitions"
+    ],
+    "productionEnabled": false,
+    "gameAttached": false
+  }
+}

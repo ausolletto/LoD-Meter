@@ -5,6 +5,10 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
+$buildTemp=Join-Path $projectRoot ('.build-cache\temp-'+[guid]::NewGuid().ToString())
+New-Item -ItemType Directory -Path $buildTemp -Force | Out-Null
+$tempBefore=@{};foreach($key in @('TEMP','TMP','TMPDIR')){$tempBefore[$key]=[Environment]::GetEnvironmentVariable($key,'Process');[Environment]::SetEnvironmentVariable($key,$buildTemp,'Process')}
+try {
 $version = '0.6.1'
 if (-not $OutputDirectory) { $OutputDirectory = Join-Path $projectRoot "dist\LoD-Meter-$version-win-x64" }
 $destination = [System.IO.Path]::GetFullPath($OutputDirectory)
@@ -30,7 +34,7 @@ $runtime = New-Item -ItemType Directory -Path (Join-Path $destination 'runtime')
 $notices = New-Item -ItemType Directory -Path (Join-Path $destination 'licenses')
 $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
- 'capture-lifecycle.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
+ 'capture-lifecycle.mjs','storage-guard.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs','money.mjs','rift-profit.mjs',
  'telemetry.mjs','diagnostics.mjs',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
@@ -43,6 +47,8 @@ New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase5') -
 foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs','analyze.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\phase51\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\phase51') }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase5\observation-bridge.mjs') -Destination (Join-Path $app.FullName 'research\phase5')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') -Destination (Join-Path $destination 'RESEARCH_TEST.md')
+Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
+Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase51\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase51.ps1')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null
 Copy-Item -LiteralPath (Join-Path $projectRoot 'samples\combat-first-200-events.ndjson'),(Join-Path $projectRoot 'samples\rift-profit-synthetic.ndjson') -Destination (Join-Path $app.FullName 'samples')
@@ -66,3 +72,4 @@ $build | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $destination 'buil
 if (-not $NoArchive) { Compress-Archive -LiteralPath $destination -DestinationPath ($destination+'.zip') -CompressionLevel Optimal }
 Write-Output "Portable application: $executable"
 if (-not $NoArchive) { Write-Output "ZIP: $destination.zip" }
+} finally {foreach($key in $tempBefore.Keys){[Environment]::SetEnvironmentVariable($key,$tempBefore[$key],'Process')}}

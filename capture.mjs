@@ -3,6 +3,8 @@ import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {captureOptions} from './runtime-config.mjs';
 import {CaptureLifecycle} from './capture-lifecycle.mjs';
+import {StorageGuard,storagePolicy,configureProcessTemp} from './storage-guard.mjs';
+import {deliverEvents} from './server.mjs';
 import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease} from './target-guard.mjs';
 
 export async function main(){
@@ -10,9 +12,13 @@ export async function main(){
   const catalog=JSON.parse(fs.readFileSync(path.join(root,'runtime-catalog.json'),'utf8'));
   const agentFiles=['defense-agent.js','attribution-hooks.js','recovery-hooks.js','live-agent.js'].map(name=>path.join(root,name));
   // Native binding is never imported by offline tests, replay or recovery.
-  const {default:frida}=await import('frida');
-  const lifecycle=new CaptureLifecycle({...options,hashes:catalog.hashes,agentFiles,agentSource:agentFiles.map(file=>fs.readFileSync(file,'utf8')).join('\n')},{
-    cancellable:()=>new frida.Cancellable(),
+  const tempDir=path.resolve(process.env.LOD_TEMP_DIR||path.join(options.dataDir,'temp-'+options.sessionId));
+  const policy=storagePolicy({minFreeMiB:process.env.LOD_MIN_FREE_MIB,maxSessionMiB:process.env.LOD_MAX_SESSION_MIB,maxTempMiB:process.env.LOD_MAX_TEMP_MIB});
+  const storage=new StorageGuard({...options,tempDir,policy});storage.preflight();configureProcessTemp(tempDir);
+  let frida;
+  const lifecycle=new CaptureLifecycle({...options,storage,hashes:catalog.hashes,agentFiles,agentSource:agentFiles.map(file=>fs.readFileSync(file,'utf8')).join('\n')},{
+    initialize:async()=>{frida=(await import('frida')).default;},
+    cancellable:()=>frida?new frida.Cancellable():undefined,
     acquireLease:()=>acquireObserverLease(),
     preflight:async()=>{
       const {observers,...target}=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{parentPid:options.parentPid});
@@ -32,12 +38,7 @@ export async function main(){
       const attached=await probe.exports.identity();
       verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached,checkInstrumentation:false,parentPid:options.parentPid});
     },
-    deliver:async(viewer,batch)=>{
-      const response=await fetch(viewer.url+'/api/events',{method:'POST',headers:{Authorization:'Bearer '+viewer.token,'Content-Type':'application/json'},body:JSON.stringify(batch),signal:AbortSignal.timeout(4000)});
-      if(!response.ok)throw Error('Viewer rejected delivery: '+response.status+' '+await response.text());
-      const receipt=await response.json();
-      if(receipt.accepted!==batch.length||batch.length&&receipt.sessionId!==options.sessionId)throw Error('Viewer receipt mismatch');
-    },
+    deliver:deliverEvents,
     log:message=>console.log(message)
   });
   const stop=()=>lifecycle.requestStop(),fail=error=>lifecycle.requestStop('fatal','Collector error: '+(error?.stack??error));

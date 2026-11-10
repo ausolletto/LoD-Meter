@@ -3,7 +3,7 @@ import {canonical} from '../../event-identity.mjs';
 import {int64} from '../../money.mjs';
 const one=(rows,name)=>{if(!Array.isArray(rows)||rows.length!==1)throw Error('Expected exactly one '+name);return rows[0];};
 export class ResearchAdapter {
- constructor(sessionId,{maxEvidence=10000,maxEvents=150000}={}){this.sessionId=sessionId;this.bridge=new ObservationBridge({sessionId,approved:true});this.seen=new Map();this.damageIds=new Map();this.count=0;this.maxEvents=maxEvents;this.maxEvidence=maxEvidence;this.serial=0;}
+ constructor(sessionId,{maxEvidence=25000,maxEvents=150000}={}){this.sessionId=sessionId;this.bridge=new ObservationBridge({sessionId,approved:true});this.seen=new Map();this.damageIds=new Map();this.count=0;this.maxEvents=maxEvents;this.maxEvidence=maxEvidence;this.serial=0;}
  transform(batch){
   if(!Array.isArray(batch)||batch.length>2000)throw Error('Research batch limit');
   const out=[];

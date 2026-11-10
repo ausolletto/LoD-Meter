@@ -10,6 +10,7 @@ const root=path.dirname(fileURLToPath(import.meta.url));
 export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex'),journal=path.join(root,'events.ndjson'),mode='new',sessionId=null,io=fs,onFailure=()=>{}}={}) {
   const writer=openJournal(journal,{mode,sessionId,io}),m=writer.meter;
   let connected=false,lastReceived=0,incomplete=null;
+  const deliveries=new Map();
   const server=http.createServer(async(req,res)=>{
     res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'");
@@ -26,8 +27,17 @@ export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex
         for await(const chunk of req){body+=chunk;if(body.length>1048576)return send(413,{error:'Batch too large'});}
         const batch=JSON.parse(body);if(!Array.isArray(batch)||batch.length>500)throw Error('Expected up to 500 events');
         if(sessionId&&batch.some(e=>e?.sessionId!==sessionId))throw Error('Journal session mismatch');
+        const deliveryId=req.headers['x-lod-delivery-id'];let signature;
+        if(deliveryId){
+          if(!sessionId||typeof deliveryId!=='string'||deliveryId.length>128||!deliveryId.startsWith(sessionId+':delivery:'))return send(409,{error:'Delivery session mismatch'});
+          signature=crypto.createHash('sha256').update(body).digest('hex');const old=deliveries.get(deliveryId);
+          if(old){if(old.signature!==signature)return send(409,{error:'Conflicting delivery identity'});return send(200,old.receipt);}
+          if(deliveries.size>=100000)return send(413,{error:'Delivery identity limit'});
+        }
         writer.append(batch);connected=true;lastReceived=Date.now();
-        return send(200,{accepted:batch.length,sessionId:m.identity.sessionId,lastSequence:m.identity.lastSequence});
+        const receipt={accepted:batch.length,sessionId:m.identity.sessionId,lastSequence:m.identity.lastSequence,...(deliveryId?{deliveryId}:{})};
+        if(deliveryId)deliveries.set(deliveryId,{signature,receipt});
+        return send(200,receipt);
       }catch(error){
         if(writer.incomplete){
           incomplete=writer.incomplete;connected=false;
@@ -43,6 +53,12 @@ export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex
   return {server,meter:m,token,journal,close:()=>new Promise((resolve,reject)=>{
     server.closeAllConnections();server.close(error=>{writer.close();error&&error.code!=='ERR_SERVER_NOT_RUNNING'?reject(error):resolve();});
   })};
+}
+export async function deliverEvents(viewer,batch,{deliveryId}={}) {
+  const response=await fetch(viewer.url+'/api/events',{method:'POST',headers:{Authorization:'Bearer '+viewer.token,'Content-Type':'application/json',...(deliveryId?{'X-LoD-Delivery-Id':deliveryId}:{})},body:JSON.stringify(batch),signal:AbortSignal.timeout(4000)});
+  if(!response.ok){const error=Error('Viewer rejected delivery: '+response.status+' '+await response.text());error.terminal=[400,409,413,503].includes(response.status);throw error;}
+  const receipt=await response.json();
+  if(receipt.accepted!==batch.length||batch.length&&receipt.sessionId!==batch[0].sessionId||deliveryId&&receipt.deliveryId!==deliveryId)throw Object.assign(Error('Viewer receipt mismatch'),{terminal:true});
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
   const {token}=startMeter({journal:process.env.LOD_JOURNAL||path.join(root,'events.ndjson'),mode:process.env.LOD_JOURNAL_MODE||'new'});

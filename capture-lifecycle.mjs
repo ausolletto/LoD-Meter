@@ -12,6 +12,7 @@ export class CaptureLifecycle {
   constructor(options,adapters){
     this.options={startupMs:15000,cleanupMs:5000,drainMs:10000,maxPending:100000,batchSize:500,pumpMs:250,monitorMs:5000,...options};
     this.adapters=adapters;this.pending=[];this.sourceIds=new Map();this.nextSequence=0;
+    this.storage=options.storage;
     this.outcome=null;this.errors=[];this.timers=[];this.cancellables=new Set();this.outstanding=new Set();
     this.stopSignal=new Promise(resolve=>{this.resolveStop=resolve;});
     this.cleanupConfirmed=true;this.observationStarted=false;this.stopCalled=false;
@@ -38,17 +39,19 @@ export class CaptureLifecycle {
     try{return await Promise.race([work,new Promise((_,reject)=>{timer=setTimeout(()=>{timedOut=true;cancel?.cancel();reject(Error(label+' timed out'));},ms);})]);}
     finally{clearTimeout(timer);if(cancel)this.cancellables.delete(cancel);}
   }
-  checkpoint(){if(fs.existsSync(path.join(this.options.dataDir,'capture-stop-'+this.options.sessionId+'.request')))this.requestStop();if(this.outcome)throw Error(this.outcome.reason);}
+  checkpoint(){this.storage?.monitor();if(fs.existsSync(path.join(this.options.dataDir,'capture-stop-'+this.options.sessionId+'.request')))this.requestStop();if(this.outcome)throw Error(this.outcome.reason);}
   noteCleanup(label,error){this.cleanupConfirmed=false;this.requestStop('incomplete',label+': '+error.message);}
   async cleanupStep(label,operation){try{await this.bounded(label,operation,this.options.cleanupMs);}catch(error){this.noteCleanup(label,error);}}
   async pump(){
+    if(this.deliveryTerminal)return;
     if(this.pumping)return this.pumping;
     this.pumping=(async()=>{
       while(this.pending.length){
-        const batch=this.pending.slice(0,this.options.batchSize);
-        try{await this.bounded('Viewer delivery',()=>this.adapters.deliver(this.viewer,batch),this.options.cleanupMs);}
-        catch(error){this.deliveryError=error.message;return;}
-        this.pending.splice(0,batch.length);this.deliveryError=null;
+        this.deliveryBatch??={events:this.pending.slice(0,this.options.batchSize),deliveryId:this.options.sessionId+':delivery:'+((this.deliverySequence??0)+1)};
+        const {events:batch,deliveryId}=this.deliveryBatch;
+        try{await this.bounded('Viewer delivery',()=>this.adapters.deliver(this.viewer,batch,{deliveryId}),this.options.cleanupMs);}
+        catch(error){this.deliveryError=error.message;if(error.terminal){this.deliveryTerminal=true;this.requestStop('fatal','Viewer delivery: '+error.message);}return;}
+        this.pending.splice(0,batch.length);this.deliveryError=null;this.deliveryBatch=null;this.deliverySequence=(this.deliverySequence??0)+1;
       }
     })();
     try{await this.pumping;}finally{this.pumping=null;}
@@ -76,16 +79,20 @@ export class CaptureLifecycle {
     const rawFile=path.join(o.dataDir,'capture-'+o.sessionId+'.ndjson');
     const journalFile=path.join(o.dataDir,'journal-'+o.sessionId+'.ndjson');
     try{
+      this.storage?.preflight();
       fs.mkdirSync(o.dataDir,{recursive:true});
       if(fs.existsSync(rawFile)||fs.existsSync(journalFile))throw Error('Capture files already exist; choose a fresh session');
+      this.storage?.start();
       this.manifest=createManifest(rawFile,{sessionId:o.sessionId,buildHashes:o.hashes,agentFiles:o.agentFiles,journalFile});
-      this.raw=(a.openRaw??openJournal)(rawFile,{sessionId:o.sessionId});
+      if(this.storage)this.manifest.update({storage:this.storage.snapshot()});
+      this.raw=(a.openRaw??openJournal)(rawFile,{sessionId:o.sessionId,io:this.storage?.io??fs});
       this.timers.push(setInterval(()=>{if(fs.existsSync(path.join(o.dataDir,'capture-stop-'+o.sessionId+'.request')))this.requestStop();},100));
       this.checkpoint();
+      if(a.initialize)await this.bounded('Native binding initialization',()=>a.initialize());this.checkpoint();
       this.lease=await this.bounded('Observer lease',()=>a.acquireLease(),o.startupMs,{late:lease=>lease.release()});this.checkpoint();
       const verified=await this.bounded('Game preflight',()=>a.preflight());this.checkpoint();
       this.verified=verified;this.manifest.update({target:verified.target,verifiedFiles:verified.files});
-      this.viewer=(a.startViewer??startMeter)({port:o.port,journal:journalFile,sessionId:o.sessionId,onFailure:error=>this.requestStop('fatal','Viewer journal failure: '+error.message)});
+      this.viewer=(a.startViewer??startMeter)({port:o.port,journal:journalFile,sessionId:o.sessionId,io:this.storage?.io??fs,onFailure:error=>{this.deliveryTerminal=true;this.requestStop('fatal','Viewer journal failure: '+error.message);}});
       if(this.viewer.ready)await this.bounded('Viewer startup',()=>this.viewer.ready);
       else await this.bounded('Viewer startup',()=>new Promise((resolve,reject)=>{this.viewer.server.once('listening',resolve);this.viewer.server.once('error',reject);}));
       this.viewer.url??='http://127.0.0.1:'+this.viewer.server.address().port;
@@ -107,6 +114,7 @@ export class CaptureLifecycle {
       this.startAttempted=true;
       const hooks=await this.bounded('Agent startup',()=>this.script.exports.start());this.checkpoint();
       this.observationStarted=true;
+      if(this.storage)this.timers.push(setInterval(()=>{try{this.storage.monitor();}catch(error){this.requestStop('fatal','Storage monitor: '+error.message);}},1000));
       this.manifest.update({status:'recording',hooks,complete:false});
       writeJsonAtomic(path.join(o.dataDir,'live-status.json'),{sessionId:o.sessionId,sessionFile:rawFile,status:'recording',hooks});
       a.log?.('Recording '+rawFile);
@@ -128,16 +136,17 @@ export class CaptureLifecycle {
       if(this.session&&!this.detached)await this.cleanupStep('Session detach',async cancel=>{await this.session.detach(cancel);if(this.session.isDetached&&!this.session.isDetached())throw Error('Detach was not confirmed');});
       this.rawClosed=true;
       const deadline=Date.now()+o.drainMs;
-      do{await this.pump();if(!this.pending.length)break;await delay(Math.min(25,Math.max(0,deadline-Date.now())));}while(Date.now()<deadline);
+      do{if(this.deliveryTerminal)break;await this.pump();if(!this.pending.length)break;await delay(Math.min(25,Math.max(0,deadline-Date.now())));}while(Date.now()<deadline);
       if(this.pending.length)this.requestStop('incomplete','Undelivered events retained in raw journal: '+this.pending.length);
       if(this.outstanding.size){const outstanding=[...this.outstanding];await this.cleanupStep('Outstanding operations',()=>Promise.allSettled(outstanding));}
       if(this.viewer)await this.cleanupStep('Viewer close',()=>this.viewer.close());
       if(this.raw)await this.cleanupStep('Raw journal close',()=>this.raw.close());
+      if(this.storage)await this.cleanupStep('Cleanup reserve release',()=>this.storage.releaseReserve());
       if(this.lease&&this.cleanupConfirmed)await this.cleanupStep('Observer lease release',()=>this.lease.release());
       if(!this.outcome)this.requestStop('fatal','Collector ended without an outcome');
       const complete=this.observationStarted&&this.cleanupConfirmed&&this.errors.length===0&&this.pending.length===0&&['completed','stopped_by_user'].includes(this.outcome.status);
       if(!complete&&['completed','stopped_by_user'].includes(this.outcome.status))this.requestStop('incomplete','Capture did not finish with confirmed cleanup and delivery');
-      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed};
+      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed,...(this.storage?{storage:this.storage.snapshot()}:{} )};
       try{this.manifest?.update(final);writeJsonAtomic(path.join(o.dataDir,'live-status.json'),{sessionId:o.sessionId,sessionFile:rawFile,...final});}
       catch(error){this.noteCleanup('Final manifest write',error);final.status='incomplete';final.complete=false;final.error=error.message;try{this.manifest?.update(final);}catch{}}
       // Never relinquish the cooperative lease while native cleanup is uncertain.

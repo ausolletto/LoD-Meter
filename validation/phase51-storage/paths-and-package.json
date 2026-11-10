@@ -1,0 +1,30 @@
+{
+  "sessionTempAbsent": true,
+  "zipBytes": 98935365,
+  "userTEMP": "C:\\Users\\theod\\AppData\\Local\\Temp",
+  "shortcutArguments": "--data-dir \"G:\\LoD-Meter\\Recordings\\Current\"",
+  "shortcutTarget": "G:\\LoD-Meter\\Workspace\\phase51-research-20261110\\dist\\LoD-Meter-phase51-storage-win-x64-20261110-v3\\LoD Meter.exe",
+  "captureFolderAbsent": true,
+  "machineTEMP": "C:\\Windows\\TEMP",
+  "packageZip": "G:\\LoD-Meter\\Workspace\\phase51-research-20261110\\dist\\LoD-Meter-phase51-storage-win-x64-20261110-v3.zip",
+  "zipSha256": "1DC50C2B025BB5F60F879C7FF8CCAF4EDDA8904927458AE84E73690A5F4045AB",
+  "gameAttached": false,
+  "volumes": [
+    {
+      "Name": "C",
+      "Free": 27398696960
+    },
+    {
+      "Name": "E",
+      "Free": 154516090880
+    },
+    {
+      "Name": "G",
+      "Free": 253665746944
+    }
+  ],
+  "processTEMP": "G:\\LoD-Meter\\Temp\\offline-storage-tests",
+  "checkedAt": "2026-11-10T19:18:49.5455634Z",
+  "shortcutBackup": "G:\\LoD-Meter\\Recordings\\shortcut-before-storage-restart-20261110.lnk",
+  "LOD_TEMP_DIR": null
+}

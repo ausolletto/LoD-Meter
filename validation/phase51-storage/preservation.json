@@ -1,0 +1,92 @@
+{
+  "base": "d158f0d10b8688e27bedcebee0d5ff631514dbc2",
+  "preserved": [
+    {
+      "file": "live-agent.js",
+      "sha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "parentSha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "file": "attribution-hooks.js",
+      "sha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d",
+      "parentSha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d"
+    },
+    {
+      "file": "recovery-hooks.js",
+      "sha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+      "parentSha256": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562"
+    },
+    {
+      "file": "defense-agent.js",
+      "sha256": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86",
+      "parentSha256": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86"
+    },
+    {
+      "file": "engine.mjs",
+      "sha256": "2c12d008b43f935e5ac8cce36aac53fbf721e745c6a4c9d24b84074d55ce69fe",
+      "parentSha256": "2c12d008b43f935e5ac8cce36aac53fbf721e745c6a4c9d24b84074d55ce69fe"
+    },
+    {
+      "file": "engine-base.mjs",
+      "sha256": "95019ef8c6251defc7854ad50756279f7bd1eb8c1ccf67946afc2514987f92d9",
+      "parentSha256": "95019ef8c6251defc7854ad50756279f7bd1eb8c1ccf67946afc2514987f92d9"
+    },
+    {
+      "file": "meter.mjs",
+      "sha256": "70f1c5184678d478d5a24ab9d14b061543b4a3545ef6677be1d0045710e48111",
+      "parentSha256": "70f1c5184678d478d5a24ab9d14b061543b4a3545ef6677be1d0045710e48111"
+    },
+    {
+      "file": "telemetry.mjs",
+      "sha256": "1bf66abbcef014f24f9e72e6ebde50b38000838ff24593e6e026423de0eb7cc4",
+      "parentSha256": "1bf66abbcef014f24f9e72e6ebde50b38000838ff24593e6e026423de0eb7cc4"
+    },
+    {
+      "file": "farming.mjs",
+      "sha256": "bfd3c861f11bd779f795b106650ae852a9ae43bdbcfcf93a3966aff738923c9b",
+      "parentSha256": "bfd3c861f11bd779f795b106650ae852a9ae43bdbcfcf93a3966aff738923c9b"
+    },
+    {
+      "file": "money.mjs",
+      "sha256": "59552901c5103533e458675d137829bc8c893be84e0508fa881f39c5ac8d6dee",
+      "parentSha256": "59552901c5103533e458675d137829bc8c893be84e0508fa881f39c5ac8d6dee"
+    },
+    {
+      "file": "rift-profit.mjs",
+      "sha256": "39c52763f8da924bbd8e27577ac7f49ff54ca01f4a7d82f4e40344548ba9fb87",
+      "parentSha256": "39c52763f8da924bbd8e27577ac7f49ff54ca01f4a7d82f4e40344548ba9fb87"
+    },
+    {
+      "file": "package-lock.json",
+      "sha256": "62e660e3bc3f82389bd68088b7fef16679e7ba6d14b9811c2bf1759e8308e6dc",
+      "parentSha256": "62e660e3bc3f82389bd68088b7fef16679e7ba6d14b9811c2bf1759e8308e6dc"
+    },
+    {
+      "file": "package.json",
+      "sha256": "0bad314d336b3550049288f4def014abf7f31bfa384e9c88dfee5145d2c180e6",
+      "parentSha256": "0bad314d336b3550049288f4def014abf7f31bfa384e9c88dfee5145d2c180e6"
+    },
+    {
+      "file": "research/phase51/agent.js",
+      "sha256": "29b0f57796ffda392fa01a2ea4018fb4fa690142810fba1d1e404cf70783f0ec",
+      "parentSha256": "29b0f57796ffda392fa01a2ea4018fb4fa690142810fba1d1e404cf70783f0ec"
+    },
+    {
+      "file": "research/phase51/bundle.mjs",
+      "sha256": "252f37a38d1e1fc6c2a0fd6e7e786d2367c012b70c26cc088376cb208b1dfedb",
+      "parentSha256": "252f37a38d1e1fc6c2a0fd6e7e786d2367c012b70c26cc088376cb208b1dfedb"
+    },
+    {
+      "file": "research/phase5/observation-bridge.mjs",
+      "sha256": "6efb07cbf4387a4ad8e0a4cee08d0e7042bb2a95a11c7aec33818f5f88ca698c",
+      "parentSha256": "6efb07cbf4387a4ad8e0a4cee08d0e7042bb2a95a11c7aec33818f5f88ca698c"
+    }
+  ],
+  "onlyNativeContractChange": {
+    "maxEvidence": {
+      "before": 10000,
+      "after": 25000
+    }
+  },
+  "gameAttached": false
+}

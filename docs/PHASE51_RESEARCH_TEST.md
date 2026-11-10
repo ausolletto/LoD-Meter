@@ -4,6 +4,8 @@
 
 ## Package and exact commands
 
+**For the storage-safe restart, use the fresh G: command in [PHASE51_STORAGE_RESTART.md](PHASE51_STORAGE_RESTART.md). The commands below describe the original, now-preserved incomplete session and must not be reused.**
+
 Extract the Windows x64 research ZIP into a NEW folder. Open PowerShell in that folder. The following preparation command is disk-only: it verifies both game hashes and compiles, but does not evaluate, the research agent. It does not import Frida, inspect/stop another capture, create the output directory or attach.
 
 ```powershell
@@ -84,7 +86,7 @@ IDs are observer occurrence identities, not established native transaction GUIDs
 
 ## Bounds and acceptance
 
-Recording is bounded to **60 seconds** with both agent and host duration controls. Startup, drain, detachment and cleanup retain Phase 4 timeouts; cleanup time is additional to the recording window. Limits: 150,000 transformed event deliveries, 10,000 native evidence occurrences, 2,000 source events per batch, 10,000 queued delivery events, 64 native scope depth / buffered hits per frame, 4 MiB per native message and 128 MiB native wire. Repeated delivery counts toward the safety limit even though accounting deduplicates it. No automatic retry attachment occurs.
+Recording is bounded to **60 seconds** with both agent and host duration controls. Startup, drain, detachment and cleanup retain Phase 4 timeouts; cleanup time is additional to the recording window. Limits: 150,000 transformed event deliveries, 25,000 native evidence occurrences (storage-restart build; original build used 10,000), 2,000 source events per batch, 10,000 queued delivery events, 64 native scope depth / buffered hits per frame, 4 MiB per native message and 128 MiB native wire. Repeated delivery counts toward the safety limit even though accounting deduplicates it. No automatic retry attachment occurs.
 
 Technical success requires completed status, `complete:true`, confirmed cleanup/restoration, zero dropped/undelivered events, identical raw/journal bytes, replay-equivalent damage/reward/crit results and independent reconstruction of the same normalized records from the native wire. Analysis separately counts duplicate native deliveries and accepted Gold by terminal/wrapper path. Native ranges are rechecked after listeners detach. Any exception, ambiguity, mismatch, disk failure, overflow, process/parent exit, missing journal record, unresolved open native scope or unconfirmed cleanup makes the capture failed/incomplete. Known evidence remains recoverable; failure is never labeled successful.
 

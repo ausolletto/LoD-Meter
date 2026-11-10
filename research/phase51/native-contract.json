@@ -14461,7 +14461,7 @@
   "limits": {
     "seconds": 60,
     "maxEvents": 150000,
-    "maxEvidence": 10000,
+    "maxEvidence": 25000,
     "maxPending": 10000,
     "maxBatch": 2000,
     "maxDepth": 64
