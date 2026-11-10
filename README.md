@@ -132,3 +132,36 @@ controlled live capture against game reports. Linux tests do not exercise Frida
 attachment. Packaging a standalone executable still requires distributing the
 existing Node runtime, Windows Frida native dependencies and application assets;
 the C# launcher alone is not a self-contained distribution.
+
+### Existing-service authentication and Windows CI
+
+Desktop Start capture now performs a read-only authenticated `GET /api/auth`
+before starting the collector or clearing its stop request. Token precedence is
+the current app-owned server token, then `LOD_METER_TOKEN`, then a matching
+localhost `capture-config.json`. Missing, blank, stale or mismatched credentials
+fail with a recovery message. An explicitly configured bad environment token does
+not fall back to another token. Redirects are disabled. Only a positively refused
+connection allows the desktop or collector to start a server; HTTP errors,
+timeouts and unexpected service responses do not cause replacement. A reused
+server is never assigned to the desktop's owned-process handle.
+
+The collector uses the same read-only authentication endpoint through
+`capture-connection.mjs`, including when started directly. This helper is tested
+without importing Frida. Authentication does not mark capture connected, append a
+journal record or change combat accounting. Configuration URLs must be loopback
+HTTP origins; redirects are never followed with a token. An older server without
+`/api/auth` must be stopped by its owner and restarted using the updated source.
+If a reachable service cannot be authenticated, provide its matching token via
+the environment or local ignored configuration, or stop it yourself and retry.
+No token is recovered from another process, logged or committed.
+
+`.github/workflows/windows.yml` uses `windows-latest` and Node 22. It restores the
+lockfile with `npm ci --ignore-scripts` (the tests do not need Frida's native install
+scripts), runs `npm test`, compiles the existing single-file WinForms app using the
+same .NET Framework references as the launchers, and runs
+`test/DesktopAuthentication.cs` against that executable. The C# harness exercises
+the actual desktop credential and authentication helpers with simulated HTTP;
+it does not open WinForms or attach to the game. CI also replays the existing
+sample in strict and legacy ordering modes and compares output. Compiled files
+are placed in the runner's temporary directory. Interactive Windows lifecycle
+and live-game validation remain separate manual checks.

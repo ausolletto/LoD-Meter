@@ -40,6 +40,10 @@ export function startMeter({port=8765,token=process.env.LOD_METER_TOKEN||crypto.
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'");
     const send=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json'});res.end(JSON.stringify(data));};
+    if(req.method==='GET'&&req.url==='/api/auth'){
+      if(req.headers.authorization!=='Bearer '+token)return send(401,{error:'Unauthorized'});
+      return send(200,{service:'lod-meter',authenticated:true});
+    }
     if(req.method==='GET'&&req.url==='/api/state')return send(200,{connected:!recoveryRequired&&connected&&Date.now()-lastReceived<5000,...m.snapshot()});
     if(req.method==='GET'&&req.url==='/api/history')return send(200,JSON.parse(fs.readFileSync(path.join(root,'saved-history.json'),'utf8')));
     if(req.method==='GET'&&req.url==='/'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(fs.readFileSync(path.join(root,'index.html')));}

@@ -22,7 +22,7 @@ namespace LoDMeter {
  }
  public class MeterWindow : Form {
   readonly string root;
-  readonly HttpClient http=new HttpClient { Timeout=TimeSpan.FromSeconds(3) };
+  readonly HttpClient http=new HttpClient(new HttpClientHandler { AllowAutoRedirect=false,UseProxy=false }) { Timeout=TimeSpan.FromSeconds(3) };
   readonly JavaScriptSerializer json=new JavaScriptSerializer { MaxJsonLength=32*1024*1024,RecursionLimit=256 };
   readonly System.Windows.Forms.Timer timer=new System.Windows.Forms.Timer { Interval=1000 };
   readonly Color bg=Color.FromArgb(19,17,25), panel=Color.FromArgb(31,27,41), accent=Color.FromArgb(166,128,230), text=Color.FromArgb(233,231,242), muted=Color.FromArgb(161,155,177);
@@ -36,7 +36,7 @@ namespace LoDMeter {
   Dictionary<string,object> state=new Dictionary<string,object>();
   List<Dictionary<string,object>> battles=new List<Dictionary<string,object>>();
   Process captureProcess,serverProcess;
-  bool polling=false,allowClose=false,closing=false;
+  bool polling=false,allowClose=false,closing=false,startingCapture=false;
   string lastCaptureError="";
   string captureToken;
   const string baseUrl="http://127.0.0.1:8765";
@@ -74,11 +74,11 @@ namespace LoDMeter {
   static string Pct(object o) { return o==null?"—":(Num(o)*100).ToString("0.0")+"%"; }
   string Name(object id) { var key=Str(id);string name;return key=="unattributed"?"No hero credited":names.TryGetValue(key,out name)?name:key; }
   bool Cap(string metric) { var arr=Get(state,"capabilities") as IEnumerable;if(arr==null)return false;foreach(var x in arr)if(Str(x)==metric)return true;return false; }
-  async Task Poll() { if(polling||closing)return;polling=true;try { var raw=await http.GetStringAsync(baseUrl+"/api/state");state=json.Deserialize<Dictionary<string,object>>(raw);Render(); } catch { connection.Text="Local capture service not connected";connection.ForeColor=Color.FromArgb(240,184,117);summary.Text="Start capture to launch the local service and collector.";startButton.Enabled=true;stopButton.Enabled=captureProcess!=null&&!captureProcess.HasExited; } finally { polling=false; } }
+  async Task Poll() { if(polling||closing)return;polling=true;try { var raw=await http.GetStringAsync(baseUrl+"/api/state");state=json.Deserialize<Dictionary<string,object>>(raw);Render(); } catch { connection.Text="Local capture service not connected";connection.ForeColor=Color.FromArgb(240,184,117);summary.Text="Start capture to launch the local service and collector.";startButton.Enabled=!startingCapture;stopButton.Enabled=captureProcess!=null&&!captureProcess.HasExited; } finally { polling=false; } }
   void Render() {
    var connected=Yes(Get(state,"connected"))&&Cap("capture");connection.Text=connected?"LIVE · receiving combat events":"Capture disconnected · showing last session";connection.ForeColor=connected?Color.FromArgb(104,220,176):muted;
    var seconds=Num(Get(state,"duration"));summary.Text="Kills  "+F(Get(state,"totalKills"))+"     /min  "+F(Get(state,"killsPerMinute"))+"     DPS  "+Compact(Get(state,"dps"))+"     Uncredited  "+F(Get(state,"unattributedKills"))+"     Time  "+TimeSpan.FromSeconds(seconds).ToString(@"hh\:mm\:ss");
-   var owned=captureProcess!=null&&!captureProcess.HasExited;startButton.Enabled=!connected&&!owned;stopButton.Enabled=owned;processLabel.Text=owned?"Capture is managed by this app. Closing the app stops its collector.":connected?"Using an existing capture. Its PowerShell window must remain open.":lastCaptureError.Length>0?lastCaptureError:"Ready. Start capture launches the collector without a console window.";
+   var owned=captureProcess!=null&&!captureProcess.HasExited;startButton.Enabled=!startingCapture&&!connected&&!owned;stopButton.Enabled=owned;processLabel.Text=owned?"Capture is managed by this app. Closing the app stops its collector.":connected?"Using an existing capture. Its PowerShell window must remain open.":lastCaptureError.Length>0?lastCaptureError:"Ready. Start capture launches the collector without a console window.";
    var units=Rows(Get(state,"units"));var selected=damageGrid.SelectedRows.Count>0?Str(damageGrid.SelectedRows[0].Tag):null;killsGrid.Rows.Clear();damageGrid.Rows.Clear();
    foreach(var u in units.Where(x=>Str(Get(x,"id"))!="unattributed").OrderByDescending(x=>Num(Get(x,"kills")))) { var id=Get(u,"id");if(Get(u,"kills")!=null){int ix=killsGrid.Rows.Add(Name(id),F(Get(u,"kills")),Pct(Get(u,"sessionKillShare")),Pct(Get(u,"last15MinutesKillShare")),F(Get(u,"last15MinutesKills")),seconds>0?(Num(Get(u,"kills"))*60/seconds).ToString("0.0"):"—");killsGrid.Rows[ix].Tag=Str(id);} }
    if(Get(state,"unattributedKills")!=null) {var total=Num(Get(state,"totalKills"));var recent=Num(Get(state,"last15MinutesKills"));killsGrid.Rows.Add("No hero credited",F(Get(state,"unattributedKills")),total>0?Pct(Num(Get(state,"unattributedKills"))/total):"—",recent>0?Pct(Num(Get(state,"last15MinutesUnattributedKills"))/recent):"—",F(Get(state,"last15MinutesUnattributedKills")),"—");}
@@ -92,8 +92,78 @@ namespace LoDMeter {
   void RenderHistory() { int i=historyChoice.SelectedIndex;if(i<0||i>=battles.Count)return;var b=battles[i];var lines=new List<string>();lines.Add(Str(Get(b,"displayTitle"))+" — saved report, not live capture");lines.Add("No kill or proc counts are inferred from this report.");lines.Add("");foreach(var h in Rows(Get(b,"heroes")))lines.Add(Name(Get(h,"heroId"))+"   Damage "+Compact(Get(h,"totalDamage"))+"   DPS "+Compact(Get(h,"dps")));lines.Add("");lines.Add("Shared Castle report:");lines.Add(json.Serialize(Get(b,"castle")));historyDetails.Lines=lines.ToArray(); }
   string FindNode() { var direct=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ProgramFiles),"nodejs","node.exe");if(File.Exists(direct))return direct;foreach(var part in (Environment.GetEnvironmentVariable("PATH")??"").Split(Path.PathSeparator)){try{var p=Path.Combine(part.Trim(),"node.exe");if(File.Exists(p))return p;}catch{}}throw new FileNotFoundException("Node.js was not found."); }
   Process Spawn(string file,bool logOutput) { var psi=new ProcessStartInfo { FileName=FindNode(),Arguments="\""+Path.Combine(root,file)+"\"",WorkingDirectory=root,UseShellExecute=false,CreateNoWindow=true,WindowStyle=ProcessWindowStyle.Hidden,RedirectStandardOutput=true,RedirectStandardError=true };if(captureToken!=null)psi.EnvironmentVariables["LOD_METER_TOKEN"]=captureToken;var p=new Process { StartInfo=psi,EnableRaisingEvents=true };DataReceivedEventHandler logger=(s,e)=>{if(e.Data==null)return;var line=captureToken==null?e.Data:e.Data.Replace(captureToken,"[redacted]");try{File.AppendAllText(Path.Combine(root,"desktop-capture.log"),DateTime.Now.ToString("s")+" "+line+Environment.NewLine);}catch{}if(line.IndexOf("Error",StringComparison.OrdinalIgnoreCase)>=0)lastCaptureError=line;};p.OutputDataReceived+=logger;p.ErrorDataReceived+=logger;p.Start();p.BeginOutputReadLine();p.BeginErrorReadLine();return p; }
-  async Task StartCapture() { startButton.Enabled=false;try { if(File.Exists(Path.Combine(root,"capture-stop.request")))File.Delete(Path.Combine(root,"capture-stop.request"));try{await http.GetStringAsync(baseUrl+"/api/state");}catch{var secret=new byte[32];using(var rng=RandomNumberGenerator.Create())rng.GetBytes(secret);captureToken=BitConverter.ToString(secret).Replace("-","").ToLowerInvariant();serverProcess=Spawn("server.mjs",true);await Task.Delay(1200);}captureProcess=Spawn("capture.mjs",true);processLabel.Text="Starting capture…";await Task.Delay(800);await Poll(); } catch(Exception ex) { MessageBox.Show(this,ex.Message,"Could not start capture",MessageBoxButtons.OK,MessageBoxIcon.Error);startButton.Enabled=true;} }
+  async Task StartCapture() {
+   if(startingCapture||closing)return;
+   startingCapture=true;startButton.Enabled=false;
+   try {
+    bool existing=true;
+    try {
+     using(var response=await http.GetAsync(baseUrl+"/api/state")) {
+      if(!response.IsSuccessStatusCode)throw new InvalidOperationException("A local service is already listening but is not ready. It was not stopped or replaced.");
+     }
+    } catch(HttpRequestException ex) {
+     if(!CaptureAuthentication.IsConnectionRefused(ex))throw new InvalidOperationException("Local service probe failed. Check the listener; no existing service was replaced.");
+     existing=false;
+    }
+    if(!existing) {
+     var secret=new byte[32];using(var rng=RandomNumberGenerator.Create())rng.GetBytes(secret);
+     captureToken=BitConverter.ToString(secret).Replace("-","").ToLowerInvariant();
+     serverProcess=Spawn("server.mjs",true);await Task.Delay(1200);
+     if(serverProcess.HasExited)throw new InvalidOperationException("The owned server could not start. Check the local listener before retrying.");
+    }
+    var owned=serverProcess!=null&&!serverProcess.HasExited;
+    var configPath=Path.Combine(root,"capture-config.json");
+    var environmentToken=Environment.GetEnvironmentVariable("LOD_METER_TOKEN");
+    var configText=!owned&&environmentToken==null&&File.Exists(configPath)?File.ReadAllText(configPath):null;
+    captureToken=CaptureAuthentication.ResolveToken(owned?captureToken:null,environmentToken,configText,baseUrl);
+    await CaptureAuthentication.VerifyAsync(http,baseUrl,captureToken);
+    // Authenticate before starting a collector or touching its stop control.
+    if(File.Exists(Path.Combine(root,"capture-stop.request")))File.Delete(Path.Combine(root,"capture-stop.request"));
+    captureProcess=Spawn("capture.mjs",true);processLabel.Text="Starting capture…";await Task.Delay(800);await Poll();
+   } catch(Exception) {
+    lastCaptureError=CaptureAuthentication.RecoveryMessage;
+    processLabel.Text=lastCaptureError;
+    MessageBox.Show(this,lastCaptureError,"Could not start capture",MessageBoxButtons.OK,MessageBoxIcon.Error);
+    startButton.Enabled=true;
+   } finally {startingCapture=false;}
+  }
   async Task StopCapture() { if(captureProcess==null)return;stopButton.Enabled=false;try {if(!captureProcess.HasExited){File.WriteAllText(Path.Combine(root,"capture-stop.request"),"stop");for(int i=0;i<25&&!captureProcess.HasExited;i++)await Task.Delay(200);if(!captureProcess.HasExited)captureProcess.Kill();}captureProcess.Dispose();captureProcess=null;}catch{}await Poll(); }
   async void Closing(object sender,FormClosingEventArgs e) { if(allowClose)return;e.Cancel=true;if(closing)return;closing=true;timer.Stop();await StopCapture();try{if(serverProcess!=null&&!serverProcess.HasExited)serverProcess.Kill();}catch{}http.Dispose();allowClose=true;Close(); }
  }
+ public static class CaptureAuthentication {
+  public const string RecoveryMessage="Capture was not started because the local service could not be authenticated or reached. Supply its matching LOD_METER_TOKEN or capture-config.json, or stop that service yourself before retrying. No existing service was stopped or replaced.";
+  public static bool IsConnectionRefused(Exception error) {
+   for(var e=error;e!=null;e=e.InnerException) {
+    var socket=e as System.Net.Sockets.SocketException;
+    if(socket!=null&&socket.SocketErrorCode==System.Net.Sockets.SocketError.ConnectionRefused)return true;
+   }
+   return false;
+  }
+  public static string ResolveToken(string ownedToken,string environmentToken,string configText,string baseUrl) {
+   string token=ownedToken??environmentToken;
+   if(token==null&&configText!=null) {
+    try {
+     var config=new JavaScriptSerializer().Deserialize<Dictionary<string,object>>(configText);
+     object url,value;
+     if(!config.TryGetValue("url",out url)||!(url is string)||((string)url).TrimEnd('/')!=baseUrl||!config.TryGetValue("token",out value)||!(value is string))throw new InvalidOperationException();
+     token=(string)value;
+    } catch {throw new InvalidOperationException(RecoveryMessage);}
+   }
+   if(String.IsNullOrWhiteSpace(token)||token.IndexOfAny(new[]{'\r','\n'})>=0)throw new InvalidOperationException(RecoveryMessage);
+   return token;
+  }
+  public static async Task VerifyAsync(HttpClient client,string baseUrl,string token) {
+   if(String.IsNullOrWhiteSpace(token))throw new InvalidOperationException(RecoveryMessage);
+   using(var request=new HttpRequestMessage(HttpMethod.Get,baseUrl+"/api/auth")) {
+    request.Headers.Authorization=new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer",token);
+    using(var response=await client.SendAsync(request)) {
+     if(!response.IsSuccessStatusCode)throw new InvalidOperationException(RecoveryMessage);
+     var identity=new JavaScriptSerializer().Deserialize<Dictionary<string,object>>(await response.Content.ReadAsStringAsync());
+     object service,authenticated;
+     if(!identity.TryGetValue("service",out service)||!Object.Equals(service,"lod-meter")||!identity.TryGetValue("authenticated",out authenticated)||!Object.Equals(authenticated,true))throw new InvalidOperationException(RecoveryMessage);
+    }
+   }
+  }
+ }
+
 }

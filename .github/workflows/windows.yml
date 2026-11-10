@@ -1,0 +1,47 @@
+name: Windows reliability
+
+on:
+  pull_request:
+  push:
+    branches: [main, fix/phase-2-reliability]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      # Tests never import Frida. Avoid native install scripts and game attachment.
+      - name: Restore locked packages without capture install scripts
+        run: npm ci --ignore-scripts
+      - name: Run Node regression tests
+        run: npm test
+      - name: Compile existing WinForms app and authentication harness
+        shell: pwsh
+        run: |
+          $csc = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
+          if (!(Test-Path $csc)) { throw 'Windows .NET Framework compiler is missing' }
+          $app = Join-Path $env:RUNNER_TEMP 'LoD_Meter.exe'
+          & $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll Desktop/LoDMeter.cs
+          if ($LASTEXITCODE -ne 0) { throw 'WinForms compilation failed' }
+          $harness = Join-Path $env:RUNNER_TEMP 'DesktopAuthentication.exe'
+          & $csc /nologo /target:exe /platform:x64 /codepage:65001 "/out:$harness" "/reference:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Net.Http.dll test/DesktopAuthentication.cs
+          if ($LASTEXITCODE -ne 0) { throw 'Authentication harness compilation failed' }
+          & $harness
+          if ($LASTEXITCODE -ne 0) { throw 'Desktop authentication regression failed' }
+      - name: Replay existing sample
+        shell: pwsh
+        run: |
+          node replay.mjs samples/combat-first-200-events.ndjson > "$env:RUNNER_TEMP/replay.json"
+          if ($LASTEXITCODE -ne 0) { throw 'Strict replay failed' }
+          node replay.mjs samples/combat-first-200-events.ndjson --legacy-order > "$env:RUNNER_TEMP/replay-legacy.json"
+          if ($LASTEXITCODE -ne 0) { throw 'Legacy replay failed' }
+          if ((Get-Content -Raw "$env:RUNNER_TEMP/replay.json") -ne (Get-Content -Raw "$env:RUNNER_TEMP/replay-legacy.json")) { throw 'Replay output differs' }
