@@ -3,14 +3,14 @@ export const rewardSources=['combat','rift_boss','treasure_realm','other','unkno
 
 export function validateReward(e){
  if(e.kind!=='reward')return;
- for(const key of ['id','awardId','sessionId','sourceBasis'])if(e[key]!==undefined&&(typeof e[key]!=='string'||!e[key].trim()))throw Error('Invalid reward '+key);
+ for(const key of ['awardId','sessionId','sourceBasis'])if(e[key]!==undefined&&(typeof e[key]!=='string'||!e[key].trim()))throw Error('Invalid reward '+key);
  if(e.actual!==undefined&&e.actual!==true)throw Error('Reward must be actual awarded income');
  if(e.rewardSource!==undefined&&!rewardSources.includes(e.rewardSource))throw Error('Unknown reward source');
  if(e.sourceVerified!==undefined&&typeof e.sourceVerified!=='boolean')throw Error('Invalid reward source evidence');
  if(e.sourceVerified===true&&(!e.sourceBasis||!e.rewardSource||!e.awardId||!e.id||e.actual!==true))throw Error('Verified reward source needs a basis and category');
  // Optional transaction evidence is additive; historical reward records remain valid.
  if(e.awardId!==undefined&&e.amount>Number.MAX_SAFE_INTEGER)throw Error('Reward amount exceeds exact numeric range');
- if(e.awardId!==undefined&&(!e.id||e.actual!==true))throw Error('Transaction rewards require id and actual:true');
+ if(e.awardId!==undefined&&(typeof e.id!=='string'||!e.id.trim()||e.actual!==true))throw Error('Transaction rewards require id and actual:true');
 }
 export function activeSeconds(start,end,pauses){
  if(start===null||end===null||end<=start)return 0;

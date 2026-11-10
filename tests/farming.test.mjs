@@ -66,6 +66,7 @@ test('lost events and coverage interruptions retain observed totals but suppress
 test('legacy reward schema and buffered timestamp ordering preserve accounting',()=>{
  const m=new Meter();m.ingest(tick(0));m.ingest(tick(100));m.ingest({kind:'reward',t:60,resource:'gold',amount:2.5});
  assert.equal(m.snapshot().rewards.gold,2.5);assert.equal(row(m).sources[4].total,2.5);assert.equal(row(m).perMinute,1.5);assert.equal(row(m).windows[60].perMinute,2.5);
+ m.ingest({kind:'reward',id:42,t:90,resource:'gold',amount:1.25});assert.equal(row(m).total,3.75);assert.equal(m.ingest({kind:'reward',id:42,t:90,resource:'gold',amount:1.25}),false);
 });
 test('recorded synthetic rewards replay deterministically, including pause, source and duplicates',async()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-farming-'));try{
