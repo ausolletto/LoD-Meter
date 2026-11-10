@@ -16,11 +16,13 @@ namespace LoDMeter {
   Button browseButton,replayButton,recordingsButton;
   bool replayMode=false,operationPending=false;
   string replayName="";
+  string ownedSessionId="";
 
   internal static void RunPackageCheck(string reportFile) {
    var report=new Dictionary<string,object>();
+   var checkData=Path.Combine(Path.GetTempPath(),"lod-package-check-"+Guid.NewGuid().ToString());
    try{
-    using(var window=new MeterWindow()){
+    using(var window=new MeterWindow(checkData)){
      var bundled=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"runtime","node.exe");
      if(window.FindNode()!=bundled)throw new FileNotFoundException("Self-test requires the bundled Node runtime.");
      var info=window.NodeInfo("desktop-check.mjs","");info.EnvironmentVariables["PATH"]=Environment.SystemDirectory;
@@ -44,6 +46,9 @@ namespace LoDMeter {
      window.compactToggle.Checked=true;window.compactToggle.Checked=false;
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
      window.CheckFarmingReport(report);
+     if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
+     report["captureFailureLabels"]=true;
+     window.CheckOwnedProcessStop(report);
      if(Environment.GetEnvironmentVariable("LOD_RENDER_PREVIEW")=="1"){
       var previewRecording=Environment.GetEnvironmentVariable("LOD_RENDER_RECORDING");if(!String.IsNullOrEmpty(previewRecording)){window.state=window.ReadReplayFile(previewRecording).GetAwaiter().GetResult();window.replayName=Path.GetFileName(previewRecording);window.Render();}
       window.StartPosition=FormStartPosition.Manual;window.Location=new Point(-32000,-32000);window.ShowInTaskbar=false;window.Show();window.timer.Stop();Application.DoEvents();
@@ -59,6 +64,32 @@ namespace LoDMeter {
      File.WriteAllText(reportFile,window.json.Serialize(report));
     }
    }catch(Exception ex){report["passed"]=false;report["error"]=ex.ToString();File.WriteAllText(reportFile,new System.Web.Script.Serialization.JavaScriptSerializer().Serialize(report));Environment.ExitCode=1;}
+   finally{if(Path.GetFullPath(checkData).StartsWith(Path.GetFullPath(Path.GetTempPath()),StringComparison.OrdinalIgnoreCase)&&Directory.Exists(checkData))Directory.Delete(checkData,true);}
+  }
+
+  void CheckOwnedProcessStop(Dictionary<string,object> report){
+   var original=state;ownedSessionId=Guid.NewGuid().ToString();
+   var unrelatedInfo=NodeInfo("desktop-lifecycle-fixture.mjs"," unrelated");unrelatedInfo.RedirectStandardInput=true;
+   using(var unrelated=new Process{StartInfo=unrelatedInfo}){
+    try{
+     unrelated.Start();var unrelatedReady=unrelated.StandardOutput.ReadLineAsync();if(!unrelatedReady.Wait(5000)||unrelatedReady.Result!="fixture-ready")throw new IOException("Unrelated self-test child failed to start.");
+     captureProcess=new Process{StartInfo=NodeInfo("desktop-lifecycle-fixture.mjs"," owned")};captureProcess.Start();
+     var ownedReady=captureProcess.StandardOutput.ReadLineAsync();if(!ownedReady.Wait(5000)||ownedReady.Result!="fixture-ready")throw new IOException("Owned self-test collector failed to start.");
+     var stop=StopCapture();var deadline=DateTime.UtcNow.AddSeconds(15);
+     while(!stop.IsCompleted&&DateTime.UtcNow<deadline){Application.DoEvents();System.Threading.Thread.Sleep(10);}
+     if(!stop.IsCompleted)throw new TimeoutException("Owned collector stop timed out in package self-test.");stop.GetAwaiter().GetResult();
+     if(unrelated.HasExited)throw new InvalidOperationException("Stopping capture terminated an unrelated process.");
+     var result=Dict(Get(state,"capture"));
+     if(captureProcess!=null||!Yes(Get(result,"complete"))||Str(Get(result,"status"))!="stopped_by_user"||Num(Get(state,"totalDamage"))!=100)throw new InvalidOperationException("Owned collector stop/replay status did not match.");
+     report["ownedCollectorStopped"]=true;report["unrelatedProcessPreserved"]=true;report["stoppedRecordingReplayed"]=true;
+    }finally{
+     // Both references below were launched by this self-test, never discovered
+     // by name. They are unrelated to the user's installed meter and game.
+     if(captureProcess!=null){if(!captureProcess.HasExited){captureProcess.Kill();captureProcess.WaitForExit();}captureProcess.Dispose();captureProcess=null;}
+     if(!unrelated.HasExited){unrelated.StandardInput.WriteLine("exit");if(!unrelated.WaitForExit(2000)){unrelated.Kill();unrelated.WaitForExit();}}
+     ownedSessionId="";lastCaptureError="";state=original;Render();
+    }
+   }
   }
 
   static string LocateAppRoot() {
@@ -108,9 +139,11 @@ namespace LoDMeter {
     if(OwnedCapture()){
      var raw=await http.GetStringAsync(baseUrl+"/api/state");state=json.Deserialize<Dictionary<string,object>>(raw);Render();
     }else{
+     if(captureProcess!=null&&captureProcess.HasExited)await FinishOwnedCapture();
      if(state.Count>0){state["connected"]=false;Render();}
      else{connection.Text="Ready · no capture running";summary.Text="Open Legend of Defenders, then click Start capture.\r\nReplay recording opens an existing NDJSON capture.";}
      UpdateManagedControls();
+     if(!String.IsNullOrEmpty(ownedSessionId)&&Get(state,"capture") is Dictionary<string,object>)connection.Text=CaptureResultLabel((Dictionary<string,object>)Get(state,"capture"));
     }
    }catch{connection.Text=OwnedCapture()?"Starting capture…":"Capture stopped";UpdateManagedControls();}
    finally{polling=false;}
@@ -126,6 +159,8 @@ namespace LoDMeter {
    var psi=new ProcessStartInfo {FileName=FindNode(),Arguments="\""+Path.Combine(root,script)+"\""+extraArguments,WorkingDirectory=root,UseShellExecute=false,CreateNoWindow=true,WindowStyle=ProcessWindowStyle.Hidden,RedirectStandardOutput=true,RedirectStandardError=true};
    psi.EnvironmentVariables["LOD_DATA_DIR"]=dataRoot;psi.EnvironmentVariables["LOD_GAME_ROOT"]=gamePath.Text;
    psi.EnvironmentVariables["LOD_VIEWER_PORT"]=new Uri(baseUrl).Port.ToString();
+   if(!String.IsNullOrEmpty(ownedSessionId))psi.EnvironmentVariables["LOD_CAPTURE_SESSION_ID"]=ownedSessionId;
+   psi.EnvironmentVariables["LOD_PARENT_PID"]=Process.GetCurrentProcess().Id.ToString();
    return psi;
   }
   Process Spawn(string file,bool logOutput) {
@@ -143,7 +178,7 @@ namespace LoDMeter {
     if(!File.Exists(Path.Combine(gamePath.Text,"GameAssembly.dll")))throw new FileNotFoundException("Choose the game installation folder first.");
     if(Process.GetProcessesByName("Legend of Defenders").Length==0)throw new InvalidOperationException("Open Legend of Defenders before starting capture.");
     if(captureProcess!=null){captureProcess.Dispose();captureProcess=null;}
-    var stop=Path.Combine(dataRoot,"capture-stop.request");if(File.Exists(stop))File.Delete(stop);
+    ownedSessionId=Guid.NewGuid().ToString();
     lastCaptureError="";replayMode=false;state.Clear();connection.Text="Starting capture…";summary.Text="Connecting to the running game…";
     // capture.mjs creates its own authenticated server. Starting a second server
     // here would produce an unrelated token and break ingestion.
@@ -155,17 +190,44 @@ namespace LoDMeter {
   }
   async Task StopCapture() {
    if(captureProcess==null)return;operationPending=true;UpdateManagedControls();
+   bool forced=false;
    try{
     if(!captureProcess.HasExited){
-     File.WriteAllText(Path.Combine(dataRoot,"capture-stop.request"),"stop");
-     for(int i=0;i<100&&!captureProcess.HasExited;i++)await Task.Delay(200);
-     if(!captureProcess.HasExited){captureProcess.Kill();lastCaptureError="Collector required a forced stop. Written recordings remain in Data.";}
+     File.WriteAllText(Path.Combine(dataRoot,"capture-stop-"+ownedSessionId+".request"),"stop");
+     for(int i=0;i<300&&!captureProcess.HasExited;i++)await Task.Delay(200);
+     // This is exclusively the Process object returned by our Spawn call. Never
+     // enumerate/kill by name, kill a process tree, or signal a different collector.
+     if(!captureProcess.HasExited){forced=true;captureProcess.Kill();await Task.Run(()=>captureProcess.WaitForExit());lastCaptureError="Collector required a forced stop. Capture is incomplete; recover to a new file.";}
     }
-    captureProcess.Dispose();captureProcess=null;
-    var stop=Path.Combine(dataRoot,"capture-stop.request");if(File.Exists(stop))File.Delete(stop);
-    state["connected"]=false;if(state.Count>1)Render();connection.Text="Capture stopped · recording saved";
+    await FinishOwnedCapture(forced);
+    var stop=Path.Combine(dataRoot,"capture-stop-"+ownedSessionId+".request");if(File.Exists(stop))File.Delete(stop);
    }catch(Exception ex){lastCaptureError=ex.Message;}
    finally{operationPending=false;UpdateManagedControls();}
+  }
+  static string CaptureResultLabel(Dictionary<string,object> result){
+   var status=Str(Get(result,"status"));
+   if(Yes(Get(result,"complete"))&&status=="completed")return "Capture completed · recording saved";
+   if(Yes(Get(result,"complete"))&&status=="stopped_by_user")return "Capture stopped by user · recording saved";
+   return status=="fatal"?"Capture failed · evidence retained":"Capture incomplete · recovery may be required";
+  }
+  async Task FinishOwnedCapture(bool forced=false){
+   if(captureProcess==null||!captureProcess.HasExited)return;
+   var child=captureProcess;captureProcess=null;child.Dispose();
+   if(String.IsNullOrEmpty(ownedSessionId))return;
+   var raw=Path.Combine(dataRoot,"capture-"+ownedSessionId+".ndjson");var manifest=raw+".session.json";
+   try{
+    if(!File.Exists(manifest))throw new IOException("Collector exited before creating its session manifest.");
+    Dictionary<string,object> result;
+    using(var p=new Process{StartInfo=NodeInfo("mark-interrupted.mjs"," \""+manifest+"\" \""+ownedSessionId+"\""+(forced?" --forced":""))}){
+     p.Start();var output=p.StandardOutput.ReadToEndAsync();var error=p.StandardError.ReadToEndAsync();await Task.WhenAll(output,error);await Task.Run(()=>p.WaitForExit());
+     if(p.ExitCode!=0)throw new IOException(error.Result);result=json.Deserialize<Dictionary<string,object>>(output.Result);
+    }
+    if(File.Exists(raw)){state=await ReadReplayFile(raw);if(Get(state,"capture") is Dictionary<string,object>)result=(Dictionary<string,object>)Get(state,"capture");}
+    else if(Yes(Get(result,"complete")))throw new IOException("Completed capture file is missing.");
+    state["capture"]=result;state["connected"]=false;
+    if(!Yes(Get(result,"complete")))lastCaptureError=CaptureResultLabel(result)+". "+Str(Get(result,"error"));
+    Render();connection.Text=CaptureResultLabel(result);
+   }catch(Exception ex){lastCaptureError="Capture incomplete: "+ex.Message;state["connected"]=false;state["capture"]=new Dictionary<string,object>{{"status","incomplete"},{"complete",false},{"error",ex.Message}};state["quality"]=new Dictionary<string,object>{{"complete",false}};connection.Text="Capture incomplete · original evidence retained";}
   }
   async Task ChooseReplay() {
    using(var dialog=new OpenFileDialog {Title="Replay a combat recording",Filter="Combat recordings (*.ndjson)|*.ndjson|All files (*.*)|*.*",InitialDirectory=dataRoot,CheckFileExists=true}){

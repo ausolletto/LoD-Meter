@@ -2,6 +2,10 @@ node_modules/
 capture-config.json
 live-status.json
 capture-stop.request
+capture-stop-*.request
+journal-*.ndjson
+*.writer.lock
+*.integrity.json
 desktop-capture.log
 *.log
 Desktop/*.exe

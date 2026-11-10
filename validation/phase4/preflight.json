@@ -1,0 +1,11 @@
+{
+  "windowsProcessInventoryPassed": true,
+  "loadedModulePathAndSizeVerified": true,
+  "researchHashesMatched": true,
+  "hashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "gameAttached": false,
+  "scope": "OS process/module inspection and on-disk hashes only; sandbox denied CIM, authorized user-context read-only check passed"
+}

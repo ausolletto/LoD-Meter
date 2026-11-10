@@ -1,5 +1,7 @@
 # Rift mission profit: accounting and validation
 
+Phase 4 integration adds session isolation and recovery safeguards described in [CAPTURE_LIFECYCLE.md](CAPTURE_LIFECYCLE.md). New captures carry session/sequence identities; a journal represents one recording. Cross-session reward/boss events and new boss damage after settlement are rejected before accounting. Incomplete/recovered session metadata suppresses final Rift totals and comparisons. Native reward/expense/mission emitters remain disabled.
+
 This change adds **Farming → Rift Profit** to the existing 0.6.1 desktop. It supports replay and authenticated event ingestion, per-mission history, boss and formation comparisons, exact Diamond transactions, and unavailable states. It does **not** install native income, expense or mission hooks. No 80-Diamond deduction is inferred.
 
 ## Accounting policy

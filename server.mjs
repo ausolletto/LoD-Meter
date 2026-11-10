@@ -1,1 +1,50 @@
-import http from 'node:http';import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath,pathToFileURL} from 'node:url';import {Meter,validateEvent} from './engine-live.mjs';const root=path.dirname(fileURLToPath(import.meta.url));export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex'),journal=path.join(root,'events.ndjson')}={}){const m=new Meter();let connected=false;let lastReceived=0;const server=http.createServer(async(req,res)=>{res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'");const send=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json'});res.end(JSON.stringify(data));};if(req.method==='GET'&&req.url==='/api/state')return send(200,{connected:connected&&Date.now()-lastReceived<5000,...m.snapshot()});if(req.method==='GET'&&req.url==='/api/history')return send(200,JSON.parse(fs.readFileSync(path.join(root,'saved-history.json'),'utf8')));if(req.method==='GET'&&req.url==='/'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(fs.readFileSync(path.join(root,'index.html')));}if(req.method==='POST'&&req.url==='/api/events'){if(req.headers.authorization!=='Bearer '+token)return send(401,{error:'Unauthorized'});if(req.headers.origin)return send(403,{error:'Browser writes disabled'});let body='';try{for await(const chunk of req){body+=chunk;if(body.length>1048576)return send(413,{error:'Batch too large'});}const batch=JSON.parse(body);if(!Array.isArray(batch)||batch.length>500)throw Error('Expected up to 500 events');m.checkProfitBatch(batch);let controlTime=m.controlTime??-Infinity;let farmingSessionId=m.farmingSessionId;const batchIds=new Set();for(const event of batch){validateEvent(event);if(event.id&&(batchIds.has(event.id)||m.seen.has(event.id)||m.extraSeen.has(event.id)))continue;if(event.id)batchIds.add(event.id);if(event.kind==='reward'&&event.sessionId){if(farmingSessionId&&event.sessionId!==farmingSessionId)throw Error('Reward session changed; start a new recording');farmingSessionId=event.sessionId;}if(['pause','encounter','vitals'].includes(event.kind)&&!m.extraSeen.has(event.id)&&!m.seen.has(event.id)){if(event.t<controlTime)throw Error('Control events must be ordered');controlTime=event.t;}}if(batch.length)fs.appendFileSync(journal,batch.map(event=>JSON.stringify(event)).join('\n')+'\n');for(const event of batch)m.ingest(event);connected=true;lastReceived=Date.now();return send(200,{accepted:batch.length});}catch(e){return send(400,{error:e.message});}}send(404,{error:'Not found'});});server.listen(port,'127.0.0.1');return {server,meter:m,token};}if(typeof process!=='undefined'&&process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){const {token}=startMeter();console.log('LoD Meter: http://127.0.0.1:8765');console.log('Capture token: '+token);}
+import http from 'node:http';
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {openJournal} from './journal.mjs';
+import {recordingSnapshot,writeJsonAtomic} from './recording.mjs';
+const root=path.dirname(fileURLToPath(import.meta.url));
+
+export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex'),journal=path.join(root,'events.ndjson'),mode='new',sessionId=null,io=fs,onFailure=()=>{}}={}) {
+  const writer=openJournal(journal,{mode,sessionId,io}),m=writer.meter;
+  let connected=false,lastReceived=0,incomplete=null;
+  const server=http.createServer(async(req,res)=>{
+    res.setHeader('Cache-Control','no-store');res.setHeader('X-Content-Type-Options','nosniff');
+    res.setHeader('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self'");
+    const send=(status,data)=>{res.writeHead(status,{'Content-Type':'application/json'});res.end(JSON.stringify(data));};
+    if(req.method==='GET'&&req.url==='/api/state')return send(200,{connected:!incomplete&&connected&&Date.now()-lastReceived<5000,...recordingSnapshot(m.snapshot(),journal,incomplete,m.identity)});
+    if(req.method==='GET'&&req.url==='/api/history')return send(200,JSON.parse(fs.readFileSync(path.join(root,'saved-history.json'),'utf8')));
+    if(req.method==='GET'&&req.url==='/'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});return res.end(fs.readFileSync(path.join(root,'index.html')));}
+    if(req.method==='POST'&&req.url==='/api/events'){
+      if(req.headers.authorization!=='Bearer '+token)return send(401,{error:'Unauthorized'});
+      if(req.headers.origin)return send(403,{error:'Browser writes disabled'});
+      if(incomplete)return send(503,{error:incomplete,incomplete:true});
+      let body='';
+      try {
+        for await(const chunk of req){body+=chunk;if(body.length>1048576)return send(413,{error:'Batch too large'});}
+        const batch=JSON.parse(body);if(!Array.isArray(batch)||batch.length>500)throw Error('Expected up to 500 events');
+        if(sessionId&&batch.some(e=>e?.sessionId!==sessionId))throw Error('Journal session mismatch');
+        writer.append(batch);connected=true;lastReceived=Date.now();
+        return send(200,{accepted:batch.length,sessionId:m.identity.sessionId,lastSequence:m.identity.lastSequence});
+      }catch(error){
+        if(writer.incomplete){
+          incomplete=writer.incomplete;connected=false;
+          try{writeJsonAtomic(journal+'.integrity.json',{status:'incomplete',error:incomplete});}catch{}
+          onFailure(error);return send(503,{error:incomplete,incomplete:true});
+        }
+        return send(400,{error:error.message});
+      }
+    }
+    send(404,{error:'Not found'});
+  });
+  server.once('close',()=>writer.close());server.once('error',()=>writer.close());server.listen(port,'127.0.0.1');
+  return {server,meter:m,token,journal,close:()=>new Promise((resolve,reject)=>{
+    server.closeAllConnections();server.close(error=>{writer.close();error&&error.code!=='ERR_SERVER_NOT_RUNNING'?reject(error):resolve();});
+  })};
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  const {token}=startMeter({journal:process.env.LOD_JOURNAL||path.join(root,'events.ndjson'),mode:process.env.LOD_JOURNAL_MODE||'new'});
+  console.log('LoD Meter: http://127.0.0.1:8765');console.log('Capture token: '+token);
+}

@@ -2,6 +2,7 @@ import {RiftProfit,validateRift} from './rift-profit.mjs';
 import {validateReward,farmingSnapshot} from './farming.mjs';
 import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
 import {damageReports,procReports,controlReports} from './reporting.mjs';
+import {newIdentity,validateIdentity,rememberIdentity,previewIdentity} from './event-identity.mjs';
 
 export function validateEvent(e) {
  if (!e || typeof e !== 'object' || !Number.isFinite(e.t) || e.t < 0) throw Error('Event needs nonnegative monotonic seconds');
@@ -41,8 +42,20 @@ export function validateEvent(e) {
 
 export class Meter extends OriginalMeter {
  constructor(){super();this.riftProfit=new RiftProfit();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
+ identity=newIdentity();
  ingest(e){
   validateEvent(e);
+  if(!validateIdentity(e,this.identity))return false;
+  const accepted=this.ingestRecord(e);
+  rememberIdentity(e,this.identity);
+  return accepted;
+ }
+ ingestRecord(e){
+  validateEvent(e);
+  if(!e.id||!this.seen.has(e.id)&&!this.extraSeen.has(e.id))this.riftProfit.validateRelated(e);
+  if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id))&&['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)&&!this.riftProfit.events.has(e.id))throw Error('Conflicting global event ID');
+  if(e.id&&this.riftProfit.events.has(e.id)&&!['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind))throw Error('Conflicting global event ID');
+  if(e.captureSequence!==undefined&&e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))throw Error('New sequence reused an event ID');
   if(['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)){const accepted=this.riftProfit.ingest(e);if(accepted){this.extraSeen.add(e.id);this.first=this.first===null?e.t:Math.min(this.first,e.t);this.last=this.last===null?e.t:Math.max(this.last,e.t);}return accepted;}
   const extra=['pause','encounter','vitals','control','defense'].includes(e.kind);
   if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))return false;
@@ -94,6 +107,28 @@ export class Meter extends OriginalMeter {
   return true;
  }
  checkProfitBatch(batch){const events=batch.filter(e=>['diamond_transaction','rift_mission','rift_coverage'].includes(e?.kind));if(!events.length)return;const candidate=this.riftProfit.clone();for(const e of events){validateEvent(e);candidate.ingest(e);}}
+ checkBatch(batch){
+  const scope=previewIdentity(this.identity),ids=new Map();let controlTime=this.controlTime??-Infinity;
+  const relevant=batch.some(e=>['diamond_transaction','rift_mission','rift_coverage'].includes(e?.kind)||e?.riftMissionId);
+  const profit=relevant?this.riftProfit.clone():null;
+  for(const e of batch){
+   validateEvent(e);if(!validateIdentity(e,scope))continue;
+   const rift=['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind);
+   const duplicate=e.id&&(ids.has(e.id)||this.seen.has(e.id)||this.extraSeen.has(e.id));
+   const wasRift=ids.has(e.id)?ids.get(e.id):this.riftProfit.events.has(e.id);
+   if(duplicate&&rift!==wasRift&&(rift||wasRift))throw Error('Conflicting global event ID');
+   if(duplicate&&e.captureSequence!==undefined)throw Error('New sequence reused an event ID');
+   if(!duplicate||rift){
+    (profit??this.riftProfit).validateRelated(e);
+    if(profit)profit.ingest(e);
+    if(['pause','encounter','vitals'].includes(e.kind)){
+     if(e.t<controlTime)throw Error('Control events must be ordered');controlTime=e.t;
+    }
+   }
+   if(e.id)ids.set(e.id,rift);
+   rememberIdentity(e,scope);
+  }
+ }
  snapshot(end=this.last){
   const s=super.snapshot(end),until=end??this.last;
   const intervals=[...this.pauses,...(this.pauseStart===null?[]:[[this.pauseStart,until]])];
