@@ -1,0 +1,7 @@
+# Enable required code-owner review in branch protection. This file alone does
+# not enforce review; commissioning instructions explicitly require protection.
+/releases/ @ausolletto
+/.github/workflows/approved-release.yml @ausolletto
+/Desktop/Updater/ @ausolletto
+/scripts/package-update.ps1 @ausolletto
+/scripts/provision-signing-secret.ps1 @ausolletto

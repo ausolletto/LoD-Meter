@@ -1,0 +1,121 @@
+name: Approved Windows release
+on:
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: Exact reviewed source commit already on main
+        required: true
+        type: string
+      version:
+        description: Approved version, for example 0.7.0-beta.1
+        required: true
+        type: string
+      channel:
+        type: choice
+        options: [beta, stable]
+        required: true
+      publish:
+        description: Publish the signed assets after approval (false builds/tests only)
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: approved-release-${{ inputs.version }}
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+          persist-credentials: false
+      - name: Preserve reviewed approval policy from main
+        shell: pwsh
+        run: |
+          Copy-Item releases/approved.json "$env:RUNNER_TEMP/approved.json"
+          Copy-Item releases/baseline.json "$env:RUNNER_TEMP/baseline.json"
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Require exact reviewed release identity
+        shell: pwsh
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+          RELEASE_CHANNEL: ${{ inputs.channel }}
+          RELEASE_COMMIT: ${{ inputs.commit }}
+        run: node scripts/assert-release-approved.mjs "$env:RUNNER_TEMP/approved.json" "$env:RELEASE_VERSION" "$env:RELEASE_CHANNEL" "$env:RELEASE_COMMIT" "$env:RUNNER_TEMP/baseline.json"
+      - run: npm ci
+      - run: npm test
+      - name: Windows upgrade, rollback and preservation tests
+        shell: pwsh
+        run: ./scripts/test-updater.ps1 -OutputDirectory dist/updater-tests
+      - name: Compile and self-test production app with pinned public trust
+        shell: pwsh
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+        run: ./Desktop/build-desktop.ps1 -OutputDirectory dist/release-app -Version "$env:RELEASE_VERSION" -UpdatePublicKeyFile releases/update-public-key.xml -Production -NoArchive
+      - name: Exercise real packaged upgrade and rollback
+        shell: pwsh
+        run: ./scripts/test-updater.ps1 -OutputDirectory dist/updater-real-tests -ApplicationDirectory dist/release-app
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reviewed-release-app
+          path: dist/release-app
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        with:
+          name: updater-windows-test-results
+          path: dist/updater-tests/sandbox/results.json
+  sign-and-publish:
+    if: inputs.publish
+    needs: build
+    runs-on: windows-latest
+    timeout-minutes: 20
+    environment: release-signing
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.commit }}
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: reviewed-release-app
+          path: dist/release-app
+      - name: Sign exact tested artifact
+        shell: pwsh
+        env:
+          LOD_RELEASE_SIGNING_KEY: ${{ secrets.LOD_RELEASE_SIGNING_KEY }}
+          RELEASE_VERSION: ${{ inputs.version }}
+          RELEASE_CHANNEL: ${{ inputs.channel }}
+          RELEASE_COMMIT: ${{ inputs.commit }}
+        run: ./scripts/package-update.ps1 -ApplicationDirectory dist/release-app -OutputDirectory dist/signed -Version "$env:RELEASE_VERSION" -Channel "$env:RELEASE_CHANNEL" -SourceCommit "$env:RELEASE_COMMIT" -PublicKeyFile releases/update-public-key.xml
+      - name: Publish a new version (never replace existing assets)
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RELEASE_VERSION: ${{ inputs.version }}
+          RELEASE_CHANNEL: ${{ inputs.channel }}
+          RELEASE_COMMIT: ${{ inputs.commit }}
+        run: |
+          $ErrorActionPreference='Stop'
+          $tag='v'+$env:RELEASE_VERSION
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) { throw 'Version already exists; replacement is forbidden' }
+          $assets=@(Get-ChildItem -LiteralPath dist/signed -File | ForEach-Object FullName)
+          $flags=@();if ($env:RELEASE_CHANNEL -eq 'beta') { $flags+= '--prerelease' }
+          gh release create $tag @assets --target "$env:RELEASE_COMMIT" --title "LoD Meter $env:RELEASE_VERSION" --notes 'Reviewed Windows build. Signed update manifest; production research capture disabled.' @flags
+          if ($LASTEXITCODE -ne 0) { throw 'Release publication failed' }

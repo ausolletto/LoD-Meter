@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "officialBranch": "main",
+  "reviewCandidateAncestor": "419b27619b1a584ff9ce0e091b0a245efde78437",
+  "candidatePR": 17,
+  "excludedResearchPR": 18,
+  "divergedPR5": "990ece04f7ff12c6fd82413825f751030734e582",
+  "approvalAtImplementation": "none",
+  "note": "Merge/review the selected stack and updater first. No version is approved until an exact reviewed release entry exists. A squash integration requires an explicitly reviewed equivalent baseline update."
+}

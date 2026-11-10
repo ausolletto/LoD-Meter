@@ -45,7 +45,7 @@ namespace LoDMeter {
      if(!window.effectReportSummary.Text.Contains("not been captured"))throw new InvalidOperationException("Missing CC evidence was not shown as unavailable.");
      window.compactToggle.Checked=true;window.compactToggle.Checked=false;
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
-     window.CheckFarmingReport(report);
+     window.CheckFarmingReport(report);window.CheckUpdateReport(report);
      window.CheckDiagnosticsReport(report);
      window.CheckCombatReport(report);window.CheckOfflineStartup(report);
      if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
