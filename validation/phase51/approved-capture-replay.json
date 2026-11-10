@@ -1,0 +1,42 @@
+{
+  "sessionId": "3c65931a-e07e-4b56-a97c-2b4cb9f4a42d",
+  "events": 51221,
+  "sha256": "396eada33402441e825d574882422f05c60eb3c40f6716d3b49e3b8b299d7ec5",
+  "rawJournalByteIdentical": true,
+  "replayIdentical": true,
+  "baselineFields": [
+    "totalDamage",
+    "duration",
+    "dps",
+    "totalKills",
+    "unattributedKills",
+    "units",
+    "mechanics",
+    "damageBreakdown",
+    "procReports",
+    "quality"
+  ],
+  "totalDamage": 169077013092.80078,
+  "dps": 2753428216.996932,
+  "kills": 2203,
+  "capture": {
+    "sessionId": "3c65931a-e07e-4b56-a97c-2b4cb9f4a42d",
+    "status": "completed",
+    "complete": true,
+    "error": null,
+    "recovery": null,
+    "capturedEvents": 51221,
+    "deliveredEvents": null,
+    "undeliveredEvents": 0,
+    "cleanupConfirmed": true
+  },
+  "quality": {
+    "droppedEvents": 0,
+    "complete": true,
+    "critKnownHits": 0,
+    "predictionReady": false
+  },
+  "critKnownHits": 0,
+  "goldComplete": false,
+  "gameAttached": false
+}
