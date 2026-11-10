@@ -7,6 +7,14 @@ import {openJournal} from './journal.mjs';
 import {recordingSnapshot,writeJsonAtomic} from './recording.mjs';
 const root=path.dirname(fileURLToPath(import.meta.url));
 
+export async function readEventBody(chunks,limit=1048576) {
+  const buffers=[];let bytes=0;
+  for await(const chunk of chunks){const b=Buffer.isBuffer(chunk)?chunk:Buffer.from(chunk);bytes+=b.length;if(bytes>limit)throw Object.assign(Error('Batch too large'),{code:'BODY_TOO_LARGE'});buffers.push(b);}
+  // A UTF-8 character may span HTTP chunks. Never decode buffers separately:
+  // Buffer-to-string coercion would silently introduce replacement characters.
+  return new TextDecoder('utf-8',{fatal:true}).decode(Buffer.concat(buffers,bytes));
+}
+
 export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex'),journal=path.join(root,'events.ndjson'),mode='new',sessionId=null,io=fs,onFailure=()=>{}}={}) {
   const writer=openJournal(journal,{mode,sessionId,io}),m=writer.meter;
   let connected=false,lastReceived=0,incomplete=null;
@@ -22,9 +30,8 @@ export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex
       if(req.headers.authorization!=='Bearer '+token)return send(401,{error:'Unauthorized'});
       if(req.headers.origin)return send(403,{error:'Browser writes disabled'});
       if(incomplete)return send(503,{error:incomplete,incomplete:true});
-      let body='';
       try {
-        for await(const chunk of req){body+=chunk;if(body.length>1048576)return send(413,{error:'Batch too large'});}
+        const body=await readEventBody(req);
         const batch=JSON.parse(body);if(!Array.isArray(batch)||batch.length>500)throw Error('Expected up to 500 events');
         if(sessionId&&batch.some(e=>e?.sessionId!==sessionId))throw Error('Journal session mismatch');
         const deliveryId=req.headers['x-lod-delivery-id'];let signature;
@@ -39,6 +46,7 @@ export function startMeter({port=8765,token=crypto.randomBytes(24).toString('hex
         if(deliveryId)deliveries.set(deliveryId,{signature,receipt});
         return send(200,receipt);
       }catch(error){
+        if(error.code==='BODY_TOO_LARGE')return send(413,{error:error.message});
         if(writer.incomplete){
           incomplete=writer.incomplete;connected=false;
           try{writeJsonAtomic(journal+'.integrity.json',{status:'incomplete',error:incomplete});}catch{}

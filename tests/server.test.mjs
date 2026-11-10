@@ -4,8 +4,29 @@ import {once} from 'node:events';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
-import {startMeter} from '../server.mjs';
+import {startMeter,readEventBody} from '../server.mjs';
 import {replay} from '../session.mjs';
+test('UTF-8 event bodies survive every byte boundary and single-byte delivery',async()=>{
+ const body=JSON.stringify([{ownerBasis:'CurrentAttacker → StatOwnerHeroId',element:'雷',description:'⚡😀'}]),bytes=Buffer.from(body);
+ for(let i=0;i<=bytes.length;i++)assert.equal(await readEventBody([bytes.subarray(0,i),bytes.subarray(i)]),body);
+ assert.equal(await readEventBody([...bytes].map(b=>Buffer.from([b]))),body);
+ await assert.rejects(readEventBody([Buffer.from([0xe2,0x86])]),/encoded data/);
+ await assert.rejects(readEventBody([Buffer.from([0xff])]),/encoded data/);
+ await assert.rejects(readEventBody([Buffer.from('雷雷')],5),{code:'BODY_TOO_LARGE'});
+ assert.equal(await readEventBody([Buffer.from('雷雷')],6),'雷雷');
+});
+test('malformed UTF-8 cannot commit events or consume delivery identity',async()=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-utf8-')),journal=path.join(dir,'events.ndjson'),{server}=startMeter({port:0,token:'test',journal,sessionId:'utf8-session'});
+ try{
+  await once(server,'listening');const url='http://127.0.0.1:'+server.address().port+'/api/events',headers={Authorization:'Bearer test','x-lod-delivery-id':'utf8-session:delivery:1'};
+  const body=Buffer.from(JSON.stringify([{kind:'damage',id:'utf8',sessionId:'utf8-session',captureSequence:1,t:0,amount:10,actual:true,ownerBasis:'→雷😀'}]));
+  const invalid=Buffer.concat([body.subarray(0,body.length-2),Buffer.from([0xff]),body.subarray(body.length-2)]);
+  assert.equal((await fetch(url,{method:'POST',headers,body:invalid})).status,400);assert.equal(fs.existsSync(journal),false);
+  assert.equal((await fetch(url,{method:'POST',headers,body})).status,200);
+  const committed=fs.readFileSync(journal,'utf8');assert.ok(committed.includes('→雷😀'));
+  assert.equal((await fetch(url,{method:'POST',headers,body})).status,200);assert.equal(fs.readFileSync(journal,'utf8'),committed);
+ }finally{server.closeAllConnections();await new Promise(resolve=>server.close(resolve));fs.rmSync(dir,{recursive:true,force:true});}
+});
 test('authenticated ingestion journals accepted batches; invalid batch leaves state untouched',async()=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-http-test-')),journal=path.join(dir,'events.ndjson');const {server}=startMeter({port:0,token:'test',journal});
  try{
