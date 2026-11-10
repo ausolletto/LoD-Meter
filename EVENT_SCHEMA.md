@@ -83,3 +83,20 @@ Snapshots expose `mechanics[]` with `ownerId: null`, `heroDamage`, `mechanicDama
 `poisonReconciliation` is diagnostic metadata on one existing measured poison damage event. It classifies the full unassigned HP-loss remainder when source provenance and native hero credits are verified but the component partition does not reconcile. It never creates a hero allocation or an accepted mechanic credit. Required fields include `amount` (exact unassigned remainder), `ownerId: null`, `sourceVerified: true`, `status: source-verified-amount-unreconciled`, cause, native candidate amount, partition difference, basis and evidence. Rejected candidates remain rejected.
 
 Snapshot `unattributedDamage` retains its legacy meaning: all unassigned damage. New `roundingResidualDamage` and `unknownOwnershipDamage` separate source-verified reconciliation holds from unknown ownership; their sum is the legacy unassigned total. `poisonReconciliation[]` provides per-cause damage, hits, DPS and signed native share differences. A large held-back component is not the tiny rounding difference. Existing hero/mechanic totals and unit accounting do not change. Legacy recordings without these evidence fields remain unknown.
+
+## Farming extensions (additive; historical rewards remain valid)
+
+Snapshots add `farming.rows[]` for gold/diamonds/exp, with `available`, `total`,
+observed coverage, `perMinute`, `perHour`, `windows[60/300]` and evidence-qualified
+source rows. Unsupported values are null; `recordedTotal` preserves known totals
+when support is disabled. Explicitly supported zero and unavailable are different.
+
+New verified reward publishers use `id`, `actual:true`, per-resource `awardId` and
+`sessionId`. Optional `rewardSource` categories require `sourceVerified:true` and
+`sourceBasis` along with transaction evidence; otherwise source is unknown. The
+same award ID deduplicates nested/wrapper delivery for one resource. A different
+session ID requires a new recording and meter. The host tags newly captured reward
+events with a capture ID when absent. Existing records are never rewritten.
+Resource capabilities are `reward_gold`, `reward_diamonds`, `reward_exp`.
+Native reward capture remains disabled pending the exact validation checklist in
+[docs/FARMING_CAPTURE_VALIDATION.md](docs/FARMING_CAPTURE_VALIDATION.md).

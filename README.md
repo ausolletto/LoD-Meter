@@ -74,3 +74,19 @@ See INTEGRATION_REPORT.md, RESEARCH_MASTER_INDEX.md, VALIDATION_REPORT.md and ME
 npm test preserves the release's explicit offline test runner. npm run test:diagnostics runs isolated research arithmetic/mock checks. Avoid unrestricted node --test discovery because legacy research filenames include live utilities.
 
 research/mechanics-registry.json indexes source findings without enabling optimizer rules. HR02 telemetry remains unapplied and requires separate adapter validation and authorization before activation. Whole-hit damage order, recursive proc eligibility, Fire Mark attribution, immediate callers and unpaired routes remain unresolved.
+
+## Live Farming Tracker
+
+The Farming desktop tab adds Gold/min, Diamonds/min and EXP/min, session totals,
+rolling 1-minute/5-minute rates, source breakdowns and selectable hourly projection
+bases. It fits the existing compact mode and uses the same recorded events and
+replay engine as DPS. Unsupported resources display **Unavailable**; historical
+recordings do not acquire invented rewards.
+
+**Native reward capture is not yet verified and stays disabled.** The IL2CPP
+investigation found grant/drop candidates but not a fully verified terminal award
+stream for all three resources. Rift non-lethal diamond awards and Treasure Realm
+source mapping remain unresolved. No new live interceptors or hash bypass are
+installed. See [reward evidence and local validation](docs/FARMING_CAPTURE_VALIDATION.md)
+for precise findings, event contracts, pause/session policy and required local
+runtime checks. Synthetic tests and Windows UI self-tests are not game results.
