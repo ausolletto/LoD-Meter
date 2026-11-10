@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "candidateBaseline": "419b27619b1a584ff9ce0e091b0a245efde78437",
+  "baselineNodeTests": {
+    "passed": 321,
+    "failed": 0
+  },
+  "finalNodeTests": {
+    "passed": 323,
+    "failed": 0
+  },
+  "windowsUpdaterTests": {
+    "passed": 30,
+    "failed": 0,
+    "gameAttached": false,
+    "testData": "synthetic; ephemeral signing key generated in memory"
+  },
+  "bundledAppSelfTest": {
+    "passed": true,
+    "updaterControlsBound": true,
+    "updateDoesNotAutoInstall": true,
+    "gameAttached": false,
+    "nativeReplayDamage": 211815796
+  },
+  "productionSigningRoundTrip": {
+    "passed": true,
+    "key": "ephemeral test RSA key only; no publisher key generated",
+    "signedManifestAndAllFilesVerified": true,
+    "published": false
+  },
+  "kit": {
+    "file": "LoD-Meter-Updater-Windows-Test-Kit.zip",
+    "bytes": 96383158,
+    "sha256": "941da398efba2bf4148f14d458e4b35d488d23cdd008bc9bc234a2b7b98dfe80",
+    "productionTrustProvisioned": false
+  },
+  "preservation": {
+    "nativeHookAndCaptureSafetySourcesUnchanged": true,
+    "installedApplicationUnchanged": true,
+    "gameSaveUnchanged": true,
+    "liveCapturesUnchanged": true,
+    "productionResearchHostsExcluded": true
+  },
+  "limitations": [
+    "Private GitHub HTTP and redirect behavior tested with mock transport; no real user token used.",
+    "Two full application version envelopes used the same preview payload; synthetic tests separately changed file contents.",
+    "No official baseline merge, release publication, publisher-key provisioning or installed G: migration performed.",
+    "Initial bootstrap UI/ACL setup requires owner review; application/package self-tests and isolated transaction tests passed."
+  ]
+}
