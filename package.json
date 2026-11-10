@@ -1,13 +1,13 @@
 {
   "name": "lod-combat-meter",
-  "version": "0.2.0",
+  "version": "0.6.1",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
     "replay": "node replay.mjs",
     "discover": "node discover.mjs --discover",
-    "test": "node --test",
+    "test": "node scripts/run-tests.mjs",
     "benchmark": "node benchmark.mjs",
     "predict": "node predict.mjs"
   },

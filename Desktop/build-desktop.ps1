@@ -5,7 +5,7 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
-$version = '0.5.0'
+$version = '0.6.1'
 if (-not $OutputDirectory) { $OutputDirectory = Join-Path $projectRoot "dist\LoD-Meter-$version-win-x64" }
 $destination = [System.IO.Path]::GetFullPath($OutputDirectory)
 if (Test-Path -LiteralPath $destination) { throw 'Output already exists. Choose a new -OutputDirectory; existing recordings will never be erased by a build.' }
@@ -32,7 +32,7 @@ $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
- 'simulator.mjs','predict.mjs','prepare-model.mjs','desktop-check.mjs',
+ 'simulator.mjs','combat-mechanics.mjs','castle-mechanics.mjs','mechanics.mjs','mechanics-database.json','predict.mjs','prepare-model.mjs','desktop-check.mjs',
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
 )
 foreach ($asset in $assets) { Copy-Item -LiteralPath (Join-Path $projectRoot $asset) -Destination $app.FullName }

@@ -1,3 +1,7 @@
+# DPS meter 0.6.1
+
+See [0.6.1 release notes](RELEASE_NOTES_0.6.1.md) for verified mechanics and reconciliation reporting. The research snapshot is maintained on a separate research branch.
+
 # Current development update (2026-11-10)
 
 Version 0.5.0 adds reference-style expandable damage reports, per-effect activity, compact/always-on-top controls, and captured Castle/Boss DR. CC landing and immunity require confirmed outcome events; proc checks are never substituted for those events. Old recordings retain their totals and show unavailable defense until a defense observation exists.

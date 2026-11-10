@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {DatabaseSync} from 'node:sqlite';
+import {loadMechanics,calculateVerified} from './mechanics.mjs';
 
 export function loadGameData(file){
  const raw=fs.readFileSync(file,'utf8');let data;
@@ -31,6 +32,7 @@ export function loadSave(file){
 export function simulate({data,save,scenario}){
  const duration=scenario.duration;if(!Number.isFinite(duration)||duration<=0)throw Error('Positive simulation duration required');
  const rows=[],unavailable=[];
+ const mechanics=loadMechanics();
  for(const unit of save.roster){
   const hero=data.heroes.find(h=>h.HeroId===unit.id),stats=scenario.units?.[unit.id];
   if(!hero||!stats){unavailable.push({ownerId:unit.id,reason:!hero?'hero missing from game data':'effective runtime stats not supplied',savedLevel:unit.level});continue;}
@@ -45,11 +47,19 @@ export function simulate({data,save,scenario}){
    const interval=spec.intervalSeconds??(row.Actived===0?1/stats.attacksPerSecond:row.CD/1000);
    const first=spec.firstAt??(row.Actived===0?interval:row.InitCD/1000);
    const targets=spec.targets??1,element=stats.element??hero.Element,multiplier=stats.damageMultipliers?.[element];
-   if(!Number.isFinite(multiplier)||multiplier<0){unavailable.push({ownerId:unit.id,skillId:String(spec.groupId),reason:'explicit combined outgoing/target mitigation multiplier required'});continue;}
+   if(!spec.scalarProfile&&(!Number.isFinite(multiplier)||multiplier<0)){unavailable.push({ownerId:unit.id,skillId:String(spec.groupId),reason:'explicit combined outgoing/target mitigation multiplier required'});continue;}
    if(!Number.isFinite(interval)||interval<=0||!Number.isFinite(first)||first<0||!Number.isSafeInteger(targets)||targets<1)throw Error('Invalid skill schedule');
    const hits=first>duration?0:Math.floor((duration-first)/interval+1e-9)+1;
-   const perHit=stats.attackPower*Number(row.EffectParam)/100*(1+stats.critRate*(stats.critMultiplier-1))*multiplier;
-   rows.push({ownerId:unit.id,source:spec.source??String(spec.groupId),skillId:String(spec.groupId),element,encounterId:scenario.encounterId??'unspecified',hits:hits*targets,damage:hits*targets*perHit,dps:hits*targets*perHit/duration,basis:{skillRowId:row.Id,coefficientPercent:Number(row.EffectParam),intervalSeconds:interval,targets,effectiveStats:stats}});
+   let perHit;
+   if(spec.scalarProfile){
+    const input=spec.scalarProfile;
+    if(!Array.isArray(input.criticalOnlyPercentPoints))throw Error('Explicit critical-only conditional percentages required');
+    if(input.element!==element)throw Error('Scalar profile element must match the skill');
+    const run=(critical,conditionalPercentPoints)=>calculateVerified(mechanics,'damage.scalar-profile',[{...input,critical,conditionalPercentPoints}],scenario.buildHashes).value.damage;
+    const ordinary=run(false,input.conditionalPercentPoints),critical=run(true,[...input.conditionalPercentPoints,...(input.criticalOnlyPercentPoints??[])]);
+    perHit=ordinary*(1-stats.critRate)+critical*stats.critRate;
+   }else perHit=stats.attackPower*Number(row.EffectParam)/100*(1+stats.critRate*(stats.critMultiplier-1))*multiplier;
+   rows.push({ownerId:unit.id,source:spec.source??String(spec.groupId),skillId:String(spec.groupId),element,encounterId:scenario.encounterId??'unspecified',hits:hits*targets,damage:hits*targets*perHit,dps:hits*targets*perHit/duration,basis:{skillRowId:row.Id,coefficientPercent:Number(row.EffectParam),damageModel:spec.scalarProfile?'verified conditional scalar profile':'legacy combined multiplier assumption',scalarProfile:spec.scalarProfile,intervalSeconds:interval,targets,effectiveStats:stats}});
   }
  }
  return {model:'expected direct damage v1',duration,rows,totalDamage:rows.length?rows.reduce((n,r)=>n+r.damage,0):null,unavailable,provenance:{gameData:data.provenance,save:{file:save.file,sha256:save.sha256}},limitations:['Partial model: specialized skills, status stacks, summons, orange procs and mana scheduling require verified formulas.','Effective stats and target multipliers must be independently supplied; saved levels are not a damage formula.','Ideal scheduled outgoing damage; measured HP loss is capped by remaining HP, target availability and encounter mechanics.']};

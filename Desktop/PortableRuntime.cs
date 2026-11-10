@@ -48,6 +48,8 @@ namespace LoDMeter {
       window.StartPosition=FormStartPosition.Manual;window.Location=new Point(-32000,-32000);window.ShowInTaskbar=false;window.Show();window.timer.Stop();Application.DoEvents();
       window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"breakdown-preview.png"));
       window.effectGrouping.SelectedIndex=0;window.ExportReportPreview("Effects",Path.Combine(Path.GetDirectoryName(reportFile),"effects-preview.png"));
+      window.ExportReportPreview("Reconciliation",Path.Combine(Path.GetDirectoryName(reportFile),"reconciliation-preview.png"));
+      window.ExportReportPreview("Mechanics",Path.Combine(Path.GetDirectoryName(reportFile),"mechanics-preview.png"));
       window.ExportReportPreview("Boss & defense",Path.Combine(Path.GetDirectoryName(reportFile),"boss-preview.png"));
       window.compactToggle.Checked=true;window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"compact-preview.png"));
      }

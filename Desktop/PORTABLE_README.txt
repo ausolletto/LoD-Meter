@@ -1,4 +1,4 @@
-LoD Meter 0.5.0 - portable Windows x64 app
+LoD Meter 0.6.1 - portable Windows x64 app
 
 1. Extract the entire ZIP into a writable folder. Keep app/ and runtime/ beside the EXE.
 2. Double-click LoD Meter.exe. No terminal, npm, or separately installed Node is needed.
@@ -31,3 +31,8 @@ stat-layer reduction. Compact and Always on top provide a smaller floating view.
 To reuse an existing recordings/settings folder, launch with:
   "LoD Meter.exe" --data-dir "C:\path\to\existing\Data"
 The desktop shortcut can carry this argument when updating versions.
+
+0.6.1 adds verified non-hero Mechanics and poison Reconciliation views.
+The full held-back poison portion is separate from the small native share gap.
+Unknown ownership is not inferred from the last attacker or damage size.
+Historical recordings without proof keep their original classification.

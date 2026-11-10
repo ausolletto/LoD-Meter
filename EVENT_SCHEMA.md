@@ -65,3 +65,21 @@ layout are checked. Missing bindings leave defense unavailable. Existing capture
 without this event have `defense:null`; current save values are never backfilled.
 The combined field describes the general and boss stat layers, before other
 incoming-damage effects. Ranged/melee DR does not add another layer against bosses.
+
+### Verified poison credit shares
+
+An actual damage event for poison source `100007` may include `allocations: [{ownerId, amount}]` with `ownerId: null` on the parent and `poisonCredit.validated: true`. These are explicit game-reported shares paired with one measured HP-loss hit. Positive finite shares, numeric-string hero IDs, unique owners and a sum no greater than actual damage are required. The unallocated remainder stays unknown. Credits never increase total damage or create extra damage events. No rescaling is applied to fill gaps or repair floating-point excess. Per-unit hits count participation in the measured hit; a shared tick can involve several units, so summing per-unit hit counts is not a count of distinct combat hits. Historical events without allocations retain their original behavior.
+
+The first implementation only enriches previously unknown poison hits. Existing non-null owner assignments are left unchanged; shared ownership on those hits remains a separate accuracy investigation. Native instruction and caller checks disable this optional path when unsupported. Invalid/missing credits retain the original unknown event.
+
+### Non-hero mechanic credits (v0.6)
+
+A measured damage event with no hero owner may contain `mechanicAllocations: [{mechanicId, amount, verified: true, basis, evidence?}]`. Allowed IDs are `poison-mist-defense` (talent 146, poison buff 100007) and `lightning-barrier` (talent 130). Combined hero allocations and mechanic allocations must not exceed actual HP loss; every residual remains unknown. No additional damage event or kill credit is created.
+
+Snapshots expose `mechanics[]` with `ownerId: null`, `heroDamage`, `mechanicDamage`, and genuinely `unattributedDamage`. Hero `units[]` excludes mechanics. The internal aggregation key prefix `mechanic:` is reserved for non-hero bookkeeping and is never a hero ID. Poison evidence includes raw total, measured/native HP return, source contributions and the native binary32 share formula. Pre-existing or ambiguous stacks, missing metadata, exhausted provenance limits, mismatched native shares and numerical excess remain unknown. Historical events without mechanic evidence retain their accounting.
+
+### Poison reconciliation classification (v0.6.1)
+
+`poisonReconciliation` is diagnostic metadata on one existing measured poison damage event. It classifies the full unassigned HP-loss remainder when source provenance and native hero credits are verified but the component partition does not reconcile. It never creates a hero allocation or an accepted mechanic credit. Required fields include `amount` (exact unassigned remainder), `ownerId: null`, `sourceVerified: true`, `status: source-verified-amount-unreconciled`, cause, native candidate amount, partition difference, basis and evidence. Rejected candidates remain rejected.
+
+Snapshot `unattributedDamage` retains its legacy meaning: all unassigned damage. New `roundingResidualDamage` and `unknownOwnershipDamage` separate source-verified reconciliation holds from unknown ownership; their sum is the legacy unassigned total. `poisonReconciliation[]` provides per-cause damage, hits, DPS and signed native share differences. A large held-back component is not the tiny rounding difference. Existing hero/mechanic totals and unit accounting do not change. Legacy recordings without these evidence fields remain unknown.

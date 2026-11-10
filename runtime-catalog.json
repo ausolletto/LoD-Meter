@@ -17274,6 +17274,3453 @@
           "type": "System.Boolean"
         }
       ]
+    },
+    {
+      "namespace": "",
+      "name": "SkillGroup_TurretLaunch",
+      "methods": [
+        {
+          "rva": "0x865390",
+          "name": "Fire",
+          "parameters": [
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "worldPos",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "skillRow",
+              "type": "SkillConfigRow"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x865350",
+          "name": "Fire",
+          "parameters": [
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "worldPos",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "skillRow",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "trackedTarget",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x864e50",
+          "name": "Fire",
+          "parameters": [
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "worldPos",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "skillRow",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "useCannonTowerTrajectory",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "trackedTarget",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x865630",
+          "name": "GetFixedTargetPosLike100201",
+          "parameters": [
+            {
+              "name": "rawWorldPos",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "startPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "UnityEngine.Vector3"
+        },
+        {
+          "rva": "0x865910",
+          "name": "MapToGroundLike100201",
+          "parameters": [
+            {
+              "name": "clickWorldPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "UnityEngine.Vector3"
+        },
+        {
+          "rva": "0x8666c0",
+          "name": "TryGetBulletRowFromSkill",
+          "parameters": [
+            {
+              "name": "skillRow",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "bulletKey",
+              "type": "System.String&"
+            },
+            {
+              "name": "bulletSpeed",
+              "type": "System.Single&"
+            }
+          ],
+          "returns": "BulletConfigRow"
+        },
+        {
+          "rva": "0x865f90",
+          "name": "SpawnProjectile",
+          "parameters": [
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "bulletKey",
+              "type": "System.String"
+            },
+            {
+              "name": "startPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "Projectile2D"
+        },
+        {
+          "rva": "0x864090",
+          "name": "ApplyImpactAoeDamageAndBuff",
+          "parameters": [
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "cfg",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "centerWorld",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "impactFx",
+              "type": "UnityEngine.GameObject"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x864c30",
+          "name": "ApplySkillDamageWithElementTint",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            },
+            {
+              "name": "source",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "isCritical",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x865510",
+          "name": "GetDamageValueFromSkill",
+          "parameters": [
+            {
+              "name": "s",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x865bd0",
+          "name": "ParseDamageParam",
+          "parameters": [
+            {
+              "name": "param",
+              "type": "System.String"
+            },
+            {
+              "name": "unit",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x865ab0",
+          "name": "ParseChancePercent",
+          "parameters": [
+            {
+              "name": "rawValue",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8653d0",
+          "name": "GetBuffIdFromSkill",
+          "parameters": [
+            {
+              "name": "s",
+              "type": "SkillConfigRow"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0x8658b0",
+          "name": "IsDamageEffect",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x865800",
+          "name": "IsBuffEffect",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x866290",
+          "name": "TryDrawImpactRadiusCircle",
+          "parameters": [
+            {
+              "name": "impactFx",
+              "type": "UnityEngine.GameObject"
+            },
+            {
+              "name": "centerWorld",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "worldRadius",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x865d20",
+          "name": "SpawnFromPool",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.String"
+            },
+            {
+              "name": "pos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "UnityEngine.GameObject"
+        },
+        {
+          "rva": "0x864db0",
+          "name": "Co_RecycleAfter",
+          "parameters": [
+            {
+              "name": "key",
+              "type": "System.String"
+            },
+            {
+              "name": "go",
+              "type": "UnityEngine.GameObject"
+            },
+            {
+              "name": "delay",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Collections.IEnumerator"
+        },
+        {
+          "rva": "0x865450",
+          "name": "GetDamageMultiplierFromSkill",
+          "parameters": [
+            {
+              "name": "s",
+              "type": "SkillConfigRow"
+            }
+          ],
+          "returns": "System.Single"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "ImpactVfxKey",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "IceTowerFreezeBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "ImpactLife",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackGroundY",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "DebugCircleSegments",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "DebugLineWidth",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillAbsoluteZero86",
+      "methods": [
+        {
+          "rva": "0x91c090",
+          "name": "GetExecuteChance01",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x91c190",
+          "name": "TryExecuteOnIceAttack",
+          "parameters": [
+            {
+              "name": "attacker",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "ExecuteMarkVfxPoolKey",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackExecuteChance01",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "CaptainHeroStatBridge",
+      "methods": [
+        {
+          "rva": "0xb54cf0",
+          "name": "TryGetCaptain",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "captain",
+              "type": "CaptainController&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb54020",
+          "name": "GetCombatBuffPercentPoints",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "attr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xb541b0",
+          "name": "HasCombatBuff",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb54dc0",
+          "name": "TryGetUltimateCooldown",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "remain",
+              "type": "System.Single&"
+            },
+            {
+              "name": "duration",
+              "type": "System.Single&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb54970",
+          "name": "SetUltimateCooldownRemaining",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "remain",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb54320",
+          "name": "HorizontalRulerUnitsToWorld",
+          "parameters": [
+            {
+              "name": "rulerUnits",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xb53ce0",
+          "name": "EnsureStatSystem",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "HeroStatSystem"
+        },
+        {
+          "rva": "0xb54bc0",
+          "name": "SyncCaptainAttackInterval",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb546c0",
+          "name": "RefreshOwnerCombatState",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb52a30",
+          "name": "ApplyCaptainMaxHp",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "fillToFull",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb53610",
+          "name": "ApplyCaptainNormalAttack",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb533f0",
+          "name": "ApplyCaptainNormalAttackCore",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            },
+            {
+              "name": "refreshOwner",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb52190",
+          "name": "ApplyCaptainAreaNormalAttack",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "refreshedOwner",
+              "type": "HeroUnit&"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb52be0",
+          "name": "ApplyCaptainNormalAttackArea",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "primaryTarget",
+              "type": "IDamageable"
+            },
+            {
+              "name": "centerWorld",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "worldHalfWidth",
+              "type": "System.Single"
+            },
+            {
+              "name": "onTargetHit",
+              "type": "System.Action<IDamageable>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb53c50",
+          "name": "ApplyCaptainSkillHit",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            },
+            {
+              "name": "requireGroundTarget",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb52310",
+          "name": "ApplyCaptainAreaSkillHit",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "refreshedOwner",
+              "type": "HeroUnit&"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb53690",
+          "name": "ApplyCaptainSkillHitCore",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "targetMultiplier",
+              "type": "System.Single"
+            },
+            {
+              "name": "requireGroundTarget",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "refreshOwner",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb52490",
+          "name": "ApplyCaptainFixedSkillDamage",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            },
+            {
+              "name": "tint",
+              "type": "UnityEngine.Color"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb54840",
+          "name": "ResolveOwnerElement",
+          "parameters": [
+            {
+              "name": "hero",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0xb526c0",
+          "name": "ApplyCaptainHorizontalSkillAoE",
+          "parameters": [
+            {
+              "name": "captain",
+              "type": "CaptainController"
+            },
+            {
+              "name": "cfg",
+              "type": "SkillConfigRow"
+            },
+            {
+              "name": "centerWorld",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "worldRadius",
+              "type": "System.Single"
+            },
+            {
+              "name": "perTargetDamageMultiplier",
+              "type": "System.Func<IDamageable,System.Single>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xb544d0",
+          "name": "IsCaptainAttackableTarget",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb53e00",
+          "name": "ExtractDamagePercentPoints",
+          "parameters": [
+            {
+              "name": "cfg",
+              "type": "SkillConfigRow"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xb54610",
+          "name": "IsDamageEffect",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb55060",
+          "name": "TryParseFirstFloatToken",
+          "parameters": [
+            {
+              "name": "raw",
+              "type": "System.String"
+            },
+            {
+              "name": "value",
+              "type": "System.Single&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb546a0",
+          "name": "IsInHorizontalRange",
+          "parameters": [
+            {
+              "name": "center",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "targetPos",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "worldRadius",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xb551f0",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "RefreshOwnerProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "CaptainController",
+      "methods": [
+        {
+          "rva": "0x7822f0",
+          "name": "get_NormalAttackDamageMultiplier",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa08c90",
+          "name": "FireAdditionalNormalAttack",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "multiplier",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa09150",
+          "name": "FireAdditionalNormalVolleys",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "count",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Collections.IEnumerator"
+        },
+        {
+          "rva": "0xa0ead0",
+          "name": "get_HasFixedUltimateCooldown",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0bc90",
+          "name": "ScaleUltimateCooldownSeconds",
+          "parameters": [
+            {
+              "name": "seconds",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa0b720",
+          "name": "PrepareUltimateCast",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x4ce960",
+          "name": "get_IsPassiveUltimateRequested",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x61d640",
+          "name": "set_IsPassiveUltimateRequested",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0eb70",
+          "name": "get_IsActionMuted",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0ebd0",
+          "name": "get_IsSkillCastBlocked",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0a970",
+          "name": "NotifyUltimateReleased",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0ca40",
+          "name": "TryCastUltimateFromPassive",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x52a0f0",
+          "name": "get_NormalAttackSequence",
+          "parameters": [],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0xa0ec30",
+          "name": "get_NormalAttackPlaybackSpeed",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa09ef0",
+          "name": "IsCurrentNormalAttackSequence",
+          "parameters": [
+            {
+              "name": "sequence",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0c0a0",
+          "name": "TickCaptainActionLock",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0bae0",
+          "name": "ResetCaptainAttackCadence",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0d960",
+          "name": "TryTickCaptainAttackCadence",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa08910",
+          "name": "CombatAttackCadence.ISource.get_CanContinueAttack",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa08200",
+          "name": "CombatAttackCadence.ISource.BeginAttackCycle",
+          "parameters": [
+            {
+              "name": "cycle",
+              "type": "CombatAttackCadence.Cycle&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa085a0",
+          "name": "CombatAttackCadence.ISource.DispatchAttackEvent",
+          "parameters": [
+            {
+              "name": "evt",
+              "type": "CombatAttackCadence.Event&"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa085f0",
+          "name": "CombatAttackCadence.ISource.EndAttackCycle",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0ebc0",
+          "name": "get_IsAnimActionLocked",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x5a0330",
+          "name": "get_LockedTarget",
+          "parameters": [],
+          "returns": "IDamageable"
+        },
+        {
+          "rva": "0xa0eac0",
+          "name": "get_FacingSign",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa0cdb0",
+          "name": "TryGetHoverBounds",
+          "parameters": [
+            {
+              "name": "bounds",
+              "type": "UnityEngine.Bounds&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x5545f0",
+          "name": "GetAtkPower",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x5546c0",
+          "name": "GetActualAttackRange",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa091f0",
+          "name": "GetAttackStartRange",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa09800",
+          "name": "GetUltimateCooldownFill01",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa0d0a0",
+          "name": "TryGetUltimateCooldownTiming",
+          "parameters": [
+            {
+              "name": "remainSeconds",
+              "type": "System.Single&"
+            },
+            {
+              "name": "durationSeconds",
+              "type": "System.Single&"
+            },
+            {
+              "name": "includeReady",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0ec20",
+          "name": "get_LastAttackTargetTr",
+          "parameters": [],
+          "returns": "UnityEngine.Transform"
+        },
+        {
+          "rva": "0xa0b440",
+          "name": "PlayActionAnim",
+          "parameters": [
+            {
+              "name": "clipName",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0ba70",
+          "name": "ResetAttackCooldownAfterAction",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0b340",
+          "name": "OnEnable",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0aed0",
+          "name": "OnCaptainBuffStatChanged",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "runtime",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "attr",
+              "type": "System.String"
+            },
+            {
+              "name": "modType",
+              "type": "System.String"
+            },
+            {
+              "name": "scaledValue",
+              "type": "System.Single"
+            },
+            {
+              "name": "totalStacks",
+              "type": "System.Int32"
+            },
+            {
+              "name": "phase",
+              "type": "BuffReceiver.StatChangePhase"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0afc0",
+          "name": "OnCaptainStatsRefresh",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa09a60",
+          "name": "Init",
+          "parameters": [
+            {
+              "name": "atk",
+              "type": "System.Single"
+            },
+            {
+              "name": "owner",
+              "type": "HeroUnit"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0bfc0",
+          "name": "SyncCombatStatsFromOwner",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0c2b0",
+          "name": "TickCaptainSkill",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0e410",
+          "name": "Update",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0e280",
+          "name": "UpdateWorldDistancePerRulerUnit",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0dc80",
+          "name": "UpdateActualAttackRange",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa089d0",
+          "name": "CreateAttackRangeLineRenderer",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0dd30",
+          "name": "UpdateAttackRangeLine",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa09360",
+          "name": "GetDiscoverRangePercent",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa09450",
+          "name": "GetSelfTargetSticky",
+          "parameters": [],
+          "returns": "IDamageable"
+        },
+        {
+          "rva": "0xa0a320",
+          "name": "MoveTowardsTarget",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0d340",
+          "name": "TryGetYBounds",
+          "parameters": [
+            {
+              "name": "yMin",
+              "type": "System.Single&"
+            },
+            {
+              "name": "yMax",
+              "type": "System.Single&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa08180",
+          "name": "ClampToYBounds",
+          "parameters": [
+            {
+              "name": "p",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "UnityEngine.Vector3"
+        },
+        {
+          "rva": "0xa07fb0",
+          "name": "ClampToMoveBounds",
+          "parameters": [
+            {
+              "name": "worldPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "UnityEngine.Vector3"
+        },
+        {
+          "rva": "0xa07f10",
+          "name": "ClampSelfToMoveBounds",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa09440",
+          "name": "GetHorizontalDistance",
+          "parameters": [
+            {
+              "name": "from",
+              "type": "UnityEngine.Vector3"
+            },
+            {
+              "name": "to",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0xa0a0d0",
+          "name": "IsTargetInDiscoverRulerRange",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa0c770",
+          "name": "TryAttack",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0c540",
+          "name": "TryAttackWithoutMoving",
+          "parameters": [
+            {
+              "name": "t",
+              "type": "IDamageable"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa07c30",
+          "name": "ArmPendingAttackDamage",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "IDamageable"
+            },
+            {
+              "name": "timeoutSeconds",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0d920",
+          "name": "TryResolvePendingAttackDamageByTimeout",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0ae80",
+          "name": "OnCaptainAttackHitFrameEvent",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa09f40",
+          "name": "IsHardControlled",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0xa07530",
+          "name": "ApplyPendingAttackDamage",
+          "parameters": [
+            {
+              "name": "requireRangeCheck",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa08c00",
+          "name": "FaceTo",
+          "parameters": [
+            {
+              "name": "worldTargetPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0bcc0",
+          "name": "SetFacingSign",
+          "parameters": [
+            {
+              "name": "sign",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0d850",
+          "name": "TryPlayAnim",
+          "parameters": [
+            {
+              "name": "clipName",
+              "type": "System.String"
+            },
+            {
+              "name": "restartIfSame",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0b8b0",
+          "name": "ReleaseAnim",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0ab70",
+          "name": "OnAnimFrameEvent",
+          "parameters": [
+            {
+              "name": "eventId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa074b0",
+          "name": "AnimEvent_PlayAttackVfx",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa074f0",
+          "name": "AnimEvent_PlayAttackVfx",
+          "parameters": [
+            {
+              "name": "ev",
+              "type": "UnityEngine.AnimationEvent"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0d530",
+          "name": "TryLoadAnimByHeroId",
+          "parameters": [
+            {
+              "name": "heroId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0b030",
+          "name": "OnDestroy",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0b120",
+          "name": "OnDisable",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0xa0e940",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 32,
+          "name": "_normalCadence",
+          "type": "CombatAttackCadence"
+        },
+        {
+          "offset": 40,
+          "name": "_normalCadenceClips",
+          "type": "System.Collections.Generic.Dictionary<SpriteAnimSet.Clip,CombatAttackCadence.Clip>"
+        },
+        {
+          "offset": 48,
+          "name": "_normalCadencePlayer",
+          "type": "SpriteAnimPlayer"
+        },
+        {
+          "offset": 56,
+          "name": "_normalAttackSequence",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 60,
+          "name": "_ultimateReleaseNotified",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 61,
+          "name": "_passiveSkillAction",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 64,
+          "name": "_additionalNormalAttackMultiplier",
+          "type": "System.Single"
+        },
+        {
+          "offset": 68,
+          "name": "_sharedUltimateCooldownFactor",
+          "type": "System.Single"
+        },
+        {
+          "offset": 72,
+          "name": "<IsPassiveUltimateRequested>k__BackingField",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 80,
+          "name": "ultimateCdBar",
+          "type": "HealthBarSprite"
+        },
+        {
+          "offset": 88,
+          "name": "heroSpriteRoot",
+          "type": "UnityEngine.Transform"
+        },
+        {
+          "offset": 96,
+          "name": "animKeySuffix",
+          "type": "System.String"
+        },
+        {
+          "offset": 104,
+          "name": "animKeyOverride",
+          "type": "System.String"
+        },
+        {
+          "offset": 112,
+          "name": "animParent",
+          "type": "UnityEngine.Transform"
+        },
+        {
+          "offset": 120,
+          "name": "verboseAnimLog",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 128,
+          "name": "_animHandle",
+          "type": "System.Nullable<UnityEngine.ResourceManagement.AsyncOperations.AsyncOperationHandle<UnityEngine.GameObject>>"
+        },
+        {
+          "offset": 160,
+          "name": "_animGo",
+          "type": "UnityEngine.GameObject"
+        },
+        {
+          "offset": 168,
+          "name": "_animPlayer",
+          "type": "SpriteAnimPlayer"
+        },
+        {
+          "offset": 176,
+          "name": "_animBridge",
+          "type": "InstancedSpriteAnimatorBridge"
+        },
+        {
+          "offset": 184,
+          "name": "_hoverBody",
+          "type": "UnityEngine.SpriteRenderer"
+        },
+        {
+          "offset": 192,
+          "name": "_facingSign",
+          "type": "System.Single"
+        },
+        {
+          "offset": 200,
+          "name": "_buffReceiver",
+          "type": "BuffReceiver"
+        },
+        {
+          "offset": 208,
+          "name": "_hardControlAnimPaused",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 216,
+          "name": "_lockedTarget",
+          "type": "IDamageable"
+        },
+        {
+          "offset": 224,
+          "name": "moveSpeedInRulerUnits",
+          "type": "System.Single"
+        },
+        {
+          "offset": 228,
+          "name": "attackRangeInRulerUnits",
+          "type": "System.Single"
+        },
+        {
+          "offset": 232,
+          "name": "atkCD",
+          "type": "System.Single"
+        },
+        {
+          "offset": 236,
+          "name": "showAttackRangeInGameView",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 240,
+          "name": "attackRangeColor",
+          "type": "UnityEngine.Color"
+        },
+        {
+          "offset": 256,
+          "name": "attackRangeLineWidth",
+          "type": "System.Single"
+        },
+        {
+          "offset": 260,
+          "name": "attackRangeEdgeCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 264,
+          "name": "atkPower",
+          "type": "System.Single"
+        },
+        {
+          "offset": 268,
+          "name": "timer",
+          "type": "System.Single"
+        },
+        {
+          "offset": 272,
+          "name": "_worldDistancePerRulerUnit",
+          "type": "System.Single"
+        },
+        {
+          "offset": 276,
+          "name": "_actualAttackRange",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "MeleeAttackStartRangeInRulerUnits",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "MoveMinRuler",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "MoveMaxRuler",
+          "type": "System.Single"
+        },
+        {
+          "offset": 280,
+          "name": "_asSummon",
+          "type": "SummonUnit"
+        },
+        {
+          "offset": 288,
+          "name": "_attackRangeLine",
+          "type": "UnityEngine.LineRenderer"
+        },
+        {
+          "offset": 296,
+          "name": "_isRangeLineCreated",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 304,
+          "name": "ownerHero",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 312,
+          "name": "flipTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 320,
+          "name": "_flipRoutine",
+          "type": "UnityEngine.Coroutine"
+        },
+        {
+          "offset": 328,
+          "name": "_animActionLock",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 332,
+          "name": "_animActionLockTimer",
+          "type": "System.Single"
+        },
+        {
+          "offset": 336,
+          "name": "_animActionLockClip",
+          "type": "System.String"
+        },
+        {
+          "offset": 344,
+          "name": "_lastAttackTargetTr",
+          "type": "UnityEngine.Transform"
+        },
+        {
+          "offset": 352,
+          "name": "_pendingAttackDamageTarget",
+          "type": "IDamageable"
+        },
+        {
+          "offset": 360,
+          "name": "_pendingAttackImpactPosition",
+          "type": "UnityEngine.Vector3"
+        },
+        {
+          "offset": 372,
+          "name": "_pendingAttackTargetSpawnSerial",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 376,
+          "name": "_pendingAttackDamageExpireAt",
+          "type": "System.Single"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillLightningBarrier130",
+      "methods": [
+        {
+          "rva": "0x92dfd0",
+          "name": "GetReflectChance01",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x92e0d0",
+          "name": "GetReflectDamageRatio",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x92e8c0",
+          "name": "TryReflectRangedHitToAttacker",
+          "parameters": [
+            {
+              "name": "attackerEnemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "dealtDamageToCastle",
+              "type": "System.Single"
+            },
+            {
+              "name": "shieldHitWorldPos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x92e3f0",
+          "name": "TickPersistentShieldFx",
+          "parameters": [
+            {
+              "name": "castle",
+              "type": "CastleBase"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x92e1b0",
+          "name": "SpawnImpactFx",
+          "parameters": [
+            {
+              "name": "pos",
+              "type": "UnityEngine.Vector3"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackReflectChance01",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackReflectRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "s_shieldFx",
+          "type": "UnityEngine.GameObject"
+        },
+        {
+          "offset": 8,
+          "name": "s_shieldFxLoading",
+          "type": "System.Boolean"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "BuffReceiver",
+      "methods": [
+        {
+          "rva": "0x8c87d0",
+          "name": "CountEnemiesWithBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "requireEnemy",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x8cbd90",
+          "name": "InvalidateEnemyBuffFieldCounts",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cbcc0",
+          "name": "InvalidateEnemyBuffFieldCount",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d0820",
+          "name": "ResetEnemyBuffFieldCounts",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d3300",
+          "name": "add_BuffStatChanged",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32,BuffReceiver.StatChangePhase>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d3520",
+          "name": "remove_BuffStatChanged",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32,BuffReceiver.StatChangePhase>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d3410",
+          "name": "add_BuffTriggered",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d3630",
+          "name": "remove_BuffTriggered",
+          "parameters": [
+            {
+              "name": "value",
+              "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce140",
+          "name": "RaiseBuffTriggeredDotDamage",
+          "parameters": [
+            {
+              "name": "rt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "damage",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cffd0",
+          "name": "RemoveBuffIdAllLayers",
+          "parameters": [
+            {
+              "name": "list",
+              "type": "System.Collections.Generic.List<BuffReceiver.BuffRuntime>"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d06e0",
+          "name": "RemoveExpiredBuffLayers",
+          "parameters": [
+            {
+              "name": "list",
+              "type": "System.Collections.Generic.List<BuffReceiver.BuffRuntime>"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "now",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8070",
+          "name": "Awake",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cfd10",
+          "name": "RefreshCachedHostComponents",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d0fc0",
+          "name": "SetSelfType",
+          "parameters": [
+            {
+              "name": "newType",
+              "type": "BuffReceiver.SelfType"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ccfb0",
+          "name": "NeedManagerTick",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cb8f0",
+          "name": "HasAnyBuffRuntime",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8d1ef0",
+          "name": "TryReduceBuffDuration",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "seconds",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cbaa0",
+          "name": "HasAnyFxRuntime",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8ce090",
+          "name": "PrepareForPoolRecycle",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cf420",
+          "name": "RecyclePersistentFxForDeath",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cf440",
+          "name": "RecyclePersistentFxForOwnerReuse",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce5c0",
+          "name": "RecycleAllPersistentFx",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d18e0",
+          "name": "TrackPersistentFx",
+          "parameters": [
+            {
+              "name": "instance",
+              "type": "UnityEngine.GameObject"
+            },
+            {
+              "name": "fxKey",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d2ce0",
+          "name": "UntrackPersistentFx",
+          "parameters": [
+            {
+              "name": "instance",
+              "type": "UnityEngine.GameObject"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8af0",
+          "name": "DetachRecycledPersistentFx",
+          "parameters": [
+            {
+              "name": "instance",
+              "type": "UnityEngine.GameObject"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce9a0",
+          "name": "RecyclePersistentFxAtBattleEnd",
+          "parameters": [
+            {
+              "name": "fxKey",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cf6c0",
+          "name": "RecycleTrackedPersistentFxForOwner",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ca100",
+          "name": "FlushDeferredClears",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d0c90",
+          "name": "ScheduleDeferredClearAllBuffs",
+          "parameters": [
+            {
+              "name": "br",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cd5e0",
+          "name": "OnEnable",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cd2b0",
+          "name": "OnDisable",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce250",
+          "name": "ReapplyActiveGlobalBuffs",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cdc40",
+          "name": "OnGlobalBuffAdded",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "mask",
+              "type": "BuffEventHandeler.BuffTargetMask"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cddf0",
+          "name": "OnGlobalBuffRemoved",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "mask",
+              "type": "BuffEventHandeler.BuffTargetMask"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c7a50",
+          "name": "ApplyGlobalBuffEntry",
+          "parameters": [
+            {
+              "name": "entry",
+              "type": "GlobalBuffRegistry.GlobalBuffEntry"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cbef0",
+          "name": "IsMaskMatchMe",
+          "parameters": [
+            {
+              "name": "mask",
+              "type": "BuffEventHandeler.BuffTargetMask"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cbf40",
+          "name": "ManagerTick",
+          "parameters": [
+            {
+              "name": "now",
+              "type": "System.Single"
+            },
+            {
+              "name": "inWave",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "clearAllWhenNotInWave",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d1a30",
+          "name": "TransferAllTo",
+          "parameters": [
+            {
+              "name": "target",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c7390",
+          "name": "AddBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8080",
+          "name": "ClearAllBuffs",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cbbf0",
+          "name": "HasBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cb940",
+          "name": "HasAnyBuff",
+          "parameters": [
+            {
+              "name": "first",
+              "type": "System.String"
+            },
+            {
+              "name": "second",
+              "type": "System.String"
+            },
+            {
+              "name": "third",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cbaf0",
+          "name": "HasBuffWithTag",
+          "parameters": [
+            {
+              "name": "buffTag",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8cb740",
+          "name": "GetStackCount",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x8d0940",
+          "name": "RetainBuffStacks",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "remaining",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ca8b0",
+          "name": "GetMaxExpireTime",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8d1db0",
+          "name": "TryGetSoonestExpiringLayer",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "layer",
+              "type": "BuffReceiver.BuffRuntime&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8ca810",
+          "name": "GetLayerConfiguredDuration",
+          "parameters": [
+            {
+              "name": "rt",
+              "type": "BuffReceiver.BuffRuntime"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8c86a0",
+          "name": "ComputeLayerExpireDecayFill01",
+          "parameters": [
+            {
+              "name": "rt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "now",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8ca030",
+          "name": "FindLatestRuntime",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "BuffReceiver.BuffRuntime"
+        },
+        {
+          "rva": "0x8d1d20",
+          "name": "TryGetLatestBuffApplier",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit&"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single&"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8ce040",
+          "name": "ParseStackType",
+          "parameters": [
+            {
+              "name": "stackTypeStr",
+              "type": "System.String"
+            },
+            {
+              "name": "fallback",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x8cb800",
+          "name": "GetStackType",
+          "parameters": [
+            {
+              "name": "rt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "fallback",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Int32"
+        },
+        {
+          "rva": "0x8cfc30",
+          "name": "RefreshAllExpireTimes",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "newExpireTime",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d0ef0",
+          "name": "SetNextTriggerTimeForAllStacks",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "nextTriggerTime",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8de0",
+          "name": "EnsureGroupTriggerTimer",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "interval",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d0860",
+          "name": "ResolveGroupTriggerTime",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "interval",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8cfeb0",
+          "name": "RefreshGroupLifetime",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "expireTime",
+              "type": "System.Single"
+            },
+            {
+              "name": "interval",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "BuffReceiver.BuffRuntime"
+        },
+        {
+          "rva": "0x8c73e0",
+          "name": "AddCarryBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c7290",
+          "name": "AddBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c72e0",
+          "name": "AddBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            },
+            {
+              "name": "durationOverrideSeconds",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c7330",
+          "name": "AddBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            },
+            {
+              "name": "durationOverrideSeconds",
+              "type": "System.Single"
+            },
+            {
+              "name": "runtimeRow",
+              "type": "BuffConfigRow"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c6120",
+          "name": "AddBuffInternal",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "recursionGuard",
+              "type": "System.Collections.Generic.HashSet<System.String>"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            },
+            {
+              "name": "durationOverrideSeconds",
+              "type": "System.Single"
+            },
+            {
+              "name": "runtimeRow",
+              "type": "BuffConfigRow"
+            },
+            {
+              "name": "applyTimeExtension",
+              "type": "System.Boolean"
+            },
+            {
+              "name": "gemSource",
+              "type": "SupportGemStatSource"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d2110",
+          "name": "TryRefreshEnemyControlStateImmediate",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d2260",
+          "name": "TryResumeEnemyLocomotionAfterColdChange",
+          "parameters": [
+            {
+              "name": "receiver",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x4458b0",
+          "name": "TracePoisonBuff",
+          "parameters": [
+            {
+              "name": "stage",
+              "type": "System.String"
+            },
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "sourceHero",
+              "type": "HeroUnit"
+            },
+            {
+              "name": "sourceAtk",
+              "type": "System.Single"
+            },
+            {
+              "name": "target",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d00d0",
+          "name": "RemoveBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d00e0",
+          "name": "RemoveBuff",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "applyEndBuff",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8520",
+          "name": "ComputeDoTDamageForOnePoisonTick",
+          "parameters": [
+            {
+              "name": "poisonBuffId",
+              "type": "System.String"
+            },
+            {
+              "name": "stacksUsed",
+              "type": "System.Int32&"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8ca360",
+          "name": "FormatScaledValuesByAttr",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "valueCsv",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "rva": "0x8ca260",
+          "name": "ForEachEffect",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "modType",
+              "type": "System.String"
+            },
+            {
+              "name": "valueCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "onEach",
+              "type": "System.Action<System.String,System.String,System.Single>"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cab50",
+          "name": "GetParsedEffects",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "valueCsv",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.ValueTuple<System.String,System.Single>[]"
+        },
+        {
+          "rva": "0x8d0c00",
+          "name": "ScaleRawValueByAttr",
+          "parameters": [
+            {
+              "name": "attr",
+              "type": "System.String"
+            },
+            {
+              "name": "raw",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8d0b40",
+          "name": "ScaleConfiguredRawValue",
+          "parameters": [
+            {
+              "name": "attr",
+              "type": "System.String"
+            },
+            {
+              "name": "raw",
+              "type": "System.Single"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8cb8b0",
+          "name": "GetTotalPercentPoints",
+          "parameters": [
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8cb8d0",
+          "name": "GetTotalPercentPoints",
+          "parameters": [
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            },
+            {
+              "name": "additional",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8c8500",
+          "name": "CollectPercentPointSources",
+          "parameters": [
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            },
+            {
+              "name": "rows",
+              "type": "System.Collections.Generic.List<HeroStatExplainRow>"
+            },
+            {
+              "name": "additional",
+              "type": "BuffReceiver"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cb030",
+          "name": "GetPercentPointsWithSources",
+          "parameters": [
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            },
+            {
+              "name": "additional",
+              "type": "BuffReceiver"
+            },
+            {
+              "name": "rows",
+              "type": "System.Collections.Generic.List<HeroStatExplainRow>"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8c7c20",
+          "name": "AttrCsvContains",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8c9fa0",
+          "name": "ExtractScaledSingleLayerFromRow",
+          "parameters": [
+            {
+              "name": "row",
+              "type": "BuffConfigRow"
+            },
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8c9d40",
+          "name": "ExtractScaledSingleLayerFromCsv",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "valueCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8cde50",
+          "name": "ParseScaledSingleLayerFromCsv",
+          "parameters": [
+            {
+              "name": "attrCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "valueCsv",
+              "type": "System.String"
+            },
+            {
+              "name": "targetAttr",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x8cd040",
+          "name": "NotifyStatChangedForBuffId",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            },
+            {
+              "name": "anyRt",
+              "type": "BuffReceiver.BuffRuntime"
+            },
+            {
+              "name": "phase",
+              "type": "BuffReceiver.StatChangePhase"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d1bd0",
+          "name": "TryApplyEndBuff",
+          "parameters": [
+            {
+              "name": "endedBuffId",
+              "type": "System.String"
+            },
+            {
+              "name": "rep",
+              "type": "BuffReceiver.BuffRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8e60",
+          "name": "EnsurePersistentFx",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d1360",
+          "name": "ShouldSuppressPersistentFxForCaptainSlot",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8d29c0",
+          "name": "TrySpawnFxNow",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d2340",
+          "name": "TrySpawnFxImmediate",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cbe50",
+          "name": "IsCurrentPersistentFx",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8c7630",
+          "name": "ApplyBuffPersistentFxSortPivot",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce740",
+          "name": "RecycleFx",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c8e20",
+          "name": "EnsureHardControlClickFx",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ce990",
+          "name": "RecycleHardControlClickFx",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c9840",
+          "name": "EnsureStunClickFx",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8cf460",
+          "name": "RecycleStunClickFx",
+          "parameters": [
+            {
+              "name": "force",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d12c0",
+          "name": "ShouldKeepHardControlClickFx",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "rva": "0x8d1440",
+          "name": "SyncFxFollowTransform",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8c7790",
+          "name": "ApplyFollowTargetBuffFxScale",
+          "parameters": [
+            {
+              "name": "fx",
+              "type": "BuffReceiver.FxRuntime"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d1850",
+          "name": "Tick",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d1830",
+          "name": "Tick",
+          "parameters": [
+            {
+              "name": "now",
+              "type": "System.Single"
+            },
+            {
+              "name": "inWave",
+              "type": "System.Boolean"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8ca990",
+          "name": "GetOwnerFollowTransform",
+          "parameters": [],
+          "returns": "UnityEngine.Transform"
+        },
+        {
+          "rva": "0x8d3130",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "rva": "0x8d2da0",
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "AddProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        },
+        {
+          "offset": 8,
+          "name": "RowProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        },
+        {
+          "offset": 16,
+          "name": "PersistentFxProfile",
+          "type": "Unity.Profiling.ProfilerMarker"
+        },
+        {
+          "offset": 32,
+          "name": "myType",
+          "type": "BuffReceiver.SelfType"
+        },
+        {
+          "offset": 36,
+          "name": "carrierOnly",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 40,
+          "name": "buffList",
+          "type": "System.Collections.Generic.List<BuffReceiver.BuffRuntime>"
+        },
+        {
+          "offset": 48,
+          "name": "ControlRecovery",
+          "type": "HardCrowdControlRuntime.RecoveryWindows"
+        },
+        {
+          "offset": 64,
+          "name": "_enemy",
+          "type": "SimpleEnemy"
+        },
+        {
+          "offset": 72,
+          "name": "_hero",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 80,
+          "name": "_castle",
+          "type": "CastleBase"
+        },
+        {
+          "offset": 88,
+          "name": "_captain",
+          "type": "CaptainController"
+        },
+        {
+          "offset": 24,
+          "name": "BuffStatChanged",
+          "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32,BuffReceiver.StatChangePhase>"
+        },
+        {
+          "offset": 32,
+          "name": "BuffTriggered",
+          "type": "System.Action<BuffReceiver,BuffReceiver.BuffRuntime,System.String,System.String,System.Single,System.Int32>"
+        },
+        {
+          "offset": 96,
+          "name": "_fxMap",
+          "type": "System.Collections.Generic.Dictionary<System.String,BuffReceiver.FxRuntime>"
+        },
+        {
+          "offset": 40,
+          "name": "s_persistentFxBindings",
+          "type": "System.Collections.Generic.Dictionary<UnityEngine.GameObject,BuffReceiver.PersistentFxBinding>"
+        },
+        {
+          "offset": 48,
+          "name": "s_orphanPersistentFxScratch",
+          "type": "System.Collections.Generic.List<UnityEngine.GameObject>"
+        },
+        {
+          "offset": 0,
+          "name": "FrozenBuffIdNoPersistentFx",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "PyromaniacTurretFxHeightOffset",
+          "type": "System.Single"
+        },
+        {
+          "offset": 104,
+          "name": "_persistentFxGeneration",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 108,
+          "name": "_persistentFxSuppressed",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 112,
+          "name": "_nextTriggerTimeByBuffId",
+          "type": "System.Collections.Generic.Dictionary<System.String,System.Single>"
+        },
+        {
+          "offset": 0,
+          "name": "StunClickFxKey",
+          "type": "System.String"
+        },
+        {
+          "offset": 120,
+          "name": "_stunClickFxInstance",
+          "type": "UnityEngine.GameObject"
+        },
+        {
+          "offset": 128,
+          "name": "_tmpExpiredRep",
+          "type": "System.Collections.Generic.Dictionary<System.String,BuffReceiver.BuffRuntime>"
+        },
+        {
+          "offset": 136,
+          "name": "_tmpProcessedIds",
+          "type": "System.Collections.Generic.HashSet<System.String>"
+        },
+        {
+          "offset": 144,
+          "name": "_tmpClearBuffIds",
+          "type": "System.Collections.Generic.HashSet<System.String>"
+        },
+        {
+          "offset": 152,
+          "name": "_buffsClearedBeforeDisable",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 56,
+          "name": "s_deferredClears",
+          "type": "System.Collections.Generic.List<BuffReceiver>"
+        },
+        {
+          "offset": 64,
+          "name": "EnablePoisonTrace",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 0,
+          "name": "EffectCsvCacheLimit",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 72,
+          "name": "ScaledCsvCache",
+          "type": "System.Collections.Generic.Dictionary<System.ValueTuple<System.String,System.String>,System.String>"
+        },
+        {
+          "offset": 80,
+          "name": "EffectCsvCache",
+          "type": "System.Collections.Generic.Dictionary<System.ValueTuple<System.String,System.String>,System.ValueTuple<System.String,System.Single>[]>"
+        },
+        {
+          "offset": 0,
+          "name": "PercentCsvCacheLimit",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 88,
+          "name": "PercentCsvCache",
+          "type": "System.Collections.Generic.Dictionary<System.ValueTuple<System.String,System.String,System.String>,System.Single>"
+        },
+        {
+          "offset": 96,
+          "name": "ActiveReceivers",
+          "type": "System.Collections.Generic.HashSet<BuffReceiver>"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "BuffRuntime",
+      "methods": [
+        {
+          "rva": "0xa05dd0",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "buffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 24,
+          "name": "srcRow",
+          "type": "BuffConfigRow"
+        },
+        {
+          "offset": 32,
+          "name": "snapshot",
+          "type": "Buff.BuffConfigView"
+        },
+        {
+          "offset": 40,
+          "name": "expireTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 44,
+          "name": "durationAtApplication",
+          "type": "System.Single"
+        },
+        {
+          "offset": 48,
+          "name": "sourceHero",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 56,
+          "name": "gemSource",
+          "type": "SupportGemStatSource"
+        },
+        {
+          "offset": 72,
+          "name": "sourceAtk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 76,
+          "name": "sourceIsSummon",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 80,
+          "name": "sourceSummon",
+          "type": "UnityEngine.Component"
+        },
+        {
+          "offset": 88,
+          "name": "nextTriggerTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 92,
+          "name": "fxLocalOffset",
+          "type": "UnityEngine.Vector3"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "TalentSkillPoisonMistDefense146",
+      "methods": [
+        {
+          "rva": "0x940150",
+          "name": "GetHpThresholdRatio",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x940250",
+          "name": "GetProcChance01",
+          "parameters": [],
+          "returns": "System.Single"
+        },
+        {
+          "rva": "0x940350",
+          "name": "TryProcOnEnemyTick",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "NodeId",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackHpThresholdRatio",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "FallbackProcChance01",
+          "type": "System.Single"
+        }
+      ]
     }
   ],
   "warning": "Names and signatures are not proof of damage semantics or kill/reward ownership."

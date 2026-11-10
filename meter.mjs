@@ -1,4 +1,4 @@
-import {Meter as OriginalMeter} from './engine-base.mjs';
+import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
 import {damageReports,procReports,controlReports} from './reporting.mjs';
 
 export function validateEvent(e) {
@@ -6,6 +6,20 @@ export function validateEvent(e) {
  if(!['damage','buff_attribution','death','proc','recovery','reward','capability','loss','pause','encounter','vitals','control','defense'].includes(e.kind)) throw Error('Unknown event kind');
  if(['damage','buff_attribution','recovery','reward'].includes(e.kind)&&(!Number.isFinite(e.amount)||e.amount<0))throw Error('Invalid amount');
  if(e.kind==='damage'&&e.actual!==true)throw Error('Damage must be actual HP loss, not requested damage');
+ if(e.allocations!==undefined){
+  if(e.kind!=='damage'||e.ownerId||e.source!=='100007'||e.poisonCredit?.validated!==true||!Array.isArray(e.allocations)||!e.allocations.length||e.allocations.length>64)throw Error('Invalid poison allocations');
+  let sum=0;const owners=new Set();for(const a of e.allocations){if(!a||typeof a.ownerId!=='string'||!/^\d+$/.test(a.ownerId||'')||!Number.isFinite(a.amount)||a.amount<=0||owners.has(a.ownerId))throw Error('Invalid poison credit');sum+=a.amount;owners.add(a.ownerId);}if(sum>e.amount)throw Error('Poison credits exceed actual HP loss');
+ }
+ if(e.mechanicAllocations!==undefined){
+  if(e.kind!=='damage'||e.ownerId||!Array.isArray(e.mechanicAllocations)||!e.mechanicAllocations.length||e.mechanicAllocations.length>2)throw Error('Invalid mechanic allocations');
+  const ids=new Set();let sum=(e.allocations||[]).reduce((n,a)=>n+a.amount,0);for(const a of e.mechanicAllocations){if(!a||!['poison-mist-defense','lightning-barrier'].includes(a.mechanicId)||a.verified!==true||typeof a.basis!=='string'||!a.basis||!Number.isFinite(a.amount)||a.amount<=0||ids.has(a.mechanicId))throw Error('Invalid mechanic credit');if(a.mechanicId==='poison-mist-defense'&&(e.source!=='100007'||e.poisonCredit?.validated!==true))throw Error('Unverified poison mechanic');if(a.mechanicId==='lightning-barrier'&&e.source!=='lightning-barrier-reflect')throw Error('Unverified reflection');sum+=a.amount;ids.add(a.mechanicId);}if(sum>e.amount)throw Error('Combined credits exceed HP loss');
+ }
+ if(e.poisonReconciliation!==undefined){
+  const r=e.poisonReconciliation,known=(e.allocations||[]).reduce((n,a)=>n+a.amount,0),mechanics=(e.mechanicAllocations||[]).reduce((n,a)=>n+a.amount,0),remaining=e.amount-(known+mechanics);
+  if(e.kind!=='damage'||e.ownerId||e.source!=='100007'||e.poisonCredit?.validated!==true||!r||r.ownerId!==null||r.sourceVerified!==true||r.sourceMechanicId!=='poison-mist-defense'||r.status!=='source-verified-amount-unreconciled'||!['native-share-underfill','native-share-exceeds-hp'].includes(r.cause)||!Number.isFinite(r.amount)||r.amount<=0||r.amount!==remaining||!Number.isFinite(r.nativeCandidateAmount)||r.nativeCandidateAmount<=0||!Number.isFinite(r.partitionDifference)||r.partitionDifference!==known+r.nativeCandidateAmount-e.amount||typeof r.basis!=='string'||!r.basis)throw Error('Invalid poison reconciliation evidence');
+  if(r.cause==='native-share-exceeds-hp'&&(r.partitionDifference<=0||mechanics!==0))throw Error('Invalid poison overfill classification');
+  if(r.cause==='native-share-underfill'&&(r.partitionDifference>=0||!e.mechanicAllocations?.some(a=>a.mechanicId==='poison-mist-defense'&&a.amount===r.nativeCandidateAmount)))throw Error('Invalid poison underfill classification');
+ }
  if(e.kind==='death'&&!e.enemyLifeId)throw Error('Death needs enemy lifetime id');
  if(e.kind==='recovery'&&!['hp','mp'].includes(e.resource))throw Error('Unknown recovery resource');
  if(e.kind==='reward'&&!['gold','diamonds','exp'].includes(e.resource))throw Error('Unknown reward resource');
@@ -22,7 +36,7 @@ export function validateEvent(e) {
 }
 
 export class Meter extends OriginalMeter {
- constructor(){super();this.breakdown=new Map();this.unknownReasons={};this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
+ constructor(){super();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
  ingest(e){
   validateEvent(e);
   const extra=['pause','encounter','vitals','control','defense'].includes(e.kind);
@@ -49,11 +63,12 @@ export class Meter extends OriginalMeter {
   }
   const accepted=super.ingest(e);if(!accepted)return false;
   if(e.kind==='reward')this.rewardObserved.add(e.resource);if(e.kind==='recovery')this.recoveryObserved.add(e.resource);
-  if(e.kind==='damage'){
-   const fields={ownerId:e.ownerId||'unattributed',source:e.skillId||e.source||'unknown',element:e.element||'unknown',encounterId:e.encounterId||this.currentEncounter||'unspecified'};
-   const key=JSON.stringify(Object.values(fields));if(!this.breakdown.has(key))this.breakdown.set(key,{...fields,damage:0,hits:0,critHits:0,critKnownHits:0});const row=this.breakdown.get(key);row.damage+=e.amount;row.hits++;if(typeof e.crit==='boolean'){row.critKnownHits++;if(e.crit)row.critHits++;}
-   if(!e.ownerId){const why=e.attributionReason||'no validated owner captured';this.unknownReasons[why]=(this.unknownReasons[why]||0)+e.amount;}
-  }
+  if(e.kind==='damage'&&e.poisonReconciliation){const r=e.poisonReconciliation;let row=this.poisonReconciliationRows.get(r.cause);if(!row){row={cause:r.cause,damage:0,hits:0,partitionDifference:0};this.poisonReconciliationRows.set(r.cause,row);}row.damage+=r.amount;row.hits++;row.partitionDifference+=r.partitionDifference;}
+  if(e.kind==='damage'){for(const part of damageParts(e)){
+   const fields={ownerId:part.ownerId||'unattributed',source:e.skillId||e.source||'unknown',element:e.element||'unknown',encounterId:e.encounterId||this.currentEncounter||'unspecified'};
+   const key=JSON.stringify(Object.values(fields));if(!this.breakdown.has(key))this.breakdown.set(key,{...fields,damage:0,hits:0,critHits:0,critKnownHits:0});const row=this.breakdown.get(key);row.damage+=part.amount;row.hits++;if(typeof e.crit==='boolean'){row.critKnownHits++;if(e.crit)row.critHits++;}
+   if(!part.ownerId){const why=e.attributionReason||'no validated owner captured';this.unknownReasons[why]=(this.unknownReasons[why]||0)+part.amount;}
+  }}
   return true;
  }
  snapshot(end=this.last){
@@ -68,9 +83,12 @@ export class Meter extends OriginalMeter {
   s.rewardPerHour=Object.fromEntries(Object.entries(this.rewards).map(([k,v])=>[k,this.rewardObserved.has(k)&&s.duration?v*3600/s.duration:null]));
   s.diamondsPerMinute=this.rewardObserved.has('diamonds')&&s.duration?this.rewards.diamonds*60/s.duration:null;
   s.damageBreakdown=[...this.breakdown.values()].map(r=>({...r,dps:s.duration?r.damage/s.duration:0}));
-  s.units=damageReports(s.units,s.damageBreakdown,s.totalDamage,s.duration);
+  const mechanicNames={'poison-mist-defense':'Poison Mist Defense','lightning-barrier':'Lightning Barrier'};
+  s.mechanics=s.units.filter(u=>String(u.id).startsWith('mechanic:')).map(u=>({id:String(u.id).slice(9),name:mechanicNames[String(u.id).slice(9)],damage:u.damage,dps:u.dps,hits:u.hits,share:s.totalDamage?u.damage/s.totalDamage:null,ownerId:null,verified:true}));
+  s.mechanicDamage=s.mechanics.reduce((n,m)=>n+m.damage,0);s.heroDamage=s.units.filter(u=>u.id!=='unattributed'&&!String(u.id).startsWith('mechanic:')).reduce((n,u)=>n+u.damage,0);
+  s.units=damageReports(s.units.filter(u=>!String(u.id).startsWith('mechanic:')),s.damageBreakdown.filter(r=>!String(r.ownerId).startsWith('mechanic:')),s.totalDamage,s.duration);
   s.procReports=procReports(s.procs,s.duration);s.controlReports=controlReports([...this.controls.values()],s.duration);s.defense=this.defense?{...this.defense,ageSeconds:Math.max(0,(until??this.defense.t)-this.defense.t)}:null;
-  s.unattributedDamage=this.units.get('unattributed')?.damage||0;s.unattributedDamageReasons={...this.unknownReasons};s.encounters=[...this.encounters.values()];
+  s.unattributedDamage=this.units.get('unattributed')?.damage||0;s.poisonReconciliation=[...this.poisonReconciliationRows.values()].map(r=>({...r,ownerId:null,sourceVerified:true,amountUnresolved:true,dps:s.duration?r.damage/s.duration:0}));s.roundingResidualDamage=s.poisonReconciliation.reduce((n,r)=>n+r.damage,0);s.unknownOwnershipDamage=Math.max(0,s.unattributedDamage-s.roundingResidualDamage);s.unknownOwnershipHits=Math.max(0,(this.units.get('unattributed')?.hits||0)-s.poisonReconciliation.reduce((n,r)=>n+r.hits,0));s.unattributedDamageReasons={...this.unknownReasons};s.encounters=[...this.encounters.values()];
   s.vitals={...this.vitals};s.rift={diamondsPerMinute:s.diamondsPerMinute,bossHp:this.vitals.boss?.hp??null,castleHp:this.vitals.castle?.hp??null,survivalDuration:null,bossKillRisk:null};
   const castleFirst=this.vitalStart.castle,castleLast=this.vitals.castle,bossFirst=this.vitalStart.boss,bossLast=this.vitals.boss;
   if(castleFirst?.hp>0&&castleLast.t>castleFirst.t){const pausedWithin=intervals.reduce((n,[a,b])=>n+Math.max(0,Math.min(b,castleLast.t)-Math.max(a,castleFirst.t)),0);s.rift.survivalDuration=castleLast.t-castleFirst.t-pausedWithin;s.rift.survivalBasis=castleLast.hp===0?'observed Castle death':'observed alive through latest Castle sample; lower bound';}
