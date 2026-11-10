@@ -1,0 +1,53 @@
+{
+  "updatedAt": "2026-11-10T00:54:24.737Z",
+  "status": "blocked_missing_controlled_test",
+  "report": "research/HR01_RESULT.md",
+  "newConfirmedFindingIds": [
+    "castle.registration-lifecycle",
+    "mitigation.runtime-ranged-flag",
+    "mitigation.binary32-order",
+    "castle.hp-transition-binary32"
+  ],
+  "correctedFindingIds": [
+    "castle.deployed-eligibility"
+  ],
+  "gameProcessAvailableAtCheck": false,
+  "liveTestPerformed": false,
+  "tests": {
+    "command": "npm test",
+    "passed": 44,
+    "failed": 0,
+    "output": "research/hr01-tests.tap"
+  },
+  "blockingTests": [
+    "Deploy/bench/preview/destroy contributor matrix for hero, tower, captain and summon.",
+    "Resolve callee0x5a2230 and capture attacker classification with actual Castle HP deltas.",
+    "Native binary32 and damaged-Castle HP ratio controlled comparisons."
+  ],
+  "nextTask": "HR01 only",
+  "otherAgentsLaunched": false,
+  "summary": {
+    "total": 58,
+    "statuses": {
+      "confirmed": 41,
+      "inferred": 6,
+      "unverified": 11
+    }
+  },
+  "jsonValid": [
+    "mechanics-database.json",
+    "MECHANICS_EVIDENCE.json",
+    "RESEARCH_PROGRESS.json"
+  ],
+  "artifactHashes": {
+    "mechanics-database.json": "97f1fe3b5e430a55f47fb9968722bb83597d0bd7caa51f17d8358aa3daf04dc2",
+    "mechanics.mjs": "1adfe51e244f430fa69bcfdce733f98d0a03e303b377aa4db03afeb399cc489f",
+    "castle-mechanics.mjs": "dd11576c98257837fb5e10322094164101915ceb8b1eb110da187a6bd06cb5d2",
+    "research/hr01-findings.mjs": "7842caba5ca7be5daa579467866d837b32b73215ed15cb7bf1f0e16fd03c0200",
+    "research/HR01_RESULT.md": "7864e2b83f2d7e2bc10ade51d2a401efa12a7a6fdb9790e0ccc83129d1b3de20",
+    "RESEARCH_CHECKPOINT.md": "938627546d717cb58b19e95a9ada2f2c6659b8ba5f889f25637d1a3b3fa53edd",
+    "MECHANICS_EVIDENCE.json": "f57a2171b395a2c99ff601e7b7e9fbe012ed4dfc86327df1c785e12337c30824",
+    "RESEARCH_PROGRESS.json": "191a140bc04caf7b5aa6077bbcaf6e068aaeba1c973c0b0bc03a4a1336a8ba08",
+    "HIGH_REASONING_TASKS.md": "d220cf4767fbb28409dcbc947b1e08e1c846e63792d36a050c22c203f5f6f438"
+  }
+}

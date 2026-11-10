@@ -1,0 +1,47 @@
+{
+  "success": true,
+  "checks": [
+    {
+      "name": "all-inspected-inputs-unchanged",
+      "status": "pass",
+      "count": 21
+    },
+    {
+      "name": "native-source-lines-and-relative-call-targets",
+      "status": "pass",
+      "functions": 18,
+      "instructions": 5227,
+      "calls": 812
+    },
+    {
+      "name": "native-stage-order-and-conditional-model-premises",
+      "status": "pass"
+    },
+    {
+      "name": "classified-ledger-and-exact-evidence-references",
+      "status": "pass",
+      "findings": 19
+    },
+    {
+      "name": "extracted-config-hashes-and-loaded-raw-parameters",
+      "status": "pass",
+      "rows": 4
+    },
+    {
+      "name": "discriminating-trace-results",
+      "status": "pass"
+    },
+    {
+      "name": "unapplied-add-file-patch-matches-proposal",
+      "status": "pass"
+    },
+    {
+      "name": "json-artifacts-parse",
+      "status": "pass"
+    }
+  ],
+  "liveEvidenceCollected": false,
+  "productionOrSharedIntegrationApplied": false,
+  "remainingBlocker": "Missing per-hit branch/state/caller/HP-write telemetry; live experiments stopped.",
+  "scope": "All verification and new files restricted to research/hr02-investigation."
+}

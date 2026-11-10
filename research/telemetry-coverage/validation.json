@@ -1,0 +1,121 @@
+{
+  "createdAt": "2026-11-10T01:39:35.215Z",
+  "success": true,
+  "checks": {
+    "all38TestIdsCovered": true,
+    "allOriginalRequiredSignalsMapped": true,
+    "uniqueSignalAndFindingIds": true,
+    "allReferencesResolve": true,
+    "allJsonParses": true,
+    "classificationVocabularyValid": true,
+    "noReservedInvestigationPathsRead": true,
+    "noActiveCapturePathsRead": true,
+    "sourceFilesUnchangedDuringAudit": true
+  },
+  "counts": {
+    "tests": 38,
+    "requirementRows": 298,
+    "uniqueRequirements": 30,
+    "signalAtoms": 47,
+    "findings": 13,
+    "nativeEntryReferences": 14,
+    "samples": 5
+  },
+  "readOnlyInputHashes": [
+    {
+      "file": "live-agent.js",
+      "sha256AtRead": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "sha256AtFinish": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7"
+    },
+    {
+      "file": "attribution-hooks.js",
+      "sha256AtRead": "943cc5a5559bd51dbd9cd76e62c5b8aee6a369387357f63b1fd719104e677c88",
+      "sha256AtFinish": "943cc5a5559bd51dbd9cd76e62c5b8aee6a369387357f63b1fd719104e677c88"
+    },
+    {
+      "file": "recovery-hooks.js",
+      "sha256AtRead": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+      "sha256AtFinish": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562"
+    },
+    {
+      "file": "defense-agent.js",
+      "sha256AtRead": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86",
+      "sha256AtFinish": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86"
+    },
+    {
+      "file": "capture.mjs",
+      "sha256AtRead": "9f400314ba63591cab36759dfc3b44079a3686646fccf50758d79bdcb14fc620",
+      "sha256AtFinish": "9f400314ba63591cab36759dfc3b44079a3686646fccf50758d79bdcb14fc620"
+    },
+    {
+      "file": "recording.mjs",
+      "sha256AtRead": "0327bc57641db071d7008c97e829c65275148eb7dbecedd90b2b116420a15174",
+      "sha256AtFinish": "0327bc57641db071d7008c97e829c65275148eb7dbecedd90b2b116420a15174"
+    },
+    {
+      "file": "meter.mjs",
+      "sha256AtRead": "032ef1b405a03cd50f673ef25e265542ad571314b4c0c713c1597cb15849ec04",
+      "sha256AtFinish": "032ef1b405a03cd50f673ef25e265542ad571314b4c0c713c1597cb15849ec04"
+    },
+    {
+      "file": "EVENT_SCHEMA.md",
+      "sha256AtRead": "6344dc07d717be0e29511104005c54b7b94bb4d2792db3e7a155ad1ddd0f74a2",
+      "sha256AtFinish": "6344dc07d717be0e29511104005c54b7b94bb4d2792db3e7a155ad1ddd0f74a2"
+    },
+    {
+      "file": "research/combat-research-agent.js",
+      "sha256AtRead": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+      "sha256AtFinish": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c"
+    },
+    {
+      "file": "research/combat-probe.mjs",
+      "sha256AtRead": "40ae55e7caff14e47c0f0b4bd056be46961146213efa828d22eb4729be7b36fc",
+      "sha256AtFinish": "40ae55e7caff14e47c0f0b4bd056be46961146213efa828d22eb4729be7b36fc"
+    },
+    {
+      "file": "research/test-matrices.json",
+      "sha256AtRead": "234c4fd38e80ad245f093b96cb4994b323960b637d6c44789e13c05703bff68f",
+      "sha256AtFinish": "234c4fd38e80ad245f093b96cb4994b323960b637d6c44789e13c05703bff68f"
+    },
+    {
+      "file": "samples/live-restoration-events.json",
+      "sha256AtRead": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845",
+      "sha256AtFinish": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845"
+    },
+    {
+      "file": "samples/live-mechanics-snapshots.json",
+      "sha256AtRead": "9f0685b870acede73db37e75a22c0f602e56275d8b70c11dc060a99e429b7739",
+      "sha256AtFinish": "9f0685b870acede73db37e75a22c0f602e56275d8b70c11dc060a99e429b7739"
+    },
+    {
+      "file": "samples/poison-credits-verified.ndjson",
+      "sha256AtRead": "9f7863b97a230ee7342b534508bd1bec168428cd926e8c3a43eead84bda3c027",
+      "sha256AtFinish": "9f7863b97a230ee7342b534508bd1bec168428cd926e8c3a43eead84bda3c027"
+    },
+    {
+      "file": "samples/captain-ownership-verified.ndjson",
+      "sha256AtRead": "9c563e62dbbd3d241793d009fecbda1dec33bffdab72e34cba81e7f87b341403",
+      "sha256AtFinish": "9c563e62dbbd3d241793d009fecbda1dec33bffdab72e34cba81e7f87b341403"
+    },
+    {
+      "file": "samples/poison-residual-ownerless.ndjson",
+      "sha256AtRead": "fab112e26b0fd8a8f2e649e53160ef4a25fc4f1f3e6eb48d5475bc845cfdc57e",
+      "sha256AtFinish": "fab112e26b0fd8a8f2e649e53160ef4a25fc4f1f3e6eb48d5475bc845cfdc57e"
+    },
+    {
+      "file": "research/native-functions.json",
+      "sha256AtRead": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+      "sha256AtFinish": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+    },
+    {
+      "file": "research/config-tables.json",
+      "sha256AtRead": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "sha256AtFinish": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49"
+    }
+  ],
+  "changedInputs": [],
+  "writesRestrictedTo": "research/telemetry-coverage/",
+  "runtimeOperationsPerformed": false,
+  "mechanicsVerifiedByThisAudit": 0,
+  "note": "Source preservation is checked for the read input set. Excluded active/reserved files are deliberately neither read nor hashed; no process or filesystem control operations target them."
+}
