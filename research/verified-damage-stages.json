@@ -1,0 +1,488 @@
+{
+  "file": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson",
+  "scope": "Live snapshot-conditioned validation; finalDamage held out, upstream runtime inputs explicit. Not equipped-team total DPS agreement.",
+  "checks": {
+    "late": {
+      "count": 3645,
+      "matched": 2437,
+      "max": 0.3791519536626743,
+      "fail": [
+        {
+          "id": "1794269582597:15",
+          "p": 8194702.5,
+          "a": 13199208,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 16854.375,
+            "attackFlatTotal": 16854.375,
+            "attackPower": 86400.5703125,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 412.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 933869.1875,
+            "skillDamageCoef": 1.9500000476837158,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.9500000476837158,
+            "damageAfterBonus": 249697.640625,
+            "baseDamageBeforeMitigation": 1821045,
+            "afterResistDamage": 1821045,
+            "finalDamage": 2322852.5,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 0,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 13199208
+          },
+          "multipliers": []
+        },
+        {
+          "id": "1794269582597:86",
+          "p": 1982961.6187500001,
+          "a": 3041863,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 21981.375,
+            "attackFlatTotal": 21981.375,
+            "attackPower": 89602.671875,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 307.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 968479.375,
+            "skillDamageCoef": 1.9500000476837158,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.9500000476837158,
+            "damageAfterBonus": 258951.703125,
+            "baseDamageBeforeMitigation": 1888534.875,
+            "afterResistDamage": 1888534.875,
+            "finalDamage": 535319.9375,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.22500000894069672,
+            "critRate01": 0.22500000894069672,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": false,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 0,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 3041863
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 2897012.5,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        },
+        {
+          "id": "1794269582597:147",
+          "p": 6494175.253125,
+          "a": 9962065,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 23524.5,
+            "attackFlatTotal": 23524.5,
+            "attackPower": 113536.2890625,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 382.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 1227168.375,
+            "skillDamageCoef": 1.1200000047683716,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.1200000047683716,
+            "damageAfterBonus": 328119.875,
+            "baseDamageBeforeMitigation": 1374428.625,
+            "afterResistDamage": 1374428.625,
+            "finalDamage": 2033508.375,
+            "independentTrueDamage": 280342.03125,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 7.035238742828369,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 9962065
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 9487681,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        }
+      ]
+    },
+    "true": {
+      "count": 3645,
+      "matched": 3597,
+      "max": 0.34810963257389926,
+      "fail": [
+        {
+          "id": "1794269582597:147",
+          "p": 182752.2824811234,
+          "a": 280342.03125,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 23524.5,
+            "attackFlatTotal": 23524.5,
+            "attackPower": 113536.2890625,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 382.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 1227168.375,
+            "skillDamageCoef": 1.1200000047683716,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.1200000047683716,
+            "damageAfterBonus": 328119.875,
+            "baseDamageBeforeMitigation": 1374428.625,
+            "afterResistDamage": 1374428.625,
+            "finalDamage": 2033508.375,
+            "independentTrueDamage": 280342.03125,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 7.035238742828369,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 9962065
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 9487681,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        },
+        {
+          "id": "1794269582597:609",
+          "p": 182752.2824811234,
+          "a": 237577.953125,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 23524.5,
+            "attackFlatTotal": 23524.5,
+            "attackPower": 113536.2890625,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 382.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 1227168.375,
+            "skillDamageCoef": 1.1200000047683716,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.1200000047683716,
+            "damageAfterBonus": 328119.875,
+            "baseDamageBeforeMitigation": 1374428.625,
+            "afterResistDamage": 1374428.625,
+            "finalDamage": 1557824.125,
+            "independentTrueDamage": 237577.953125,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2165,
+            "defenseMul": 0.3159557580947876,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 7.035238742828369,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.029999999329447746,
+            "preMitigationForValidation": 8442427
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 8040407,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        },
+        {
+          "id": "1794269582597:979",
+          "p": 182752.2824811234,
+          "a": 237577.953125,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 23524.5,
+            "attackFlatTotal": 23524.5,
+            "attackPower": 113536.2890625,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 382.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 1227168.375,
+            "skillDamageCoef": 1.1200000047683716,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.1200000047683716,
+            "damageAfterBonus": 328119.875,
+            "baseDamageBeforeMitigation": 1374428.625,
+            "afterResistDamage": 1374428.625,
+            "finalDamage": 1557824.125,
+            "independentTrueDamage": 237577.953125,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2165,
+            "defenseMul": 0.3159557580947876,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 7.035238742828369,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.029999999329447746,
+            "preMitigationForValidation": 8442427
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 8040407,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        }
+      ]
+    },
+    "final": {
+      "count": 3645,
+      "matched": 2437,
+      "max": 0.37915191165327267,
+      "fail": [
+        {
+          "id": "1794269582597:15",
+          "p": 1442138.5341364164,
+          "a": 2322852.5,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 16854.375,
+            "attackFlatTotal": 16854.375,
+            "attackPower": 86400.5703125,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 412.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 933869.1875,
+            "skillDamageCoef": 1.9500000476837158,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.9500000476837158,
+            "damageAfterBonus": 249697.640625,
+            "baseDamageBeforeMitigation": 1821045,
+            "afterResistDamage": 1821045,
+            "finalDamage": 2322852.5,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 0,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 13199208
+          },
+          "multipliers": []
+        },
+        {
+          "id": "1794269582597:86",
+          "p": 348970.0037448462,
+          "a": 535319.9375,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 21981.375,
+            "attackFlatTotal": 21981.375,
+            "attackPower": 89602.671875,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 307.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 968479.375,
+            "skillDamageCoef": 1.9500000476837158,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.9500000476837158,
+            "damageAfterBonus": 258951.703125,
+            "baseDamageBeforeMitigation": 1888534.875,
+            "afterResistDamage": 1888534.875,
+            "finalDamage": 535319.9375,
+            "independentTrueDamage": 0,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.22500000894069672,
+            "critRate01": 0.22500000894069672,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": false,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 0,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 3041863
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 2897012.5,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        },
+        {
+          "id": "1794269582597:147",
+          "p": 1325624.8126268706,
+          "a": 2033508.375,
+          "snapshot": {
+            "targetName": null,
+            "targetIsDead": false,
+            "element": "物理",
+            "baseAtk": 23524.5,
+            "attackFlatTotal": 23524.5,
+            "attackPower": 113536.2890625,
+            "damageBonusMul": 2.8899998664855957,
+            "attackPowerPctSum": 382.62994384765625,
+            "damageBonusPctSum": 189,
+            "elementDamagePctSum": 274,
+            "elementDamageMul": 3.740000009536743,
+            "damageAfterElementBonus": 1227168.375,
+            "skillDamageCoef": 1.1200000047683716,
+            "normalAttackRateBonusMul": 1,
+            "damageMultiplier": 1.1200000047683716,
+            "damageAfterBonus": 328119.875,
+            "baseDamageBeforeMitigation": 1374428.625,
+            "afterResistDamage": 1374428.625,
+            "finalDamage": 2033508.375,
+            "independentTrueDamage": 280342.03125,
+            "baseCritRate01": 0,
+            "addCritRate01": 0.9750000238418579,
+            "critRate01": 0.9750000238418579,
+            "baseCritMul": 1.5,
+            "critMul": 4.5,
+            "isCritical": true,
+            "targetDefense": 2175,
+            "defenseMul": 0.31496062874794006,
+            "explain": "",
+            "captureTermsForExplain": false
+          },
+          "independentInputs": {
+            "percentPoints": 7.035238742828369,
+            "flat": 0,
+            "remainingElementMultiplier": 0.3999999761581421,
+            "penetration01": 0.05000000074505806,
+            "preMitigationForValidation": 9962065
+          },
+          "multipliers": [
+            {
+              "source": "Talent(263)",
+              "label": "天赋-全域减免",
+              "percentPoints": 5,
+              "currentForValidation": 9487681,
+              "returnRva": "0x54ac1a"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

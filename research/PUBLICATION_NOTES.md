@@ -1,0 +1,16 @@
+# Mechanics research publication — 2026-11-10
+
+This research-only branch preserves the existing DPS meter tree and Git history. It snapshots the local research files without applying proposed integrations, rebuilding the database, attaching to the game or rerunning live experiments.
+
+Start with RESEARCH_CHECKPOINT.md, MECHANICS_EVIDENCE.json, HIGH_REASONING_TASKS.md and RESEARCH_PROGRESS.json. Session-specific checkpoints may be newer than the shared checkpoint; use their dates and exact claim scopes. Existing Confirmed, Inferred, Unverified and Contradicted classifications are preserved verbatim, not reconciled or promoted by publication.
+
+- Skill/gear synergy: research/skills-synergies/CHECKPOINT.md, HIGH_VALUE_COMBINATIONS.md, SYNERGY_MATRIX.json, UNVERIFIED_INTERACTIONS.md and validation.json. Full hero/gear catalogs remain outside this narrowed publication.
+- Native findings: shared MECHANICS_EVIDENCE.json plus HR02 evidence-ledger.json, claim-native-ranges.json, native-metadata.json and validation reports. Build hashes, numeric IDs, RVAs and exact source references are preserved. Full code/config/discovery dumps remain local prerequisites.
+- Other research reports: research/hr01-session-20261110/REPORT.md and findings.json, research/gear-description-conflicts/REPORT.md, research/telemetry-coverage/REPORT.md and their validation reports. Publishing HR01 reports does not authorize running their experimental instructions.
+- HR02: research/hr02-investigation/HR02_INTEGRATION_HANDOFF.md, evidence-ledger.json, TELEMETRY_PATCH_REVIEW.md and telemetry-contract.json. The locally prepared telemetry patch itself is excluded from this report-only publication. It remains unapplied, disabled by default, incomplete and FOR REVIEW ONLY. Do not activate it while HR01 is running; later activation still needs separate authorization and verified adapter/ABI/site coexistence. Unresolved cases remain optimizerEligible=false.
+
+PUBLICATION_MANIFEST.json records source byte counts, SHA256/Git blob hashes, source modification timestamps, exclusions and the parent commit. Historical reports are copied evidence, not freshly executed validations. No runtime code in the parent tree is replaced.
+
+Raw combat captures and event datasets (.ndjson), detailed runtime probes, game binaries/assets, credentials, save/private preset inputs, dependencies and operational files are omitted. Automatic approval review rejected raw extracted configuration and then a broader mixed runtime/discovery/capture import. The final exact allowlist therefore also excludes full catalogs/disassembly dumps, research scripts/hooks and unapplied executable patches. Written findings, derived evidence ledgers and compact validation summaries remain included. Published references to omitted inputs are intentional: historical validation requires the original local evidence and tooling. Exclusion does not remove failures from reported totals or resolve unknowns.
+
+The mechanics database and meter implementation are not changed by this publication. Existing research classifications and historical qualifications remain intact. Source files were read only; no shared checkpoints, other sessions' files, saves or captures were modified for this publication.

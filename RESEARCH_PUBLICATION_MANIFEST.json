@@ -1,0 +1,3141 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T02:15:07.532Z",
+  "repository": "ausolletto/LoD-Meter",
+  "branch": "research/mechanics-checkpoint-2026-11-10",
+  "baseCommit": "43f18de710a95b23d91d51b3d72cc0eb0a05b516",
+  "policy": [
+    "Only research documents, textual configuration/native evidence, bounded validation fixtures and research scripts are added.",
+    "No game binaries, saves, credentials, full combat captures, personal inventory/preset exports or production-code modifications.",
+    "Source files from parallel sessions are read only. Private Windows user-directory segments are replaced with <USER> in published copies.",
+    "Original source hashes below distinguish unmodified local evidence from sanitized publication bytes. Historical embedded hashes continue to identify originals; not all historical validators are portable without omitted inputs and the matching local game build.",
+    "Individual session status labels and conflicts are preserved. Publication is not an independent confirmation of another session findings."
+  ],
+  "files": [
+    {
+      "path": "HIGH_REASONING_TASKS.md",
+      "sourcePath": "HIGH_REASONING_TASKS.md",
+      "sourceSha256": "fea9f4a61d62c530d80384abbe1f6a2cd188762cece88d2a740cc7d1425a2fd9",
+      "publishedSha256": "32cedb6df28de1baf73aaffaff3309d9a04521a2fbcc5f9d019cc9dd2c201eb8",
+      "bytes": 58501,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "LIVE_VALIDATION.json",
+      "sourcePath": "LIVE_VALIDATION.json",
+      "sourceSha256": "cca3b9250b890237814d6768cb2d165d4f3232c4fd55d7ba843664a15ff21e72",
+      "publishedSha256": "cca3b9250b890237814d6768cb2d165d4f3232c4fd55d7ba843664a15ff21e72",
+      "bytes": 360,
+      "transformations": []
+    },
+    {
+      "path": "MECHANICS_EVIDENCE.json",
+      "sourcePath": "MECHANICS_EVIDENCE.json",
+      "sourceSha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+      "publishedSha256": "322ab5335cec1de4fc0766fccee2b090b4e85ec9e213541a6bf12818c8d0aa6a",
+      "bytes": 1045182,
+      "transformations": [
+        "Windows user directory redacted",
+        "Separate session evidence index appended"
+      ]
+    },
+    {
+      "path": "MECHANICS_VERIFICATION.md",
+      "sourcePath": "MECHANICS_VERIFICATION.md",
+      "sourceSha256": "77db5078cad8ac0e09efc6596df96ac838a6c3044ef04d5395e640dfd7c4bdcb",
+      "publishedSha256": "77db5078cad8ac0e09efc6596df96ac838a6c3044ef04d5395e640dfd7c4bdcb",
+      "bytes": 11527,
+      "transformations": []
+    },
+    {
+      "path": "RESEARCH_CHECKPOINT.md",
+      "sourcePath": "RESEARCH_CHECKPOINT.md",
+      "sourceSha256": "6f54d881a09a6e5ed41fd5507d8362c05152b4e966e8a972de517a4c2b7ab9b7",
+      "publishedSha256": "95ab13622510c721328b35c4c0e52e3cb399d1889952374d6e383af46ed8f109",
+      "bytes": 68241,
+      "transformations": [
+        "Windows user directory redacted",
+        "Publication resume index prepended"
+      ]
+    },
+    {
+      "path": "RESEARCH_PROGRESS.json",
+      "sourcePath": "RESEARCH_PROGRESS.json",
+      "sourceSha256": "598fbee8b23b7f4c385f6f9421e5d987edd20c8c300426fc19afe2144f8b41d0",
+      "publishedSha256": "1e50360be8135f299b6d9276c2d369b8bf295a6117c2cd28dbe3b577dd11c310",
+      "bytes": 27348,
+      "transformations": [
+        "Windows user directory redacted",
+        "Separate session evidence index appended"
+      ]
+    },
+    {
+      "path": "ROUTINE_RESEARCH.md",
+      "sourcePath": "ROUTINE_RESEARCH.md",
+      "sourceSha256": "c99a1f7a17c64f6e9008569a17e7d18d66563cfdf16e5f06506f48c104adf226",
+      "publishedSha256": "c99a1f7a17c64f6e9008569a17e7d18d66563cfdf16e5f06506f48c104adf226",
+      "bytes": 4658,
+      "transformations": []
+    },
+    {
+      "path": "SIMULATOR.md",
+      "sourcePath": "SIMULATOR.md",
+      "sourceSha256": "e86848891cfd55491fe181f2f13723183f386e164d4977eaaaee4351c5dcaa92",
+      "publishedSha256": "e86848891cfd55491fe181f2f13723183f386e164d4977eaaaee4351c5dcaa92",
+      "bytes": 5485,
+      "transformations": []
+    },
+    {
+      "path": "TEST_MATRICES.md",
+      "sourcePath": "TEST_MATRICES.md",
+      "sourceSha256": "9b6d6fb4b36562aad2282afc970f52127bf83702fca28c29ac7efa46b668db7a",
+      "publishedSha256": "9b6d6fb4b36562aad2282afc970f52127bf83702fca28c29ac7efa46b668db7a",
+      "bytes": 51310,
+      "transformations": []
+    },
+    {
+      "path": "VALIDATION.json",
+      "sourcePath": "VALIDATION.json",
+      "sourceSha256": "fceb5cf1cf6eb5faa7ec4770ec0930bd4ab3c9e7f31d8b8725de0bf91b5d52a0",
+      "publishedSha256": "fceb5cf1cf6eb5faa7ec4770ec0930bd4ab3c9e7f31d8b8725de0bf91b5d52a0",
+      "bytes": 376,
+      "transformations": []
+    },
+    {
+      "path": "VALIDATION_v0_2.json",
+      "sourcePath": "VALIDATION_v0_2.json",
+      "sourceSha256": "a9bdf4c58ef1c18f4fb9a048766819c71da2c25a5ee600f5fd57c72a570aa59b",
+      "publishedSha256": "a9bdf4c58ef1c18f4fb9a048766819c71da2c25a5ee600f5fd57c72a570aa59b",
+      "bytes": 329,
+      "transformations": []
+    },
+    {
+      "path": "mechanics-database.json",
+      "sourcePath": "mechanics-database.json",
+      "sourceSha256": "f9c33aaf1f8d8ad1acee494b754ef31d84b4e648b25fdc7900528fb9c806969a",
+      "publishedSha256": "f9c33aaf1f8d8ad1acee494b754ef31d84b4e648b25fdc7900528fb9c806969a",
+      "bytes": 534171,
+      "transformations": []
+    },
+    {
+      "path": "research/ATTRIBUTION_IMPROVEMENT.md",
+      "sourcePath": "research/ATTRIBUTION_IMPROVEMENT.md",
+      "sourceSha256": "3d55d6041c0f36efbddbdd0a9743141c3d6590fdc11eacfd41dd1d5bd05d1ab2",
+      "publishedSha256": "3d55d6041c0f36efbddbdd0a9743141c3d6590fdc11eacfd41dd1d5bd05d1ab2",
+      "bytes": 3060,
+      "transformations": []
+    },
+    {
+      "path": "research/ATTRIBUTION_SECOND_PASS.md",
+      "sourcePath": "research/ATTRIBUTION_SECOND_PASS.md",
+      "sourceSha256": "07269e7d9ed51b536287debef64ce5ff03484d401ed6ccb160df8b332a1f275d",
+      "publishedSha256": "07269e7d9ed51b536287debef64ce5ff03484d401ed6ccb160df8b332a1f275d",
+      "bytes": 3091,
+      "transformations": []
+    },
+    {
+      "path": "research/ATTRIBUTION_THIRD_PASS.md",
+      "sourcePath": "research/ATTRIBUTION_THIRD_PASS.md",
+      "sourceSha256": "0c0fddfce4f13db0027d2eb4cd0a6c58acc5dc3c6d39b95bb17de2c1a74fa735",
+      "publishedSha256": "0c0fddfce4f13db0027d2eb4cd0a6c58acc5dc3c6d39b95bb17de2c1a74fa735",
+      "bytes": 3439,
+      "transformations": []
+    },
+    {
+      "path": "research/HR01_LIVE_RESULT.md",
+      "sourcePath": "research/HR01_LIVE_RESULT.md",
+      "sourceSha256": "03f56db64947209fcf22253dea68027016b4102b62198437fa8353341c998cf1",
+      "publishedSha256": "03f56db64947209fcf22253dea68027016b4102b62198437fa8353341c998cf1",
+      "bytes": 5201,
+      "transformations": []
+    },
+    {
+      "path": "research/HR01_RESULT.md",
+      "sourcePath": "research/HR01_RESULT.md",
+      "sourceSha256": "259ed178442f9fef30d713b4bbaf5db87843e678688acdf51782fd353c9dd8ea",
+      "publishedSha256": "259ed178442f9fef30d713b4bbaf5db87843e678688acdf51782fd353c9dd8ea",
+      "bytes": 6684,
+      "transformations": []
+    },
+    {
+      "path": "research/MECHANIC_BUCKETS.md",
+      "sourcePath": "research/MECHANIC_BUCKETS.md",
+      "sourceSha256": "b27cf7725e7a9077b71170a9c41417ea2261ad2d21c14f35f22a360159c3774d",
+      "publishedSha256": "b27cf7725e7a9077b71170a9c41417ea2261ad2d21c14f35f22a360159c3774d",
+      "bytes": 4137,
+      "transformations": []
+    },
+    {
+      "path": "research/POISON_CREDIT_ATTRIBUTION.md",
+      "sourcePath": "research/POISON_CREDIT_ATTRIBUTION.md",
+      "sourceSha256": "b2a2a4e7f7112e75229ebf1d232ce33fa900240d55f2f9604a8db6c41953a207",
+      "publishedSha256": "b2a2a4e7f7112e75229ebf1d232ce33fa900240d55f2f9604a8db6c41953a207",
+      "bytes": 3722,
+      "transformations": []
+    },
+    {
+      "path": "research/POISON_RESIDUAL_INVESTIGATION.md",
+      "sourcePath": "research/POISON_RESIDUAL_INVESTIGATION.md",
+      "sourceSha256": "470bc34a54eb6dda6673ae8e473addc821827bc8082c5b018803b13caa0e5cb2",
+      "publishedSha256": "470bc34a54eb6dda6673ae8e473addc821827bc8082c5b018803b13caa0e5cb2",
+      "bytes": 4287,
+      "transformations": []
+    },
+    {
+      "path": "research/PROJECTILE_PERFORMANCE.md",
+      "sourcePath": "research/PROJECTILE_PERFORMANCE.md",
+      "sourceSha256": "7f48f6bf62d5444cfd018111a378db98a8dd85583750a410d3553fafe7cbc696",
+      "publishedSha256": "7f48f6bf62d5444cfd018111a378db98a8dd85583750a410d3553fafe7cbc696",
+      "bytes": 6792,
+      "transformations": []
+    },
+    {
+      "path": "research/UNKNOWN_DAMAGE_PASS4.md",
+      "sourcePath": "research/UNKNOWN_DAMAGE_PASS4.md",
+      "sourceSha256": "919c451158f094999c8f04dedd8177b36bb6d5b651f31f2fbcbe1cda5e8a77e9",
+      "publishedSha256": "919c451158f094999c8f04dedd8177b36bb6d5b651f31f2fbcbe1cda5e8a77e9",
+      "bytes": 4214,
+      "transformations": []
+    },
+    {
+      "path": "research/UNKNOWN_DAMAGE_PASS5.md",
+      "sourcePath": "research/UNKNOWN_DAMAGE_PASS5.md",
+      "sourceSha256": "9a8459b657efae5d3db641d4a49e4ea6f3eedf3f08f2ba31b7f03c804fd6409c",
+      "publishedSha256": "9a8459b657efae5d3db641d4a49e4ea6f3eedf3f08f2ba31b7f03c804fd6409c",
+      "bytes": 3849,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-hr01-archangel-hp.mjs",
+      "sourcePath": "research/analyze-hr01-archangel-hp.mjs",
+      "sourceSha256": "f44ef4bf1c1d97fbc11e9f5cadfe946c227e445601ff29b8f9da2477f1e02813",
+      "publishedSha256": "f44ef4bf1c1d97fbc11e9f5cadfe946c227e445601ff29b8f9da2477f1e02813",
+      "bytes": 8932,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-hr01-archangel.mjs",
+      "sourcePath": "research/analyze-hr01-archangel.mjs",
+      "sourceSha256": "59ec4d2c6c8091ef1cf19b04f325d88ff437eaf38dd8194f7c8b52ad18dbae79",
+      "publishedSha256": "59ec4d2c6c8091ef1cf19b04f325d88ff437eaf38dd8194f7c8b52ad18dbae79",
+      "bytes": 8819,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-hr01-solar.mjs",
+      "sourcePath": "research/analyze-hr01-solar.mjs",
+      "sourceSha256": "ace13de645e3fa010149bb1497fb6dabb969476e534a9e54596c884ae8df1a55",
+      "publishedSha256": "ace13de645e3fa010149bb1497fb6dabb969476e534a9e54596c884ae8df1a55",
+      "bytes": 9064,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-hr01-war-giant.mjs",
+      "sourcePath": "research/analyze-hr01-war-giant.mjs",
+      "sourceSha256": "2faa5a6723e18ee0a23ab408117e48549695bd1718d63e0bb4d100f97b31499c",
+      "publishedSha256": "2faa5a6723e18ee0a23ab408117e48549695bd1718d63e0bb4d100f97b31499c",
+      "bytes": 5705,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-live-pairs.mjs",
+      "sourcePath": "research/analyze-live-pairs.mjs",
+      "sourceSha256": "e25e2151a02d6680a9cd3ba8758e1ff1dd73121cd6be76f85863f04bf9c37079",
+      "publishedSha256": "e25e2151a02d6680a9cd3ba8758e1ff1dd73121cd6be76f85863f04bf9c37079",
+      "bytes": 1968,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-poison-residual.mjs",
+      "sourcePath": "research/analyze-poison-residual.mjs",
+      "sourceSha256": "c32858650cbb2fbd7ec0f92821d9c7ed995f8f2d13cd3443b331feba5dd9cd8b",
+      "publishedSha256": "c32858650cbb2fbd7ec0f92821d9c7ed995f8f2d13cd3443b331feba5dd9cd8b",
+      "bytes": 1852,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-restoration-events.mjs",
+      "sourcePath": "research/analyze-restoration-events.mjs",
+      "sourceSha256": "f80e6ea296ee231c3a22ca7db4989955c3f34cd96c7412008d2ebbef191faacf",
+      "publishedSha256": "f80e6ea296ee231c3a22ca7db4989955c3f34cd96c7412008d2ebbef191faacf",
+      "bytes": 1637,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-unknown-pass4.mjs",
+      "sourcePath": "research/analyze-unknown-pass4.mjs",
+      "sourceSha256": "388a8b9876bb63aec2c44f876e38621b015b94e2aca69cae5071309a1458d10d",
+      "publishedSha256": "388a8b9876bb63aec2c44f876e38621b015b94e2aca69cae5071309a1458d10d",
+      "bytes": 1880,
+      "transformations": []
+    },
+    {
+      "path": "research/analyze-unknown-pass5.mjs",
+      "sourcePath": "research/analyze-unknown-pass5.mjs",
+      "sourceSha256": "986f76153505076249dc7e820b8a1759adb4c8d3d8574672576412d1a587c224",
+      "publishedSha256": "986f76153505076249dc7e820b8a1759adb4c8d3d8574672576412d1a587c224",
+      "bytes": 1116,
+      "transformations": []
+    },
+    {
+      "path": "research/archive-audit.json",
+      "sourcePath": "research/archive-audit.json",
+      "sourceSha256": "d732bfee1559d79b816331b954cac0606f574a7071cf6f7291d48a50ccf9a324",
+      "publishedSha256": "e1b8277581fc2ee9bfd505594c4f449ccb146d74a4586f9ae2a46b5541d87803",
+      "bytes": 3915,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/attribution-resolved-callees.json",
+      "sourcePath": "research/attribution-resolved-callees.json",
+      "sourceSha256": "fd833ebbb7cbcb308af838a7d762ece81df7b30edc4670f241fc12b177246887",
+      "publishedSha256": "fd833ebbb7cbcb308af838a7d762ece81df7b30edc4670f241fc12b177246887",
+      "bytes": 62548,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution-turret-disassembly.json",
+      "sourcePath": "research/attribution-turret-disassembly.json",
+      "sourceSha256": "f915f2f9eee4484b3970970e032100758364b1b0a76c691f95ce59825bedf7e6",
+      "publishedSha256": "f915f2f9eee4484b3970970e032100758364b1b0a76c691f95ce59825bedf7e6",
+      "bytes": 154161,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution-validation-summary.json",
+      "sourcePath": "research/attribution-validation-summary.json",
+      "sourceSha256": "a301b72d6ad7299aad3aaeaf2d29a3b91b83049dba4a0b0ecdc5d6172122176a",
+      "publishedSha256": "a301b72d6ad7299aad3aaeaf2d29a3b91b83049dba4a0b0ecdc5d6172122176a",
+      "bytes": 544,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution2-callees.json",
+      "sourcePath": "research/attribution2-callees.json",
+      "sourceSha256": "923013c6eab5370f32c33a2896a11dc22c6d235513ddd5177b6957196ac6da18",
+      "publishedSha256": "923013c6eab5370f32c33a2896a11dc22c6d235513ddd5177b6957196ac6da18",
+      "bytes": 61505,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution2-disassembly.json",
+      "sourcePath": "research/attribution2-disassembly.json",
+      "sourceSha256": "7ab62279c617488026e858e1b1e29b0b207d607658a6d16d54d6a24000427106",
+      "publishedSha256": "7ab62279c617488026e858e1b1e29b0b207d607658a6d16d54d6a24000427106",
+      "bytes": 349664,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution2-validation-summary.json",
+      "sourcePath": "research/attribution2-validation-summary.json",
+      "sourceSha256": "2e0d703cf57a8f4f03a9b8a63aaf75ff764bcaa3327e9678f0f8268f78ac4d7f",
+      "publishedSha256": "2e0d703cf57a8f4f03a9b8a63aaf75ff764bcaa3327e9678f0f8268f78ac4d7f",
+      "bytes": 327,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution3-callees.json",
+      "sourcePath": "research/attribution3-callees.json",
+      "sourceSha256": "3aa014603853e3062c615255cf04e97b8e493de18394406df97b98be915c31f0",
+      "publishedSha256": "3aa014603853e3062c615255cf04e97b8e493de18394406df97b98be915c31f0",
+      "bytes": 58529,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution3-disassembly.json",
+      "sourcePath": "research/attribution3-disassembly.json",
+      "sourceSha256": "2b0e1572f0067c310dc3da7b287096c1287ab5f3c436d4b94551273a7da8b550",
+      "publishedSha256": "2b0e1572f0067c310dc3da7b287096c1287ab5f3c436d4b94551273a7da8b550",
+      "bytes": 59094,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution3-validation-1794273006110.ndjson.summary.json",
+      "sourcePath": "research/attribution3-validation-1794273006110.ndjson.summary.json",
+      "sourceSha256": "c4e4fa8b06b743916813f67f601878fba14560fdcc2939068b7007bd823d3a42",
+      "publishedSha256": "c4e4fa8b06b743916813f67f601878fba14560fdcc2939068b7007bd823d3a42",
+      "bytes": 497,
+      "transformations": []
+    },
+    {
+      "path": "research/attribution3-validation-summary.json",
+      "sourcePath": "research/attribution3-validation-summary.json",
+      "sourceSha256": "c4e4fa8b06b743916813f67f601878fba14560fdcc2939068b7007bd823d3a42",
+      "publishedSha256": "c4e4fa8b06b743916813f67f601878fba14560fdcc2939068b7007bd823d3a42",
+      "bytes": 497,
+      "transformations": []
+    },
+    {
+      "path": "research/build-mechanics.mjs",
+      "sourcePath": "research/build-mechanics.mjs",
+      "sourceSha256": "5b822d1aabacc8d25bac5fe83dc31e06b413be38b1d90d562fb8125ab6f8a915",
+      "publishedSha256": "5b822d1aabacc8d25bac5fe83dc31e06b413be38b1d90d562fb8125ab6f8a915",
+      "bytes": 33409,
+      "transformations": []
+    },
+    {
+      "path": "research/build-preset-comparison.mjs",
+      "sourcePath": "research/build-preset-comparison.mjs",
+      "sourceSha256": "dd349ce99c2f5f55b1d4ffd80630c7c86144b0a2504c854fdfdfdf5977b1fa8a",
+      "publishedSha256": "dd349ce99c2f5f55b1d4ffd80630c7c86144b0a2504c854fdfdfdf5977b1fa8a",
+      "bytes": 21573,
+      "transformations": []
+    },
+    {
+      "path": "research/build-scalar-fixtures.mjs",
+      "sourcePath": "research/build-scalar-fixtures.mjs",
+      "sourceSha256": "7be163e744974aa9d62c554a7ab2d05fcf16800774d89f64b7dcbae30579847c",
+      "publishedSha256": "7be163e744974aa9d62c554a7ab2d05fcf16800774d89f64b7dcbae30579847c",
+      "bytes": 1965,
+      "transformations": []
+    },
+    {
+      "path": "research/captain-catalog.json",
+      "sourcePath": "research/captain-catalog.json",
+      "sourceSha256": "d04e1f2ec5932f761e993382936d8a5014c6f0cda82af79ff9239ec1039e656a",
+      "publishedSha256": "d04e1f2ec5932f761e993382936d8a5014c6f0cda82af79ff9239ec1039e656a",
+      "bytes": 22932,
+      "transformations": []
+    },
+    {
+      "path": "research/captain-discovery-agent.js",
+      "sourcePath": "research/captain-discovery-agent.js",
+      "sourceSha256": "4f8567f3314e984c781f72f2d062b2588eab10a4ef25f1fa1237cccd87241bb2",
+      "publishedSha256": "4f8567f3314e984c781f72f2d062b2588eab10a4ef25f1fa1237cccd87241bb2",
+      "bytes": 3223,
+      "transformations": []
+    },
+    {
+      "path": "research/check-unknown-pass5.mjs",
+      "sourcePath": "research/check-unknown-pass5.mjs",
+      "sourceSha256": "59cf2d1d27ce295413ad483b59e7635e78823c471d4498a55ed32ffe49bedee3",
+      "publishedSha256": "59cf2d1d27ce295413ad483b59e7635e78823c471d4498a55ed32ffe49bedee3",
+      "bytes": 1090,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-hr01-live.mjs",
+      "sourcePath": "research/checkpoint-hr01-live.mjs",
+      "sourceSha256": "77138b1a9de71ec130205607f548bfd60aa7f6da5be28175979209d2d0f2d1ad",
+      "publishedSha256": "77138b1a9de71ec130205607f548bfd60aa7f6da5be28175979209d2d0f2d1ad",
+      "bytes": 3977,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-hr01.mjs",
+      "sourcePath": "research/checkpoint-hr01.mjs",
+      "sourceSha256": "2dd5b25aa3ef07a482919a8798e49159aada82f38a0d4ca9631d28d37daa9f7e",
+      "publishedSha256": "2dd5b25aa3ef07a482919a8798e49159aada82f38a0d4ca9631d28d37daa9f7e",
+      "bytes": 3946,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-id-catalog.json",
+      "sourcePath": "research/checkpoint-id-catalog.json",
+      "sourceSha256": "37aa68aee0f333897122abea053852dbd85236b31b3018b12fdd35418cd2f3a0",
+      "publishedSha256": "37aa68aee0f333897122abea053852dbd85236b31b3018b12fdd35418cd2f3a0",
+      "bytes": 2899209,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-native-index.json",
+      "sourcePath": "research/checkpoint-native-index.json",
+      "sourceSha256": "77ad3c11a1dd3051a9eb4973a1a7076a19d4ade8880b5d52261fefd530e40f22",
+      "publishedSha256": "77ad3c11a1dd3051a9eb4973a1a7076a19d4ade8880b5d52261fefd530e40f22",
+      "bytes": 1711733,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-tasks.mjs",
+      "sourcePath": "research/checkpoint-tasks.mjs",
+      "sourceSha256": "691693087967fae1ec09033e8b315df9c92a32cfed7a1283c6c406fe7f2ddd6c",
+      "publishedSha256": "691693087967fae1ec09033e8b315df9c92a32cfed7a1283c6c406fe7f2ddd6c",
+      "bytes": 9422,
+      "transformations": []
+    },
+    {
+      "path": "research/checkpoint-validation.json",
+      "sourcePath": "research/checkpoint-validation.json",
+      "sourceSha256": "2563f32ff3f1ffe3640df9606f462dbabb6b292bf90d57c432bca17d18272597",
+      "publishedSha256": "64f000f7294de6bda9f551e3dc2cf7c083937894acd0cce1548c34113edf9190",
+      "bytes": 2005,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-04-08-052Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-04-08-052Z.ndjson.json",
+      "sourceSha256": "b730bd822fb12d1889f6f808248aece04d2a2a1f94deb7d8d915f50347507bad",
+      "publishedSha256": "b730bd822fb12d1889f6f808248aece04d2a2a1f94deb7d8d915f50347507bad",
+      "bytes": 1675,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-06-17-183Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-06-17-183Z.ndjson.json",
+      "sourceSha256": "f3b9f0cb0e32ac9db854581967955a32c06acac9477027d100ecfd4488775389",
+      "publishedSha256": "f3b9f0cb0e32ac9db854581967955a32c06acac9477027d100ecfd4488775389",
+      "bytes": 1672,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-08-22-935Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-08-22-935Z.ndjson.json",
+      "sourceSha256": "7564e5e949b1e2a6136f84e2ea57d1daf7cd4c3dc63a05dd5d45e0bbf449677a",
+      "publishedSha256": "7564e5e949b1e2a6136f84e2ea57d1daf7cd4c3dc63a05dd5d45e0bbf449677a",
+      "bytes": 1775,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-11-14-875Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-11-14-875Z.ndjson.json",
+      "sourceSha256": "e0b4203a9ec03818294820d6cc057f156f618f2cf4df5556cbb408a4cd912ed1",
+      "publishedSha256": "e0b4203a9ec03818294820d6cc057f156f618f2cf4df5556cbb408a4cd912ed1",
+      "bytes": 1769,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson.json",
+      "sourceSha256": "df7b70f6fff66ce7258865260d9542754784d8360a414e9371775fb00a2a4ddb",
+      "publishedSha256": "df7b70f6fff66ce7258865260d9542754784d8360a414e9371775fb00a2a4ddb",
+      "bytes": 1769,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-17-31-842Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-17-31-842Z.ndjson.json",
+      "sourceSha256": "98b534453f23709de4ea479b3432a1601586535f06cb632186b982647f6295fa",
+      "publishedSha256": "98b534453f23709de4ea479b3432a1601586535f06cb632186b982647f6295fa",
+      "bytes": 1774,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-21-44-106Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-21-44-106Z.ndjson.json",
+      "sourceSha256": "f0eff612d5223c69f1b647973e37586176d32747b7fbd8ea3969450141886955",
+      "publishedSha256": "f0eff612d5223c69f1b647973e37586176d32747b7fbd8ea3969450141886955",
+      "bytes": 1776,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson.json",
+      "sourcePath": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson.json",
+      "sourceSha256": "685b69f824edd4e25b89210851da8b0d6830b3bdec24e7895f2125c8fdf44acf",
+      "publishedSha256": "685b69f824edd4e25b89210851da8b0d6830b3bdec24e7895f2125c8fdf44acf",
+      "bytes": 1774,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-probe.mjs",
+      "sourcePath": "research/combat-probe.mjs",
+      "sourceSha256": "40ae55e7caff14e47c0f0b4bd056be46961146213efa828d22eb4729be7b36fc",
+      "publishedSha256": "40ae55e7caff14e47c0f0b4bd056be46961146213efa828d22eb4729be7b36fc",
+      "bytes": 2984,
+      "transformations": []
+    },
+    {
+      "path": "research/combat-research-agent.js",
+      "sourcePath": "research/combat-research-agent.js",
+      "sourceSha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+      "publishedSha256": "dbf0ec647c4e12e14e47edddcc96fb968432eb764fa4f0cd6bae6393ec87888c",
+      "bytes": 8126,
+      "transformations": []
+    },
+    {
+      "path": "research/commit-pair-validation.json",
+      "sourcePath": "research/commit-pair-validation.json",
+      "sourceSha256": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+      "publishedSha256": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+      "bytes": 3643,
+      "transformations": []
+    },
+    {
+      "path": "research/compare-damage-stages.mjs",
+      "sourcePath": "research/compare-damage-stages.mjs",
+      "sourceSha256": "27f01f53e4000f77f418cc8385bfcc1464179f3ec7d639ceb0dbda1925b02bce",
+      "publishedSha256": "27f01f53e4000f77f418cc8385bfcc1464179f3ec7d639ceb0dbda1925b02bce",
+      "bytes": 1894,
+      "transformations": []
+    },
+    {
+      "path": "research/config-manifest.json",
+      "sourcePath": "research/config-manifest.json",
+      "sourceSha256": "e7912ac47c107855f9d5403a38cea05641b0a5c35ce6dae041e9e608a381785c",
+      "publishedSha256": "e7912ac47c107855f9d5403a38cea05641b0a5c35ce6dae041e9e608a381785c",
+      "bytes": 13411,
+      "transformations": []
+    },
+    {
+      "path": "research/config-tables.json",
+      "sourcePath": "research/config-tables.json",
+      "sourceSha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "publishedSha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "bytes": 5287072,
+      "transformations": []
+    },
+    {
+      "path": "research/create-checkpoint.mjs",
+      "sourcePath": "research/create-checkpoint.mjs",
+      "sourceSha256": "0fa44027c9698af90e667b531cfeb9b5b9ddc5958d2325199f74e79a34130948",
+      "publishedSha256": "0fa44027c9698af90e667b531cfeb9b5b9ddc5958d2325199f74e79a34130948",
+      "bytes": 19625,
+      "transformations": []
+    },
+    {
+      "path": "research/damage-stage-comparison.json",
+      "sourcePath": "research/damage-stage-comparison.json",
+      "sourceSha256": "8873de2ee6ca79637a8a0f39ec258856dbe6a63a54bc52274a7da917f2ea511c",
+      "publishedSha256": "8873de2ee6ca79637a8a0f39ec258856dbe6a63a54bc52274a7da917f2ea511c",
+      "bytes": 7488,
+      "transformations": []
+    },
+    {
+      "path": "research/data-config-manifest.json",
+      "sourcePath": "research/data-config-manifest.json",
+      "sourceSha256": "82cb37bcbd091bba017bfc08af7f4d39049e3ca6cbcd92eb75ec0d3c670090ea",
+      "publishedSha256": "82cb37bcbd091bba017bfc08af7f4d39049e3ca6cbcd92eb75ec0d3c670090ea",
+      "bytes": 35150,
+      "transformations": []
+    },
+    {
+      "path": "research/extract-config.py",
+      "sourcePath": "research/extract-config.py",
+      "sourceSha256": "d248d0bf54d51619df5ee5866922d85750a8acdc16ad834c7fdbdc34532cbc1f",
+      "publishedSha256": "d248d0bf54d51619df5ee5866922d85750a8acdc16ad834c7fdbdc34532cbc1f",
+      "bytes": 1124,
+      "transformations": []
+    },
+    {
+      "path": "research/extract-data.py",
+      "sourcePath": "research/extract-data.py",
+      "sourceSha256": "8ba1b8dcbdffb69d053bc10a02a2bb181071dc3818187ab9c735399eddb578a5",
+      "publishedSha256": "8ba1b8dcbdffb69d053bc10a02a2bb181071dc3818187ab9c735399eddb578a5",
+      "bytes": 1152,
+      "transformations": []
+    },
+    {
+      "path": "research/extract-tables.py",
+      "sourcePath": "research/extract-tables.py",
+      "sourceSha256": "e090a7ba28ee61f3726fe2bbe72fadc2e406fb0d433b7d95ec4300e1f9f0b18f",
+      "publishedSha256": "e090a7ba28ee61f3726fe2bbe72fadc2e406fb0d433b7d95ec4300e1f9f0b18f",
+      "bytes": 1075,
+      "transformations": []
+    },
+    {
+      "path": "research/finalize-provenance.mjs",
+      "sourcePath": "research/finalize-provenance.mjs",
+      "sourceSha256": "727a535533a67588b2578a296a91d1439192466eb9e52558db79a21d33897d28",
+      "publishedSha256": "727a535533a67588b2578a296a91d1439192466eb9e52558db79a21d33897d28",
+      "bytes": 2723,
+      "transformations": []
+    },
+    {
+      "path": "research/finalize-validation.mjs",
+      "sourcePath": "research/finalize-validation.mjs",
+      "sourceSha256": "50ef2ff33eac185cbb6ebadefe7cbb620bdce553f0ac8d73fff37926e84ff0e8",
+      "publishedSha256": "50ef2ff33eac185cbb6ebadefe7cbb620bdce553f0ac8d73fff37926e84ff0e8",
+      "bytes": 2783,
+      "transformations": []
+    },
+    {
+      "path": "research/followup-catalog.json",
+      "sourcePath": "research/followup-catalog.json",
+      "sourceSha256": "433aa03d8b481e2c565785c6afd28e290db3988a8df2872afa5a6bdaed275794",
+      "publishedSha256": "433aa03d8b481e2c565785c6afd28e290db3988a8df2872afa5a6bdaed275794",
+      "bytes": 2455240,
+      "transformations": []
+    },
+    {
+      "path": "research/followup-disassembly.json",
+      "sourcePath": "research/followup-disassembly.json",
+      "sourceSha256": "6fcf2b66c587866acfb8500c67eeee6f89b7b802b14469166bbe43d45252ab23",
+      "publishedSha256": "6fcf2b66c587866acfb8500c67eeee6f89b7b802b14469166bbe43d45252ab23",
+      "bytes": 14293087,
+      "transformations": []
+    },
+    {
+      "path": "research/followup-findings.mjs",
+      "sourcePath": "research/followup-findings.mjs",
+      "sourceSha256": "8a259308e6a83b9f4b55a36ea98ab8078b9f784df219604b2bcc82e19e2078ed",
+      "publishedSha256": "8a259308e6a83b9f4b55a36ea98ab8078b9f784df219604b2bcc82e19e2078ed",
+      "bytes": 6981,
+      "transformations": []
+    },
+    {
+      "path": "research/gchandle-api.json",
+      "sourcePath": "research/gchandle-api.json",
+      "sourceSha256": "170842278e3264ee2a0b51aa0b8224ca3f9196415c1bffd24c973cb5de8ce2cd",
+      "publishedSha256": "170842278e3264ee2a0b51aa0b8224ca3f9196415c1bffd24c973cb5de8ce2cd",
+      "bytes": 1487,
+      "transformations": []
+    },
+    {
+      "path": "research/gear-description-conflicts/DETAILS.md",
+      "sourcePath": "research/gear-description-conflicts/DETAILS.md",
+      "sourceSha256": "8c0b8113a1afa5ac473bbf7c0b2d808eabbf740208efcb2e1d5dd1b1e79ce08f",
+      "publishedSha256": "8c0b8113a1afa5ac473bbf7c0b2d808eabbf740208efcb2e1d5dd1b1e79ce08f",
+      "bytes": 114802,
+      "transformations": []
+    },
+    {
+      "path": "research/gear-description-conflicts/REPORT.md",
+      "sourcePath": "research/gear-description-conflicts/REPORT.md",
+      "sourceSha256": "ef863eec70f991824c2edbaaae251e66e6eedf481dfee2d8c1dec8a600d56665",
+      "publishedSha256": "ef863eec70f991824c2edbaaae251e66e6eedf481dfee2d8c1dec8a600d56665",
+      "bytes": 5092,
+      "transformations": []
+    },
+    {
+      "path": "research/gear-description-conflicts/build.mjs",
+      "sourcePath": "research/gear-description-conflicts/build.mjs",
+      "sourceSha256": "9a08d172828f0e430f522dc4ace116a1f204bd8e4f24e3fbea2dcbdc9140cc29",
+      "publishedSha256": "dc147b90fd14210429babad79f75476f4f10459c6edc38fce599837a8e9ace70",
+      "bytes": 32845,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/gear-description-conflicts/catalog.json",
+      "sourcePath": "research/gear-description-conflicts/catalog.json",
+      "sourceSha256": "3d75c39ce0d24220802871e24f07ea381c04ee80f6740d621490457bfaf3760e",
+      "publishedSha256": "260e64fd0ef07f35e6ef6162a09d024e5afc05f64dc1b2a4132818edb4e148d3",
+      "bytes": 753607,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/gear-description-conflicts/manifest.json",
+      "sourcePath": "research/gear-description-conflicts/manifest.json",
+      "sourceSha256": "e61ba5f69e1c39e9d4dec1915523f1a75fef4001528159515c1a81cf6d5970bf",
+      "publishedSha256": "0796fe566ece634f6a2f65b0626ec825fefb04cf5b26cc799bed5348f6747f71",
+      "bytes": 2218,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/gear-description-conflicts/native-reference-index.json",
+      "sourcePath": "research/gear-description-conflicts/native-reference-index.json",
+      "sourceSha256": "b638af87ac4c88368b602be9cecc1f09b18bab1fcd9ab9591b7c1f05a1a54890",
+      "publishedSha256": "b638af87ac4c88368b602be9cecc1f09b18bab1fcd9ab9591b7c1f05a1a54890",
+      "bytes": 83781,
+      "transformations": []
+    },
+    {
+      "path": "research/gear-description-conflicts/source-records.json",
+      "sourcePath": "research/gear-description-conflicts/source-records.json",
+      "sourceSha256": "17945aa90c1a6806ef9b33b5a96a2cd989d7bfa6fdf8e98a28e1a33115368fbf",
+      "publishedSha256": "90154bff285aecfcb807a81f1b702e7d46d0cce3116cc3e901e714fd64e05d6c",
+      "bytes": 941755,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/gear-description-conflicts/validation.json",
+      "sourcePath": "research/gear-description-conflicts/validation.json",
+      "sourceSha256": "39f7c9d8269ffe3ca5ecbf1ffad329ffd7466c3912c340e4f3c285ab88e3dd8b",
+      "publishedSha256": "eb7b23032c433294e58134e825cf9e7691dd29030bcb64cd8cac689a1d24c545",
+      "bytes": 2320,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-agent-v2.js",
+      "sourcePath": "research/hr01-agent-v2.js",
+      "sourceSha256": "f41ba28b82ad6abf62a396d2a4f7335c981613dd84332a94eaa85c3568dba312",
+      "publishedSha256": "f41ba28b82ad6abf62a396d2a4f7335c981613dd84332a94eaa85c3568dba312",
+      "bytes": 4420,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-agent.js",
+      "sourcePath": "research/hr01-agent.js",
+      "sourceSha256": "b54673d90a0849d154e25bb8265435aaadda67d515194ad4b7239c2893c137cb",
+      "publishedSha256": "b54673d90a0849d154e25bb8265435aaadda67d515194ad4b7239c2893c137cb",
+      "bytes": 3398,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-archangel-hp-test.json",
+      "sourcePath": "research/hr01-archangel-hp-test.json",
+      "sourceSha256": "15c14d3d6f737f4eb6586dc51d2ed99f710ea017e878db7cc6a3560f6e6caa61",
+      "publishedSha256": "0f80d511b5ab0471c81706a203ac83fd5ee1e8576c5877422a657a4c592d79a8",
+      "bytes": 29406,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-archangel-test.json",
+      "sourcePath": "research/hr01-archangel-test.json",
+      "sourceSha256": "8f88afbef587a551ecfb988334fc4a686c57192de0d6bffe72df2a689d328d7e",
+      "publishedSha256": "337fa866a68e05c4adba8ac2840d4c79ab5833c3f67ca2026bc53f8bb9253437",
+      "bytes": 33208,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-component.mjs",
+      "sourcePath": "research/hr01-component.mjs",
+      "sourceSha256": "12516d034782c31bd3f4c007d16f34552ae2c195f6425d41ba7805915559f86b",
+      "publishedSha256": "12516d034782c31bd3f4c007d16f34552ae2c195f6425d41ba7805915559f86b",
+      "bytes": 715,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-enhancement.json",
+      "sourcePath": "research/hr01-enhancement.json",
+      "sourceSha256": "96c113af2b59a0dc8db9659fa7a7ce7a3a2d73f2b6c8854ba165a64ac7862faa",
+      "publishedSha256": "96c113af2b59a0dc8db9659fa7a7ce7a3a2d73f2b6c8854ba165a64ac7862faa",
+      "bytes": 4455,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-enhancement.mjs",
+      "sourcePath": "research/hr01-enhancement.mjs",
+      "sourceSha256": "1b3b4cb9b0c4ebe86d67db36b7e562796fd0b24c050350384c65eecf2dc00e8c",
+      "publishedSha256": "1b3b4cb9b0c4ebe86d67db36b7e562796fd0b24c050350384c65eecf2dc00e8c",
+      "bytes": 731,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-findings.mjs",
+      "sourcePath": "research/hr01-findings.mjs",
+      "sourceSha256": "817d68a762f0a23377f5fc9da8b2b49750200333f56a96fa2f84561a434bce8f",
+      "publishedSha256": "817d68a762f0a23377f5fc9da8b2b49750200333f56a96fa2f84561a434bce8f",
+      "bytes": 5051,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-checkpoint-validation.json",
+      "sourcePath": "research/hr01-live-checkpoint-validation.json",
+      "sourceSha256": "32b40e8757eebe292add88cda5f97a371d969950a7bdf05a7e38f64dea3ad3b3",
+      "publishedSha256": "32b40e8757eebe292add88cda5f97a371d969950a7bdf05a7e38f64dea3ad3b3",
+      "bytes": 1019,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-discover.mjs",
+      "sourcePath": "research/hr01-live-discover.mjs",
+      "sourceSha256": "40ecff5c881c39d3ec07231a7e5254248f636ca81d4a2b6d25f43f82a7a826cc",
+      "publishedSha256": "40ecff5c881c39d3ec07231a7e5254248f636ca81d4a2b6d25f43f82a7a826cc",
+      "bytes": 2159,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-discovery.json",
+      "sourcePath": "research/hr01-live-discovery.json",
+      "sourceSha256": "224f7e0f7d3aee562b18e35878f54d1c03ad48b46b1e1db9d8b32ea65b699bcc",
+      "publishedSha256": "224f7e0f7d3aee562b18e35878f54d1c03ad48b46b1e1db9d8b32ea65b699bcc",
+      "bytes": 297291,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-findings.mjs",
+      "sourcePath": "research/hr01-live-findings.mjs",
+      "sourceSha256": "602be48e01ce4d4af8d1c8e5f70a122d095a9b32c7d898bc2000aaac618b5674",
+      "publishedSha256": "602be48e01ce4d4af8d1c8e5f70a122d095a9b32c7d898bc2000aaac618b5674",
+      "bytes": 2900,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-tests-v2.json",
+      "sourcePath": "research/hr01-live-tests-v2.json",
+      "sourceSha256": "bcae9b3f46e07b5391af61896d88c26cb215c43acf3543f717e9e43b0d0fdd8c",
+      "publishedSha256": "bcae9b3f46e07b5391af61896d88c26cb215c43acf3543f717e9e43b0d0fdd8c",
+      "bytes": 2313052,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-tests-v2.mjs",
+      "sourcePath": "research/hr01-live-tests-v2.mjs",
+      "sourceSha256": "f577fb15f73c945be63d060b7e933c9f575eddb236303bb3dd694de419b50d89",
+      "publishedSha256": "f577fb15f73c945be63d060b7e933c9f575eddb236303bb3dd694de419b50d89",
+      "bytes": 1494,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-tests.json",
+      "sourcePath": "research/hr01-live-tests.json",
+      "sourceSha256": "3bcb8d76f54d336ce14accfb30919da1236a0fb11d51a10ddc38a2b443a5a3d3",
+      "publishedSha256": "3bcb8d76f54d336ce14accfb30919da1236a0fb11d51a10ddc38a2b443a5a3d3",
+      "bytes": 1137042,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-tests.mjs",
+      "sourcePath": "research/hr01-live-tests.mjs",
+      "sourceSha256": "eacbbee064ba8ba98e0e16e52fcd440a87af331aae17973713736e4eed401069",
+      "publishedSha256": "eacbbee064ba8ba98e0e16e52fcd440a87af331aae17973713736e4eed401069",
+      "bytes": 1488,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-tests.tap",
+      "sourcePath": "research/hr01-live-tests.tap",
+      "sourceSha256": "9df4f2e901e0b4fb2534d79228d98be6228d80a460749cb27c07879f58c0e6ed",
+      "publishedSha256": "9df4f2e901e0b4fb2534d79228d98be6228d80a460749cb27c07879f58c0e6ed",
+      "bytes": 13163,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-live-validation.json",
+      "sourcePath": "research/hr01-live-validation.json",
+      "sourceSha256": "6aea10fb1cbd73cd277014eb8285cd613d24b907ed8f15ccb56769e93e30c238",
+      "publishedSha256": "6aea10fb1cbd73cd277014eb8285cd613d24b907ed8f15ccb56769e93e30c238",
+      "bytes": 723,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-manual-agent.js",
+      "sourcePath": "research/hr01-manual-agent.js",
+      "sourceSha256": "cbfc25d951ffafc068232a98aa1c3f480fda4420aa792c4d58a8bf6dd3025b7b",
+      "publishedSha256": "cbfc25d951ffafc068232a98aa1c3f480fda4420aa792c4d58a8bf6dd3025b7b",
+      "bytes": 5538,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-manual-confirmed-findings.json",
+      "sourcePath": "research/hr01-manual-confirmed-findings.json",
+      "sourceSha256": "16d19f886c17c6cc120b29a2961ecab11da8c735220dd73e6eaaa228863fd7fc",
+      "publishedSha256": "16d19f886c17c6cc120b29a2961ecab11da8c735220dd73e6eaaa228863fd7fc",
+      "bytes": 7794,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-manual-observer.mjs",
+      "sourcePath": "research/hr01-manual-observer.mjs",
+      "sourceSha256": "5f944a3aea013f3c2c87502f2b81261fc0cc07bd68be50fb763787d8c62e39a8",
+      "publishedSha256": "5f944a3aea013f3c2c87502f2b81261fc0cc07bd68be50fb763787d8c62e39a8",
+      "bytes": 2862,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-monsterbase.json",
+      "sourcePath": "research/hr01-monsterbase.json",
+      "sourceSha256": "54b8f9445e862945aa412bdbd0a05c8f614e5eb41be6df676d4b88fda82ebec8",
+      "publishedSha256": "54b8f9445e862945aa412bdbd0a05c8f614e5eb41be6df676d4b88fda82ebec8",
+      "bytes": 15813,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-natural-damaged-test.json",
+      "sourcePath": "research/hr01-natural-damaged-test.json",
+      "sourceSha256": "a8b52121cb480fdbefbb84451ef8ed1059f9d03b55df8c7b507f9c1e3000b974",
+      "publishedSha256": "f6df3ebacbf5d33f1a3bea2d4d258c846646087c32daa5801633120534c21e12",
+      "bytes": 66862,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-session-20261110/REPORT.md",
+      "sourcePath": "research/hr01-session-20261110/REPORT.md",
+      "sourceSha256": "b928accdb9f21d1756abd900c8f1a708d70d2bca4070e395af041a1d08a688cb",
+      "publishedSha256": "b928accdb9f21d1756abd900c8f1a708d70d2bca4070e395af041a1d08a688cb",
+      "bytes": 7219,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/analyze-flame-success.mjs",
+      "sourcePath": "research/hr01-session-20261110/analyze-flame-success.mjs",
+      "sourceSha256": "3900ebc8eb6d40b02af2e2bf6671da4b74a7af37a5af4d68064016f70d00703f",
+      "publishedSha256": "7db6bb2b43398b69c6e09f40090ad86e59e7063a60642936c5a502336b3b14e9",
+      "bytes": 9456,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-session-20261110/analyze-flame-trial.mjs",
+      "sourcePath": "research/hr01-session-20261110/analyze-flame-trial.mjs",
+      "sourceSha256": "961335c90b15d454bf81c3cb25a78b732472979293a4bfd3b8f15ab689760d4e",
+      "publishedSha256": "961335c90b15d454bf81c3cb25a78b732472979293a4bfd3b8f15ab689760d4e",
+      "bytes": 6705,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/capture-summon-evidence.mjs",
+      "sourcePath": "research/hr01-session-20261110/capture-summon-evidence.mjs",
+      "sourceSha256": "5a9ef9fa66892b15f51e94881236350de8bce94153a3c92722a3f53f2dfd5a25",
+      "publishedSha256": "5a9ef9fa66892b15f51e94881236350de8bce94153a3c92722a3f53f2dfd5a25",
+      "bytes": 8856,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/checkpoint.json",
+      "sourcePath": "research/hr01-session-20261110/checkpoint.json",
+      "sourceSha256": "fbdb267ddcad5e11fec7d34bda3c5c048d9de12507312909a22a3372f2022943",
+      "publishedSha256": "93714f961f77775b7a2dc214c7b51f88e0c970d1dd28a286ca5f63cad55ec5c4",
+      "bytes": 3925,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-session-20261110/component-probe-agent.js",
+      "sourcePath": "research/hr01-session-20261110/component-probe-agent.js",
+      "sourceSha256": "39e919270e2887fed71b5f2462b8dba86e7b582077763e453502e520240be49f",
+      "publishedSha256": "39e919270e2887fed71b5f2462b8dba86e7b582077763e453502e520240be49f",
+      "bytes": 10344,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/component-probe-positive-controls.json",
+      "sourcePath": "research/hr01-session-20261110/component-probe-positive-controls.json",
+      "sourceSha256": "3936b95f262dcd2e6b8e93a4e558ac9bfe1274217d2586405942cd71444b091d",
+      "publishedSha256": "3936b95f262dcd2e6b8e93a4e558ac9bfe1274217d2586405942cd71444b091d",
+      "bytes": 1273980,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/component-probe.json",
+      "sourcePath": "research/hr01-session-20261110/component-probe.json",
+      "sourceSha256": "f449161f2c4d747e6b7641c5d74238f4ff9951d07db8ea877d0355d95dc754f1",
+      "publishedSha256": "f449161f2c4d747e6b7641c5d74238f4ff9951d07db8ea877d0355d95dc754f1",
+      "bytes": 1337239,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/component-validation.json",
+      "sourcePath": "research/hr01-session-20261110/component-validation.json",
+      "sourceSha256": "6c5857adc176f2742fd43083a802771ac00156bab86976d6f07c64d94c49757e",
+      "publishedSha256": "6c5857adc176f2742fd43083a802771ac00156bab86976d6f07c64d94c49757e",
+      "bytes": 1724,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/findings.json",
+      "sourcePath": "research/hr01-session-20261110/findings.json",
+      "sourceSha256": "62d0cfff2fb9715d653703f8fbe2d422de4463b0949f0fde2d49dfc3ada45434",
+      "publishedSha256": "62d0cfff2fb9715d653703f8fbe2d422de4463b0949f0fde2d49dfc3ada45434",
+      "bytes": 25406,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-conflict-runtime.json",
+      "sourcePath": "research/hr01-session-20261110/flame-conflict-runtime.json",
+      "sourceSha256": "bb14bb806cfae8b8e2a8823d8b2507ef02e91442d8e75bb02afef3628dd20c37",
+      "publishedSha256": "bb14bb806cfae8b8e2a8823d8b2507ef02e91442d8e75bb02afef3628dd20c37",
+      "bytes": 28534,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-first-observer-status.json",
+      "sourcePath": "research/hr01-session-20261110/flame-first-observer-status.json",
+      "sourceSha256": "ba8a48d8d80f22c1057c404e8ed1dd424d733abd62b48539468715e639ed1c78",
+      "publishedSha256": "ba8a48d8d80f22c1057c404e8ed1dd424d733abd62b48539468715e639ed1c78",
+      "bytes": 4350,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-identity-test-plan.json",
+      "sourcePath": "research/hr01-session-20261110/flame-identity-test-plan.json",
+      "sourceSha256": "b42c2cff51bfe4a23e9934ba06a6588a418f851069aa1692c77c82412fddfba4",
+      "publishedSha256": "b42c2cff51bfe4a23e9934ba06a6588a418f851069aa1692c77c82412fddfba4",
+      "bytes": 736,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-success-result.json",
+      "sourcePath": "research/hr01-session-20261110/flame-success-result.json",
+      "sourceSha256": "d9b5e237c331e5bc756fd12935bab5db38804dc2dcde5ddcacab90c57eed06d3",
+      "publishedSha256": "d9b5e237c331e5bc756fd12935bab5db38804dc2dcde5ddcacab90c57eed06d3",
+      "bytes": 461786,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-test-plan.json",
+      "sourcePath": "research/hr01-session-20261110/flame-test-plan.json",
+      "sourceSha256": "532622b414a25fa0d921e1061449f810dcfe2aef8818b07e50f50085f04e77c1",
+      "publishedSha256": "532622b414a25fa0d921e1061449f810dcfe2aef8818b07e50f50085f04e77c1",
+      "bytes": 5720,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-trial-result.json",
+      "sourcePath": "research/hr01-session-20261110/flame-trial-result.json",
+      "sourceSha256": "817d7b5a65edf3cf6d8bb0c36002e4e4859f6a4f6ab35d363ae23766b5aa8ff8",
+      "publishedSha256": "817d7b5a65edf3cf6d8bb0c36002e4e4859f6a4f6ab35d363ae23766b5aa8ff8",
+      "bytes": 54535,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/inspect-flame-conflict.mjs",
+      "sourcePath": "research/hr01-session-20261110/inspect-flame-conflict.mjs",
+      "sourceSha256": "26d9d55df8abde00592bac7cb3b23477b37accf59546c0c33ea9e87d05de861e",
+      "publishedSha256": "26d9d55df8abde00592bac7cb3b23477b37accf59546c0c33ea9e87d05de861e",
+      "bytes": 5168,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/inspect-summon-inventory.mjs",
+      "sourcePath": "research/hr01-session-20261110/inspect-summon-inventory.mjs",
+      "sourceSha256": "3d346acf390713fff3f307c4e08ed9d592db14ace6c8e383686b09c76d863524",
+      "publishedSha256": "9bbeeda7d10d14b9dd470d67d9d80d4e94b11d183bd13ac361272ea44a82c854",
+      "bytes": 4529,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-session-20261110/integrate-components.mjs",
+      "sourcePath": "research/hr01-session-20261110/integrate-components.mjs",
+      "sourceSha256": "6146a06970d574a98c38bd861a3c6ebcd229628dc268b55588160f60ce1cd2c3",
+      "publishedSha256": "6146a06970d574a98c38bd861a3c6ebcd229628dc268b55588160f60ce1cd2c3",
+      "bytes": 15033,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/native-caller-evidence.json",
+      "sourcePath": "research/hr01-session-20261110/native-caller-evidence.json",
+      "sourceSha256": "8cdf52513445f9c53839183b0a5a2d2cee51a2f34194c40ea9500784f7f87736",
+      "publishedSha256": "8cdf52513445f9c53839183b0a5a2d2cee51a2f34194c40ea9500784f7f87736",
+      "bytes": 251231,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/observe-flame-test.mjs",
+      "sourcePath": "research/hr01-session-20261110/observe-flame-test.mjs",
+      "sourceSha256": "6084895513048f79dcc065bbfac2e67e80dc3da159cb5774ef418880d90d3837",
+      "publishedSha256": "6084895513048f79dcc065bbfac2e67e80dc3da159cb5774ef418880d90d3837",
+      "bytes": 3370,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/prepare-flame-test.mjs",
+      "sourcePath": "research/hr01-session-20261110/prepare-flame-test.mjs",
+      "sourceSha256": "849df9735de15c8e40cd110863f2bdffb4c73d104c26a984ebb01ae308cb273b",
+      "publishedSha256": "849df9735de15c8e40cd110863f2bdffb4c73d104c26a984ebb01ae308cb273b",
+      "bytes": 9244,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/run-component-probe.mjs",
+      "sourcePath": "research/hr01-session-20261110/run-component-probe.mjs",
+      "sourceSha256": "84c67690ea62a27af3ab7065408a4c7f88711ac49e1ef7dd6d67f8a64c86f8dc",
+      "publishedSha256": "84c67690ea62a27af3ab7065408a4c7f88711ac49e1ef7dd6d67f8a64c86f8dc",
+      "bytes": 2663,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/summon-capture.json",
+      "sourcePath": "research/hr01-session-20261110/summon-capture.json",
+      "sourceSha256": "2b2d7e37778db2252437b2b121ec6c026386bbe60efc4a39a426e6c97542a7c3",
+      "publishedSha256": "eeb585287aff865c347311eb40463bfd1eea61366e7bec154217bd5d52c97371",
+      "bytes": 1234781,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-session-20261110/summon-config-evidence.json",
+      "sourcePath": "research/hr01-session-20261110/summon-config-evidence.json",
+      "sourceSha256": "612f19f89b396f03e7ebc5118b8c81549e768a18d15c14beabc64e858cacf3ce",
+      "publishedSha256": "612f19f89b396f03e7ebc5118b8c81549e768a18d15c14beabc64e858cacf3ce",
+      "bytes": 12154,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/summon-profiles.json",
+      "sourcePath": "research/hr01-session-20261110/summon-profiles.json",
+      "sourceSha256": "272890d5ca808a1e3e84373297c8f735622a2348a58ff6b0ba5dcf8feb5ab03e",
+      "publishedSha256": "272890d5ca808a1e3e84373297c8f735622a2348a58ff6b0ba5dcf8feb5ab03e",
+      "bytes": 15943,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/trace-callers.mjs",
+      "sourcePath": "research/hr01-session-20261110/trace-callers.mjs",
+      "sourceSha256": "2ff44c7f5b2b4f9c435bd5e2fd3e434ecbd09b40c0f0a0be6491f44bdc0bf123",
+      "publishedSha256": "2ff44c7f5b2b4f9c435bd5e2fd3e434ecbd09b40c0f0a0be6491f44bdc0bf123",
+      "bytes": 2911,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/trace-treasure-source.mjs",
+      "sourcePath": "research/hr01-session-20261110/trace-treasure-source.mjs",
+      "sourceSha256": "58c805f37f4b10be776bf043435178d4e559e29b6d853f3f286d6e2dbbe55cc9",
+      "publishedSha256": "58c805f37f4b10be776bf043435178d4e559e29b6d853f3f286d6e2dbbe55cc9",
+      "bytes": 2719,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/treasure-source-native.json",
+      "sourcePath": "research/hr01-session-20261110/treasure-source-native.json",
+      "sourceSha256": "eb4b78c18c6848f823a32b3a48e0f96b8b17617214037946fe9b212d408f5592",
+      "publishedSha256": "eb4b78c18c6848f823a32b3a48e0f96b8b17617214037946fe9b212d408f5592",
+      "bytes": 267832,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/unity-component-metadata.json",
+      "sourcePath": "research/hr01-session-20261110/unity-component-metadata.json",
+      "sourceSha256": "0d6a334a699134ef79b8db9624c8a30b86bcf712fb557ee120f59fb940589ccb",
+      "publishedSha256": "0d6a334a699134ef79b8db9624c8a30b86bcf712fb557ee120f59fb940589ccb",
+      "bytes": 15780,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/validate-components.test.mjs",
+      "sourcePath": "research/hr01-session-20261110/validate-components.test.mjs",
+      "sourceSha256": "e1aead478193ae48294ea912999b00fd7b688ac57e2b5e301b83ed8c44754b61",
+      "publishedSha256": "e1aead478193ae48294ea912999b00fd7b688ac57e2b5e301b83ed8c44754b61",
+      "bytes": 4169,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-session-20261110/validate-flame-success.test.mjs",
+      "sourcePath": "research/hr01-session-20261110/validate-flame-success.test.mjs",
+      "sourceSha256": "001c69eab5ea9a0fa171749526d102aa47d45b7a82552dfd2fa11d9dfc2cdd63",
+      "publishedSha256": "001c69eab5ea9a0fa171749526d102aa47d45b7a82552dfd2fa11d9dfc2cdd63",
+      "bytes": 2735,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-solar-test.json",
+      "sourcePath": "research/hr01-solar-test.json",
+      "sourceSha256": "1a938a84643052f051435186268de9deea37c450b4ff538103efce562a026684",
+      "publishedSha256": "cd98a4160c1f2f44a9cb54730654c5219255cf4d324e90be6b0520db299957b4",
+      "bytes": 27316,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr01-tests.tap",
+      "sourcePath": "research/hr01-tests.tap",
+      "sourceSha256": "7bf2ef1e07166ab74cb794d6b3e67a963756136a148a88768e31380a849ed2c0",
+      "publishedSha256": "7bf2ef1e07166ab74cb794d6b3e67a963756136a148a88768e31380a849ed2c0",
+      "bytes": 10431,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-validation.json",
+      "sourcePath": "research/hr01-validation.json",
+      "sourceSha256": "42f69296aa48ae839513e78e7fe6ab9f8d474b91f9b0762e473c9c467b38e29f",
+      "publishedSha256": "42f69296aa48ae839513e78e7fe6ab9f8d474b91f9b0762e473c9c467b38e29f",
+      "bytes": 2060,
+      "transformations": []
+    },
+    {
+      "path": "research/hr01-war-giant-test.json",
+      "sourcePath": "research/hr01-war-giant-test.json",
+      "sourceSha256": "062a2c2ecdee7ac1cd6b69797a813e13af77b788cbd2c3061fc2f1cd58c4c949",
+      "publishedSha256": "20a9e6125c542da9e9730fafc912e6c3436f1a42982d4c83c315edec0f59270b",
+      "bytes": 20156,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/hr02-evidence/HR02_HANDOFF.md",
+      "sourcePath": "research/hr02-evidence/HR02_HANDOFF.md",
+      "sourceSha256": "31a2d34fba524773630a471cad71ade7245890d271f1e6ad89294e031c3dfe48",
+      "publishedSha256": "31a2d34fba524773630a471cad71ade7245890d271f1e6ad89294e031c3dfe48",
+      "bytes": 10647,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/archive-notes.json",
+      "sourcePath": "research/hr02-evidence/archive-notes.json",
+      "sourceSha256": "b846f21287f58d9b50f6c122d3f0240fab3c7acd598e92ce098c363954fbea51",
+      "publishedSha256": "b846f21287f58d9b50f6c122d3f0240fab3c7acd598e92ce098c363954fbea51",
+      "bytes": 3201,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/examples.json",
+      "sourcePath": "research/hr02-evidence/examples.json",
+      "sourceSha256": "41d889a3708b901a9134f839eb19bbb959ca332e68bf9bd411a68078efbe6c1f",
+      "publishedSha256": "41d889a3708b901a9134f839eb19bbb959ca332e68bf9bd411a68078efbe6c1f",
+      "bytes": 166062,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/groups.json",
+      "sourcePath": "research/hr02-evidence/groups.json",
+      "sourceSha256": "358ea76e94d6d00d550717367e735d8fc60f8c21d341f6d1dae4bd7b45a6b271",
+      "publishedSha256": "358ea76e94d6d00d550717367e735d8fc60f8c21d341f6d1dae4bd7b45a6b271",
+      "bytes": 26463,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/manifest.json",
+      "sourcePath": "research/hr02-evidence/manifest.json",
+      "sourceSha256": "36422ce444a6f733247abb4808d400bfcabb0825cc80c41dd4eaf5e55ac97a92",
+      "publishedSha256": "36422ce444a6f733247abb4808d400bfcabb0825cc80c41dd4eaf5e55ac97a92",
+      "bytes": 3845,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/native-context.json",
+      "sourcePath": "research/hr02-evidence/native-context.json",
+      "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950",
+      "publishedSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950",
+      "bytes": 953935,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/next-analysis.json",
+      "sourcePath": "research/hr02-evidence/next-analysis.json",
+      "sourceSha256": "cf2ce41bb9b5230fc94f22c999becb14c17881ee72837b34df27d56361459375",
+      "publishedSha256": "cf2ce41bb9b5230fc94f22c999becb14c17881ee72837b34df27d56361459375",
+      "bytes": 5456,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/summary.json",
+      "sourcePath": "research/hr02-evidence/summary.json",
+      "sourceSha256": "164ae1617e1c376cf947e1fb8c9f566dffe39c5870dfda9f2ecaba3e27815532",
+      "publishedSha256": "164ae1617e1c376cf947e1fb8c9f566dffe39c5870dfda9f2ecaba3e27815532",
+      "bytes": 3856,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-evidence/validation.json",
+      "sourcePath": "research/hr02-evidence/validation.json",
+      "sourceSha256": "fb8271be8002641b52d419363576ce1c8ad2eba5cd618543f449e734688c1dd4",
+      "publishedSha256": "fb8271be8002641b52d419363576ce1c8ad2eba5cd618543f449e734688c1dd4",
+      "bytes": 1037,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/CombatDamagePipeline.Commit.asm.txt",
+      "sourcePath": "research/hr02-investigation/CombatDamagePipeline.Commit.asm.txt",
+      "sourceSha256": "184c158987722b49e45410c663ecef8dcce3d32b951dc4d7b7be9aa2dceec37f",
+      "publishedSha256": "184c158987722b49e45410c663ecef8dcce3d32b951dc4d7b7be9aa2dceec37f",
+      "bytes": 21541,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/CombatSkillDamageDebug.BeginResolvedDamageCopy.asm.txt",
+      "sourcePath": "research/hr02-investigation/CombatSkillDamageDebug.BeginResolvedDamageCopy.asm.txt",
+      "sourceSha256": "cba5c1d5997d1d0e171bd426ac0ad8ab710dc0e8bb34fca7e15734ab65bfc4bd",
+      "publishedSha256": "cba5c1d5997d1d0e171bd426ac0ad8ab710dc0e8bb34fca7e15734ab65bfc4bd",
+      "bytes": 1966,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/DamageClampRules.ClampPositiveDamageToMinOne.asm.txt",
+      "sourcePath": "research/hr02-investigation/DamageClampRules.ClampPositiveDamageToMinOne.asm.txt",
+      "sourceSha256": "5f0a392257b719987255bd11d4ffffc5d4d7211ac6e177480faa612c78d235fb",
+      "publishedSha256": "5f0a392257b719987255bd11d4ffffc5d4d7211ac6e177480faa612c78d235fb",
+      "bytes": 697,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/DamageClampRules.ClampPositiveHealToMinOne.asm.txt",
+      "sourcePath": "research/hr02-investigation/DamageClampRules.ClampPositiveHealToMinOne.asm.txt",
+      "sourceSha256": "c4b27f3872d09c066aec94317abeb70115c045e45678bac5c7775517edbf1023",
+      "publishedSha256": "c4b27f3872d09c066aec94317abeb70115c045e45678bac5c7775517edbf1023",
+      "bytes": 697,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/ElementDebuffDamageRuntime.ApplyTearVulnerability.asm.txt",
+      "sourcePath": "research/hr02-investigation/ElementDebuffDamageRuntime.ApplyTearVulnerability.asm.txt",
+      "sourceSha256": "2a237051d38cfb32efaf6f774b865a0709048279f58b2db88f6a11a2d25bfd6f",
+      "publishedSha256": "2a237051d38cfb32efaf6f774b865a0709048279f58b2db88f6a11a2d25bfd6f",
+      "bytes": 8806,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/FINDINGS.md",
+      "sourcePath": "research/hr02-investigation/FINDINGS.md",
+      "sourceSha256": "4b81ea1638b960ead068cf48232363e4cae2a9b3df114dcdacf59c4e2562e4a3",
+      "publishedSha256": "4b81ea1638b960ead068cf48232363e4cae2a9b3df114dcdacf59c4e2562e4a3",
+      "bytes": 8844,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/HR02_INTEGRATION_HANDOFF.md",
+      "sourcePath": "research/hr02-investigation/HR02_INTEGRATION_HANDOFF.md",
+      "sourceSha256": "68fd01e1537f788c69f449efccb9f075f7c50c426030de7e6427d12ba7211716",
+      "publishedSha256": "68fd01e1537f788c69f449efccb9f075f7c50c426030de7e6427d12ba7211716",
+      "bytes": 8749,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/HeroStatSystem.ApplyIceRiftAdditionalHit.asm.txt",
+      "sourcePath": "research/hr02-investigation/HeroStatSystem.ApplyIceRiftAdditionalHit.asm.txt",
+      "sourceSha256": "dec18335b183725326b17ceee80651ff074455ffc5ee999a3302c32ad5ecd88c",
+      "publishedSha256": "dec18335b183725326b17ceee80651ff074455ffc5ee999a3302c32ad5ecd88c",
+      "bytes": 22341,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/HeroStatSystem.ApplyNormalAttackDamageFromProjectile.asm.txt",
+      "sourcePath": "research/hr02-investigation/HeroStatSystem.ApplyNormalAttackDamageFromProjectile.asm.txt",
+      "sourceSha256": "5c06f37bec8af9242b5f06754706f9ceed22bd3a327fbd05bf592253da65fcd3",
+      "publishedSha256": "5c06f37bec8af9242b5f06754706f9ceed22bd3a327fbd05bf592253da65fcd3",
+      "bytes": 184963,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/HeroStatSystem.GetCritDamageMultiplierSnapshotForElement.asm.txt",
+      "sourcePath": "research/hr02-investigation/HeroStatSystem.GetCritDamageMultiplierSnapshotForElement.asm.txt",
+      "sourceSha256": "cb04880b689277bcd6914bf5cc28b7322d9ac043ee2f16fccdd7b56ab5fd3dd5",
+      "publishedSha256": "cb04880b689277bcd6914bf5cc28b7322d9ac043ee2f16fccdd7b56ab5fd3dd5",
+      "bytes": 26182,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/ParalysisBuffRuntime.ApplyParalysisVulnerability.asm.txt",
+      "sourcePath": "research/hr02-investigation/ParalysisBuffRuntime.ApplyParalysisVulnerability.asm.txt",
+      "sourceSha256": "9ffbeda40c82bd029ff658b9dbcd0e3e0b68b138cab3c7622a78ae4de6774372",
+      "publishedSha256": "9ffbeda40c82bd029ff658b9dbcd0e3e0b68b138cab3c7622a78ae4de6774372",
+      "bytes": 5461,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/PassiveSkillDispatcher.ModifyIncomingDamage.asm.txt",
+      "sourcePath": "research/hr02-investigation/PassiveSkillDispatcher.ModifyIncomingDamage.asm.txt",
+      "sourceSha256": "3e163d6123a1565f37bc67979c9362d3c9f7869308dca140f7fc2c9d22e238e7",
+      "publishedSha256": "3e163d6123a1565f37bc67979c9362d3c9f7869308dca140f7fc2c9d22e238e7",
+      "bytes": 3427,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/PlannerTableCombatRuntime.ApplyMissileMarkVulnerability.asm.txt",
+      "sourcePath": "research/hr02-investigation/PlannerTableCombatRuntime.ApplyMissileMarkVulnerability.asm.txt",
+      "sourceSha256": "610f590d29aa8bdca040111258fdf9ad3762236dce120dc7faccac0bdb1a5792",
+      "publishedSha256": "610f590d29aa8bdca040111258fdf9ad3762236dce120dc7faccac0bdb1a5792",
+      "bytes": 10768,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/SimpleEnemy.ApplyIncomingDamagePipeline.asm.txt",
+      "sourcePath": "research/hr02-investigation/SimpleEnemy.ApplyIncomingDamagePipeline.asm.txt",
+      "sourceSha256": "3762d2b226eeb7cc297d261f1e663380059b2f26b837d776efbfd886e239316b",
+      "publishedSha256": "3762d2b226eeb7cc297d261f1e663380059b2f26b837d776efbfd886e239316b",
+      "bytes": 4058,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/SimpleEnemy.ProcessIncomingDamageHit.asm.txt",
+      "sourcePath": "research/hr02-investigation/SimpleEnemy.ProcessIncomingDamageHit.asm.txt",
+      "sourceSha256": "264505ae4e2a8c4e57c6b223136cff09c6fbeeee1b91f06d361a4e5b2b49ad74",
+      "publishedSha256": "264505ae4e2a8c4e57c6b223136cff09c6fbeeee1b91f06d361a4e5b2b49ad74",
+      "bytes": 116567,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/SimpleEnemy.ResolveIncomingDamageAmount.asm.txt",
+      "sourcePath": "research/hr02-investigation/SimpleEnemy.ResolveIncomingDamageAmount.asm.txt",
+      "sourceSha256": "55c1f0b2e5ad0b8a6873a97afce2b4d7113fa052bb03f4e83482f55fcae394da",
+      "publishedSha256": "55c1f0b2e5ad0b8a6873a97afce2b4d7113fa052bb03f4e83482f55fcae394da",
+      "bytes": 21702,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/SimpleEnemyIncomingDamageDebug.Resolve.asm.txt",
+      "sourcePath": "research/hr02-investigation/SimpleEnemyIncomingDamageDebug.Resolve.asm.txt",
+      "sourceSha256": "3c30898af834d6a0e11163218ddbcdd43e0a902113f484bef035fcb1c8735fc0",
+      "publishedSha256": "3c30898af834d6a0e11163218ddbcdd43e0a902113f484bef035fcb1c8735fc0",
+      "bytes": 41474,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/TELEMETRY_AND_VALIDATION.md",
+      "sourcePath": "research/hr02-investigation/TELEMETRY_AND_VALIDATION.md",
+      "sourceSha256": "9b5c5ba2a3b45db10b881899f27776bcd0135fd63acc3ffc759dfa38c266fe74",
+      "publishedSha256": "9b5c5ba2a3b45db10b881899f27776bcd0135fd63acc3ffc759dfa38c266fe74",
+      "bytes": 7500,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/TELEMETRY_PATCH_REVIEW.md",
+      "sourcePath": "research/hr02-investigation/TELEMETRY_PATCH_REVIEW.md",
+      "sourceSha256": "f9cf34d3fe85083c3c0d6de895dcf5e9ab4b6c759a8dbd933541d35ff50ed35c",
+      "publishedSha256": "f9cf34d3fe85083c3c0d6de895dcf5e9ab4b6c759a8dbd933541d35ff50ed35c",
+      "bytes": 2473,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen.asm.txt",
+      "sourcePath": "research/hr02-investigation/TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen.asm.txt",
+      "sourceSha256": "ce0f155f9dd931e037808f79b386f653609bf0125641633c22dd054cdb8bebb5",
+      "publishedSha256": "ce0f155f9dd931e037808f79b386f653609bf0125641633c22dd054cdb8bebb5",
+      "bytes": 10600,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked.asm.txt",
+      "sourcePath": "research/hr02-investigation/TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked.asm.txt",
+      "sourceSha256": "bbc029823761fe028ed2612905c1718465d8c9800ac5ff772b9cd9a915ba1b33",
+      "publishedSha256": "bbc029823761fe028ed2612905c1718465d8c9800ac5ff772b9cd9a915ba1b33",
+      "bytes": 11540,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/WeaponSkillSpecialRuntime.ModifyIncomingDamage.asm.txt",
+      "sourcePath": "research/hr02-investigation/WeaponSkillSpecialRuntime.ModifyIncomingDamage.asm.txt",
+      "sourceSha256": "20a8ebffe7756e7f917f8a0eb88d80a680ed84db7de6f8be958392b019d55cec",
+      "publishedSha256": "20a8ebffe7756e7f917f8a0eb88d80a680ed84db7de6f8be958392b019d55cec",
+      "bytes": 180,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/analyze.mjs",
+      "sourcePath": "research/hr02-investigation/analyze.mjs",
+      "sourceSha256": "754202210541023ce2b31326216df396b51d82cc1beeda665197710959df1c0c",
+      "publishedSha256": "754202210541023ce2b31326216df396b51d82cc1beeda665197710959df1c0c",
+      "bytes": 11658,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/artifact-manifest.json",
+      "sourcePath": "research/hr02-investigation/artifact-manifest.json",
+      "sourceSha256": "87b809ebe1b0f71536424dcd1ff30b06eb8ac808ca72e5da0193512719279108",
+      "publishedSha256": "87b809ebe1b0f71536424dcd1ff30b06eb8ac808ca72e5da0193512719279108",
+      "bytes": 8575,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/build-findings.mjs",
+      "sourcePath": "research/hr02-investigation/build-findings.mjs",
+      "sourceSha256": "c2872260381da8249e79dff9be675e9be8238a8314a7d61a91bfe2509af7c131",
+      "publishedSha256": "c2872260381da8249e79dff9be675e9be8238a8314a7d61a91bfe2509af7c131",
+      "bytes": 17532,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/claim-native-ranges.json",
+      "sourcePath": "research/hr02-investigation/claim-native-ranges.json",
+      "sourceSha256": "5970a765305dc5eb2a0eb828aa865292663db6e6fcf75603b2daa15a02f7c423",
+      "publishedSha256": "5970a765305dc5eb2a0eb828aa865292663db6e6fcf75603b2daa15a02f7c423",
+      "bytes": 8834,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/config-evidence.json",
+      "sourcePath": "research/hr02-investigation/config-evidence.json",
+      "sourceSha256": "27984a643b418944c7f10bbf25506038209effc2b9d31cde7236922eac50d986",
+      "publishedSha256": "27984a643b418944c7f10bbf25506038209effc2b9d31cde7236922eac50d986",
+      "bytes": 7260,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/evidence-ledger.json",
+      "sourcePath": "research/hr02-investigation/evidence-ledger.json",
+      "sourceSha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+      "publishedSha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+      "bytes": 46841,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/evidence-ledger.schema.json",
+      "sourcePath": "research/hr02-investigation/evidence-ledger.schema.json",
+      "sourceSha256": "e030b2caa737fda0d5af74f1095ea6ce1f890245806bf7f0d24ec2fb565f21d8",
+      "publishedSha256": "e030b2caa737fda0d5af74f1095ea6ce1f890245806bf7f0d24ec2fb565f21d8",
+      "bytes": 1296,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/input-manifest.json",
+      "sourcePath": "research/hr02-investigation/input-manifest.json",
+      "sourceSha256": "ab77babf7bfdef5aa67024c31e7806593a8358eda8960aa63c67a3f1de78b611",
+      "publishedSha256": "ab77babf7bfdef5aa67024c31e7806593a8358eda8960aa63c67a3f1de78b611",
+      "bytes": 3497,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/native-evidence.json",
+      "sourcePath": "research/hr02-investigation/native-evidence.json",
+      "sourceSha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642",
+      "publishedSha256": "67d55827b02add81f63682e6c4f615c3a202ab128348f853ef886d9e4a759642",
+      "bytes": 1389838,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/native-metadata.json",
+      "sourcePath": "research/hr02-investigation/native-metadata.json",
+      "sourceSha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19",
+      "publishedSha256": "be59d821d4b826413a5205ba3c73de81ef06b3dc75096b28dd57f848ec07bd19",
+      "bytes": 17610,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/offline-tests.json",
+      "sourcePath": "research/hr02-investigation/offline-tests.json",
+      "sourceSha256": "2ae14c1ba92750e000ad20e0901cc1b213b897f7dd4c9dda28c506cac95c37e2",
+      "publishedSha256": "2ae14c1ba92750e000ad20e0901cc1b213b897f7dd4c9dda28c506cac95c37e2",
+      "bytes": 9971,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/partitions.json",
+      "sourcePath": "research/hr02-investigation/partitions.json",
+      "sourceSha256": "8bd8e7e5134ac61cc2804ae0f0add9a4f4c2a385cb24ee7e5351329800706297",
+      "publishedSha256": "8bd8e7e5134ac61cc2804ae0f0add9a4f4c2a385cb24ee7e5351329800706297",
+      "bytes": 26623,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/proposal-tests.tap",
+      "sourcePath": "research/hr02-investigation/proposal-tests.tap",
+      "sourceSha256": "78bf5f892cb87a71c7ae44fa46bf0c50a1d36d8813401193df5b22d18582bf32",
+      "publishedSha256": "78bf5f892cb87a71c7ae44fa46bf0c50a1d36d8813401193df5b22d18582bf32",
+      "bytes": 1161,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/proposed-integration.patch",
+      "sourcePath": "research/hr02-investigation/proposed-integration.patch",
+      "sourceSha256": "c16781ea140c1f69bff66866e450eead082b7bc2d5d4cdf8615bfecd41557232",
+      "publishedSha256": "c16781ea140c1f69bff66866e450eead082b7bc2d5d4cdf8615bfecd41557232",
+      "bytes": 6278,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/proposed-telemetry.patch",
+      "sourcePath": "research/hr02-investigation/proposed-telemetry.patch",
+      "sourceSha256": "7b615501e5a00d66fc17b937ffb762ef7aa802eb21f4058729fcfd74c76211e6",
+      "publishedSha256": "7b615501e5a00d66fc17b937ffb762ef7aa802eb21f4058729fcfd74c76211e6",
+      "bytes": 100664,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/target-contrasts.json",
+      "sourcePath": "research/hr02-investigation/target-contrasts.json",
+      "sourceSha256": "b66156c15bc174bb380d2f06557969fa8812590679afb30876b2e3ebdcba18b0",
+      "publishedSha256": "b66156c15bc174bb380d2f06557969fa8812590679afb30876b2e3ebdcba18b0",
+      "bytes": 376030,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-contract.json",
+      "sourcePath": "research/hr02-investigation/telemetry-contract.json",
+      "sourceSha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b",
+      "publishedSha256": "b52ba885e196fa7593ebfd6bf22b75e1b291f59e3510f78957f4072c8f9bd47b",
+      "bytes": 9061,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/artifact-manifest.json",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/artifact-manifest.json",
+      "sourceSha256": "f93a9ed8c2c357dfdd0f47aae0f0b38e828ae305815369b7efae170523cb91b6",
+      "publishedSha256": "f93a9ed8c2c357dfdd0f47aae0f0b38e828ae305815369b7efae170523cb91b6",
+      "bytes": 1837,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/build-plan.mjs",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/build-plan.mjs",
+      "sourceSha256": "5a19f56914cfe3b37b0e62b0941f9a6c05c7cac1f7be4896f41bf3638692aeae",
+      "publishedSha256": "5a19f56914cfe3b37b0e62b0941f9a6c05c7cac1f7be4896f41bf3638692aeae",
+      "bytes": 11607,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/coverage.json",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/coverage.json",
+      "sourceSha256": "61e1ccdc9996f29bb23e95204c22c4599faf1413ab3734e6df4bb6000f10535c",
+      "publishedSha256": "61e1ccdc9996f29bb23e95204c22c4599faf1413ab3734e6df4bb6000f10535c",
+      "bytes": 8970,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/review-base.json",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/review-base.json",
+      "sourceSha256": "62bcdec057650a5914f742ee34a884beccc9ca976ea9743ad2aaded7b3a464a1",
+      "publishedSha256": "62bcdec057650a5914f742ee34a884beccc9ca976ea9743ad2aaded7b3a464a1",
+      "bytes": 1117,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/tests.tap",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/tests.tap",
+      "sourceSha256": "e5f7f68a5e3a498782e2fe9414856129663207a0b4d9bd9ece6b69b8de42d210",
+      "publishedSha256": "e5f7f68a5e3a498782e2fe9414856129663207a0b4d9bd9ece6b69b8de42d210",
+      "bytes": 3108,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/validation.json",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/validation.json",
+      "sourceSha256": "19ec5de5030e4511c36338b6faf3a19b46a0b8f2c00e94af8ebbe67116b187b0",
+      "publishedSha256": "19ec5de5030e4511c36338b6faf3a19b46a0b8f2c00e94af8ebbe67116b187b0",
+      "bytes": 7043,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/telemetry-proposal/verify-proposal.mjs",
+      "sourcePath": "research/hr02-investigation/telemetry-proposal/verify-proposal.mjs",
+      "sourceSha256": "b570ec84e4617604a0cfa0fea42ed1504a9d3d736ff6eda17c06dcd3027ad855",
+      "publishedSha256": "b570ec84e4617604a0cfa0fea42ed1504a9d3d736ff6eda17c06dcd3027ad855",
+      "bytes": 6228,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/validation.json",
+      "sourcePath": "research/hr02-investigation/validation.json",
+      "sourceSha256": "de9f1e10aae05a1de18850b53491deb8f5262b1dfce71328b19573ab9a558096",
+      "publishedSha256": "de9f1e10aae05a1de18850b53491deb8f5262b1dfce71328b19573ab9a558096",
+      "bytes": 1188,
+      "transformations": []
+    },
+    {
+      "path": "research/hr02-investigation/verify.mjs",
+      "sourcePath": "research/hr02-investigation/verify.mjs",
+      "sourceSha256": "2aed86b1c125b0d201b46e13b9c0d6285b4282ac6ceb73c340f4ec96242368c3",
+      "publishedSha256": "2aed86b1c125b0d201b46e13b9c0d6285b4282ac6ceb73c340f4ec96242368c3",
+      "bytes": 6709,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-attribution-turret.mjs",
+      "sourcePath": "research/inspect-attribution-turret.mjs",
+      "sourceSha256": "617603eb34014b05d838330d050b34ca80357d8d7e5a790028ffba7ee1ae9de6",
+      "publishedSha256": "617603eb34014b05d838330d050b34ca80357d8d7e5a790028ffba7ee1ae9de6",
+      "bytes": 2220,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-attribution2.mjs",
+      "sourcePath": "research/inspect-attribution2.mjs",
+      "sourceSha256": "37a83c899d8d39aeee3b8fa87e5fcb78a364e3fce3ed5fd48d12618c0b6bb0d4",
+      "publishedSha256": "37a83c899d8d39aeee3b8fa87e5fcb78a364e3fce3ed5fd48d12618c0b6bb0d4",
+      "bytes": 2228,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-attribution3.mjs",
+      "sourcePath": "research/inspect-attribution3.mjs",
+      "sourceSha256": "8aa6c651daf393351e419c8c1317e5a3b135562ad1705f90dec0c8c76b5cb1ec",
+      "publishedSha256": "8aa6c651daf393351e419c8c1317e5a3b135562ad1705f90dec0c8c76b5cb1ec",
+      "bytes": 2236,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-captain.mjs",
+      "sourcePath": "research/inspect-captain.mjs",
+      "sourceSha256": "03fcbef700e925c9230414b591bbe5f53beacc0510bef691714a9c99b4edf6af",
+      "publishedSha256": "03fcbef700e925c9230414b591bbe5f53beacc0510bef691714a9c99b4edf6af",
+      "bytes": 541,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-followup.mjs",
+      "sourcePath": "research/inspect-followup.mjs",
+      "sourceSha256": "b208d9706c9b4ea9ae7909247a1022e469e98e13ebada1777d175068c2049fe2",
+      "publishedSha256": "b208d9706c9b4ea9ae7909247a1022e469e98e13ebada1777d175068c2049fe2",
+      "bytes": 6353,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-gchandle-api.mjs",
+      "sourcePath": "research/inspect-gchandle-api.mjs",
+      "sourceSha256": "8465467eec52afb03bc7965b2227b477b34d7c5a4b7824556f02995328fae658",
+      "publishedSha256": "8465467eec52afb03bc7965b2227b477b34d7c5a4b7824556f02995328fae658",
+      "bytes": 748,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-native.mjs",
+      "sourcePath": "research/inspect-native.mjs",
+      "sourceSha256": "ca0bddb2aa3babae5bd2bf4bfa7c8956899d46a2c59ac0f39adb4912f47a9e6f",
+      "publishedSha256": "ca0bddb2aa3babae5bd2bf4bfa7c8956899d46a2c59ac0f39adb4912f47a9e6f",
+      "bytes": 5520,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-poison-credit.mjs",
+      "sourcePath": "research/inspect-poison-credit.mjs",
+      "sourceSha256": "6c51cbae31ef654f98a189abdeac1c71639f69736ff3cc1dbcd3fdb608e0c7fa",
+      "publishedSha256": "6c51cbae31ef654f98a189abdeac1c71639f69736ff3cc1dbcd3fdb608e0c7fa",
+      "bytes": 2157,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-poison-origin.mjs",
+      "sourcePath": "research/inspect-poison-origin.mjs",
+      "sourceSha256": "2848385e13374549fc3e906c7497d6b9ecbd108073bfd5e5b84e22244b84747e",
+      "publishedSha256": "2848385e13374549fc3e906c7497d6b9ecbd108073bfd5e5b84e22244b84747e",
+      "bytes": 2173,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-poison-runtimes.mjs",
+      "sourcePath": "research/inspect-poison-runtimes.mjs",
+      "sourceSha256": "d165aa8759057086a9260437bfec74aec24ce4e1ebd855a47babe62ebc3d9b96",
+      "publishedSha256": "d165aa8759057086a9260437bfec74aec24ce4e1ebd855a47babe62ebc3d9b96",
+      "bytes": 555,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-projectile-functions.mjs",
+      "sourcePath": "research/inspect-projectile-functions.mjs",
+      "sourceSha256": "c9a2a1aa56b3fcf374ec589088d42076ea6bcaf1eb920756c4b70af9a34682d7",
+      "publishedSha256": "c9a2a1aa56b3fcf374ec589088d42076ea6bcaf1eb920756c4b70af9a34682d7",
+      "bytes": 2185,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-projectile-visual.mjs",
+      "sourcePath": "research/inspect-projectile-visual.mjs",
+      "sourceSha256": "6db55b0e3271e6e19319504fad797910e660d5d7cbdee0be4444cb3a9b16e9df",
+      "publishedSha256": "6db55b0e3271e6e19319504fad797910e660d5d7cbdee0be4444cb3a9b16e9df",
+      "bytes": 561,
+      "transformations": []
+    },
+    {
+      "path": "research/inspect-projectile.mjs",
+      "sourcePath": "research/inspect-projectile.mjs",
+      "sourceSha256": "43e259e1f2482c1cf9304890f40c535ed85f29a7b1ca5772b54ff7e51e793a9b",
+      "publishedSha256": "43e259e1f2482c1cf9304890f40c535ed85f29a7b1ca5772b54ff7e51e793a9b",
+      "bytes": 547,
+      "transformations": []
+    },
+    {
+      "path": "research/integrate-hr01-live.mjs",
+      "sourcePath": "research/integrate-hr01-live.mjs",
+      "sourceSha256": "200652f4b88f20027b907f4b816e8696edffebf4a49a453637de248a02bef99a",
+      "publishedSha256": "200652f4b88f20027b907f4b816e8696edffebf4a49a453637de248a02bef99a",
+      "bytes": 774,
+      "transformations": []
+    },
+    {
+      "path": "research/integrate-hr01.mjs",
+      "sourcePath": "research/integrate-hr01.mjs",
+      "sourceSha256": "e4c0298211e95cf25c4377ddfe8c3540a7e6a4f210308a160100094b6cb49aba",
+      "publishedSha256": "e4c0298211e95cf25c4377ddfe8c3540a7e6a4f210308a160100094b6cb49aba",
+      "bytes": 1216,
+      "transformations": []
+    },
+    {
+      "path": "research/live-paired-comparison.json",
+      "sourcePath": "research/live-paired-comparison.json",
+      "sourceSha256": "94dd1c5477fe327c5b6fd0e33d9fffa57b113908aecd7ccadb6e26c5fbba7b15",
+      "publishedSha256": "94dd1c5477fe327c5b6fd0e33d9fffa57b113908aecd7ccadb6e26c5fbba7b15",
+      "bytes": 31973,
+      "transformations": []
+    },
+    {
+      "path": "research/live-paired-validation.json",
+      "sourcePath": "research/live-paired-validation.json",
+      "sourceSha256": "426792662e1fd888f6f7f51e42f9829621de2280b6832c77b4035318eac2a969",
+      "publishedSha256": "426792662e1fd888f6f7f51e42f9829621de2280b6832c77b4035318eac2a969",
+      "bytes": 11709,
+      "transformations": []
+    },
+    {
+      "path": "research/loaded-skill-config.json",
+      "sourcePath": "research/loaded-skill-config.json",
+      "sourceSha256": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c",
+      "publishedSha256": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c",
+      "bytes": 322525,
+      "transformations": []
+    },
+    {
+      "path": "research/make-extract.py",
+      "sourcePath": "research/make-extract.py",
+      "sourceSha256": "ef6dbdaa720bd816d112089fd8cf9ce2ca8e373971485146f93a29df4c8ff0f2",
+      "publishedSha256": "ef6dbdaa720bd816d112089fd8cf9ce2ca8e373971485146f93a29df4c8ff0f2",
+      "bytes": 433,
+      "transformations": []
+    },
+    {
+      "path": "research/measure-projectile-frames.mjs",
+      "sourcePath": "research/measure-projectile-frames.mjs",
+      "sourceSha256": "3a0925f5b543e228bd4b092987652eddaf69b279c7f2d6d1dce94fd859571227",
+      "publishedSha256": "3a0925f5b543e228bd4b092987652eddaf69b279c7f2d6d1dce94fd859571227",
+      "bytes": 1455,
+      "transformations": []
+    },
+    {
+      "path": "research/mechanic-buckets-final-tests.txt",
+      "sourcePath": "research/mechanic-buckets-final-tests.txt",
+      "sourceSha256": "a7efd26badc386799b41bf164bb0a54ba7f4e5ed0623115a8843ebd66f472ba2",
+      "publishedSha256": "da9ecc228ff122ab61881bb938e800820bdab58f43e6b2037ffcee2c458c0e16",
+      "bytes": 18357,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/mechanic-buckets-findings.json",
+      "sourcePath": "research/mechanic-buckets-findings.json",
+      "sourceSha256": "d6f4d7eaf3f2d390246132fb25d415d6ccba5f6215edc3df2400b30073b1b104",
+      "publishedSha256": "d6f4d7eaf3f2d390246132fb25d415d6ccba5f6215edc3df2400b30073b1b104",
+      "bytes": 5530,
+      "transformations": []
+    },
+    {
+      "path": "research/mechanic-buckets-tests.txt",
+      "sourcePath": "research/mechanic-buckets-tests.txt",
+      "sourceSha256": "50065b3b7e643f47e650bd32a0e1084702e6462b5c83e8c02c532e36caea777b",
+      "publishedSha256": "f8a01a32dafdd167f64f72d874b801f9afa3c10d7a8cc8299ff411d08b43630e",
+      "bytes": 18110,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/mechanic-buckets-validation.json",
+      "sourcePath": "research/mechanic-buckets-validation.json",
+      "sourceSha256": "253b0e958354193a7918872d664849f9517630ef02f061158fc99e383c1de333",
+      "publishedSha256": "253b0e958354193a7918872d664849f9517630ef02f061158fc99e383c1de333",
+      "bytes": 870,
+      "transformations": []
+    },
+    {
+      "path": "research/merge-followup-evidence.mjs",
+      "sourcePath": "research/merge-followup-evidence.mjs",
+      "sourceSha256": "ac20a68309a843b99b78eb00c0fa269e5a66130dfed3eb7d6edf2a705c6de02d",
+      "publishedSha256": "ac20a68309a843b99b78eb00c0fa269e5a66130dfed3eb7d6edf2a705c6de02d",
+      "bytes": 1060,
+      "transformations": []
+    },
+    {
+      "path": "research/name-id-mappings.json",
+      "sourcePath": "research/name-id-mappings.json",
+      "sourceSha256": "aabb5ee9acedca28d99f12ad95c4ebe99542a99cdc52310d7be0cbd7f0f1d2d4",
+      "publishedSha256": "82dcd9f1c502ea5193d78825e107778e552d3076b053c944ca9eeda28fb26844",
+      "bytes": 233472,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/native-byte-validation.json",
+      "sourcePath": "research/native-byte-validation.json",
+      "sourceSha256": "b8015aecfe4dc927730ceca3f9c8e62faafefd0d9c02f654ceec2dcb78322b87",
+      "publishedSha256": "b8015aecfe4dc927730ceca3f9c8e62faafefd0d9c02f654ceec2dcb78322b87",
+      "bytes": 65,
+      "transformations": []
+    },
+    {
+      "path": "research/native-catalog.json",
+      "sourcePath": "research/native-catalog.json",
+      "sourceSha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+      "publishedSha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+      "bytes": 2482775,
+      "transformations": []
+    },
+    {
+      "path": "research/native-disassembly.txt",
+      "sourcePath": "research/native-disassembly.txt",
+      "sourceSha256": "52bb8fe579d7184a0c3b2e24ddf12ad784c69c0155bac3f005f40e0ae17cfad8",
+      "publishedSha256": "52bb8fe579d7184a0c3b2e24ddf12ad784c69c0155bac3f005f40e0ae17cfad8",
+      "bytes": 3036851,
+      "transformations": []
+    },
+    {
+      "path": "research/native-functions.json",
+      "sourcePath": "research/native-functions.json",
+      "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+      "publishedSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+      "bytes": 12123204,
+      "transformations": []
+    },
+    {
+      "path": "research/native-math-samples.json",
+      "sourcePath": "research/native-math-samples.json",
+      "sourceSha256": "1dcf69d8ec902fd76f3e72d5dd9d5c463f46ae771412e75cbcd49a03ca80c7e5",
+      "publishedSha256": "1dcf69d8ec902fd76f3e72d5dd9d5c463f46ae771412e75cbcd49a03ca80c7e5",
+      "bytes": 3534,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-credit-disassembly.json",
+      "sourcePath": "research/poison-credit-disassembly.json",
+      "sourceSha256": "b84a9346c52cea10bdbb8b308541a913c741268d1a975b4e6cee857c3df0ab69",
+      "publishedSha256": "b84a9346c52cea10bdbb8b308541a913c741268d1a975b4e6cee857c3df0ab69",
+      "bytes": 133997,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-credit-probe.js",
+      "sourcePath": "research/poison-credit-probe.js",
+      "sourceSha256": "937f80ffcd4a9b061b352f0ccd05f4314dac515e55d2282024c8e018d3c9ec4f",
+      "publishedSha256": "937f80ffcd4a9b061b352f0ccd05f4314dac515e55d2282024c8e018d3c9ec4f",
+      "bytes": 1455,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-credit-probe2.js",
+      "sourcePath": "research/poison-credit-probe2.js",
+      "sourceSha256": "cc665b2269f35a63aa47c13e39adf1942666154e7f5a5fbd6a752012bc60ee22",
+      "publishedSha256": "cc665b2269f35a63aa47c13e39adf1942666154e7f5a5fbd6a752012bc60ee22",
+      "bytes": 1493,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-credit-site.json",
+      "sourcePath": "research/poison-credit-site.json",
+      "sourceSha256": "47a573d42a9904f0607165efeba5fd45d81e39a6ad2841798c6ee50d14330b35",
+      "publishedSha256": "47a573d42a9904f0607165efeba5fd45d81e39a6ad2841798c6ee50d14330b35",
+      "bytes": 182,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-credit-site2.json",
+      "sourcePath": "research/poison-credit-site2.json",
+      "sourceSha256": "7d1e7abde155a0a7c03642496e51276a9d68f4c696a6fd21f20f109df3f5806c",
+      "publishedSha256": "7d1e7abde155a0a7c03642496e51276a9d68f4c696a6fd21f20f109df3f5806c",
+      "bytes": 935,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-origin-agent.js",
+      "sourcePath": "research/poison-origin-agent.js",
+      "sourceSha256": "a41f4e295332178287615add7d99f374633b1f0070acd607527103b68e44ee48",
+      "publishedSha256": "a41f4e295332178287615add7d99f374633b1f0070acd607527103b68e44ee48",
+      "bytes": 610,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-origin-callees.json",
+      "sourcePath": "research/poison-origin-callees.json",
+      "sourceSha256": "21a6bef447e75f9dbf2aa1edce0963375b6f8c5c1b2bdd2ce8d994a45b176625",
+      "publishedSha256": "21a6bef447e75f9dbf2aa1edce0963375b6f8c5c1b2bdd2ce8d994a45b176625",
+      "bytes": 59848,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-origin-disassembly.json",
+      "sourcePath": "research/poison-origin-disassembly.json",
+      "sourceSha256": "2cb19f1baace023788e505cf907af33de4a398d2657e9864be92b3296237f86a",
+      "publishedSha256": "2cb19f1baace023788e505cf907af33de4a398d2657e9864be92b3296237f86a",
+      "bytes": 36889,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-residual-agent.js",
+      "sourcePath": "research/poison-residual-agent.js",
+      "sourceSha256": "de15d0684101abab3cc7462fc04b14249b9ee76fcf6bcfc9e721bc36c477d0f1",
+      "publishedSha256": "de15d0684101abab3cc7462fc04b14249b9ee76fcf6bcfc9e721bc36c477d0f1",
+      "bytes": 7923,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-residual-guards.json",
+      "sourcePath": "research/poison-residual-guards.json",
+      "sourceSha256": "804f348716f47a4152cbf18bfb4e38fca002d5bdf5205c2ac3bd7117e00abbf0",
+      "publishedSha256": "804f348716f47a4152cbf18bfb4e38fca002d5bdf5205c2ac3bd7117e00abbf0",
+      "bytes": 87,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-residual-summary.json",
+      "sourcePath": "research/poison-residual-summary.json",
+      "sourceSha256": "741d36a1e3230430554184f13c6d54a03e1da0fa98374952de67295ccb5177e2",
+      "publishedSha256": "741d36a1e3230430554184f13c6d54a03e1da0fa98374952de67295ccb5177e2",
+      "bytes": 702,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-residual-test-run.txt",
+      "sourcePath": "research/poison-residual-test-run.txt",
+      "sourceSha256": "1ea2140abccdb9d1447b12b89bf6dcaa2f786f9709428c7c8da76cb27a48702a",
+      "publishedSha256": "87e01d132e0366b5fe085b08e230873a646f973cb9ee1c6f6ad0421816de3483",
+      "bytes": 15120,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/poison-rounding-baseline-tests.txt",
+      "sourcePath": "research/poison-rounding-baseline-tests.txt",
+      "sourceSha256": "550e646d86d3e046a9075b29f15783010984cb8386c18b27c57b2c905a3595f6",
+      "publishedSha256": "550e646d86d3e046a9075b29f15783010984cb8386c18b27c57b2c905a3595f6",
+      "bytes": 6776,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-runtime-catalog.json",
+      "sourcePath": "research/poison-runtime-catalog.json",
+      "sourceSha256": "3f55932f4a3fee3be5eca4c4574256ba72cc0cfe6bf418478d305da2ee7926b5",
+      "publishedSha256": "3f55932f4a3fee3be5eca4c4574256ba72cc0cfe6bf418478d305da2ee7926b5",
+      "bytes": 2146,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-runtime-discovery-agent.js",
+      "sourcePath": "research/poison-runtime-discovery-agent.js",
+      "sourceSha256": "4fe7d6d7fbcc8b96af548a83d1a2b7637027e6750a2f034985d396dc7b9450e2",
+      "publishedSha256": "4fe7d6d7fbcc8b96af548a83d1a2b7637027e6750a2f034985d396dc7b9450e2",
+      "bytes": 3242,
+      "transformations": []
+    },
+    {
+      "path": "research/poison-validation-summary.json",
+      "sourcePath": "research/poison-validation-summary.json",
+      "sourceSha256": "6498bbb50f7b188b5aa6bebed8bf98e044e71c39c5fdb4365cabd602e937a17c",
+      "publishedSha256": "6498bbb50f7b188b5aa6bebed8bf98e044e71c39c5fdb4365cabd602e937a17c",
+      "bytes": 503,
+      "transformations": []
+    },
+    {
+      "path": "research/prepare-evidence.mjs",
+      "sourcePath": "research/prepare-evidence.mjs",
+      "sourceSha256": "fa21fa1ff3d23056fefe0ffedfa4abe6d301721dbc428e83aeeb9727dc3547fa",
+      "publishedSha256": "57947ed8d635bddeba4eb542e610314a9a2e9eeb860012758a560c38a5327fa5",
+      "bytes": 2336,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/prepare-hr02-evidence.mjs",
+      "sourcePath": "research/prepare-hr02-evidence.mjs",
+      "sourceSha256": "92a557f38fe4aef5ed591835db137740fdc66aa05adb27d795ba78a19d1bc794",
+      "publishedSha256": "92a557f38fe4aef5ed591835db137740fdc66aa05adb27d795ba78a19d1bc794",
+      "bytes": 23481,
+      "transformations": []
+    },
+    {
+      "path": "research/prepare-routine.mjs",
+      "sourcePath": "research/prepare-routine.mjs",
+      "sourceSha256": "24c012814bfe8660ee51fcaf99d6a8d15c330b1fb6513255cff471e4f63c9c18",
+      "publishedSha256": "533a210a062f44106a0ddec19e56bb2533623925a674b8b32035a5bab955ac7b",
+      "bytes": 26349,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/probe-poison-credits.mjs",
+      "sourcePath": "research/probe-poison-credits.mjs",
+      "sourceSha256": "be40a08ab57c1e18fa53755ba0d821bf902532775a2e1a9b1802d56efe3494b4",
+      "publishedSha256": "be40a08ab57c1e18fa53755ba0d821bf902532775a2e1a9b1802d56efe3494b4",
+      "bytes": 1720,
+      "transformations": []
+    },
+    {
+      "path": "research/probe-poison-credits2.mjs",
+      "sourcePath": "research/probe-poison-credits2.mjs",
+      "sourceSha256": "a0eca43bbfabc38e3b11459dbec900ce30e09f68b3dad04c1890ee2dd1f0119a",
+      "publishedSha256": "a0eca43bbfabc38e3b11459dbec900ce30e09f68b3dad04c1890ee2dd1f0119a",
+      "bytes": 1723,
+      "transformations": []
+    },
+    {
+      "path": "research/probe-poison-origin.mjs",
+      "sourcePath": "research/probe-poison-origin.mjs",
+      "sourceSha256": "b4ddcf99a34f3e08a65643bf9e98d237ac58b074ce42750f9c8785287a5d8a41",
+      "publishedSha256": "b4ddcf99a34f3e08a65643bf9e98d237ac58b074ce42750f9c8785287a5d8a41",
+      "bytes": 1485,
+      "transformations": []
+    },
+    {
+      "path": "research/probe-poison-residual.mjs",
+      "sourcePath": "research/probe-poison-residual.mjs",
+      "sourceSha256": "98266275b4044d4e5a936dc1e75e3970697e89038725edfaf04bb63d357b1087",
+      "publishedSha256": "98266275b4044d4e5a936dc1e75e3970697e89038725edfaf04bb63d357b1087",
+      "bytes": 1349,
+      "transformations": []
+    },
+    {
+      "path": "research/probe-unknown-pass4.mjs",
+      "sourcePath": "research/probe-unknown-pass4.mjs",
+      "sourceSha256": "faae0e431480f074fb56425c58cccad64160931f2761844f22ad19f41f8819b5",
+      "publishedSha256": "faae0e431480f074fb56425c58cccad64160931f2761844f22ad19f41f8819b5",
+      "bytes": 1276,
+      "transformations": []
+    },
+    {
+      "path": "research/probe-unknown-pass5.mjs",
+      "sourcePath": "research/probe-unknown-pass5.mjs",
+      "sourceSha256": "bc73ba9986a883b0ab0f702681ed9d7708521c500117b08b61637677fd31f210",
+      "publishedSha256": "bc73ba9986a883b0ab0f702681ed9d7708521c500117b08b61637677fd31f210",
+      "bytes": 1276,
+      "transformations": []
+    },
+    {
+      "path": "research/production-capture-validation.json",
+      "sourcePath": "research/production-capture-validation.json",
+      "sourceSha256": "66a86153bf9e204be97e636dc20575c8121e50ac9bba92379d7bf8a9290b1fe2",
+      "publishedSha256": "83f01aa92027d636047644261521b7f809d6f120c04ee122d53263a7c5f52d88",
+      "bytes": 1779,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/production-check.mjs",
+      "sourcePath": "research/production-check.mjs",
+      "sourceSha256": "bf19f6aef33e13f9f9f005d6dd8c6e9941c8eb6af333fbe824180ccdfd880a60",
+      "publishedSha256": "bf19f6aef33e13f9f9f005d6dd8c6e9941c8eb6af333fbe824180ccdfd880a60",
+      "bytes": 2426,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-catalog.json",
+      "sourcePath": "research/projectile-catalog.json",
+      "sourceSha256": "33043270acf4eae671ae6c5711e947f5c864082c85bf084306040ea8a48a13b9",
+      "publishedSha256": "33043270acf4eae671ae6c5711e947f5c864082c85bf084306040ea8a48a13b9",
+      "bytes": 597306,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-disassembly.json",
+      "sourcePath": "research/projectile-disassembly.json",
+      "sourceSha256": "9ed6984bb677948d875c1e071681577468708bb47513ff38b920a0045cb2c890",
+      "publishedSha256": "9ed6984bb677948d875c1e071681577468708bb47513ff38b920a0045cb2c890",
+      "bytes": 728870,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-discovery-agent.js",
+      "sourcePath": "research/projectile-discovery-agent.js",
+      "sourceSha256": "90f5d9b7b4d4b9392990e6cc7374fd1804d283ba8a89e2c63cdb19b87d224cd7",
+      "publishedSha256": "90f5d9b7b4d4b9392990e6cc7374fd1804d283ba8a89e2c63cdb19b87d224cd7",
+      "bytes": 3400,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-frame-agent.js",
+      "sourcePath": "research/projectile-frame-agent.js",
+      "sourceSha256": "2f06421e2287ba02d200cac83b47742a65a48923b8d03be6a8230fca2eecb2b8",
+      "publishedSha256": "2f06421e2287ba02d200cac83b47742a65a48923b8d03be6a8230fca2eecb2b8",
+      "bytes": 897,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-frame-sample-1794271010169.json",
+      "sourcePath": "research/projectile-frame-sample-1794271010169.json",
+      "sourceSha256": "d3936272e49512169a6881b711b7454d42aa6f622c7b09e019606e11ac7d00a9",
+      "publishedSha256": "d3936272e49512169a6881b711b7454d42aa6f622c7b09e019606e11ac7d00a9",
+      "bytes": 15975,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-visual-catalog.json",
+      "sourcePath": "research/projectile-visual-catalog.json",
+      "sourceSha256": "01fd5e93fe1afe140398449a822c95f94013c8a509b4a18134a0b684b551910f",
+      "publishedSha256": "01fd5e93fe1afe140398449a822c95f94013c8a509b4a18134a0b684b551910f",
+      "bytes": 524691,
+      "transformations": []
+    },
+    {
+      "path": "research/projectile-visual-discovery-agent.js",
+      "sourcePath": "research/projectile-visual-discovery-agent.js",
+      "sourceSha256": "204d0919e32c41b2f8eb98e10aaf27758978be5af1b60fdda07223288c2bdd62",
+      "publishedSha256": "204d0919e32c41b2f8eb98e10aaf27758978be5af1b60fdda07223288c2bdd62",
+      "bytes": 3278,
+      "transformations": []
+    },
+    {
+      "path": "research/read-loaded-config.mjs",
+      "sourcePath": "research/read-loaded-config.mjs",
+      "sourceSha256": "45987c05adacf693c30ca0c1c68cb2d4741cd4df011197ff1def3e677833894c",
+      "publishedSha256": "45987c05adacf693c30ca0c1c68cb2d4741cd4df011197ff1def3e677833894c",
+      "bytes": 3602,
+      "transformations": []
+    },
+    {
+      "path": "research/render-native.mjs",
+      "sourcePath": "research/render-native.mjs",
+      "sourceSha256": "61b13f876573ed67f4b242cc95920de81468b12cff339398a657078e8498724d",
+      "publishedSha256": "61b13f876573ed67f4b242cc95920de81468b12cff339398a657078e8498724d",
+      "bytes": 922,
+      "transformations": []
+    },
+    {
+      "path": "research/resolve-attribution-callees.mjs",
+      "sourcePath": "research/resolve-attribution-callees.mjs",
+      "sourceSha256": "b0cdf779cb88b64c994058145d3c12c523d5356eb7168aad2c1b11661cbdc8fb",
+      "publishedSha256": "b0cdf779cb88b64c994058145d3c12c523d5356eb7168aad2c1b11661cbdc8fb",
+      "bytes": 1585,
+      "transformations": []
+    },
+    {
+      "path": "research/resolve-attribution2.mjs",
+      "sourcePath": "research/resolve-attribution2.mjs",
+      "sourceSha256": "cce439f554d055948f5e563c0626f916d058e0881d4c4f2b9e3caefdc6b02199",
+      "publishedSha256": "cce439f554d055948f5e563c0626f916d058e0881d4c4f2b9e3caefdc6b02199",
+      "bytes": 1577,
+      "transformations": []
+    },
+    {
+      "path": "research/resolve-attribution3.mjs",
+      "sourcePath": "research/resolve-attribution3.mjs",
+      "sourceSha256": "b36c51b2bba7900e3dd11b92469e71da949b6497bfcc6e37280108168261c1bb",
+      "publishedSha256": "b36c51b2bba7900e3dd11b92469e71da949b6497bfcc6e37280108168261c1bb",
+      "bytes": 1577,
+      "transformations": []
+    },
+    {
+      "path": "research/resolve-callees.mjs",
+      "sourcePath": "research/resolve-callees.mjs",
+      "sourceSha256": "4c8e74a4fb0e871362abfcc7b3c0f25d58cea357b7d6dbb0ebb2d0ff278a304d",
+      "publishedSha256": "4c8e74a4fb0e871362abfcc7b3c0f25d58cea357b7d6dbb0ebb2d0ff278a304d",
+      "bytes": 1555,
+      "transformations": []
+    },
+    {
+      "path": "research/resolve-poison-origin.mjs",
+      "sourcePath": "research/resolve-poison-origin.mjs",
+      "sourceSha256": "5593ebeccfba2b2ad073cf04790013295b9f48e1ffc1ad646e300fb808a3a04c",
+      "publishedSha256": "5593ebeccfba2b2ad073cf04790013295b9f48e1ffc1ad646e300fb808a3a04c",
+      "bytes": 1578,
+      "transformations": []
+    },
+    {
+      "path": "research/resolved-callees.json",
+      "sourcePath": "research/resolved-callees.json",
+      "sourceSha256": "3dfe7ce9f3bb6d35aced451ae3b3f26a06217237f6b0feccdcc581d52fe30edf",
+      "publishedSha256": "3dfe7ce9f3bb6d35aced451ae3b3f26a06217237f6b0feccdcc581d52fe30edf",
+      "bytes": 53921,
+      "transformations": []
+    },
+    {
+      "path": "research/restoration-delivery-validation.json",
+      "sourcePath": "research/restoration-delivery-validation.json",
+      "sourceSha256": "61c01633c6c00e73be618cab956999e7dba2e7eb66b1c33d849b1a6cd223cacb",
+      "publishedSha256": "61c01633c6c00e73be618cab956999e7dba2e7eb66b1c33d849b1a6cd223cacb",
+      "bytes": 487,
+      "transformations": []
+    },
+    {
+      "path": "research/restoration-event-validation.json",
+      "sourcePath": "research/restoration-event-validation.json",
+      "sourceSha256": "18885b0f543b0b1b47580aa114f492c5389c691e3e22dcd40b93a24af9f284b5",
+      "publishedSha256": "18885b0f543b0b1b47580aa114f492c5389c691e3e22dcd40b93a24af9f284b5",
+      "bytes": 9803,
+      "transformations": []
+    },
+    {
+      "path": "research/routine-validation.json",
+      "sourcePath": "research/routine-validation.json",
+      "sourceSha256": "002371174ca73b16fd43279620b5f765c9e0f3e464aec586c96673e9d163cfd8",
+      "publishedSha256": "002371174ca73b16fd43279620b5f765c9e0f3e464aec586c96673e9d163cfd8",
+      "bytes": 4240,
+      "transformations": []
+    },
+    {
+      "path": "research/sample-native-math.mjs",
+      "sourcePath": "research/sample-native-math.mjs",
+      "sourceSha256": "b7941f3a66f854c5db60bb235134a361f35959f00c4ba1ff40652f704f20f94f",
+      "publishedSha256": "b7941f3a66f854c5db60bb235134a361f35959f00c4ba1ff40652f704f20f94f",
+      "bytes": 1898,
+      "transformations": []
+    },
+    {
+      "path": "research/scalar-validation.json",
+      "sourcePath": "research/scalar-validation.json",
+      "sourceSha256": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+      "publishedSha256": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+      "bytes": 676,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/CHECKPOINT.md",
+      "sourcePath": "research/skills-synergies/CHECKPOINT.md",
+      "sourceSha256": "a8c7000afcc3bfc4550d11e9a8c1f04954a2c9b2beaa283cbe6d34cb4bccbfb9",
+      "publishedSha256": "a8c7000afcc3bfc4550d11e9a8c1f04954a2c9b2beaa283cbe6d34cb4bccbfb9",
+      "bytes": 5088,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+      "sourcePath": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+      "sourceSha256": "8a5ba693faff455ba919a52adfe075969a30f0f3309528e4c5c1c9e664c8f3c9",
+      "publishedSha256": "a12a67725b8909dda741e5b5cc5fd616aed49d23721cf9b250f7b7a3ef5429e8",
+      "bytes": 7927909,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/skills-synergies/HIGH_VALUE_COMBINATIONS.md",
+      "sourcePath": "research/skills-synergies/HIGH_VALUE_COMBINATIONS.md",
+      "sourceSha256": "3bdc458d265a1492689f03c0b6624414bcaeb6aec90a2062064dfea80fd0ef2a",
+      "publishedSha256": "3bdc458d265a1492689f03c0b6624414bcaeb6aec90a2062064dfea80fd0ef2a",
+      "bytes": 7026,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+      "sourcePath": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+      "sourceSha256": "0583d6d0b723e58bea19dc59c958e06897b1fcd389d88fb67c1be473d4900952",
+      "publishedSha256": "caaae07425b059481dcc8016b359f4aa657da4c0b5fc7302030adffa6472a09a",
+      "bytes": 3401157,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/skills-synergies/SCHEMA.json",
+      "sourcePath": "research/skills-synergies/SCHEMA.json",
+      "sourceSha256": "2984086dd342c09250473bf3b87581cbe6a7ce20e1c6f016a63de21ee2f7c0d4",
+      "publishedSha256": "2984086dd342c09250473bf3b87581cbe6a7ce20e1c6f016a63de21ee2f7c0d4",
+      "bytes": 989,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/SYNERGY_MATRIX.json",
+      "sourcePath": "research/skills-synergies/SYNERGY_MATRIX.json",
+      "sourceSha256": "67b50004ca23be803f283c26b570a6d5915c32eb9cdc15856aeb35048cf8dcd1",
+      "publishedSha256": "85895244e83677c653a3a50e955d088617e89679cff798afbbea334bbc4d574c",
+      "bytes": 281853,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/skills-synergies/UNVERIFIED_INTERACTIONS.md",
+      "sourcePath": "research/skills-synergies/UNVERIFIED_INTERACTIONS.md",
+      "sourceSha256": "fa8101013edf893e2cfb0d6d27d55e79024b28c80f96f019e17d9cbca517b4e7",
+      "publishedSha256": "fa8101013edf893e2cfb0d6d27d55e79024b28c80f96f019e17d9cbca517b4e7",
+      "bytes": 12780,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/build-findings.mjs",
+      "sourcePath": "research/skills-synergies/build-findings.mjs",
+      "sourceSha256": "8e75f90de8f8ff8fc043abfa6eff3174c24b4b4432f7bee2e3f831d5a0dff94a",
+      "publishedSha256": "7a8371545167ce93b4067a9d92e92fb0577969bd3ddc272f971e5a3e69f57017",
+      "bytes": 61659,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/skills-synergies/find-callers.mjs",
+      "sourcePath": "research/skills-synergies/find-callers.mjs",
+      "sourceSha256": "5ad902c31c400bb160f1628008fc9c9975a120a8fa5190ee3f5b35a2d0b15b2e",
+      "publishedSha256": "5ad902c31c400bb160f1628008fc9c9975a120a8fa5190ee3f5b35a2d0b15b2e",
+      "bytes": 1461,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/find-data-references.mjs",
+      "sourcePath": "research/skills-synergies/find-data-references.mjs",
+      "sourceSha256": "90c22a7cdff06d220ac6da10b2f55f5ec71ccdb1365562adb11928f49af05f9e",
+      "publishedSha256": "90c22a7cdff06d220ac6da10b2f55f5ec71ccdb1365562adb11928f49af05f9e",
+      "bytes": 1106,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/inspect-offline.mjs",
+      "sourcePath": "research/skills-synergies/inspect-offline.mjs",
+      "sourceSha256": "6199e893d32f5031f51efc103a480776cead56a4224f4753b052aedeac1bc06c",
+      "publishedSha256": "6199e893d32f5031f51efc103a480776cead56a4224f4753b052aedeac1bc06c",
+      "bytes": 6100,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/native-offline.json",
+      "sourcePath": "research/skills-synergies/native-offline.json",
+      "sourceSha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+      "publishedSha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+      "bytes": 2364709,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/native-offline.txt",
+      "sourcePath": "research/skills-synergies/native-offline.txt",
+      "sourceSha256": "90a5d808ea2a7cc083ce9c20c4604b124651ed550c0b79e9bc853b9155021590",
+      "publishedSha256": "90a5d808ea2a7cc083ce9c20c4604b124651ed550c0b79e9bc853b9155021590",
+      "bytes": 470452,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/native-validation.json",
+      "sourcePath": "research/skills-synergies/native-validation.json",
+      "sourceSha256": "6968e1611d2cb74cad3567eb490fccd97c1f79166196602537e5f1558ae5a0a0",
+      "publishedSha256": "6968e1611d2cb74cad3567eb490fccd97c1f79166196602537e5f1558ae5a0a0",
+      "bytes": 419,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/resolve-targeted-symbols.mjs",
+      "sourcePath": "research/skills-synergies/resolve-targeted-symbols.mjs",
+      "sourceSha256": "e3f56e30a00243229f7e4745610b916afc44660f5d8b9fdd0f3c2b882bed85f8",
+      "publishedSha256": "e3f56e30a00243229f7e4745610b916afc44660f5d8b9fdd0f3c2b882bed85f8",
+      "bytes": 4985,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/show-native.mjs",
+      "sourcePath": "research/skills-synergies/show-native.mjs",
+      "sourceSha256": "7e33ae92ad911c4d9c24940fbfe810e5b09bab0cfcc3edd3e2c42ff075e4264d",
+      "publishedSha256": "7e33ae92ad911c4d9c24940fbfe810e5b09bab0cfcc3edd3e2c42ff075e4264d",
+      "bytes": 717,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/show-range.mjs",
+      "sourcePath": "research/skills-synergies/show-range.mjs",
+      "sourceSha256": "2eff418e1c138083fa1efbc35d8b489a672e6c480dd043e6fc74743df2829e80",
+      "publishedSha256": "2eff418e1c138083fa1efbc35d8b489a672e6c480dd043e6fc74743df2829e80",
+      "bytes": 875,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/targeted-symbols.json",
+      "sourcePath": "research/skills-synergies/targeted-symbols.json",
+      "sourceSha256": "a57a58ffe8e1481c550fd7e4ef797f54236d91ee6e607b13e16bb55cc73105c0",
+      "publishedSha256": "a57a58ffe8e1481c550fd7e4ef797f54236d91ee6e607b13e16bb55cc73105c0",
+      "bytes": 39100,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/validate-findings.mjs",
+      "sourcePath": "research/skills-synergies/validate-findings.mjs",
+      "sourceSha256": "5d55aefbd216b5b7ae8617311248872417ba77254c5966c6d8b0cf3c3b3a0ca4",
+      "publishedSha256": "5d55aefbd216b5b7ae8617311248872417ba77254c5966c6d8b0cf3c3b3a0ca4",
+      "bytes": 7452,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/validate-native.mjs",
+      "sourcePath": "research/skills-synergies/validate-native.mjs",
+      "sourceSha256": "fd35fb722105109f95ed7e32f6255c3e77d9bcac5aae7a62914a04260db02580",
+      "publishedSha256": "fd35fb722105109f95ed7e32f6255c3e77d9bcac5aae7a62914a04260db02580",
+      "bytes": 4317,
+      "transformations": []
+    },
+    {
+      "path": "research/skills-synergies/validation.json",
+      "sourcePath": "research/skills-synergies/validation.json",
+      "sourceSha256": "335efdc96b16a90627ec5fd1412c3c90f5bd97066c55529bb9f171336bdcd822",
+      "publishedSha256": "335efdc96b16a90627ec5fd1412c3c90f5bd97066c55529bb9f171336bdcd822",
+      "bytes": 1678,
+      "transformations": []
+    },
+    {
+      "path": "research/summarize-attribution3.mjs",
+      "sourcePath": "research/summarize-attribution3.mjs",
+      "sourceSha256": "f282fc6e8e4891b9d9fdac44bb21fa56895d1667757d7d8e3002ef737e601b66",
+      "publishedSha256": "f282fc6e8e4891b9d9fdac44bb21fa56895d1667757d7d8e3002ef737e601b66",
+      "bytes": 1460,
+      "transformations": []
+    },
+    {
+      "path": "research/summarize-mechanic-buckets.mjs",
+      "sourcePath": "research/summarize-mechanic-buckets.mjs",
+      "sourceSha256": "f9602cd6ad69ddd6262d75c57e9b4e61ee661068a1eae91d34b161dfc12a762e",
+      "publishedSha256": "f9602cd6ad69ddd6262d75c57e9b4e61ee661068a1eae91d34b161dfc12a762e",
+      "bytes": 940,
+      "transformations": []
+    },
+    {
+      "path": "research/table-manifest.json",
+      "sourcePath": "research/table-manifest.json",
+      "sourceSha256": "ea97b6df33ebb2fa173dabb1850deb31cfc663148f2e2d10ca0cbc1dbab84a75",
+      "publishedSha256": "ea97b6df33ebb2fa173dabb1850deb31cfc663148f2e2d10ca0cbc1dbab84a75",
+      "bytes": 732,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/REPORT.md",
+      "sourcePath": "research/telemetry-coverage/REPORT.md",
+      "sourceSha256": "4d81ad1c4b358efa16b0a90e275b02011573288994c01ad33ddf8b04f7834497",
+      "publishedSha256": "4d81ad1c4b358efa16b0a90e275b02011573288994c01ad33ddf8b04f7834497",
+      "bytes": 12310,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/build.mjs",
+      "sourcePath": "research/telemetry-coverage/build.mjs",
+      "sourceSha256": "7c5140d3963146feb5886724316be3e2c07f4ec53770812e9e935d291607ac62",
+      "publishedSha256": "7c5140d3963146feb5886724316be3e2c07f4ec53770812e9e935d291607ac62",
+      "bytes": 61472,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/checklist.md",
+      "sourcePath": "research/telemetry-coverage/checklist.md",
+      "sourceSha256": "f0ec2dc354b3f3f588d5f20728b8a6dd82ab13c5fb5d363c18202ab765915740",
+      "publishedSha256": "f0ec2dc354b3f3f588d5f20728b8a6dd82ab13c5fb5d363c18202ab765915740",
+      "bytes": 389858,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/coverage.json",
+      "sourcePath": "research/telemetry-coverage/coverage.json",
+      "sourceSha256": "e55dffad63d46691c28e16a37172adaa4fc3f6e20047e3b74c87c0bb84d58d1e",
+      "publishedSha256": "e55dffad63d46691c28e16a37172adaa4fc3f6e20047e3b74c87c0bb84d58d1e",
+      "bytes": 571389,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/manifest.json",
+      "sourcePath": "research/telemetry-coverage/manifest.json",
+      "sourceSha256": "a4eada6be4a22dbe76ecbf9d574477c43babf52c4b7acff4971a1b62bf24be1b",
+      "publishedSha256": "a4eada6be4a22dbe76ecbf9d574477c43babf52c4b7acff4971a1b62bf24be1b",
+      "bytes": 3459,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/proposed-contracts.json",
+      "sourcePath": "research/telemetry-coverage/proposed-contracts.json",
+      "sourceSha256": "4f30746c3efc205990d806e70f3d83919a5adc7f5f581916ce4b4e769c58b8aa",
+      "publishedSha256": "4f30746c3efc205990d806e70f3d83919a5adc7f5f581916ce4b4e769c58b8aa",
+      "bytes": 2992,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/sample-field-inventory.json",
+      "sourcePath": "research/telemetry-coverage/sample-field-inventory.json",
+      "sourceSha256": "6e62058c4016c6f19f8725d89cf147ac0e79885edd3daab7eb110f8063723945",
+      "publishedSha256": "6e62058c4016c6f19f8725d89cf147ac0e79885edd3daab7eb110f8063723945",
+      "bytes": 13071,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/signal-catalog.json",
+      "sourcePath": "research/telemetry-coverage/signal-catalog.json",
+      "sourceSha256": "9297bcbb374351adbca531d6679b450dee270c6bd5d4455f281ce5d6627fb6c5",
+      "publishedSha256": "9297bcbb374351adbca531d6679b450dee270c6bd5d4455f281ce5d6627fb6c5",
+      "bytes": 122678,
+      "transformations": []
+    },
+    {
+      "path": "research/telemetry-coverage/validation.json",
+      "sourcePath": "research/telemetry-coverage/validation.json",
+      "sourceSha256": "d0876b9074734732f63d6ee2a51981a3f340f447560d1cdd31b0c9a8675f7345",
+      "publishedSha256": "d0876b9074734732f63d6ee2a51981a3f340f447560d1cdd31b0c9a8675f7345",
+      "bytes": 5269,
+      "transformations": []
+    },
+    {
+      "path": "research/tests-followup.tap",
+      "sourcePath": "research/tests-followup.tap",
+      "sourceSha256": "511a5264ce074609752418e6dfb18e736316f23f56706cd579bff9081c9104dd",
+      "publishedSha256": "511a5264ce074609752418e6dfb18e736316f23f56706cd579bff9081c9104dd",
+      "bytes": 9280,
+      "transformations": []
+    },
+    {
+      "path": "research/trace-unknown-attribution.mjs",
+      "sourcePath": "research/trace-unknown-attribution.mjs",
+      "sourceSha256": "7f25b0f74a9102ea03e749414c4e71a4b270220dbb334994cf8736788eb806d6",
+      "publishedSha256": "7f25b0f74a9102ea03e749414c4e71a4b270220dbb334994cf8736788eb806d6",
+      "bytes": 1529,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-agent.js",
+      "sourcePath": "research/unknown-pass4-agent.js",
+      "sourceSha256": "9b32242f3114e6aff9ff0e1a32395d23c9b485815039678b9ddafe20eef9ec29",
+      "publishedSha256": "9b32242f3114e6aff9ff0e1a32395d23c9b485815039678b9ddafe20eef9ec29",
+      "bytes": 14068,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-analysis.json",
+      "sourcePath": "research/unknown-pass4-analysis.json",
+      "sourceSha256": "6b5bafd0fd0be66bab2c5ea7318bbcd85db1e198bb6ae0a87d206b5155a12ed7",
+      "publishedSha256": "6b5bafd0fd0be66bab2c5ea7318bbcd85db1e198bb6ae0a87d206b5155a12ed7",
+      "bytes": 5442,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-baseline-tests.txt",
+      "sourcePath": "research/unknown-pass4-baseline-tests.txt",
+      "sourceSha256": "03dd41a046a7f4b49cf594341399c9f44fff59105719ab281296fca2e3ff05ef",
+      "publishedSha256": "c0298741736fb5fdf3b87e85ea119395af237d6d758154b4f8a497eda5443fd3",
+      "bytes": 18556,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/unknown-pass4-final-tests.txt",
+      "sourcePath": "research/unknown-pass4-final-tests.txt",
+      "sourceSha256": "3bd2fcb67a327e8dde152e00e94f855d8a23fcae85c67826f558ba3a1e64fb65",
+      "publishedSha256": "8474fea7db5bce70b17599ac1eb8ce1616e14c52848e41ef6e71ce9d9ba7129d",
+      "bytes": 26366,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/unknown-pass4-findings.json",
+      "sourcePath": "research/unknown-pass4-findings.json",
+      "sourceSha256": "877d6a066beed3596e904f0e4e50a9625118ac920a0a8eb139640bd2e63c73b8",
+      "publishedSha256": "877d6a066beed3596e904f0e4e50a9625118ac920a0a8eb139640bd2e63c73b8",
+      "bytes": 4510,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-focused-tests.txt",
+      "sourcePath": "research/unknown-pass4-focused-tests.txt",
+      "sourceSha256": "4c8d9c1ba95c50354419c70608a28366d6713fe1fb25f578d7dd7ba68c630569",
+      "publishedSha256": "4c8d9c1ba95c50354419c70608a28366d6713fe1fb25f578d7dd7ba68c630569",
+      "bytes": 6528,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-targeted-debug.txt",
+      "sourcePath": "research/unknown-pass4-targeted-debug.txt",
+      "sourceSha256": "525f62aafeb6908b60eab91963489e7e52ad2254bb092821c64cb51797ed01df",
+      "publishedSha256": "b7cd9731aa630a1fab983ab88c7e3798e1475d7bc805e284d20cc0b8504cb233",
+      "bytes": 3894,
+      "transformations": [
+        "Windows user directory redacted"
+      ]
+    },
+    {
+      "path": "research/unknown-pass4-validation-agent.js",
+      "sourcePath": "research/unknown-pass4-validation-agent.js",
+      "sourceSha256": "3cfa16fc4b69de93d7ad242613abc1bf4d526d262f69db3f049ffc2f2efcd036",
+      "publishedSha256": "3cfa16fc4b69de93d7ad242613abc1bf4d526d262f69db3f049ffc2f2efcd036",
+      "bytes": 15952,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass4-validation.json",
+      "sourcePath": "research/unknown-pass4-validation.json",
+      "sourceSha256": "8018962bda623e8b91b0b7524ee57e1e38c251fcd67f729e33eb266c3ce99167",
+      "publishedSha256": "8018962bda623e8b91b0b7524ee57e1e38c251fcd67f729e33eb266c3ce99167",
+      "bytes": 474,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass5-agent.js",
+      "sourcePath": "research/unknown-pass5-agent.js",
+      "sourceSha256": "a7c5d63c9f9bd1b3e5036d99f63123c2d812c3533ab62890417e46c9f4771da1",
+      "publishedSha256": "a7c5d63c9f9bd1b3e5036d99f63123c2d812c3533ab62890417e46c9f4771da1",
+      "bytes": 15354,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass5-analysis.json",
+      "sourcePath": "research/unknown-pass5-analysis.json",
+      "sourceSha256": "fa8bc61368d0e4dd4ae4cff4a2e65611905dee22fe8e1b9f1acd56e70f6875cd",
+      "publishedSha256": "fa8bc61368d0e4dd4ae4cff4a2e65611905dee22fe8e1b9f1acd56e70f6875cd",
+      "bytes": 686,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass5-baseline-tests.txt",
+      "sourcePath": "research/unknown-pass5-baseline-tests.txt",
+      "sourceSha256": "43826047b387013a3213ad885ab184931aa18def831eff1cd6055d921ef0fad4",
+      "publishedSha256": "43826047b387013a3213ad885ab184931aa18def831eff1cd6055d921ef0fad4",
+      "bytes": 6528,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass5-findings.json",
+      "sourcePath": "research/unknown-pass5-findings.json",
+      "sourceSha256": "25e25940f7070fe86b0dfce517cb07c33a98a5550385dfea3ba2f1d14466a829",
+      "publishedSha256": "25e25940f7070fe86b0dfce517cb07c33a98a5550385dfea3ba2f1d14466a829",
+      "bytes": 4544,
+      "transformations": []
+    },
+    {
+      "path": "research/unknown-pass5-focused-tests.txt",
+      "sourcePath": "research/unknown-pass5-focused-tests.txt",
+      "sourceSha256": "c2dcac166dccb394586e7b70038e74e6ba555b0ad7cd8f8688501763a7f61ff7",
+      "publishedSha256": "c2dcac166dccb394586e7b70038e74e6ba555b0ad7cd8f8688501763a7f61ff7",
+      "bytes": 6780,
+      "transformations": []
+    },
+    {
+      "path": "research/update-routine-checkpoint.mjs",
+      "sourcePath": "research/update-routine-checkpoint.mjs",
+      "sourceSha256": "ccd377dd2bc557561a2c8ea289c7f57057ac2fe86d995a02302156ce74be048a",
+      "publishedSha256": "ccd377dd2bc557561a2c8ea289c7f57057ac2fe86d995a02302156ce74be048a",
+      "bytes": 5861,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-attribution-live.mjs",
+      "sourcePath": "research/validate-attribution-live.mjs",
+      "sourceSha256": "33a108b3a966b498209e74aa682487c822c00357392e3a74cd9f9d0e80fae9ea",
+      "publishedSha256": "33a108b3a966b498209e74aa682487c822c00357392e3a74cd9f9d0e80fae9ea",
+      "bytes": 1994,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-attribution2-live.mjs",
+      "sourcePath": "research/validate-attribution2-live.mjs",
+      "sourceSha256": "03796a1c6f165e2985f91ba53a8e3bb75fd6ce2d6bcc89fe790f7e7e91f00cbd",
+      "publishedSha256": "03796a1c6f165e2985f91ba53a8e3bb75fd6ce2d6bcc89fe790f7e7e91f00cbd",
+      "bytes": 2003,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-attribution3-live.mjs",
+      "sourcePath": "research/validate-attribution3-live.mjs",
+      "sourceSha256": "6b2698e405c24fd343bd02a078fda38e21befbbc0d9934fa8b34a16a0678f30b",
+      "publishedSha256": "6b2698e405c24fd343bd02a078fda38e21befbbc0d9934fa8b34a16a0678f30b",
+      "bytes": 1847,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-attribution3-long.mjs",
+      "sourcePath": "research/validate-attribution3-long.mjs",
+      "sourceSha256": "5ea1deb0dce683c014121e95824b3a99e79d760b03807528182ee3c139a201ab",
+      "publishedSha256": "5ea1deb0dce683c014121e95824b3a99e79d760b03807528182ee3c139a201ab",
+      "bytes": 1847,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-commit-pairs.mjs",
+      "sourcePath": "research/validate-commit-pairs.mjs",
+      "sourceSha256": "2237bd137fb2e73d4008224b824d9d636608fe31c331ead2b506ae436fbcd539",
+      "publishedSha256": "2237bd137fb2e73d4008224b824d9d636608fe31c331ead2b506ae436fbcd539",
+      "bytes": 1336,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-damage-stages.mjs",
+      "sourcePath": "research/validate-damage-stages.mjs",
+      "sourceSha256": "d8586f3ae1cf4bde0dcd0afde13a9b4b2c52046674f0936ee4520ab70c357efe",
+      "publishedSha256": "d8586f3ae1cf4bde0dcd0afde13a9b4b2c52046674f0936ee4520ab70c357efe",
+      "bytes": 2016,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-hr01-live.mjs",
+      "sourcePath": "research/validate-hr01-live.mjs",
+      "sourceSha256": "6c7af77df11eb48c965a3e235440ff5dfe93517c5c2e5c0db5330b5ae5571327",
+      "publishedSha256": "6c7af77df11eb48c965a3e235440ff5dfe93517c5c2e5c0db5330b5ae5571327",
+      "bytes": 2353,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-live-pairs.mjs",
+      "sourcePath": "research/validate-live-pairs.mjs",
+      "sourceSha256": "f300a8eea882fd8f7664c4df3b71cb28ee74fa7b89e73ba46a33341d4102684d",
+      "publishedSha256": "f300a8eea882fd8f7664c4df3b71cb28ee74fa7b89e73ba46a33341d4102684d",
+      "bytes": 3474,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-mechanics-debug.mjs",
+      "sourcePath": "research/validate-mechanics-debug.mjs",
+      "sourceSha256": "cc75bfe5425787e766b67ea8cfaaca651eb4e41cb720bb7ca1daf6eb57ad7db6",
+      "publishedSha256": "cc75bfe5425787e766b67ea8cfaaca651eb4e41cb720bb7ca1daf6eb57ad7db6",
+      "bytes": 1339,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-mechanics-live.mjs",
+      "sourcePath": "research/validate-mechanics-live.mjs",
+      "sourceSha256": "a499ced2c08f8a6bf09e007f04e48e209eb8a262d349dccd693b89b7272a4236",
+      "publishedSha256": "a499ced2c08f8a6bf09e007f04e48e209eb8a262d349dccd693b89b7272a4236",
+      "bytes": 1271,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-native-bytes.mjs",
+      "sourcePath": "research/validate-native-bytes.mjs",
+      "sourceSha256": "f65f45b25b48bb253b486e5795ab956a2d4a470538cc691e8b9bd92878fae03b",
+      "publishedSha256": "f65f45b25b48bb253b486e5795ab956a2d4a470538cc691e8b9bd92878fae03b",
+      "bytes": 1524,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-poison-live.mjs",
+      "sourcePath": "research/validate-poison-live.mjs",
+      "sourceSha256": "90884d16d418dd062db62e324726304f215f44b7dc1ae45686f00f5669fb82d2",
+      "publishedSha256": "90884d16d418dd062db62e324726304f215f44b7dc1ae45686f00f5669fb82d2",
+      "bytes": 1529,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-restoration-delivery.mjs",
+      "sourcePath": "research/validate-restoration-delivery.mjs",
+      "sourceSha256": "febd0cd655678756e6319da2babf1cf270c5ff6ab40792557fb295dcab1bd1c1",
+      "publishedSha256": "febd0cd655678756e6319da2babf1cf270c5ff6ab40792557fb295dcab1bd1c1",
+      "bytes": 2244,
+      "transformations": []
+    },
+    {
+      "path": "research/validate-unknown-pass4-live.mjs",
+      "sourcePath": "research/validate-unknown-pass4-live.mjs",
+      "sourceSha256": "ff957b1eba9bccd6a5ce520f7912f09cd49e83f7c447c24bb50d46192f2282de",
+      "publishedSha256": "ff957b1eba9bccd6a5ce520f7912f09cd49e83f7c447c24bb50d46192f2282de",
+      "bytes": 1298,
+      "transformations": []
+    },
+    {
+      "path": "research/validation.json",
+      "sourcePath": "research/validation.json",
+      "sourceSha256": "251c857475e1ced3bc15d2878c352996ddc001771c47e946ec51b7642bb7400b",
+      "publishedSha256": "251c857475e1ced3bc15d2878c352996ddc001771c47e946ec51b7642bb7400b",
+      "bytes": 5372,
+      "transformations": []
+    },
+    {
+      "path": "research/verified-damage-stages.json",
+      "sourcePath": "research/verified-damage-stages.json",
+      "sourceSha256": "09c0e55b8646d8093fe53003edd7e646115ac67e0325c13cf80bbb49aee0ecf9",
+      "publishedSha256": "09c0e55b8646d8093fe53003edd7e646115ac67e0325c13cf80bbb49aee0ecf9",
+      "bytes": 17649,
+      "transformations": []
+    },
+    {
+      "path": "research/publication-support/runtime-catalog.json",
+      "sourcePath": "runtime-catalog.json",
+      "sourceSha256": "45b0605bc549811445913a42e992954c949821d2922df04922951611b63fa4ee",
+      "publishedSha256": "45b0605bc549811445913a42e992954c949821d2922df04922951611b63fa4ee",
+      "bytes": 526488,
+      "transformations": [
+        "Relocated to preserve the base meter runtime catalog"
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "path": "research/attribution-trace-1794271204128.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution-validation-1794271289802.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution-validation-1794271355342.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution2-validation-1794272008025.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution3-validation-1794272875169.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution3-validation-1794272915340.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/attribution3-validation-1794273006110.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-04-08-052Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-05-55-987Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-06-17-183Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-08-22-935Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-11-02-275Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-11-14-875Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-17-31-842Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-21-44-106Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr01-damaged-castle-test-status.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/hr01-manual-active.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/hr01-manual-launch.err.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-manual-launch.out.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-manual-summon-launch.err.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-manual-summon-launch.out.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/mechanic-backup-path.txt",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/mechanic-validation-1794274226046.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/mechanic-validation-1794274340825.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/mechanic-validation-1794274417530.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/mechanic-validation-1794274567300.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/native-disassembly.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/poison-credit-pairs-1794272213674.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/poison-credit-pairs2-1794272279173.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/poison-origin-1794273448854.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/poison-reconciliation-backup-path.txt",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/poison-residual-1794273361938.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/poison-validation-1794272473906.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/preset-catalog.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/preset-effect-coverage.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/test-matrices.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/unknown-pass4-1794275110014.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/unknown-pass4-1794275194249.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/unknown-pass4-validation-1794275482630.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/unknown-pass5-1794276010032.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-evidence/mismatches.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-evidence/pairs.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-evidence/unpaired-damage.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-investigation/normal-fire-audit.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-investigation/offline-tests.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr02-investigation/pair-audit.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr02-investigation/unpaired-audit.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-gate-observer.err.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-gate-observer.out.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-observer-status.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-observer.err.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-observer.out.log",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-observer.stop",
+      "reason": "Runtime log/control/non-research format"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-test-2026-11-10T01-51-43-692Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr01-session-20261110/flame-test-2026-11-10T02-01-29-609Z.ndjson",
+      "reason": "Raw capture/audit stream"
+    },
+    {
+      "path": "research/hr01-session-20261110/prepare-publication.mjs",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    },
+    {
+      "path": "research/hr01-session-20261110/summon-inventory.json",
+      "reason": "Private inventory/preset, transient state, duplicate dump or publication helper"
+    }
+  ],
+  "summary": {
+    "files": 352,
+    "bytes": 81471330,
+    "maxFile": {
+      "path": "research/followup-disassembly.json",
+      "sourcePath": "research/followup-disassembly.json",
+      "sourceSha256": "6fcf2b66c587866acfb8500c67eeee6f89b7b802b14469166bbe43d45252ab23",
+      "publishedSha256": "6fcf2b66c587866acfb8500c67eeee6f89b7b802b14469166bbe43d45252ab23",
+      "bytes": 14293087,
+      "transformations": []
+    },
+    "rawCaptureFiles": 0,
+    "binaries": 0
+  }
+}

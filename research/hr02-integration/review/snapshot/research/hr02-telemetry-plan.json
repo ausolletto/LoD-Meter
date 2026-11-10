@@ -1,0 +1,2621 @@
+{
+  "schema": "hr02.native-stages.v1",
+  "activationDefault": false,
+  "coverage": "partial",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "blockers": [
+    "No live adapter supplied: Windows x64 XMM extraction, midpoint context and memory-only context/lifetime readers require independent validation.",
+    "Adjacent sites are observation addresses, not independent detour slots: a future adapter must prove non-overlapping instrumentation and preserve all registers/flags. Naive Interceptor.attach at every site is not approved.",
+    "Fire Mark selected config/equip/mark identity and helper 0x98e2c0 body are unavailable; raw returned HitEffects is observable but ownership/eligibility remains unknown.",
+    "Context merge/restore 0xce8bd0, detailed buff/talent eligibility and mark-change events outside a Process span are not reconstructed.",
+    "Wrapper 0x58d5d0 entry and interface route resolution are not byte-pinned here; Process return RVA is captured but API naming remains unresolved.",
+    "No definitive skipped-branch events: absent stage observations remain unknown; joins and executed sites are retained.",
+    "Installation-window / preexisting native frames and non-Process damage routes require coverage validation."
+  ],
+  "sites": [
+    {
+      "id": "commit",
+      "kind": "commit",
+      "rva": "0xcd60c0",
+      "function": "CombatDamagePipeline.Commit",
+      "ownerFunction": "CombatDamagePipeline.Commit",
+      "expectedBytes": [
+        72,
+        139,
+        196,
+        83,
+        86,
+        87,
+        65,
+        84,
+        65,
+        85,
+        65,
+        86
+      ],
+      "instruction": "mov rax, rsp",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 43205,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [],
+      "result": {
+        "name": "returnFloat",
+        "kind": "xmm",
+        "reg": "xmm0"
+      }
+    },
+    {
+      "id": "process-hit",
+      "kind": "hit",
+      "rva": "0x583950",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        72,
+        139,
+        196,
+        68,
+        136,
+        72,
+        32,
+        68,
+        136,
+        64,
+        24,
+        72,
+        137,
+        72,
+        8
+      ],
+      "instruction": "mov rax, rsp",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 28209,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "requested",
+          "kind": "xmm",
+          "reg": "xmm1"
+        },
+        {
+          "name": "critical",
+          "kind": "regU32",
+          "reg": "r8",
+          "mask": 255
+        },
+        {
+          "name": "useTint",
+          "kind": "regU32",
+          "reg": "r9",
+          "mask": 255
+        },
+        {
+          "name": "remainingStackArgumentsRaw",
+          "kind": "bytes",
+          "reg": "rsp",
+          "offset": 40,
+          "length": 40
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "returnFloat",
+        "kind": "xmm",
+        "reg": "xmm0"
+      }
+    },
+    {
+      "id": "resolve",
+      "kind": "stage",
+      "rva": "0x588330",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        72,
+        137,
+        108,
+        36,
+        32,
+        86,
+        72,
+        129,
+        236,
+        128,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mov qword ptr [rsp + 0x20], rbp",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 23,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "pipeline",
+      "kind": "stage",
+      "rva": "0x56e020",
+      "function": "SimpleEnemy.ApplyIncomingDamagePipeline",
+      "ownerFunction": "SimpleEnemy.ApplyIncomingDamagePipeline",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        48,
+        128,
+        61,
+        38,
+        51,
+        223,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 2595,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "incoming",
+      "kind": "stage",
+      "rva": "0x8fe590",
+      "function": "PassiveSkillDispatcher.ModifyIncomingDamage",
+      "ownerFunction": "PassiveSkillDispatcher.ModifyIncomingDamage",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        48,
+        128,
+        61,
+        75,
+        72,
+        166,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 94844,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "tear",
+      "kind": "stage",
+      "rva": "0xa10f70",
+      "function": "ElementDebuffDamageRuntime.ApplyTearVulnerability",
+      "ownerFunction": "ElementDebuffDamageRuntime.ApplyTearVulnerability",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        64,
+        128,
+        61,
+        9,
+        38,
+        149,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 42179,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "paralysis",
+      "kind": "stage",
+      "rva": "0xa19f10",
+      "function": "ParalysisBuffRuntime.ApplyParalysisVulnerability",
+      "ownerFunction": "ParalysisBuffRuntime.ApplyParalysisVulnerability",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        48,
+        128,
+        61,
+        189,
+        150,
+        148,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 45766,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "missile-mark",
+      "kind": "stage",
+      "rva": "0x8455c0",
+      "function": "PlannerTableCombatRuntime.ApplyMissileMarkVulnerability",
+      "ownerFunction": "PlannerTableCombatRuntime.ApplyMissileMarkVulnerability",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        64,
+        128,
+        61,
+        176,
+        209,
+        177,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 46401,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "death-gaze",
+      "kind": "stage",
+      "rva": "0x97ac30",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        64,
+        128,
+        61,
+        12,
+        133,
+        158,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 47664,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "shared-positive-clamp",
+      "kind": "stage",
+      "rva": "0x4ef640",
+      "function": "DamageClampRules.ClampPositiveDamageToMinOne",
+      "ownerFunction": "DamageClampRules.ClampPositiveDamageToMinOne",
+      "expectedBytes": [
+        15,
+        40,
+        208,
+        15,
+        87,
+        201,
+        15,
+        47,
+        202,
+        115,
+        12,
+        243,
+        15,
+        16,
+        5,
+        125,
+        117,
+        242,
+        2
+      ],
+      "instruction": "movaps xmm2, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 41987,
+        "instructionOrdinal": 1,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ],
+      "targetReg": null,
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "frozen",
+      "kind": "stage",
+      "rva": "0x92a9c0",
+      "function": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "ownerFunction": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "expectedBytes": [
+        64,
+        83,
+        72,
+        131,
+        236,
+        64,
+        128,
+        61,
+        196,
+        132,
+        163,
+        3,
+        0
+      ],
+      "instruction": "push rbx",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 668715,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "debug-resolve",
+      "kind": "stage",
+      "rva": "0x5b38e0",
+      "function": "SimpleEnemyIncomingDamageDebug.Resolve",
+      "ownerFunction": "SimpleEnemyIncomingDamageDebug.Resolve",
+      "expectedBytes": [
+        72,
+        137,
+        92,
+        36,
+        32,
+        86,
+        72,
+        131,
+        236,
+        112,
+        128,
+        61,
+        60,
+        219,
+        218,
+        3,
+        0
+      ],
+      "instruction": "mov qword ptr [rsp + 0x20], rbx",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 663338,
+        "instructionOrdinal": 1,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ],
+      "targetReg": "rcx",
+      "result": {
+        "name": "amountOut",
+        "kind": "xmm",
+        "reg": "xmm0"
+      },
+      "classification": "native invocation; shared aliases and diagnostic calls require own return RVA"
+    },
+    {
+      "id": "commit-context-entered",
+      "kind": "point",
+      "rva": "0xcd62ae",
+      "function": "CombatDamagePipeline.Commit",
+      "ownerFunction": "CombatDamagePipeline.Commit",
+      "expectedBytes": [
+        15,
+        182,
+        132,
+        36,
+        160,
+        1,
+        0,
+        0,
+        136,
+        132,
+        36,
+        144,
+        1,
+        0,
+        0
+      ],
+      "instruction": "movzx eax, byte ptr [rsp + 0x1a0]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 44371,
+        "instructionOrdinal": 101,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": []
+    },
+    {
+      "id": "commit-context-restored",
+      "kind": "point",
+      "rva": "0xcd63e4",
+      "function": "CombatDamagePipeline.Commit",
+      "ownerFunction": "CombatDamagePipeline.Commit",
+      "expectedBytes": [
+        144,
+        72,
+        139,
+        76,
+        36,
+        120,
+        72,
+        133,
+        201,
+        116,
+        8,
+        51,
+        210
+      ],
+      "instruction": "nop",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 45131,
+        "instructionOrdinal": 172,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": []
+    },
+    {
+      "id": "equipment-call",
+      "kind": "point",
+      "rva": "0x583cf9",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        178,
+        154,
+        55,
+        0,
+        243,
+        15,
+        89,
+        240,
+        72,
+        139,
+        13,
+        151,
+        192,
+        187,
+        3
+      ],
+      "instruction": "call 0x7fff94f0d7b0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30452,
+        "instructionOrdinal": 190,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "source",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "equipment-result",
+      "kind": "point",
+      "rva": "0x583cfe",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        240,
+        72,
+        139,
+        13,
+        151,
+        192,
+        187,
+        3,
+        131,
+        185,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mulss xmm6, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30464,
+        "instructionOrdinal": 191,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "returnedFactor",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "equipment-join",
+      "kind": "point",
+      "rva": "0x583d02",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        72,
+        139,
+        13,
+        151,
+        192,
+        187,
+        3,
+        131,
+        185,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mov rcx, qword ptr [rip + 0x3bbc097]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 30474,
+        "instructionOrdinal": 192,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAtJoin",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "weapon-hit-call",
+      "kind": "point",
+      "rva": "0x583e01",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        90,
+        190,
+        55,
+        0,
+        15,
+        16,
+        8,
+        242,
+        15,
+        16,
+        64,
+        16
+      ],
+      "instruction": "call 0x7fff94f0fc60",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31111,
+        "instructionOrdinal": 249,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "structResultBuffer",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "source",
+          "kind": "regPointer",
+          "reg": "rdx"
+        },
+        {
+          "name": "targetArgument",
+          "kind": "regPointer",
+          "reg": "r8"
+        },
+        {
+          "name": "elementPointer",
+          "kind": "regPointer",
+          "reg": "r9"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "weapon-hit-result",
+      "kind": "point",
+      "rva": "0x583e06",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        15,
+        16,
+        8,
+        242,
+        15,
+        16,
+        64,
+        16,
+        15,
+        17,
+        140,
+        36,
+        240,
+        0,
+        0,
+        0
+      ],
+      "instruction": "movups xmm1, xmmword ptr [rax]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31123,
+        "instructionOrdinal": 250,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "hitEffectsRaw",
+          "kind": "bytes",
+          "reg": "rax",
+          "offset": 0,
+          "length": 24
+        },
+        {
+          "name": "firstField",
+          "kind": "f32",
+          "reg": "rax",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "weapon-hit-multiply",
+      "kind": "point",
+      "rva": "0x583e1f",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        241,
+        72,
+        139,
+        13,
+        254,
+        216,
+        188,
+        3,
+        131,
+        185,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mulss xmm6, xmm1",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31172,
+        "instructionOrdinal": 254,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        },
+        {
+          "name": "firstFieldUsed",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ]
+    },
+    {
+      "id": "weapon-hit-after",
+      "kind": "point",
+      "rva": "0x583e23",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        72,
+        139,
+        13,
+        254,
+        216,
+        188,
+        3,
+        131,
+        185,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mov rcx, qword ptr [rip + 0x3bcd8fe]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31182,
+        "instructionOrdinal": 255,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "late-crit-test",
+      "kind": "point",
+      "rva": "0x583ed4",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        69,
+        132,
+        246,
+        15,
+        133,
+        187,
+        0,
+        0,
+        0,
+        72,
+        139,
+        13,
+        68,
+        84,
+        187,
+        3
+      ],
+      "instruction": "test r14b, r14b",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 31629,
+        "instructionOrdinal": 295,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "incomingCritical",
+          "kind": "regU32",
+          "reg": "r14",
+          "mask": 255
+        }
+      ]
+    },
+    {
+      "id": "late-crit-result",
+      "kind": "point",
+      "rva": "0x583f68",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        240,
+        198,
+        132,
+        36,
+        176,
+        2,
+        0,
+        0,
+        1
+      ],
+      "instruction": "mulss xmm6, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32043,
+        "instructionOrdinal": 335,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        },
+        {
+          "name": "returnedFactor",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "late-crit-after",
+      "kind": "point",
+      "rva": "0x583f6c",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        198,
+        132,
+        36,
+        176,
+        2,
+        0,
+        0,
+        1,
+        243,
+        15,
+        17,
+        116,
+        36,
+        52
+      ],
+      "instruction": "mov byte ptr [rsp + 0x2b0], 1",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32053,
+        "instructionOrdinal": 336,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "late-crit-fallback",
+      "kind": "point",
+      "rva": "0x583f7c",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        16,
+        5,
+        80,
+        45,
+        233,
+        2,
+        243,
+        15,
+        89,
+        240
+      ],
+      "instruction": "movss xmm0, dword ptr [rip + 0x2e92d50]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32088,
+        "instructionOrdinal": 339,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "lightning-link-call",
+      "kind": "point",
+      "rva": "0x583fcf",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        156,
+        110,
+        61,
+        0,
+        243,
+        15,
+        89,
+        240,
+        128,
+        61,
+        210,
+        209,
+        221,
+        3,
+        0
+      ],
+      "instruction": "call 0x7fff94f6ae70",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32281,
+        "instructionOrdinal": 355,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "targetArgument",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "elementPointer",
+          "kind": "regPointer",
+          "reg": "rdx"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "lightning-link-result",
+      "kind": "point",
+      "rva": "0x583fd4",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        240,
+        128,
+        61,
+        210,
+        209,
+        221,
+        3,
+        0,
+        117,
+        19
+      ],
+      "instruction": "mulss xmm6, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32293,
+        "instructionOrdinal": 356,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "returnedFactor",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "lightning-link-after",
+      "kind": "point",
+      "rva": "0x583fd8",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        128,
+        61,
+        210,
+        209,
+        221,
+        3,
+        0,
+        117,
+        19,
+        72,
+        141,
+        13,
+        24,
+        25,
+        191,
+        3
+      ],
+      "instruction": "cmp byte ptr [rip + 0x3ddd1d2], 0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32303,
+        "instructionOrdinal": 357,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "falcon-suppression-test",
+      "kind": "point",
+      "rva": "0x584002",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        128,
+        121,
+        8,
+        0,
+        117,
+        39,
+        72,
+        139,
+        13,
+        225,
+        87,
+        184,
+        3
+      ],
+      "instruction": "cmp byte ptr [rcx + 8], 0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32409,
+        "instructionOrdinal": 364,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "suppressionByte",
+          "kind": "u8",
+          "reg": "rcx",
+          "offset": 8
+        }
+      ]
+    },
+    {
+      "id": "falcon-call",
+      "kind": "point",
+      "rva": "0x584026",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        245,
+        84,
+        61,
+        0,
+        243,
+        15,
+        89,
+        240,
+        72,
+        139,
+        29,
+        202,
+        250,
+        189,
+        3
+      ],
+      "instruction": "call 0x7fff94f69520",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32507,
+        "instructionOrdinal": 373,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "source",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "targetArgument",
+          "kind": "regPointer",
+          "reg": "rdx"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "falcon-result",
+      "kind": "point",
+      "rva": "0x58402b",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        240,
+        72,
+        139,
+        29,
+        202,
+        250,
+        189,
+        3,
+        131,
+        187,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mulss xmm6, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32519,
+        "instructionOrdinal": 374,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "returnedFactor",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "falcon-join",
+      "kind": "point",
+      "rva": "0x58402f",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        72,
+        139,
+        29,
+        202,
+        250,
+        189,
+        3,
+        131,
+        187,
+        228,
+        0,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mov rbx, qword ptr [rip + 0x3bdfaca]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32529,
+        "instructionOrdinal": 375,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAtJoin",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "resolve-result",
+      "kind": "point",
+      "rva": "0x584093",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        72,
+        139,
+        140,
+        36,
+        192,
+        0,
+        0,
+        0
+      ],
+      "instruction": "movss dword ptr [rsp + 0x34], xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 32776,
+        "instructionOrdinal": 397,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountOut",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "flying-type",
+      "kind": "point",
+      "rva": "0x5883c5",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        131,
+        190,
+        48,
+        3,
+        0,
+        0,
+        4,
+        69,
+        15,
+        87,
+        192,
+        72,
+        137,
+        156,
+        36,
+        152,
+        0,
+        0,
+        0
+      ],
+      "instruction": "cmp dword ptr [rsi + 0x330], 4",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 407,
+        "instructionOrdinal": 29,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "monsterTypeCode",
+          "kind": "u32",
+          "reg": "rsi",
+          "offset": 816
+        },
+        {
+          "name": "isFlying",
+          "kind": "u8",
+          "reg": "rsi",
+          "offset": 833
+        },
+        {
+          "name": "rawAmount",
+          "kind": "xmm",
+          "reg": "xmm7"
+        }
+      ]
+    },
+    {
+      "id": "transfer-result",
+      "kind": "point",
+      "rva": "0x588411",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        132,
+        192,
+        15,
+        133,
+        206,
+        0,
+        0,
+        0,
+        72,
+        139,
+        13,
+        16,
+        49,
+        187,
+        3
+      ],
+      "instruction": "test al, al",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 584,
+        "instructionOrdinal": 44,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "damageTransfer",
+          "kind": "regU32",
+          "reg": "rax",
+          "mask": 255
+        }
+      ]
+    },
+    {
+      "id": "flying-percent-return",
+      "kind": "point",
+      "rva": "0x5884c9",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        235,
+        3,
+        15,
+        87,
+        192,
+        15,
+        87,
+        246,
+        243,
+        15,
+        95,
+        240
+      ],
+      "instruction": "jmp 0x7fff94b984ce",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1064,
+        "instructionOrdinal": 84,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "resolvedPercentPoints",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "flying-factor-join",
+      "kind": "point",
+      "rva": "0x5884ef",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        65,
+        15,
+        47,
+        248,
+        68,
+        15,
+        41,
+        76,
+        36,
+        64,
+        68,
+        15,
+        40,
+        207
+      ],
+      "instruction": "comiss xmm7, xmm8",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1167,
+        "instructionOrdinal": 92,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "factorAtJoin",
+          "kind": "xmm",
+          "reg": "xmm6"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm7"
+        }
+      ]
+    },
+    {
+      "id": "flying-multiply",
+      "kind": "point",
+      "rva": "0x5884ff",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        254,
+        51,
+        201,
+        232,
+        166,
+        143,
+        241,
+        255,
+        132,
+        192
+      ],
+      "instruction": "mulss xmm7, xmm6",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1208,
+        "instructionOrdinal": 96,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "factorUsed",
+          "kind": "xmm",
+          "reg": "xmm6"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm7"
+        }
+      ]
+    },
+    {
+      "id": "flying-after",
+      "kind": "point",
+      "rva": "0x588503",
+      "function": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "ownerFunction": "SimpleEnemy.ResolveIncomingDamageAmount",
+      "expectedBytes": [
+        51,
+        201,
+        232,
+        166,
+        143,
+        241,
+        255,
+        132,
+        192,
+        15,
+        132,
+        71,
+        1,
+        0,
+        0
+      ],
+      "instruction": "xor ecx, ecx",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 1218,
+        "instructionOrdinal": 97,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAtJoin",
+          "kind": "xmm",
+          "reg": "xmm7"
+        }
+      ]
+    },
+    {
+      "id": "gaze-equipped-result",
+      "kind": "point",
+      "rva": "0x97accf",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        132,
+        192,
+        15,
+        132,
+        68,
+        1,
+        0,
+        0,
+        72,
+        139,
+        5,
+        66,
+        223,
+        120,
+        3
+      ],
+      "instruction": "test al, al",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48074,
+        "instructionOrdinal": 35,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "equippedResult",
+          "kind": "regU32",
+          "reg": "rax",
+          "mask": 255
+        }
+      ]
+    },
+    {
+      "id": "gaze-runtime-gate",
+      "kind": "point",
+      "rva": "0x97acfd",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        128,
+        120,
+        8,
+        0,
+        15,
+        132,
+        20,
+        1,
+        0,
+        0,
+        72,
+        139,
+        13,
+        74,
+        149,
+        119,
+        3
+      ],
+      "instruction": "cmp byte ptr [rax + 8], 0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48187,
+        "instructionOrdinal": 44,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "enabledByte",
+          "kind": "u8",
+          "reg": "rax",
+          "offset": 8
+        }
+      ]
+    },
+    {
+      "id": "gaze-target-instance",
+      "kind": "point",
+      "rva": "0x97adbb",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        72,
+        139,
+        13,
+        150,
+        148,
+        119,
+        3,
+        72,
+        139,
+        145,
+        184,
+        0,
+        0,
+        0
+      ],
+      "instruction": "mov rcx, qword ptr [rip + 0x3779496]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48685,
+        "instructionOrdinal": 85,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "targetInstanceIdBits",
+          "kind": "regU32",
+          "reg": "rax"
+        }
+      ]
+    },
+    {
+      "id": "gaze-mark-compare",
+      "kind": "point",
+      "rva": "0x97adc9",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        59,
+        2,
+        117,
+        78,
+        131,
+        185,
+        228,
+        0,
+        0,
+        0,
+        0,
+        117,
+        5
+      ],
+      "instruction": "cmp eax, dword ptr [rdx]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48716,
+        "instructionOrdinal": 87,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "targetInstanceIdBits",
+          "kind": "regU32",
+          "reg": "rax"
+        },
+        {
+          "name": "markedInstanceIdBits",
+          "kind": "u32",
+          "reg": "rdx",
+          "offset": 0
+        }
+      ]
+    },
+    {
+      "id": "gaze-percent-return",
+      "kind": "point",
+      "rva": "0x97adf0",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        68,
+        15,
+        47,
+        192,
+        115,
+        37,
+        243,
+        15,
+        94,
+        5,
+        222,
+        190,
+        169,
+        2
+      ],
+      "instruction": "comiss xmm8, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48818,
+        "instructionOrdinal": 96,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "resolvedPercentPoints",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "gaze-multiply",
+      "kind": "point",
+      "rva": "0x97ae06",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        199,
+        68,
+        15,
+        40,
+        68,
+        36,
+        32,
+        15,
+        40,
+        124,
+        36,
+        48
+      ],
+      "instruction": "mulss xmm0, xmm7",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48875,
+        "instructionOrdinal": 100,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "factorUsed",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm7"
+        }
+      ]
+    },
+    {
+      "id": "gaze-applied-result",
+      "kind": "point",
+      "rva": "0x97ae0a",
+      "function": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "ownerFunction": "TreasureSkillDeathGaze30000003.ApplyIncomingDamageBonusIfMarked",
+      "expectedBytes": [
+        68,
+        15,
+        40,
+        68,
+        36,
+        32,
+        15,
+        40,
+        124,
+        36,
+        48,
+        72,
+        131,
+        196,
+        64
+      ],
+      "instruction": "movaps xmm8, xmmword ptr [rsp + 0x20]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 48885,
+        "instructionOrdinal": 101,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "frozen-config-fallback",
+      "kind": "point",
+      "rva": "0x92aba7",
+      "function": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "ownerFunction": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "expectedBytes": [
+        243,
+        15,
+        16,
+        5,
+        93,
+        195,
+        174,
+        2,
+        243,
+        15,
+        94,
+        5,
+        37,
+        193,
+        174,
+        2
+      ],
+      "instruction": "movss xmm0, dword ptr [rip + 0x2aec35d]",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 669979,
+        "instructionOrdinal": 110,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": []
+    },
+    {
+      "id": "frozen-percent",
+      "kind": "point",
+      "rva": "0x92abaf",
+      "function": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "ownerFunction": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "expectedBytes": [
+        243,
+        15,
+        94,
+        5,
+        37,
+        193,
+        174,
+        2,
+        15,
+        40,
+        124,
+        36,
+        32
+      ],
+      "instruction": "divss xmm0, dword ptr [rip + 0x2aec125]",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 669998,
+        "instructionOrdinal": 111,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "percentPoints",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "frozen-multiply",
+      "kind": "point",
+      "rva": "0x92abc4",
+      "function": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "ownerFunction": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        198,
+        15,
+        40,
+        116,
+        36,
+        48,
+        72,
+        131,
+        196,
+        64
+      ],
+      "instruction": "mulss xmm0, xmm6",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 670047,
+        "instructionOrdinal": 114,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "factorUsed",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "amountBefore",
+          "kind": "xmm",
+          "reg": "xmm6"
+        }
+      ]
+    },
+    {
+      "id": "frozen-applied-result",
+      "kind": "point",
+      "rva": "0x92abc8",
+      "function": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "ownerFunction": "TalentSkillFrozenDamage64.ApplyIncomingDamageIfFrozen",
+      "expectedBytes": [
+        15,
+        40,
+        116,
+        36,
+        48,
+        72,
+        131,
+        196,
+        64,
+        91,
+        195
+      ],
+      "instruction": "movaps xmm6, xmmword ptr [rsp + 0x30]",
+      "source": {
+        "file": "research/native-functions.json",
+        "line": 670057,
+        "instructionOrdinal": 115,
+        "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "buff-a-call",
+      "kind": "point",
+      "rva": "0x5841fa",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        209,
+        78,
+        42,
+        0,
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        72,
+        139,
+        13,
+        28,
+        213,
+        188,
+        3
+      ],
+      "instruction": "call 0x7fff94e390d0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33683,
+        "instructionOrdinal": 482,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "receiver",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ]
+    },
+    {
+      "id": "buff-a-result",
+      "kind": "point",
+      "rva": "0x5841ff",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        72,
+        139,
+        13,
+        28,
+        213,
+        188,
+        3
+      ],
+      "instruction": "movss dword ptr [rsp + 0x34], xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33695,
+        "instructionOrdinal": 483,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountOut",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "buff-b-call",
+      "kind": "point",
+      "rva": "0x584240",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        91,
+        73,
+        42,
+        0,
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        51,
+        210
+      ],
+      "instruction": "call 0x7fff94e38ba0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33852,
+        "instructionOrdinal": 497,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "receiver",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ]
+    },
+    {
+      "id": "buff-b-result",
+      "kind": "point",
+      "rva": "0x584245",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        51,
+        210,
+        72,
+        141,
+        76,
+        36,
+        48
+      ],
+      "instruction": "movss dword ptr [rsp + 0x34], xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 33864,
+        "instructionOrdinal": 498,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountOut",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "buff-byref-call",
+      "kind": "point",
+      "rva": "0x5842f5",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        54,
+        136,
+        42,
+        0,
+        69,
+        51,
+        192,
+        243,
+        15,
+        16,
+        76,
+        36,
+        52
+      ],
+      "instruction": "call 0x7fff94e3cb30",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34299,
+        "instructionOrdinal": 537,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "receiver",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "amountByRef",
+          "kind": "f32",
+          "reg": "rdx",
+          "offset": 0
+        },
+        {
+          "name": "hpArgument",
+          "kind": "xmm",
+          "reg": "xmm2"
+        }
+      ]
+    },
+    {
+      "id": "buff-byref-result",
+      "kind": "point",
+      "rva": "0x5842fa",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        69,
+        51,
+        192,
+        243,
+        15,
+        16,
+        76,
+        36,
+        52,
+        72,
+        139,
+        207
+      ],
+      "instruction": "xor r8d, r8d",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34311,
+        "instructionOrdinal": 538,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountAfter",
+          "kind": "f32",
+          "reg": "rsp",
+          "offset": 52
+        }
+      ]
+    },
+    {
+      "id": "boss-clamp-call",
+      "kind": "point",
+      "rva": "0x584306",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        232,
+        181,
+        11,
+        52,
+        0,
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        72,
+        139,
+        13,
+        16,
+        212,
+        188,
+        3
+      ],
+      "instruction": "call 0x7fff94ed4ec0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34341,
+        "instructionOrdinal": 541,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "targetArgument",
+          "kind": "regPointer",
+          "reg": "rcx"
+        },
+        {
+          "name": "amountIn",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ]
+    },
+    {
+      "id": "boss-clamp-result",
+      "kind": "point",
+      "rva": "0x58430b",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        17,
+        68,
+        36,
+        52,
+        72,
+        139,
+        13,
+        16,
+        212,
+        188,
+        3
+      ],
+      "instruction": "movss dword ptr [rsp + 0x34], xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34353,
+        "instructionOrdinal": 542,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "amountOut",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "boss-ratio-result",
+      "kind": "point",
+      "rva": "0x58432d",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        15,
+        40,
+        240,
+        65,
+        15,
+        47,
+        241,
+        118,
+        102,
+        51,
+        210,
+        72,
+        139,
+        207
+      ],
+      "instruction": "movaps xmm6, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34437,
+        "instructionOrdinal": 549,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "bossRatio",
+          "kind": "xmm",
+          "reg": "xmm0"
+        }
+      ]
+    },
+    {
+      "id": "boss-ratio-cap",
+      "kind": "point",
+      "rva": "0x584344",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        89,
+        183,
+        248,
+        2,
+        0,
+        0,
+        243,
+        15,
+        16,
+        76,
+        36,
+        52
+      ],
+      "instruction": "mulss xmm6, dword ptr [rdi + 0x2f8]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34511,
+        "instructionOrdinal": 557,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "bossRatio",
+          "kind": "xmm",
+          "reg": "xmm6"
+        },
+        {
+          "name": "maxHp",
+          "kind": "f32",
+          "reg": "rdi",
+          "offset": 760
+        }
+      ]
+    },
+    {
+      "id": "hp-subtract",
+      "kind": "point",
+      "rva": "0x5843aa",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        92,
+        193,
+        243,
+        15,
+        17,
+        135,
+        120,
+        3,
+        0,
+        0
+      ],
+      "instruction": "subss xmm0, xmm1",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34744,
+        "instructionOrdinal": 578,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "hpBefore",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "requested",
+          "kind": "xmm",
+          "reg": "xmm1"
+        }
+      ]
+    },
+    {
+      "id": "hp-stored-before-clamp",
+      "kind": "point",
+      "rva": "0x5843b6",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        68,
+        15,
+        47,
+        200,
+        118,
+        7,
+        68,
+        137,
+        167,
+        120,
+        3,
+        0,
+        0
+      ],
+      "instruction": "comiss xmm9, xmm0",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34768,
+        "instructionOrdinal": 580,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "subtractionResult",
+          "kind": "xmm",
+          "reg": "xmm0"
+        },
+        {
+          "name": "storedHp",
+          "kind": "f32",
+          "reg": "rdi",
+          "offset": 888
+        }
+      ]
+    },
+    {
+      "id": "hp-after-clamp",
+      "kind": "point",
+      "rva": "0x5843c3",
+      "function": "SimpleEnemy.ProcessIncomingDamageHit",
+      "ownerFunction": "SimpleEnemy.ProcessIncomingDamageHit",
+      "expectedBytes": [
+        243,
+        15,
+        16,
+        143,
+        120,
+        3,
+        0,
+        0,
+        243,
+        15,
+        92,
+        143,
+        128,
+        3,
+        0,
+        0
+      ],
+      "instruction": "movss xmm1, dword ptr [rdi + 0x378]",
+      "source": {
+        "file": "research/hr02-evidence/native-context.json",
+        "line": 34800,
+        "instructionOrdinal": 583,
+        "sourceSha256": "9e9cb3c18579edd76b30aaab06589ddde5aea7d0dd83e46783dc5872eafa2950"
+      },
+      "reads": [
+        {
+          "name": "hpAfterClamp",
+          "kind": "f32",
+          "reg": "rdi",
+          "offset": 888
+        }
+      ]
+    }
+  ]
+}

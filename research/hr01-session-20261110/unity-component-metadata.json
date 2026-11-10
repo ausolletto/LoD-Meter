@@ -1,0 +1,765 @@
+{
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "catalog": [
+    {
+      "class": "Component",
+      "name": "get_gameObject",
+      "rva": "0x2ff31d0",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "GetComponent",
+      "rva": "0x2ff2790",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentFastPath",
+      "rva": "0x2ff1fc0",
+      "types": [
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponent",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "TryGetComponent",
+      "rva": "0x2ff3010",
+      "types": [
+        "System.Type",
+        "UnityEngine.Component&"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "TryGetComponent",
+      "rva": "0x29b3d0",
+      "types": [
+        "T&"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponent",
+      "rva": "0x2ff2570",
+      "types": [
+        "System.String"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInChildren",
+      "rva": "0x2ff2190",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInChildren",
+      "rva": "0x2ff2060",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInChildren",
+      "rva": "0x386270",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInChildren",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInChildren",
+      "rva": "0x2ff29b0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInChildren",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInChildren",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean",
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInChildren",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInChildren",
+      "rva": "0x28ff90",
+      "types": [
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInParent",
+      "rva": "0x2ff23f0",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInParent",
+      "rva": "0x2ff22c0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInParent",
+      "rva": "0x386270",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentInParent",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInParent",
+      "rva": "0x2ff2a70",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInParent",
+      "rva": "0x2ff2b40",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInParent",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInParent",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean",
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsInParent",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "GetComponents",
+      "rva": "0x2ff2c00",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsForListInternal",
+      "rva": "0x2ff2910",
+      "types": [
+        "System.Type",
+        "System.Object"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponents",
+      "rva": "0x2ff2910",
+      "types": [
+        "System.Type",
+        "System.Collections.Generic.List<UnityEngine.Component>"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponents",
+      "rva": "0x28ff90",
+      "types": [
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponents",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "Component",
+      "name": "get_gameObject_Injected",
+      "rva": "0x2ff3190",
+      "types": [
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentFastPath_Injected",
+      "rva": "0x2ff1f60",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponent_Injected",
+      "rva": "0x2ff2520",
+      "types": [
+        "System.IntPtr",
+        "UnityEngine.Bindings.ManagedSpanWrapper&"
+      ]
+    },
+    {
+      "class": "Component",
+      "name": "GetComponentsForListInternal_Injected",
+      "rva": "0x2ff28b0",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.Object"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponent",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponent",
+      "rva": "0x2ff74a0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentFastPath",
+      "rva": "0x2ff6ef0",
+      "types": [
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentByName",
+      "rva": "0x2ff6bb0",
+      "types": [
+        "System.String"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentByNameWithCase",
+      "rva": "0x2ff6930",
+      "types": [
+        "System.String",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponent",
+      "rva": "0x2ff7490",
+      "types": [
+        "System.String"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInChildren",
+      "rva": "0x2ff70a0",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInChildren",
+      "rva": "0x2ff6ff0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInChildren",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInChildren",
+      "rva": "0x386270",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInParent",
+      "rva": "0x2ff71c0",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInParent",
+      "rva": "0x2ff7280",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInParent",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInParent",
+      "rva": "0x386270",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInternal",
+      "rva": "0x2ff7800",
+      "types": [
+        "System.Type",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Object"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponents",
+      "rva": "0x2ff7970",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponents",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponents",
+      "rva": "0x2ff78c0",
+      "types": [
+        "System.Type",
+        "System.Collections.Generic.List<UnityEngine.Component>"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponents",
+      "rva": "0x28ff90",
+      "types": [
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0x2ff7650",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0x2ff7540",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean",
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInChildren",
+      "rva": "0x28ff90",
+      "types": [
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInParent",
+      "rva": "0x2ff7660",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInParent",
+      "rva": "0x2ff7670",
+      "types": [
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInParent",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean",
+        "System.Collections.Generic.List<T>"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInParent",
+      "rva": "0xffff8000219a0000",
+      "types": [
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInParent",
+      "rva": "0x28f480",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponent",
+      "rva": "0x29b3d0",
+      "types": [
+        "T&"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponent",
+      "rva": "0x2ff8c20",
+      "types": [
+        "System.Type",
+        "UnityEngine.Component&"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponentInternal",
+      "rva": "0x2ff8b80",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponentFastPath",
+      "rva": "0x2ff8a90",
+      "types": [
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "AddComponentInternal",
+      "rva": "0x2ff55d0",
+      "types": [
+        "System.String"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "Internal_AddComponentWithType",
+      "rva": "0x2ff57f0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "AddComponent",
+      "rva": "0x2ff57f0",
+      "types": [
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "AddComponent",
+      "rva": "0x386270",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentCount",
+      "rva": "0x2ff6e10",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "QueryComponentAtIndex",
+      "rva": "0x2ff8060",
+      "types": [
+        "System.Int32"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentAtIndex",
+      "rva": "0x2ff6770",
+      "types": [
+        "System.Int32"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentAtIndex",
+      "rva": "0x386270",
+      "types": [
+        "System.Int32"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentIndex",
+      "rva": "0x2ff7380",
+      "types": [
+        "UnityEngine.Component"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "get_gameObject",
+      "rva": "0x24396a0",
+      "types": []
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponent_Injected",
+      "rva": "0x2ff7440",
+      "types": [
+        "System.IntPtr",
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentFastPath_Injected",
+      "rva": "0x2ff6e90",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentByName_Injected",
+      "rva": "0x2ff6b60",
+      "types": [
+        "System.IntPtr",
+        "UnityEngine.Bindings.ManagedSpanWrapper&"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentByNameWithCase_Injected",
+      "rva": "0x2ff68d0",
+      "types": [
+        "System.IntPtr",
+        "UnityEngine.Bindings.ManagedSpanWrapper&",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInChildren_Injected",
+      "rva": "0x2ff6f90",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentInParent_Injected",
+      "rva": "0x2ff7160",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.Boolean"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentsInternal_Injected",
+      "rva": "0x2ff7780",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Boolean",
+        "System.Object"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponentInternal_Injected",
+      "rva": "0x2ff8b30",
+      "types": [
+        "System.IntPtr",
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "TryGetComponentFastPath_Injected",
+      "rva": "0x2ff8a30",
+      "types": [
+        "System.IntPtr",
+        "System.Type",
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "AddComponentInternal_Injected",
+      "rva": "0x2ff5580",
+      "types": [
+        "System.IntPtr",
+        "UnityEngine.Bindings.ManagedSpanWrapper&"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "Internal_AddComponentWithType_Injected",
+      "rva": "0x2ff7df0",
+      "types": [
+        "System.IntPtr",
+        "System.Type"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentCount_Injected",
+      "rva": "0x2ff6dd0",
+      "types": [
+        "System.IntPtr"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "QueryComponentAtIndex_Injected",
+      "rva": "0x2ff8020",
+      "types": [
+        "System.IntPtr",
+        "System.Int32"
+      ]
+    },
+    {
+      "class": "GameObject",
+      "name": "GetComponentIndex_Injected",
+      "rva": "0x2ff7330",
+      "types": [
+        "System.IntPtr",
+        "System.IntPtr"
+      ]
+    }
+  ]
+}

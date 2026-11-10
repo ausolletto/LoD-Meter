@@ -1,0 +1,21 @@
+[
+  {
+    "name": "KeepOnlineConfig_DB",
+    "pathId": -7577805716300159946,
+    "file": "research\\config\\-7577805716300159946.json",
+    "sha256": "2a44a85f7dbb1f6ce1bdcb55541271bb5ae48e17fe43d2fb917c14a55992e4e2",
+    "bundle": "E:\\SteamLibrary\\steamapps\\common\\Legend of Defenders\\Legend of Defenders_Data\\StreamingAssets\\aa\\StandaloneWindows64\\defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+    "bundleSha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+    "keys": [
+      "m_GameObject",
+      "m_Enabled",
+      "m_Script",
+      "m_Name",
+      "tableName",
+      "primaryKey",
+      "separators",
+      "jsonAsset",
+      "columns"
+    ]
+  }
+]

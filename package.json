@@ -1,12 +1,16 @@
 {
   "name": "lod-combat-meter",
-  "version": "0.2.0",
+  "version": "0.6.1",
   "private": true,
   "type": "module",
   "scripts": {
     "start": "node server.mjs",
     "replay": "node replay.mjs",
-    "discover": "node discover.mjs --discover"
+    "discover": "node discover.mjs --discover",
+    "test": "node scripts/run-tests.mjs",
+    "benchmark": "node benchmark.mjs",
+    "predict": "node predict.mjs",
+    "test:diagnostics": "node --test research/hr02-integration/tests/terminal-stage-diagnostic.test.mjs research/hr02-integration/review/counterexamples.test.mjs research/hr02-integration/review/snapshot/tests/hr02-telemetry.test.mjs"
   },
   "engines": {
     "node": ">=22"

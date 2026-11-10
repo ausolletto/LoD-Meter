@@ -1,0 +1,1065 @@
+
+> lod-combat-meter@0.2.0 test
+> node --test
+
+TAP version 13
+# Unable to start idund: Unable to start idund: exited early
+# file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/node_modules/frida/build/src/frida.js:442
+#                 throw new Error("Process not found");
+#                       ^
+# Error: Process not found
+#     at Device.getProcess (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/node_modules/frida/build/src/frida.js:442:23)
+#     at async \#getPid (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/node_modules/frida/build/src/frida.js:449:29)
+#     at async Device.attach (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/node_modules/frida/build/src/frida.js:512:25)
+#     at async Object.attach (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/node_modules/frida/build/src/frida.js:1137:12)
+#     at async file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr01-session-20261110/observe-flame-test.mjs:16:15
+# Node.js v22.21.0
+# Subtest: research\\hr01-session-20261110\\observe-flame-test.mjs
+not ok 1 - research\\hr01-session-20261110\\observe-flame-test.mjs
+  ---
+  duration_ms: 2582.7593
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr01-session-20261110\\observe-flame-test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# node:fs:441
+#     return binding.readFileUtf8(path, stringToFlags(options.flag));
+#                    ^
+# Error: ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr01-session-20261110\\summon-inventory.json'
+#     at Object.readFileSync (node:fs:441:20)
+#     at read (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr01-session-20261110/prepare-flame-test.mjs:4:63)
+#     at file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr01-session-20261110/prepare-flame-test.mjs:5:11
+#     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   errno: -4058,
+#   code: 'ENOENT',
+#   syscall: 'open',
+#   path: 'C:\\\\Users\\\\<USER>\\\\Documents\\\\ChatGPT\\\\Legend of Defenders\\\\integration\\\\lod-meter-research-2026-11-10\\\\research\\\\hr01-session-20261110\\\\summon-inventory.json'
+# }
+# Node.js v22.21.0
+# Subtest: research\\hr01-session-20261110\\prepare-flame-test.mjs
+not ok 2 - research\\hr01-session-20261110\\prepare-flame-test.mjs
+  ---
+  duration_ms: 261.8814
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr01-session-20261110\\prepare-flame-test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: three observed summon profiles lack Castle registration components at sampled lifecycle stages
+ok 3 - three observed summon profiles lack Castle registration components at sampled lifecycle stages
+  ---
+  duration_ms: 12.7274
+  type: 'test'
+  ...
+# Subtest: typed query positive controls find the expected components on each source hero
+ok 4 - typed query positive controls find the expected components on each source hero
+  ---
+  duration_ms: 0.548
+  type: 'test'
+  ...
+# Subtest: captured summon caller edges agree with native opcodes and preserve separate spawn routes
+ok 5 - captured summon caller edges agree with native opcodes and preserve separate spawn routes
+  ---
+  duration_ms: 14.9483
+  type: 'test'
+  ...
+# Subtest: sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body
+ok 6 - sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body
+  ---
+  duration_ms: 0.554
+  type: 'test'
+  ...
+# Subtest: native call-site bytes are disk-verified; observer-patched entry is kept separate
+ok 7 - native call-site bytes are disk-verified; observer-patched entry is kept separate
+  ---
+  duration_ms: 3.6082
+  type: 'test'
+  ...
+# Subtest: Flame Gem identity and battle gates lead to the numbered opening request
+ok 8 - Flame Gem identity and battle gates lead to the numbered opening request
+  ---
+  duration_ms: 5.3502
+  type: 'test'
+  ...
+# Subtest: two complete object generations lack Castle components and retain null sourceHero
+ok 9 - two complete object generations lack Castle components and retain null sourceHero
+  ---
+  duration_ms: 28.4749
+  type: 'test'
+  ...
+# Subtest: direct creation preserves pools without hiding unrelated HP contributor transitions
+ok 10 - direct creation preserves pools without hiding unrelated HP contributor transitions
+  ---
+  duration_ms: 15.5491
+  type: 'test'
+  ...
+# Subtest: counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+ok 11 - counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+  ---
+  duration_ms: 20.6976
+  type: 'test'
+  ...
+# Subtest: counterexample: dispose stops at first throwing fake detach and loses retry tokens
+ok 12 - counterexample: dispose stops at first throwing fake detach and loses retry tokens
+  ---
+  duration_ms: 0.6198
+  type: 'test'
+  ...
+# Subtest: counterexample: failed install rollback also discards failed-detach tokens
+ok 13 - counterexample: failed install rollback also discards failed-detach tokens
+  ---
+  duration_ms: 0.285
+  type: 'test'
+  ...
+# Subtest: counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+ok 14 - counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+  ---
+  duration_ms: 1.1579
+  type: 'test'
+  ...
+# Subtest: import/factory/default activation are inert
+ok 15 - import/factory/default activation are inert
+  ---
+  duration_ms: 2.0088
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 16 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.3959
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 17 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.7804
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 18 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 1.8754
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 19 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 2.8349
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 20 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 1.9531
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 21 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 0.9396
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 22 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.5354
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 23 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 0.8542
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 24 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 1.8163
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 25 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 1.0166
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 26 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.5501
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 27 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.4475
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 28 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.6218
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 29 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.5505
+  type: 'test'
+  ...
+# Subtest: all archived matches, failures and unpaired routes are retained without skips or promotion
+not ok 30 - all archived matches, failures and unpaired routes are retained without skips or promotion
+  ---
+  duration_ms: 17.2067
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr02-integration\\tests\\archive-retention.test.mjs:3:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr02-evidence\\pairs.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.openSync (node:fs:561:18)
+    Object.readFileSync (node:fs:445:35)
+    sha (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr02-integration/scripts/archive-data.mjs:4:62)
+    file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr02-integration/scripts/archive-data.mjs:5:76
+    Array.map (<anonymous>)
+    verifyInputs (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr02-integration/scripts/archive-data.mjs:5:55)
+    readArchive (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr02-integration/scripts/archive-data.mjs:8:31)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/research/hr02-integration/tests/archive-retention.test.mjs:3:136)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+  ...
+# Subtest: positive-only minimum preserves nonpositive float values and negative zero
+ok 31 - positive-only minimum preserves nonpositive float values and negative zero
+  ---
+  duration_ms: 2.4625
+  type: 'test'
+  ...
+# Subtest: both image and metadata identities are mandatory on every numeric diagnostic
+ok 32 - both image and metadata identities are mandatory on every numeric diagnostic
+  ---
+  duration_ms: 0.9077
+  type: 'test'
+  ...
+# Subtest: readiness, byte/ABI checks, loss and identity gates fail closed
+ok 33 - readiness, byte/ABI checks, loss and identity gates fail closed
+  ---
+  duration_ms: 0.8949
+  type: 'test'
+  ...
+# Subtest: missing or residual-derived eligibility, fallback and raw config units are rejected
+ok 34 - missing or residual-derived eligibility, fallback and raw config units are rejected
+  ---
+  duration_ms: 0.3897
+  type: 'test'
+  ...
+# Subtest: route, boundary and observed bypass state must be explicit
+ok 35 - route, boundary and observed bypass state must be explicit
+  ---
+  duration_ms: 0.3115
+  type: 'test'
+  ...
+# Subtest: synthetic conditional order is Death Gaze then positive minimum then frozen
+ok 36 - synthetic conditional order is Death Gaze then positive minimum then frozen
+  ---
+  duration_ms: 1.5116
+  type: 'test'
+  ...
+# Subtest: no default amplification and nonpositive bonus/input do not acquire effects
+ok 37 - no default amplification and nonpositive bonus/input do not acquire effects
+  ---
+  duration_ms: 0.4549
+  type: 'test'
+  ...
+# Subtest: fitted corrections and magnitude/cohort ownership inputs are prohibited
+ok 38 - fitted corrections and magnitude/cohort ownership inputs are prohibited
+  ---
+  duration_ms: 2.1539
+  type: 'test'
+  ...
+# Subtest: float32 raw bits, overflow and unvalidated subnormals fail closed
+ok 39 - float32 raw bits, overflow and unvalidated subnormals fail closed
+  ---
+  duration_ms: 0.788
+  type: 'test'
+  ...
+# Subtest: HP write uses immediate operands and float32 subtraction, never exclusive whole-hit damage
+ok 40 - HP write uses immediate operands and float32 subtraction, never exclusive whole-hit damage
+  ---
+  duration_ms: 0.7043
+  type: 'test'
+  ...
+# Subtest: only Confirmed allowlisted scoped rules are available; triggers/references remain intact
+ok 41 - only Confirmed allowlisted scoped rules are available; triggers/references remain intact
+  ---
+  duration_ms: 3.0067
+  type: 'test'
+  ...
+# Subtest: classification preserves recorded/prepared nulls and never invents a caller or owner
+ok 42 - classification preserves recorded/prepared nulls and never invents a caller or owner
+  ---
+  duration_ms: 0.3952
+  type: 'test'
+  ...
+# Subtest: native positive-only minimum preserves zero and negative values
+ok 43 - native positive-only minimum preserves zero and negative values
+  ---
+  duration_ms: 0.945
+  type: 'test'
+  ...
+# Subtest: missing or incompatible branch inputs never silently become identity
+ok 44 - missing or incompatible branch inputs never silently become identity
+  ---
+  duration_ms: 0.3771
+  type: 'test'
+  ...
+# Subtest: Death Gaze and frozen are conditional and ordered around the positive clamp
+ok 45 - Death Gaze and frozen are conditional and ordered around the positive clamp
+  ---
+  duration_ms: 0.2343
+  type: 'test'
+  ...
+# Subtest: HP-write validation distinguishes float32 subtraction from real arithmetic
+ok 46 - HP-write validation distinguishes float32 subtraction from real arithmetic
+  ---
+  duration_ms: 0.2811
+  type: 'test'
+  ...
+# Subtest: all historical matches and failures retain uncertainty and provenance
+ok 47 - all historical matches and failures retain uncertainty and provenance # SKIP
+  ---
+  duration_ms: 0.1045
+  type: 'test'
+  ...
+# Subtest: import/factory/default activation are inert
+ok 48 - import/factory/default activation are inert
+  ---
+  duration_ms: 2.3448
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 49 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.8619
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 50 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.6908
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 51 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 3.1673
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 52 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 4.8756
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 53 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 1.2835
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 54 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 1.4308
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 55 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.8298
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 56 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 1.1513
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 57 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 3.3511
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 58 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 1.8287
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 59 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.8416
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 60 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.5364
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 61 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.7578
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 62 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.7352
+  type: 'test'
+  ...
+# Subtest: optional hooks match catalog signatures and synchronous scopes unwind
+not ok 63 - optional hooks match catalog signatures and synchronous scopes unwind
+  ---
+  duration_ms: 10.4034
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\attribution.test.mjs:7:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    Expected values to be strictly equal:
+    
+    4 !== 8
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: 8
+  actual: 4
+  operator: 'strictEqual'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/attribution.test.mjs:11:9)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: missing optional methods leave the HP capture pipeline available
+ok 64 - missing optional methods leave the HP capture pipeline available
+  ---
+  duration_ms: 2.6622
+  type: 'test'
+  ...
+# Subtest: turret impacts use the explicit source argument and unwind nested scopes
+ok 65 - turret impacts use the explicit source argument and unwind nested scopes
+  ---
+  duration_ms: 8.7819
+  type: 'test'
+  ...
+# Subtest: periodic status ticks are labelled without assigning a representative owner
+ok 66 - periodic status ticks are labelled without assigning a representative owner
+  ---
+  duration_ms: 3.4808
+  type: 'test'
+  ...
+# Subtest: Absolute Zero execution scopes take only the explicit attacker
+ok 67 - Absolute Zero execution scopes take only the explicit attacker
+  ---
+  duration_ms: 2.4638
+  type: 'test'
+  ...
+# Subtest: captain damage resolves the current explicit ownerHero field, never captain identity
+ok 68 - captain damage resolves the current explicit ownerHero field, never captain identity
+  ---
+  duration_ms: 2.6293
+  type: 'test'
+  ...
+# Subtest: Lightning Barrier reflection is source-labelled without inventing a hero owner
+ok 69 - Lightning Barrier reflection is source-labelled without inventing a hero owner
+  ---
+  duration_ms: 2.6527
+  type: 'test'
+  ...
+# Subtest: captured captain ownership conserves damage and restores only explicit owner credits
+not ok 70 - captured captain ownership conserves damage and restores only explicit owner credits
+  ---
+  duration_ms: 0.6779
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\attribution.test.mjs:32:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\captain-ownership-verified.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/attribution.test.mjs:32:110)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: HR01 transcription matches all controlled native calls and observed mitigation results exactly
+ok 71 - HR01 transcription matches all controlled native calls and observed mitigation results exactly
+  ---
+  duration_ms: 42.5989
+  type: 'test'
+  ...
+# Subtest: native contributor addition retains binary32 order in every CastleBonus field
+ok 72 - native contributor addition retains binary32 order in every CastleBonus field
+  ---
+  duration_ms: 18.2635
+  type: 'test'
+  ...
+# Subtest: elite predicate includes parent enhancement fallback and rejects missing observed state
+ok 73 - elite predicate includes parent enhancement fallback and rejects missing observed state
+  ---
+  duration_ms: 25.4256
+  type: 'test'
+  ...
+# Subtest: Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+ok 74 - Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+  ---
+  duration_ms: 4.9941
+  type: 'test'
+  ...
+# Subtest: temporary non-equipment HP contribution is kept separate from captain equipment restoration
+ok 75 - temporary non-equipment HP contribution is kept separate from captain equipment restoration
+  ---
+  duration_ms: 10.7617
+  type: 'test'
+  ...
+# Subtest: Castle binary32 path preserves category precedence and exposes floating-point saturation
+ok 76 - Castle binary32 path preserves category precedence and exposes floating-point saturation
+  ---
+  duration_ms: 2.3949
+  type: 'test'
+  ...
+# Subtest: Castle max-HP updates preserve damage ratio unless explicitly refilled
+ok 77 - Castle max-HP updates preserve damage ratio unless explicitly refilled
+  ---
+  duration_ms: 1.5168
+  type: 'test'
+  ...
+# Subtest: HR01 update preserves all unrelated findings and corrects Castle registration source
+not ok 78 - HR01 update preserves all unrelated findings and corrects Castle registration source
+  ---
+  duration_ms: 0.5625
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\castle-hr01.test.mjs:18:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\research\\hr01-before\\mechanics-database.json'"
+  code: 'ENOENT'
+  stack: |-
+    Object.openSync (node:fs:561:18)
+    Object.readFileSync (node:fs:445:35)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/castle-hr01.test.mjs:19:29)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# node:fs:561
+#   return binding.open(
+#                  ^
+# Error: ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\live-scalar-fixtures.json'
+#     at Object.openSync (node:fs:561:18)
+#     at Object.readFileSync (node:fs:445:35)
+#     at file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/combat-mechanics.test.mjs:6:29
+#     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   errno: -4058,
+#   code: 'ENOENT',
+#   syscall: 'open',
+#   path: 'C:\\\\Users\\\\<USER>\\\\Documents\\\\ChatGPT\\\\Legend of Defenders\\\\integration\\\\lod-meter-research-2026-11-10\\\\samples\\\\live-scalar-fixtures.json'
+# }
+# Node.js v22.21.0
+# Subtest: tests\\combat-mechanics.test.mjs
+not ok 15 - tests\\combat-mechanics.test.mjs
+  ---
+  duration_ms: 160.4655
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\combat-mechanics.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: HP damage, attribution overlap, IDs, pooled deaths and proc counts
+ok 80 - HP damage, attribution overlap, IDs, pooled deaths and proc counts
+  ---
+  duration_ms: 3.7926
+  type: 'test'
+  ...
+# Subtest: unobserved crit and recovery stay null; genuine zero restoration becomes observable
+ok 81 - unobserved crit and recovery stay null; genuine zero restoration becomes observable
+  ---
+  duration_ms: 0.8249
+  type: 'test'
+  ...
+# Subtest: explicit pauses exclude idle time, duplicate controls are ignored
+ok 82 - explicit pauses exclude idle time, duplicate controls are ignored
+  ---
+  duration_ms: 0.376
+  type: 'test'
+  ...
+# Subtest: invalid events do not consume IDs or alter accounting
+ok 83 - invalid events do not consume IDs or alter accounting
+  ---
+  duration_ms: 0.4676
+  type: 'test'
+  ...
+# Subtest: reward rates and encounter dimensions require captured evidence
+ok 84 - reward rates and encounter dimensions require captured evidence
+  ---
+  duration_ms: 0.6752
+  type: 'test'
+  ...
+# Subtest: rolling kill shares retain uncredited denominator and expire by time
+ok 85 - rolling kill shares retain uncredited denominator and expire by time
+  ---
+  duration_ms: 0.3418
+  type: 'test'
+  ...
+# Subtest: observed Rift health samples support survival and depletion estimates
+ok 86 - observed Rift health samples support survival and depletion estimates
+  ---
+  duration_ms: 0.4942
+  type: 'test'
+  ...
+# Subtest: recorded live resource events preserve cap zeros, unit attribution and system regeneration
+not ok 87 - recorded live resource events preserve cap zeros, unit attribution and system regeneration
+  ---
+  duration_ms: 1.2235
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\live-restoration.test.mjs:2:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\live-restoration-events.json'"
+  code: 'ENOENT'
+  stack: |-
+    Object.openSync (node:fs:561:18)
+    Object.readFileSync (node:fs:445:35)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/live-restoration.test.mjs:3:30)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.start (node:internal/test_runner/test:944:17)
+    startSubtestAfterBootstrap (node:internal/test_runner/harness:296:17)
+  ...
+# Subtest: mechanics are separate from heroes and unknown without changing damage or dedup
+ok 88 - mechanics are separate from heroes and unknown without changing damage or dedup
+  ---
+  duration_ms: 3.438
+  type: 'test'
+  ...
+# Subtest: hero poison credit, verified mechanic credit and residual share one HP-loss event
+ok 89 - hero poison credit, verified mechanic credit and residual share one HP-loss event
+  ---
+  duration_ms: 0.9212
+  type: 'test'
+  ...
+# Subtest: unverified and excess mechanic credits fail before mutation
+ok 90 - unverified and excess mechanic credits fail before mutation
+  ---
+  duration_ms: 0.6396
+  type: 'test'
+  ...
+# Subtest: native share formula requires complete identity proof and exact HP/denominator agreement
+ok 91 - native share formula requires complete identity proof and exact HP/denominator agreement
+  ---
+  duration_ms: 2.6263
+  type: 'test'
+  ...
+# Subtest: only newly observed talent stacks qualify; weak identity cannot follow address reuse
+ok 92 - only newly observed talent stacks qualify; weak identity cannot follow address reuse
+  ---
+  duration_ms: 2.4506
+  type: 'test'
+  ...
+# Subtest: pre-existing or untrusted stacks remain unknown and handles release on stop
+ok 93 - pre-existing or untrusted stacks remain unknown and handles release on stop
+  ---
+  duration_ms: 1.2059
+  type: 'test'
+  ...
+# Subtest: real mechanic shares conserve total and hero damage while reducing only unknown damage
+not ok 94 - real mechanic shares conserve total and hero damage while reducing only unknown damage
+  ---
+  duration_ms: 1.8501
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\mechanic-damage.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\mechanic-buckets-verified.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/mechanic-damage.test.mjs:13:112)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: legacy numeric hero IDs remain supported beside mechanic buckets
+ok 95 - legacy numeric hero IDs remain supported beside mechanic buckets
+  ---
+  duration_ms: 0.5024
+  type: 'test'
+  ...
+# Subtest: captured native denominator handles regrouping roundoff without changing credits or filling residuals
+not ok 96 - captured native denominator handles regrouping roundoff without changing credits or filling residuals
+  ---
+  duration_ms: 0.6164
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\mechanic-damage.test.mjs:17:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-native-denominator.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/mechanic-damage.test.mjs:17:129)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: real denominator-correction hits preserve every hero amount and actual damage event
+not ok 97 - real denominator-correction hits preserve every hero amount and actual damage event
+  ---
+  duration_ms: 0.5318
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\mechanic-damage.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-denominator-correction-verified.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/mechanic-damage.test.mjs:19:109)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: verified-source poison with oversubscribed amounts stays unknown without rounding repair
+not ok 98 - verified-source poison with oversubscribed amounts stays unknown without rounding repair
+  ---
+  duration_ms: 0.5311
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\mechanic-damage.test.mjs:21:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-reconciliation-limit.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/mechanic-damage.test.mjs:21:116)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: transcriptions match numeric outputs from seven real native helpers
+ok 99 - transcriptions match numeric outputs from seven real native helpers
+  ---
+  duration_ms: 1.9422
+  type: 'test'
+  ...
+# Subtest: Castle category precedence and HP/MP order distinguish competing formulas
+ok 100 - Castle category precedence and HP/MP order distinguish competing formulas
+  ---
+  duration_ms: 0.2998
+  type: 'test'
+  ...
+# Subtest: calculator refuses unknown mechanics and mismatched builds
+ok 101 - calculator refuses unknown mechanics and mismatched builds
+  ---
+  duration_ms: 0.5691
+  type: 'test'
+  ...
+# Subtest: every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+not ok 102 - every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+  ---
+  duration_ms: 6.4623
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\mechanics.test.mjs:9:1'
+  failureType: 'testCodeFailure'
+  error: 'e.instructionRange is not iterable'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/mechanics.test.mjs:9:661)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: all 996 loaded skill rows match serialized tables for independently captured fields
+ok 103 - all 996 loaded skill rows match serialized tables for independently captured fields
+  ---
+  duration_ms: 46.8146
+  type: 'test'
+  ...
+# Subtest: native instruction evidence matches installed image validation and contains DR constants
+ok 104 - native instruction evidence matches installed image validation and contains DR constants
+  ---
+  duration_ms: 5.1996
+  type: 'test'
+  ...
+# Subtest: gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+ok 105 - gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+  ---
+  duration_ms: 0.3243
+  type: 'test'
+  ...
+# Subtest: poison credits preserve explicit amounts and reject unsafe evidence
+ok 106 - poison credits preserve explicit amounts and reject unsafe evidence
+  ---
+  duration_ms: 3.5963
+  type: 'test'
+  ...
+# Subtest: shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+ok 107 - shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+  ---
+  duration_ms: 3.2118
+  type: 'test'
+  ...
+# Subtest: malformed allocations fail atomically without consuming event IDs
+ok 108 - malformed allocations fail atomically without consuming event IDs
+  ---
+  duration_ms: 0.6084
+  type: 'test'
+  ...
+# Subtest: native credit pairing waits until tick returns and preserves the measured event
+ok 109 - native credit pairing waits until tick returns and preserves the measured event
+  ---
+  duration_ms: 3.6703
+  type: 'test'
+  ...
+# Subtest: native byte mismatch disables optional credit handling
+ok 110 - native byte mismatch disables optional credit handling
+  ---
+  duration_ms: 1.2926
+  type: 'test'
+  ...
+# Subtest: multiple hits in a tick fail closed and retain all original damage
+ok 111 - multiple hits in a tick fail closed and retain all original damage
+  ---
+  duration_ms: 2.6722
+  type: 'test'
+  ...
+# Subtest: captured native poison credits conserve actual HP loss and retain uncovered damage
+not ok 112 - captured native poison credits conserve actual HP loss and retain uncovered damage
+  ---
+  duration_ms: 0.6437
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\poison-credit.test.mjs:13:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-credits-verified.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/poison-credit.test.mjs:13:108)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: stopping capture drains pending HP loss without fabricated ownership or duplication
+ok 113 - stopping capture drains pending HP loss without fabricated ownership or duplication
+  ---
+  duration_ms: 1.126
+  type: 'test'
+  ...
+# Subtest: known owners and other damage inside a poison frame are not reassigned
+ok 114 - known owners and other damage inside a poison frame are not reassigned
+  ---
+  duration_ms: 1.4238
+  type: 'test'
+  ...
+# Subtest: real ownerless poison contributions remain residual instead of being assigned to credited heroes
+not ok 115 - real ownerless poison contributions remain residual instead of being assigned to credited heroes
+  ---
+  duration_ms: 0.7075
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\poison-credit.test.mjs:19:1'
+  failureType: 'testCodeFailure'
+  error: "ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-residual-ownerless.ndjson'"
+  code: 'ENOENT'
+  stack: |-
+    Object.readFileSync (node:fs:441:20)
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/poison-credit.test.mjs:19:124)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# node:fs:441
+#     return binding.readFileUtf8(path, stringToFlags(options.flag));
+#                    ^
+# Error: ENOENT: no such file or directory, open 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\samples\\poison-reconciliation-classification.ndjson'
+#     at Object.readFileSync (node:fs:441:20)
+#     at file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/integration/lod-meter-research-2026-11-10/tests/poison-reconciliation.test.mjs:1:296
+#     at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+#     at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:665:26)
+#     at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+#   errno: -4058,
+#   code: 'ENOENT',
+#   syscall: 'open',
+#   path: 'C:\\\\Users\\\\<USER>\\\\Documents\\\\ChatGPT\\\\Legend of Defenders\\\\integration\\\\lod-meter-research-2026-11-10\\\\samples\\\\poison-reconciliation-classification.ndjson'
+# }
+# Node.js v22.21.0
+# Subtest: tests\\poison-reconciliation.test.mjs
+not ok 21 - tests\\poison-reconciliation.test.mjs
+  ---
+  duration_ms: 101.5994
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\integration\\lod-meter-research-2026-11-10\\tests\\poison-reconciliation.test.mjs:1:1'
+  failureType: 'testCodeFailure'
+  exitCode: 1
+  signal: ~
+  error: 'test failed'
+  code: 'ERR_TEST_FAILURE'
+  ...
+# Subtest: recording metadata updates without overwriting raw capture
+ok 117 - recording metadata updates without overwriting raw capture
+  ---
+  duration_ms: 22.2646
+  type: 'test'
+  ...
+# Subtest: terminal recovery measures capped deltas, preserves unit source, and records observed zero
+ok 118 - terminal recovery measures capped deltas, preserves unit source, and records observed zero
+  ---
+  duration_ms: 5.3885
+  type: 'test'
+  ...
+# Subtest: nested resource recovery subtracts child delta to prevent duplicate accounting
+ok 119 - nested resource recovery subtracts child delta to prevent duplicate accounting
+  ---
+  duration_ms: 6.7671
+  type: 'test'
+  ...
+# Subtest: unrecognized source remains unattributed; HP and MP frames are separate
+ok 120 - unrecognized source remains unattributed; HP and MP frames are separate
+  ---
+  duration_ms: 2.3361
+  type: 'test'
+  ...
+# Subtest: unknown source ABI fails closed without enabling recovery capability
+ok 121 - unknown source ABI fails closed without enabling recovery capability
+  ---
+  duration_ms: 4.5032
+  type: 'test'
+  ...
+# Subtest: reference-style damage rows conserve totals across sources and elements
+ok 122 - reference-style damage rows conserve totals across sources and elements
+  ---
+  duration_ms: 3.0631
+  type: 'test'
+  ...
+# Subtest: proc checks and damage calls never manufacture control landing percentages
+ok 123 - proc checks and damage calls never manufacture control landing percentages
+  ---
+  duration_ms: 0.9387
+  type: 'test'
+  ...
+# Subtest: verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+ok 124 - verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+  ---
+  duration_ms: 1.105
+  type: 'test'
+  ...
+# Subtest: defense remains unavailable in older captures; latest valid observation wins
+ok 125 - defense remains unavailable in older captures; latest valid observation wins
+  ---
+  duration_ms: 0.4929
+  type: 'test'
+  ...
+# Subtest: optional defense sampler rejects absent bindings; combination uses two layers
+ok 126 - optional defense sampler rejects absent bindings; combination uses two layers
+  ---
+  duration_ms: 2.995
+  type: 'test'
+  ...
+# Subtest: installed recovery capabilities do not manufacture zero without resource events
+ok 127 - installed recovery capabilities do not manufacture zero without resource events
+  ---
+  duration_ms: 1.1453
+  type: 'test'
+  ...
+# Subtest: CLI defaults preserve existing capture paths and viewer port
+ok 128 - CLI defaults preserve existing capture paths and viewer port
+  ---
+  duration_ms: 1.3551
+  type: 'test'
+  ...
+# Subtest: desktop capture separates writable data and selects an isolated endpoint
+ok 129 - desktop capture separates writable data and selects an isolated endpoint
+  ---
+  duration_ms: 0.3866
+  type: 'test'
+  ...
+# Subtest: versioned real-event excerpt preserves pinned totals and unavailable metrics
+ok 130 - versioned real-event excerpt preserves pinned totals and unavailable metrics
+  ---
+  duration_ms: 24.1452
+  type: 'test'
+  ...
+# Subtest: authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+ok 131 - authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+  ---
+  duration_ms: 81.1376
+  type: 'test'
+  ...
+# (node:21004) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite horizon expected crit damage agrees with independently constructed hits
+ok 132 - finite horizon expected crit damage agrees with independently constructed hits
+  ---
+  duration_ms: 12.7155
+  type: 'test'
+  ...
+# Subtest: missing effective stats or specialized skills do not produce invented zero predictions
+ok 133 - missing effective stats or specialized skills do not produce invented zero predictions
+  ---
+  duration_ms: 22.0787
+  type: 'test'
+  ...
+# Subtest: SQLite roster and equipment are loaded read-only without changing save bytes
+ok 134 - SQLite roster and equipment are loaded read-only without changing save bytes
+  ---
+  duration_ms: 199.7826
+  type: 'test'
+  ...
+1..134
+# tests 134
+# suites 0
+# pass 117
+# fail 16
+# cancelled 0
+# skipped 1
+# todo 0
+# duration_ms 2757.4847

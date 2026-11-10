@@ -1,0 +1,6 @@
+{
+  reviewFindings: 4,
+  archivedSites: 63,
+  patchFiles: 5,
+  activationAuthorized: false
+}

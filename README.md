@@ -1,3 +1,29 @@
+# DPS meter 0.6.1
+
+See [0.6.1 release notes](RELEASE_NOTES_0.6.1.md) for verified mechanics and reconciliation reporting. The research snapshot is maintained on a separate research branch.
+
+# Current development update (2026-11-10)
+
+Version 0.5.0 adds reference-style expandable damage reports, per-effect activity, compact/always-on-top controls, and captured Castle/Boss DR. CC landing and immunity require confirmed outcome events; proc checks are never substituted for those events. Old recordings retain their totals and show unavailable defense until a defense observation exists.
+
+Portable Windows app: build with `powershell -NoProfile -ExecutionPolicy Bypass -File Desktop/build-desktop.ps1`, or download the ZIP artifact from the Windows desktop package workflow. Extract the complete ZIP and open `LoD Meter.exe`. Node/Frida are bundled; recordings and settings stay under `Data/` beside the EXE. The existing desktop source is extended with game-folder selection, isolated start/stop, recording access and replay. See [Desktop/README.txt](Desktop/README.txt).
+
+This working copy preserves the supplied application and captures. See [DEVELOPMENT_PLAN.md](DEVELOPMENT_PLAN.md) for the repository audit and staged plan, [SIMULATOR.md](SIMULATOR.md) for the partial prediction model, and [EVENT_SCHEMA.md](EVENT_SCHEMA.md) for evidence requirements.
+
+- Run `npm test` for executable regression tests, including the versioned real-event excerpt. The original baseline discovered zero tests. GitHub Actions runs the suite on Node 22 and 24 without attaching to the game.
+- Run `npm run benchmark -- "path/to/capture-2026-11-09T22-33-36-152Z.ndjson"` to verify the full historical capture and the supplied 325.3-second benchmark. The full journals remain local; their hashes are recorded in `captures/manifest.json`. Without a path, the command looks in the current directory.
+- Run `npm start` for the existing browser viewer, or use the existing launcher under Desktop. Restart from this working copy to use these changes; an already-running service is not replaced.
+- Run `node capture.mjs` for the existing build-guarded live pipeline. New optional attribution scopes are installed only when their runtime signatures match. Each new capture receives a `.session.json` metadata file. Raw captures stay append-only.
+- Run `node replay.mjs capture-file.ndjson` for streaming replay; snapshot fields remain at the output root, with recording metadata alongside them.
+- `benchmarks/regression.json` records reproducible live/replay totals. `benchmarks/preservation.json` verifies both historical journals against the original checkout.
+- `benchmarks/live-smoke.json` records a five-second native attach/stop smoke test: all optional hooks installed, no agent errors or dropped events, **no damage occurred**. Active-combat attribution validation remains pending.
+- Original capture: no crit flags, restoration, rewards, pauses or encounter boundaries were emitted. Missing observations remain null. Historical unknown ownership is not retroactively assigned.
+- Local, untracked `data/save.sqlite` is a consistent snapshot of the current save; `data/game-data.json` contains actual installed wiki rows. These files and `benchmarks/save-comparison.json` are excluded from GitHub. Follow SIMULATOR.md to prepare your own inputs. Existing scenario files are preserved when preparing model data. The complete equipped-team simulator is still pending formula verification.
+
+The original notes below are retained as historical documentation; their disconnected-capture descriptions predate the live bridge.
+
+---
+
 # Legend of Defenders Combat Meter v0.1
 
 Local companion prototype. It does not edit saves, gear, targeting or game files.
@@ -40,3 +66,11 @@ The user supplied a LoD Stats screenshot showing final-hit kills, session share,
 
 ## First live bridge (runtime verification pending)
 Discovery completed on the local installed Frida version 17.26.2. Start with node capture.mjs while the game runs. The host verifies both GameAssembly and metadata hashes against runtime-catalog.json, attaches the observational live-agent.js, journals events and feeds the viewer. Ctrl+C detaches. No save or targeting edits. Damage is observed positive HP loss in ProcessIncomingDamageHit, excluding nested same-target losses; death credit uses _lethalDamageAttacker mapped through StatOwnerHeroId. Enemy pointer, spawn serial and observed OnEnable generation form lifetime IDs. These measurements need a live comparison against the game report. Kill Gold reward ownership is not proved by lethal-attacker credit. Proc checks and synchronous damage-producing calls are separate; delayed proc effects, summon ownership edge cases and recovery are not fully covered. No old absolute function offsets are used.
+
+## Research integration
+
+See INTEGRATION_REPORT.md, RESEARCH_MASTER_INDEX.md, VALIDATION_REPORT.md and MECHANICS_CONFLICTS.md for the consolidated evidence and limits. Application sources and tests follow the authoritative codex/dps-meter-0.6.1 branch; research snapshots do not replace its collector, attribution, reporting or packaging code.
+
+npm test preserves the release's explicit offline test runner. npm run test:diagnostics runs isolated research arithmetic/mock checks. Avoid unrestricted node --test discovery because legacy research filenames include live utilities.
+
+research/mechanics-registry.json indexes source findings without enabling optimizer rules. HR02 telemetry remains unapplied and requires separate adapter validation and authorization before activation. Whole-hit damage order, recursive proc eligibility, Fire Mark attribution, immediate callers and unpaired routes remain unresolved.

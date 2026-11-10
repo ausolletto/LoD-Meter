@@ -1,0 +1,85 @@
+[
+  {
+    "name": "il2cpp_gchandle_new_weakref",
+    "out": [
+      {
+        "rva": "0x3d3ac0",
+        "asm": "push rbx"
+      },
+      {
+        "rva": "0x3d3ac2",
+        "asm": "sub rsp, 0x60"
+      },
+      {
+        "rva": "0x3d3ac6",
+        "asm": "movzx r8d, dl"
+      },
+      {
+        "rva": "0x3d3aca",
+        "asm": "mov rdx, rcx"
+      },
+      {
+        "rva": "0x3d3acd",
+        "asm": "lea rcx, [rsp + 0x20]"
+      },
+      {
+        "rva": "0x3d3ad2",
+        "asm": "call 0x7fffdea0d780"
+      },
+      {
+        "rva": "0x3d3ad7",
+        "asm": "lea rcx, [rsp + 0x30]"
+      },
+      {
+        "rva": "0x3d3adc",
+        "asm": "mov rbx, qword ptr [rax]"
+      },
+      {
+        "rva": "0x3d3adf",
+        "asm": "call 0x7fffde9d5780"
+      },
+      {
+        "rva": "0x3d3ae4",
+        "asm": "mov rax, rbx"
+      },
+      {
+        "rva": "0x3d3ae7",
+        "asm": "add rsp, 0x60"
+      },
+      {
+        "rva": "0x3d3aeb",
+        "asm": "pop rbx"
+      },
+      {
+        "rva": "0x3d3aec",
+        "asm": "ret"
+      }
+    ]
+  },
+  {
+    "name": "il2cpp_gchandle_get_target",
+    "out": [
+      {
+        "rva": "0x392840",
+        "asm": "jmp 0x7fffdea0d170"
+      },
+      {
+        "rva": "0x392845",
+        "asm": "int3"
+      }
+    ]
+  },
+  {
+    "name": "il2cpp_gchandle_free",
+    "out": [
+      {
+        "rva": "0x392780",
+        "asm": "jmp 0x7fffdea0ca20"
+      },
+      {
+        "rva": "0x392785",
+        "asm": "int3"
+      }
+    ]
+  }
+]

@@ -1,0 +1,43 @@
+{
+  "version": "0.5.0",
+  "validatedOn": "2026-11-10",
+  "referenceViews": [
+    "unit/source damage share, hits, average and DPS",
+    "unit/element damage breakdown",
+    "effect and unit activity rates",
+    "final-hit session and rolling kill shares",
+    "Castle/Boss DR",
+    "compact and always-on-top"
+  ],
+  "historicalBenchmark": "1,373,708-event original capture reproduces original totals, including the 325.3-second benchmark",
+  "packageSelfTest": "real-event sample: 211,815,796 damage and 11 unit rows; source/element views and compact switching pass",
+  "visualQA": "Native offscreen renderer exported compact, effects and boss views; inspected and adjusted controls",
+  "live": {
+    "events": 7504,
+    "sha256": "d415ce895c74bd8e330e3df465c847d09d864f64ed636307b06cf6fa74eb6810",
+    "totalDamage": 7361571268.9375,
+    "duration": 5.391000000061467,
+    "lostEvents": 0,
+    "defense": {
+      "t": 1166698.484,
+      "generalPoints": 277.5485534667969,
+      "bossPoints": 359.1999816894531,
+      "meleePoints": 104.5999984741211,
+      "rangedPoints": 359.1999816894531,
+      "generalRate": 0.7351334095001221,
+      "bossRate": 0.7822299599647522,
+      "bossCombinedRate": 0.942319991982842,
+      "basis": "CastleStatBonusManager._total; native PointsToMitigationRate; general × boss remaining-damage layers",
+      "ageSeconds": 1.8440000000409782
+    },
+    "procGroups": 10,
+    "controlGroups": 0,
+    "status": "stopped",
+    "undeliveredEvents": 0
+  },
+  "limitations": [
+    "No verified CC-outcome emitter exists yet; landing and immunity percentages remain unavailable.",
+    "Source subtypes stay unclassified unless recorded explicitly.",
+    "Existing captures contain no defense sample and retain defense:null."
+  ]
+}

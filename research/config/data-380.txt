@@ -1,0 +1,6 @@
+[
+  { "Id": 1, "Title": "主属性", "SortOrder": 0, "SectionKind": 0, "TagClassification": "" },
+  { "Id": 2, "Title": "伤害副属性", "SortOrder": 1, "SectionKind": 1, "TagClassification": "副属性-伤害" },
+  { "Id": 3, "Title": "防御副属性", "SortOrder": 2, "SectionKind": 1, "TagClassification": "副属性-防御" },
+  { "Id": 4, "Title": "辅助副属性", "SortOrder": 3, "SectionKind": 1, "TagClassification": "副属性-辅助" }
+]

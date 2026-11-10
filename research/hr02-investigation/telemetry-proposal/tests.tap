@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: import/factory/default activation are inert
+ok 1 - import/factory/default activation are inert
+  ---
+  duration_ms: 1.7746
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 2 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.3977
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 3 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.4952
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 4 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 1.8646
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 5 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 3.1151
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 6 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 0.8666
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 7 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 0.7735
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 8 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.8579
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 9 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 0.8688
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 10 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 1.5685
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 11 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 0.7675
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 12 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.412
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 13 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.2663
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 14 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.4428
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 15 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.3715
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 106.4865

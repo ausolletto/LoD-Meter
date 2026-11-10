@@ -1,0 +1,252 @@
+
+> lod-combat-meter@0.2.0 test
+> node --test
+
+TAP version 13
+# Subtest: optional hooks match catalog signatures and synchronous scopes unwind
+ok 1 - optional hooks match catalog signatures and synchronous scopes unwind
+  ---
+  duration_ms: 3.3668
+  type: 'test'
+  ...
+# Subtest: missing optional methods leave the HP capture pipeline available
+ok 2 - missing optional methods leave the HP capture pipeline available
+  ---
+  duration_ms: 1.2965
+  type: 'test'
+  ...
+# (node:29948) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: held-out native finalDamage agrees for every supported-element live snapshot
+ok 3 - held-out native finalDamage agrees for every supported-element live snapshot
+  ---
+  duration_ms: 9.2945
+  type: 'test'
+  ...
+# Subtest: scalar profile rejects unresolved elements and missing inputs
+ok 4 - scalar profile rejects unresolved elements and missing inputs
+  ---
+  duration_ms: 0.7821
+  type: 'test'
+  ...
+# Subtest: simulator consumes build-bound scalar profile and requires matching hashes
+ok 5 - simulator consumes build-bound scalar profile and requires matching hashes
+  ---
+  duration_ms: 13.1048
+  type: 'test'
+  ...
+# Subtest: native resistance branch transcription keeps independent percentage separate from defense
+ok 6 - native resistance branch transcription keeps independent percentage separate from defense
+  ---
+  duration_ms: 0.4315
+  type: 'test'
+  ...
+# Subtest: HP damage, attribution overlap, IDs, pooled deaths and proc counts
+ok 7 - HP damage, attribution overlap, IDs, pooled deaths and proc counts
+  ---
+  duration_ms: 5.5151
+  type: 'test'
+  ...
+# Subtest: unobserved crit and recovery stay null; genuine zero restoration becomes observable
+ok 8 - unobserved crit and recovery stay null; genuine zero restoration becomes observable
+  ---
+  duration_ms: 1.2
+  type: 'test'
+  ...
+# Subtest: explicit pauses exclude idle time, duplicate controls are ignored
+ok 9 - explicit pauses exclude idle time, duplicate controls are ignored
+  ---
+  duration_ms: 0.9208
+  type: 'test'
+  ...
+# Subtest: invalid events do not consume IDs or alter accounting
+ok 10 - invalid events do not consume IDs or alter accounting
+  ---
+  duration_ms: 0.7093
+  type: 'test'
+  ...
+# Subtest: reward rates and encounter dimensions require captured evidence
+ok 11 - reward rates and encounter dimensions require captured evidence
+  ---
+  duration_ms: 1.0315
+  type: 'test'
+  ...
+# Subtest: rolling kill shares retain uncredited denominator and expire by time
+ok 12 - rolling kill shares retain uncredited denominator and expire by time
+  ---
+  duration_ms: 0.4409
+  type: 'test'
+  ...
+# Subtest: observed Rift health samples support survival and depletion estimates
+ok 13 - observed Rift health samples support survival and depletion estimates
+  ---
+  duration_ms: 0.5821
+  type: 'test'
+  ...
+# Subtest: recorded live resource events preserve cap zeros, unit attribution and system regeneration
+ok 14 - recorded live resource events preserve cap zeros, unit attribution and system regeneration
+  ---
+  duration_ms: 22.4976
+  type: 'test'
+  ...
+# Subtest: transcriptions match numeric outputs from seven real native helpers
+ok 15 - transcriptions match numeric outputs from seven real native helpers
+  ---
+  duration_ms: 2.7096
+  type: 'test'
+  ...
+# Subtest: Castle category precedence and HP/MP order distinguish competing formulas
+ok 16 - Castle category precedence and HP/MP order distinguish competing formulas
+  ---
+  duration_ms: 0.6655
+  type: 'test'
+  ...
+# Subtest: calculator refuses unknown mechanics and mismatched builds
+ok 17 - calculator refuses unknown mechanics and mismatched builds
+  ---
+  duration_ms: 0.909
+  type: 'test'
+  ...
+# Subtest: every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+ok 18 - every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+  ---
+  duration_ms: 4.7109
+  type: 'test'
+  ...
+# Subtest: all 996 loaded skill rows match serialized tables for independently captured fields
+ok 19 - all 996 loaded skill rows match serialized tables for independently captured fields
+  ---
+  duration_ms: 69.0349
+  type: 'test'
+  ...
+# Subtest: native instruction evidence matches installed image validation and contains DR constants
+ok 20 - native instruction evidence matches installed image validation and contains DR constants
+  ---
+  duration_ms: 0.6054
+  type: 'test'
+  ...
+# Subtest: gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+ok 21 - gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+  ---
+  duration_ms: 0.3025
+  type: 'test'
+  ...
+# Subtest: recording metadata updates without overwriting raw capture
+ok 22 - recording metadata updates without overwriting raw capture
+  ---
+  duration_ms: 11.8898
+  type: 'test'
+  ...
+# Subtest: terminal recovery measures capped deltas, preserves unit source, and records observed zero
+ok 23 - terminal recovery measures capped deltas, preserves unit source, and records observed zero
+  ---
+  duration_ms: 4.1667
+  type: 'test'
+  ...
+# Subtest: nested resource recovery subtracts child delta to prevent duplicate accounting
+ok 24 - nested resource recovery subtracts child delta to prevent duplicate accounting
+  ---
+  duration_ms: 4.8583
+  type: 'test'
+  ...
+# Subtest: unrecognized source remains unattributed; HP and MP frames are separate
+ok 25 - unrecognized source remains unattributed; HP and MP frames are separate
+  ---
+  duration_ms: 1.9398
+  type: 'test'
+  ...
+# Subtest: unknown source ABI fails closed without enabling recovery capability
+ok 26 - unknown source ABI fails closed without enabling recovery capability
+  ---
+  duration_ms: 1.2215
+  type: 'test'
+  ...
+# Subtest: reference-style damage rows conserve totals across sources and elements
+ok 27 - reference-style damage rows conserve totals across sources and elements
+  ---
+  duration_ms: 4.5523
+  type: 'test'
+  ...
+# Subtest: proc checks and damage calls never manufacture control landing percentages
+ok 28 - proc checks and damage calls never manufacture control landing percentages
+  ---
+  duration_ms: 1.2197
+  type: 'test'
+  ...
+# Subtest: verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+ok 29 - verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+  ---
+  duration_ms: 1.1127
+  type: 'test'
+  ...
+# Subtest: defense remains unavailable in older captures; latest valid observation wins
+ok 30 - defense remains unavailable in older captures; latest valid observation wins
+  ---
+  duration_ms: 0.5428
+  type: 'test'
+  ...
+# Subtest: optional defense sampler rejects absent bindings; combination uses two layers
+ok 31 - optional defense sampler rejects absent bindings; combination uses two layers
+  ---
+  duration_ms: 1.8325
+  type: 'test'
+  ...
+# Subtest: installed recovery capabilities do not manufacture zero without resource events
+ok 32 - installed recovery capabilities do not manufacture zero without resource events
+  ---
+  duration_ms: 0.9845
+  type: 'test'
+  ...
+# Subtest: CLI defaults preserve existing capture paths and viewer port
+ok 33 - CLI defaults preserve existing capture paths and viewer port
+  ---
+  duration_ms: 1.211
+  type: 'test'
+  ...
+# Subtest: desktop capture separates writable data and selects an isolated endpoint
+ok 34 - desktop capture separates writable data and selects an isolated endpoint
+  ---
+  duration_ms: 0.4126
+  type: 'test'
+  ...
+# Subtest: versioned real-event excerpt preserves pinned totals and unavailable metrics
+ok 35 - versioned real-event excerpt preserves pinned totals and unavailable metrics
+  ---
+  duration_ms: 13.5586
+  type: 'test'
+  ...
+# Subtest: authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+ok 36 - authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+  ---
+  duration_ms: 105.1412
+  type: 'test'
+  ...
+# (node:16212) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite horizon expected crit damage agrees with independently constructed hits
+ok 37 - finite horizon expected crit damage agrees with independently constructed hits
+  ---
+  duration_ms: 13.4387
+  type: 'test'
+  ...
+# Subtest: missing effective stats or specialized skills do not produce invented zero predictions
+ok 38 - missing effective stats or specialized skills do not produce invented zero predictions
+  ---
+  duration_ms: 20.2509
+  type: 'test'
+  ...
+# Subtest: SQLite roster and equipment are loaded read-only without changing save bytes
+ok 39 - SQLite roster and equipment are loaded read-only without changing save bytes
+  ---
+  duration_ms: 29.4121
+  type: 'test'
+  ...
+1..39
+# tests 39
+# suites 0
+# pass 39
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 535.2394

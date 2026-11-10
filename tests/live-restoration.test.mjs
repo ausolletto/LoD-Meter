@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {Meter} from '../engine-live.mjs';
+test('recorded live resource events preserve cap zeros, unit attribution and system regeneration',()=>{
+ const fixture=JSON.parse(fs.readFileSync(new URL('../samples/live-restoration-events.json',import.meta.url))),m=new Meter();for(const e of fixture.events)m.ingest(e);const s=m.snapshot(),restores=fixture.events.filter(e=>e.kind==='recovery');assert.equal(restores.length,854);assert.equal(restores.filter(e=>e.amount===0).length,250);assert.equal(s.hpRestored,0);assert.equal(s.mpRestored,419664.0390625);assert.equal(s.lostEvents,0);assert.ok(restores.some(e=>e.sourceActorKey==='s:castleRegen'&&e.ownerId===null));assert.ok(restores.filter(e=>e.sourceActorKey?.startsWith('u:')).every(e=>e.sourceActorKey==='u:'+e.ownerId));
+});

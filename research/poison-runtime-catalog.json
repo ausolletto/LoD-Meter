@@ -1,0 +1,98 @@
+{
+  "mode": "discovery-only",
+  "module": "GameAssembly.dll",
+  "classes": [
+    {
+      "namespace": "",
+      "name": "BuffRuntime",
+      "methods": [
+        {
+          "rva": "0xa05dd0",
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "buffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 24,
+          "name": "srcRow",
+          "type": "BuffConfigRow"
+        },
+        {
+          "offset": 32,
+          "name": "snapshot",
+          "type": "Buff.BuffConfigView"
+        },
+        {
+          "offset": 40,
+          "name": "expireTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 44,
+          "name": "durationAtApplication",
+          "type": "System.Single"
+        },
+        {
+          "offset": 48,
+          "name": "sourceHero",
+          "type": "HeroUnit"
+        },
+        {
+          "offset": 56,
+          "name": "gemSource",
+          "type": "SupportGemStatSource"
+        },
+        {
+          "offset": 72,
+          "name": "sourceAtk",
+          "type": "System.Single"
+        },
+        {
+          "offset": 76,
+          "name": "sourceIsSummon",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 80,
+          "name": "sourceSummon",
+          "type": "UnityEngine.Component"
+        },
+        {
+          "offset": 88,
+          "name": "nextTriggerTime",
+          "type": "System.Single"
+        },
+        {
+          "offset": 92,
+          "name": "fxLocalOffset",
+          "type": "UnityEngine.Vector3"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "DotDpsShare",
+      "methods": [],
+      "fields": [
+        {
+          "offset": 16,
+          "name": "runtime",
+          "type": "BuffReceiver.BuffRuntime"
+        },
+        {
+          "offset": 24,
+          "name": "contribution",
+          "type": "System.Single"
+        }
+      ]
+    }
+  ],
+  "warning": "Names and signatures are not proof of damage semantics or kill/reward ownership."
+}

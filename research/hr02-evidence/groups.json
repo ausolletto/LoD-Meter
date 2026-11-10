@@ -1,0 +1,869 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T01:23:54.211Z",
+  "source": [
+    {
+      "key": {
+        "source": "unknown"
+      },
+      "count": 8366,
+      "matched": 7204,
+      "mismatched": 1162,
+      "totalActualDamage": 3441612289.78125,
+      "totalPredictedDamage": 3089802276.223579,
+      "signedResidual": 351810013.5576807,
+      "maxAbsoluteRelativeError": 0.5000075754282609,
+      "hpLimited": 32,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:582",
+      "firstMismatchId": "1794270232302:582",
+      "nearDoubleMismatchCount": 1159,
+      "mismatchRate": 0.13889552952426487
+    },
+    {
+      "key": {
+        "source": "normal"
+      },
+      "count": 3312,
+      "matched": 2367,
+      "mismatched": 945,
+      "totalActualDamage": 6344379334.328125,
+      "totalPredictedDamage": 5680456195.527596,
+      "signedResidual": 663923138.8005785,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 90,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 331,
+      "mismatchRate": 0.28532608695652173
+    },
+    {
+      "key": {
+        "source": "direct"
+      },
+      "count": 425,
+      "matched": 387,
+      "mismatched": 38,
+      "totalActualDamage": 4548665343.75,
+      "totalPredictedDamage": 4417712933.487392,
+      "signedResidual": 130952410.26260954,
+      "maxAbsoluteRelativeError": 0.5000002377246359,
+      "hpLimited": 30,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:2921",
+      "firstMismatchId": "1794270232302:2921",
+      "nearDoubleMismatchCount": 38,
+      "mismatchRate": 0.08941176470588236
+    }
+  ],
+  "element": [
+    {
+      "key": {
+        "element": "火"
+      },
+      "count": 6067,
+      "matched": 5157,
+      "mismatched": 910,
+      "totalActualDamage": 3254890106.3125,
+      "totalPredictedDamage": 2954232005.2018466,
+      "signedResidual": 300658101.11068904,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 31,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:1803",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.14999175869457723
+    },
+    {
+      "key": {
+        "element": "冰"
+      },
+      "count": 4262,
+      "matched": 3365,
+      "mismatched": 897,
+      "totalActualDamage": 8029468292.078125,
+      "totalPredictedDamage": 7441049991.409128,
+      "signedResidual": 588418300.6689242,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 68,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:154",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 889,
+      "mismatchRate": 0.21046457062412013
+    },
+    {
+      "key": {
+        "element": "雷"
+      },
+      "count": 697,
+      "matched": 488,
+      "mismatched": 209,
+      "totalActualDamage": 527175922.6875,
+      "totalPredictedDamage": 451363143.4737699,
+      "signedResidual": 75812779.21372953,
+      "maxAbsoluteRelativeError": 0.629629676815574,
+      "hpLimited": 9,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1148",
+      "firstMismatchId": "1794270232302:1148",
+      "nearDoubleMismatchCount": 33,
+      "mismatchRate": 0.2998565279770445
+    },
+    {
+      "key": {
+        "element": "毒"
+      },
+      "count": 403,
+      "matched": 301,
+      "mismatched": 102,
+      "totalActualDamage": 639007474.875,
+      "totalPredictedDamage": 509641499.59762573,
+      "signedResidual": 129365975.277374,
+      "maxAbsoluteRelativeError": 0.5000024424152987,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:15334",
+      "nearDoubleMismatchCount": 102,
+      "mismatchRate": 0.2531017369727047
+    },
+    {
+      "key": {
+        "element": "物理"
+      },
+      "count": 674,
+      "matched": 647,
+      "mismatched": 27,
+      "totalActualDamage": 1884115171.90625,
+      "totalPredictedDamage": 1831684765.5561023,
+      "signedResidual": 52430406.35014981,
+      "maxAbsoluteRelativeError": 0.500000730555096,
+      "hpLimited": 43,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:140",
+      "firstMismatchId": "1794270232302:8951",
+      "nearDoubleMismatchCount": 25,
+      "mismatchRate": 0.040059347181008904
+    }
+  ],
+  "caller": [
+    {
+      "key": {
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      },
+      "count": 6044,
+      "matched": 4418,
+      "mismatched": 1626,
+      "totalActualDamage": 6921334928.265625,
+      "totalPredictedDamage": 6141866913.550371,
+      "signedResidual": 779468014.7152865,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 95,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 1011,
+      "mismatchRate": 0.2690271343481138
+    },
+    {
+      "key": {
+        "callerScope": "CombatDamagePipeline.Commit"
+      },
+      "count": 5634,
+      "matched": 5153,
+      "mismatched": 481,
+      "totalActualDamage": 2864656695.84375,
+      "totalPredictedDamage": 2628391558.2008023,
+      "signedResidual": 236265137.64297312,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 27,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:20804",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.08537451189208378
+    },
+    {
+      "key": {
+        "callerScope": "unobserved"
+      },
+      "count": 425,
+      "matched": 387,
+      "mismatched": 38,
+      "totalActualDamage": 4548665343.75,
+      "totalPredictedDamage": 4417712933.487392,
+      "signedResidual": 130952410.26260954,
+      "maxAbsoluteRelativeError": 0.5000002377246359,
+      "hpLimited": 30,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:2921",
+      "firstMismatchId": "1794270232302:2921",
+      "nearDoubleMismatchCount": 38,
+      "mismatchRate": 0.08941176470588236
+    }
+  ],
+  "sourceElementCaller": [
+    {
+      "key": {
+        "source": "unknown",
+        "element": "冰",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": "冰"
+      },
+      "count": 2732,
+      "matched": 2051,
+      "mismatched": 681,
+      "totalActualDamage": 576955593.9375,
+      "totalPredictedDamage": 461410718.02279353,
+      "signedResidual": 115544875.91470896,
+      "maxAbsoluteRelativeError": 0.5000075754282609,
+      "hpLimited": 5,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:582",
+      "firstMismatchId": "1794270232302:582",
+      "nearDoubleMismatchCount": 680,
+      "mismatchRate": 0.2492679355783309
+    },
+    {
+      "key": {
+        "source": "unknown",
+        "element": "火",
+        "callerScope": "CombatDamagePipeline.Commit",
+        "preparedElement": "火"
+      },
+      "count": 5634,
+      "matched": 5153,
+      "mismatched": 481,
+      "totalActualDamage": 2864656695.84375,
+      "totalPredictedDamage": 2628391558.2008023,
+      "signedResidual": 236265137.64297312,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 27,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:20804",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.08537451189208378
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "火",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "count": 433,
+      "matched": 4,
+      "mismatched": 429,
+      "totalActualDamage": 390233410.46875,
+      "totalPredictedDamage": 325840447.0010358,
+      "signedResidual": 64392963.46771447,
+      "maxAbsoluteRelativeError": 0.16667980487155928,
+      "hpLimited": 4,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1803",
+      "firstMismatchId": "1794270232302:1803",
+      "nearDoubleMismatchCount": 0,
+      "mismatchRate": 0.9907621247113164
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "雷",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "count": 697,
+      "matched": 488,
+      "mismatched": 209,
+      "totalActualDamage": 527175922.6875,
+      "totalPredictedDamage": 451363143.4737699,
+      "signedResidual": 75812779.21372953,
+      "maxAbsoluteRelativeError": 0.629629676815574,
+      "hpLimited": 9,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1148",
+      "firstMismatchId": "1794270232302:1148",
+      "nearDoubleMismatchCount": 33,
+      "mismatchRate": 0.2998565279770445
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "冰",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "count": 1105,
+      "matched": 927,
+      "mismatched": 178,
+      "totalActualDamage": 2903847354.390625,
+      "totalPredictedDamage": 2561926339.8990283,
+      "signedResidual": 341921014.4916065,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 33,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:154",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 171,
+      "mismatchRate": 0.16108597285067874
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "毒",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "count": 403,
+      "matched": 301,
+      "mismatched": 102,
+      "totalActualDamage": 639007474.875,
+      "totalPredictedDamage": 509641499.59762573,
+      "signedResidual": 129365975.277374,
+      "maxAbsoluteRelativeError": 0.5000024424152987,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:15334",
+      "nearDoubleMismatchCount": 102,
+      "mismatchRate": 0.2531017369727047
+    },
+    {
+      "key": {
+        "source": "direct",
+        "element": "冰",
+        "callerScope": "unobserved",
+        "preparedElement": "冰"
+      },
+      "count": 425,
+      "matched": 387,
+      "mismatched": 38,
+      "totalActualDamage": 4548665343.75,
+      "totalPredictedDamage": 4417712933.487392,
+      "signedResidual": 130952410.26260954,
+      "maxAbsoluteRelativeError": 0.5000002377246359,
+      "hpLimited": 30,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:2921",
+      "firstMismatchId": "1794270232302:2921",
+      "nearDoubleMismatchCount": 38,
+      "mismatchRate": 0.08941176470588236
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "物理",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "count": 674,
+      "matched": 647,
+      "mismatched": 27,
+      "totalActualDamage": 1884115171.90625,
+      "totalPredictedDamage": 1831684765.5561023,
+      "signedResidual": 52430406.35014981,
+      "maxAbsoluteRelativeError": 0.500000730555096,
+      "hpLimited": 43,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:140",
+      "firstMismatchId": "1794270232302:8951",
+      "nearDoubleMismatchCount": 25,
+      "mismatchRate": 0.040059347181008904
+    }
+  ],
+  "preparedElement": [
+    {
+      "key": {
+        "preparedElement": null
+      },
+      "count": 3312,
+      "matched": 2367,
+      "mismatched": 945,
+      "totalActualDamage": 6344379334.328125,
+      "totalPredictedDamage": 5680456195.527596,
+      "signedResidual": 663923138.8005785,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 90,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 331,
+      "mismatchRate": 0.28532608695652173
+    },
+    {
+      "key": {
+        "preparedElement": "冰"
+      },
+      "count": 3157,
+      "matched": 2438,
+      "mismatched": 719,
+      "totalActualDamage": 5125620937.6875,
+      "totalPredictedDamage": 4879123651.510177,
+      "signedResidual": 246497286.17731583,
+      "maxAbsoluteRelativeError": 0.5000075754282609,
+      "hpLimited": 35,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:582",
+      "firstMismatchId": "1794270232302:582",
+      "nearDoubleMismatchCount": 718,
+      "mismatchRate": 0.22774786189420335
+    },
+    {
+      "key": {
+        "preparedElement": "火"
+      },
+      "count": 5634,
+      "matched": 5153,
+      "mismatched": 481,
+      "totalActualDamage": 2864656695.84375,
+      "totalPredictedDamage": 2628391558.2008023,
+      "signedResidual": 236265137.64297312,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 27,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:20804",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.08537451189208378
+    }
+  ],
+  "owner": [
+    {
+      "key": {
+        "ownerId": "6002"
+      },
+      "count": 6067,
+      "matched": 5157,
+      "mismatched": 910,
+      "totalActualDamage": 3254890106.3125,
+      "totalPredictedDamage": 2954232005.2018466,
+      "signedResidual": 300658101.11068904,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 31,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:1803",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.14999175869457723
+    },
+    {
+      "key": {
+        "ownerId": "1010"
+      },
+      "count": 3367,
+      "matched": 2556,
+      "mismatched": 811,
+      "totalActualDamage": 2677444166.328125,
+      "totalPredictedDamage": 2230982879.122574,
+      "signedResidual": 446461287.2055404,
+      "maxAbsoluteRelativeError": 0.5000075754282609,
+      "hpLimited": 18,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:535",
+      "firstMismatchId": "1794270232302:582",
+      "nearDoubleMismatchCount": 810,
+      "mismatchRate": 0.24086724086724087
+    },
+    {
+      "key": {
+        "ownerId": "6003"
+      },
+      "count": 697,
+      "matched": 488,
+      "mismatched": 209,
+      "totalActualDamage": 527175922.6875,
+      "totalPredictedDamage": 451363143.4737699,
+      "signedResidual": 75812779.21372953,
+      "maxAbsoluteRelativeError": 0.629629676815574,
+      "hpLimited": 9,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1148",
+      "firstMismatchId": "1794270232302:1148",
+      "nearDoubleMismatchCount": 33,
+      "mismatchRate": 0.2998565279770445
+    },
+    {
+      "key": {
+        "ownerId": "1024"
+      },
+      "count": 403,
+      "matched": 301,
+      "mismatched": 102,
+      "totalActualDamage": 639007474.875,
+      "totalPredictedDamage": 509641499.59762573,
+      "signedResidual": 129365975.277374,
+      "maxAbsoluteRelativeError": 0.5000024424152987,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:15334",
+      "nearDoubleMismatchCount": 102,
+      "mismatchRate": 0.2531017369727047
+    },
+    {
+      "key": {
+        "ownerId": "1014"
+      },
+      "count": 792,
+      "matched": 731,
+      "mismatched": 61,
+      "totalActualDamage": 5053834359.65625,
+      "totalPredictedDamage": 4994755760.875838,
+      "signedResidual": 59078598.78041886,
+      "maxAbsoluteRelativeError": 0.5000040431329762,
+      "hpLimited": 41,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:3875",
+      "firstMismatchId": "1794270232302:17342",
+      "nearDoubleMismatchCount": 61,
+      "mismatchRate": 0.07702020202020202
+    },
+    {
+      "key": {
+        "ownerId": "2002"
+      },
+      "count": 64,
+      "matched": 46,
+      "mismatched": 18,
+      "totalActualDamage": 219904832.84375,
+      "totalPredictedDamage": 152912680.95956162,
+      "signedResidual": 66992151.884188384,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 5,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:154",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 11,
+      "mismatchRate": 0.28125
+    },
+    {
+      "key": {
+        "ownerId": "2010"
+      },
+      "count": 53,
+      "matched": 44,
+      "mismatched": 9,
+      "totalActualDamage": 145421064.125,
+      "totalPredictedDamage": 124824944.53469597,
+      "signedResidual": 20596119.590304036,
+      "maxAbsoluteRelativeError": 0.5000004310873364,
+      "hpLimited": 3,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:140",
+      "firstMismatchId": "1794270232302:9788",
+      "nearDoubleMismatchCount": 9,
+      "mismatchRate": 0.16981132075471697
+    },
+    {
+      "key": {
+        "ownerId": "2013"
+      },
+      "count": 37,
+      "matched": 29,
+      "mismatched": 8,
+      "totalActualDamage": 51690565,
+      "totalPredictedDamage": 44420752.696034715,
+      "signedResidual": 7269812.303965285,
+      "maxAbsoluteRelativeError": 0.500000730555096,
+      "hpLimited": 0,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:3033",
+      "firstMismatchId": "1794270232302:8951",
+      "nearDoubleMismatchCount": 8,
+      "mismatchRate": 0.21621621621621623
+    },
+    {
+      "key": {
+        "ownerId": "1012"
+      },
+      "count": 39,
+      "matched": 32,
+      "mismatched": 7,
+      "totalActualDamage": 78284933.25,
+      "totalPredictedDamage": 62398670.45122409,
+      "signedResidual": 15886262.798775915,
+      "maxAbsoluteRelativeError": 0.5000000299605575,
+      "hpLimited": 4,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:8573",
+      "firstMismatchId": "1794270232302:9996",
+      "nearDoubleMismatchCount": 7,
+      "mismatchRate": 0.1794871794871795
+    },
+    {
+      "key": {
+        "ownerId": "1009"
+      },
+      "count": 17,
+      "matched": 13,
+      "mismatched": 4,
+      "totalActualDamage": 73788606.8125,
+      "totalPredictedDamage": 59012306.13782281,
+      "signedResidual": 14776300.674677195,
+      "maxAbsoluteRelativeError": 0.5000000122462952,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:18956",
+      "firstMismatchId": "1794270232302:40054",
+      "nearDoubleMismatchCount": 3,
+      "mismatchRate": 0.23529411764705882
+    },
+    {
+      "key": {
+        "ownerId": "1006"
+      },
+      "count": 35,
+      "matched": 32,
+      "mismatched": 3,
+      "totalActualDamage": 55076416.9375,
+      "totalPredictedDamage": 50958568.37355667,
+      "signedResidual": 4117848.563943327,
+      "maxAbsoluteRelativeError": 0.5000004932792598,
+      "hpLimited": 2,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1534",
+      "firstMismatchId": "1794270232302:9047",
+      "nearDoubleMismatchCount": 3,
+      "mismatchRate": 0.08571428571428572
+    },
+    {
+      "key": {
+        "ownerId": "1007"
+      },
+      "count": 31,
+      "matched": 29,
+      "mismatched": 2,
+      "totalActualDamage": 78577174,
+      "totalPredictedDamage": 75366009.94687858,
+      "signedResidual": 3211164.0531214173,
+      "maxAbsoluteRelativeError": 0.4999998007545613,
+      "hpLimited": 3,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1551",
+      "firstMismatchId": "1794270232302:37670",
+      "nearDoubleMismatchCount": 1,
+      "mismatchRate": 0.06451612903225806
+    },
+    {
+      "key": {
+        "ownerId": "1008"
+      },
+      "count": 12,
+      "matched": 11,
+      "mismatched": 1,
+      "totalActualDamage": 35709416.25,
+      "totalPredictedDamage": 33250358.77081266,
+      "signedResidual": 2459057.4791873395,
+      "maxAbsoluteRelativeError": 0.4999998983348881,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1624",
+      "firstMismatchId": "1794270232302:36199",
+      "nearDoubleMismatchCount": 1,
+      "mismatchRate": 0.08333333333333333
+    },
+    {
+      "key": {
+        "ownerId": "1031"
+      },
+      "count": 235,
+      "matched": 235,
+      "mismatched": 0,
+      "totalActualDamage": 475123402.5625,
+      "totalPredictedDamage": 475123358.94892144,
+      "signedResidual": 43.61357842129655,
+      "maxAbsoluteRelativeError": 0.000004255473362384031,
+      "hpLimited": 9,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:3158",
+      "firstMismatchId": null,
+      "nearDoubleMismatchCount": 0,
+      "mismatchRate": 0
+    },
+    {
+      "key": {
+        "ownerId": "3005"
+      },
+      "count": 254,
+      "matched": 254,
+      "mismatched": 0,
+      "totalActualDamage": 968728526.21875,
+      "totalPredictedDamage": 968728466.1473775,
+      "signedResidual": 60.07137281203177,
+      "maxAbsoluteRelativeError": 0.0000052919972904973875,
+      "hpLimited": 24,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1458",
+      "firstMismatchId": null,
+      "nearDoubleMismatchCount": 0,
+      "mismatchRate": 0
+    }
+  ],
+  "note": "Partitions use recorded fields; source/element/caller do not establish skill ID, eligibility or true originating proc. Every partition includes matches and mismatches.",
+  "critFlagCrossTab": [
+    {
+      "key": {
+        "source": "unknown",
+        "element": "冰",
+        "observedCritical": null
+      },
+      "count": 2732,
+      "matched": 2051,
+      "mismatched": 681,
+      "totalActualDamage": 576955593.9375,
+      "totalPredictedDamage": 461410718.02279353,
+      "signedResidual": 115544875.91470896,
+      "maxAbsoluteRelativeError": 0.5000075754282609,
+      "hpLimited": 5,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:582",
+      "firstMismatchId": "1794270232302:582",
+      "nearDoubleMismatchCount": 680,
+      "mismatchRate": 0.2492679355783309
+    },
+    {
+      "key": {
+        "source": "unknown",
+        "element": "火",
+        "observedCritical": null
+      },
+      "count": 5634,
+      "matched": 5153,
+      "mismatched": 481,
+      "totalActualDamage": 2864656695.84375,
+      "totalPredictedDamage": 2628391558.2008023,
+      "signedResidual": 236265137.64297312,
+      "maxAbsoluteRelativeError": 0.5000015490413523,
+      "hpLimited": 27,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1767",
+      "firstMismatchId": "1794270232302:20804",
+      "nearDoubleMismatchCount": 479,
+      "mismatchRate": 0.08537451189208378
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "火",
+        "observedCritical": null
+      },
+      "count": 433,
+      "matched": 4,
+      "mismatched": 429,
+      "totalActualDamage": 390233410.46875,
+      "totalPredictedDamage": 325840447.0010358,
+      "signedResidual": 64392963.46771447,
+      "maxAbsoluteRelativeError": 0.16667980487155928,
+      "hpLimited": 4,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1803",
+      "firstMismatchId": "1794270232302:1803",
+      "nearDoubleMismatchCount": 0,
+      "mismatchRate": 0.9907621247113164
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "雷",
+        "observedCritical": null
+      },
+      "count": 697,
+      "matched": 488,
+      "mismatched": 209,
+      "totalActualDamage": 527175922.6875,
+      "totalPredictedDamage": 451363143.4737699,
+      "signedResidual": 75812779.21372953,
+      "maxAbsoluteRelativeError": 0.629629676815574,
+      "hpLimited": 9,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:1148",
+      "firstMismatchId": "1794270232302:1148",
+      "nearDoubleMismatchCount": 33,
+      "mismatchRate": 0.2998565279770445
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "冰",
+        "observedCritical": null
+      },
+      "count": 1105,
+      "matched": 927,
+      "mismatched": 178,
+      "totalActualDamage": 2903847354.390625,
+      "totalPredictedDamage": 2561926339.8990283,
+      "signedResidual": 341921014.4916065,
+      "maxAbsoluteRelativeError": 0.8896247205219898,
+      "hpLimited": 33,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:154",
+      "firstMismatchId": "1794270232302:154",
+      "nearDoubleMismatchCount": 171,
+      "mismatchRate": 0.16108597285067874
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "毒",
+        "observedCritical": null
+      },
+      "count": 403,
+      "matched": 301,
+      "mismatched": 102,
+      "totalActualDamage": 639007474.875,
+      "totalPredictedDamage": 509641499.59762573,
+      "signedResidual": 129365975.277374,
+      "maxAbsoluteRelativeError": 0.5000024424152987,
+      "hpLimited": 1,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:81",
+      "firstMismatchId": "1794270232302:15334",
+      "nearDoubleMismatchCount": 102,
+      "mismatchRate": 0.2531017369727047
+    },
+    {
+      "key": {
+        "source": "direct",
+        "element": "冰",
+        "observedCritical": null
+      },
+      "count": 425,
+      "matched": 387,
+      "mismatched": 38,
+      "totalActualDamage": 4548665343.75,
+      "totalPredictedDamage": 4417712933.487392,
+      "signedResidual": 130952410.26260954,
+      "maxAbsoluteRelativeError": 0.5000002377246359,
+      "hpLimited": 30,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:2921",
+      "firstMismatchId": "1794270232302:2921",
+      "nearDoubleMismatchCount": 38,
+      "mismatchRate": 0.08941176470588236
+    },
+    {
+      "key": {
+        "source": "normal",
+        "element": "物理",
+        "observedCritical": null
+      },
+      "count": 674,
+      "matched": 647,
+      "mismatched": 27,
+      "totalActualDamage": 1884115171.90625,
+      "totalPredictedDamage": 1831684765.5561023,
+      "signedResidual": 52430406.35014981,
+      "maxAbsoluteRelativeError": 0.500000730555096,
+      "hpLimited": 43,
+      "ambiguousRepeatedKey": 0,
+      "firstPairId": "1794270232302:140",
+      "firstMismatchId": "1794270232302:8951",
+      "nearDoubleMismatchCount": 25,
+      "mismatchRate": 0.040059347181008904
+    }
+  ]
+}

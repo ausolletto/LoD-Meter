@@ -1,0 +1,1068 @@
+{
+  "at": "2026-11-10T01:59:17.412Z",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "managers": {
+    "SkillManager": {
+      "pointer": "0x2012bc02b40",
+      "fields": [
+        {
+          "name": "_db",
+          "offset": 16,
+          "type": "SkillConfigDatabase",
+          "value": {
+            "pointer": "0x2011791cf50",
+            "type": "SkillConfigDatabase"
+          }
+        },
+        {
+          "name": "_byId",
+          "offset": 24,
+          "type": "System.Collections.Generic.Dictionary<System.String,SkillConfigRow>",
+          "value": {
+            "pointer": "0x2012bc00420",
+            "type": "System.Collections.Generic.Dictionary<System.String,SkillConfigRow>"
+          }
+        },
+        {
+          "name": "_byGroupId",
+          "offset": 32,
+          "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<SkillConfigRow>>",
+          "value": {
+            "pointer": "0x2012bc003c0",
+            "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<SkillConfigRow>>"
+          }
+        },
+        {
+          "name": "_otherDb",
+          "offset": 40,
+          "type": "OtherSkillConfigDatabase",
+          "value": {
+            "pointer": "0x2011790b230",
+            "type": "OtherSkillConfigDatabase"
+          }
+        },
+        {
+          "name": "_otherById",
+          "offset": 48,
+          "type": "System.Collections.Generic.Dictionary<System.String,OtherSkillConfigRow>",
+          "value": {
+            "pointer": "0x2012bc00360",
+            "type": "System.Collections.Generic.Dictionary<System.String,OtherSkillConfigRow>"
+          }
+        },
+        {
+          "name": "_otherByGroupId",
+          "offset": 56,
+          "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<OtherSkillConfigRow>>",
+          "value": {
+            "pointer": "0x2012bc00300",
+            "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<OtherSkillConfigRow>>"
+          }
+        }
+      ],
+      "dictionaries": {
+        "_byGroupId": [],
+        "_otherByGroupId": []
+      }
+    },
+    "TreasureManager": {
+      "pointer": "0x2012b4a5840",
+      "fields": [
+        {
+          "name": "treasureDb",
+          "offset": 16,
+          "type": "TreasureConfigDatabase",
+          "value": {
+            "pointer": "0x2011791cbd0",
+            "type": "TreasureConfigDatabase"
+          }
+        },
+        {
+          "name": "_byId",
+          "offset": 24,
+          "type": "System.Collections.Generic.Dictionary<System.Int32,TreasureConfigRow>",
+          "value": {
+            "pointer": "0x2012b4a5540",
+            "type": "System.Collections.Generic.Dictionary<System.Int32,TreasureConfigRow>"
+          }
+        },
+        {
+          "name": "_all",
+          "offset": 32,
+          "type": "System.Collections.Generic.List<TreasureConfigRow>",
+          "value": {
+            "pointer": "0x2012b762c00",
+            "type": "System.Collections.Generic.List<TreasureConfigRow>"
+          }
+        },
+        {
+          "name": "<IsInited>k__BackingField",
+          "offset": 40,
+          "type": "System.Boolean",
+          "value": true
+        },
+        {
+          "name": "OnTreasureChanged",
+          "offset": 48,
+          "type": "System.Action",
+          "value": {
+            "pointer": "0x202715622d0",
+            "type": "System.Action"
+          }
+        },
+        {
+          "name": "verboseLog",
+          "offset": 56,
+          "type": "System.Boolean",
+          "value": false
+        },
+        {
+          "name": "_readOnlyQueryDepth",
+          "offset": 60,
+          "type": "System.Int32",
+          "value": 1
+        },
+        {
+          "name": "_readOnlySave",
+          "offset": 64,
+          "type": "SaveData",
+          "value": {
+            "pointer": "0x20118af6680",
+            "type": "SaveData"
+          }
+        },
+        {
+          "name": "_readOnlyTreasure",
+          "offset": 72,
+          "type": "TreasureData",
+          "value": {
+            "pointer": "0x2012b48a280",
+            "type": "TreasureData"
+          }
+        },
+        {
+          "name": "_refreshingEquipSlots",
+          "offset": 80,
+          "type": "System.Boolean",
+          "value": false
+        }
+      ],
+      "dictionaries": {
+        "_byId": [
+          {
+            "key": 2,
+            "fields": [
+              {
+                "name": "Id",
+                "offset": 16,
+                "type": "System.Int32",
+                "value": 2
+              },
+              {
+                "name": "_Name",
+                "offset": 24,
+                "type": "System.String",
+                "value": "鎏金钱袋"
+              },
+              {
+                "name": "_NameLocKey",
+                "offset": 32,
+                "type": "System.String",
+                "value": "宝物_2_Name"
+              },
+              {
+                "name": "_Desc",
+                "offset": 40,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_DescLocKey",
+                "offset": 48,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "CanBuy",
+                "offset": 56,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "Price",
+                "offset": 64,
+                "type": "System.String",
+                "value": "1,300000000"
+              },
+              {
+                "name": "EffectAtrri",
+                "offset": 72,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "AtrriParam",
+                "offset": 80,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "SkillId",
+                "offset": 88,
+                "type": "System.String",
+                "value": "30000002"
+              },
+              {
+                "name": "_Tip",
+                "offset": 96,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_TipLocKey",
+                "offset": 104,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "TowerFloor",
+                "offset": 112,
+                "type": "System.Int32",
+                "value": 0
+              },
+              {
+                "name": "Icon",
+                "offset": 120,
+                "type": "System.String",
+                "value": "treasure_61001"
+              },
+              {
+                "name": "Rare",
+                "offset": 128,
+                "type": "System.Int32",
+                "value": 3
+              },
+              {
+                "name": "isOn",
+                "offset": 132,
+                "type": "System.Int32",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "key": 31,
+            "fields": [
+              {
+                "name": "Id",
+                "offset": 16,
+                "type": "System.Int32",
+                "value": 31
+              },
+              {
+                "name": "_Name",
+                "offset": 24,
+                "type": "System.String",
+                "value": "火焰宝石"
+              },
+              {
+                "name": "_NameLocKey",
+                "offset": 32,
+                "type": "System.String",
+                "value": "宝物_31_Name"
+              },
+              {
+                "name": "_Desc",
+                "offset": 40,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_DescLocKey",
+                "offset": 48,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "CanBuy",
+                "offset": 56,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "Price",
+                "offset": 64,
+                "type": "System.String",
+                "value": "1,100000"
+              },
+              {
+                "name": "EffectAtrri",
+                "offset": 72,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "AtrriParam",
+                "offset": 80,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "SkillId",
+                "offset": 88,
+                "type": "System.String",
+                "value": "30000031"
+              },
+              {
+                "name": "_Tip",
+                "offset": 96,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_TipLocKey",
+                "offset": 104,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "TowerFloor",
+                "offset": 112,
+                "type": "System.Int32",
+                "value": 0
+              },
+              {
+                "name": "Icon",
+                "offset": 120,
+                "type": "System.String",
+                "value": "treasure_61916"
+              },
+              {
+                "name": "Rare",
+                "offset": 128,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "isOn",
+                "offset": 132,
+                "type": "System.Int32",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "key": 35,
+            "fields": [
+              {
+                "name": "Id",
+                "offset": 16,
+                "type": "System.Int32",
+                "value": 35
+              },
+              {
+                "name": "_Name",
+                "offset": 24,
+                "type": "System.String",
+                "value": "寒冰宝石"
+              },
+              {
+                "name": "_NameLocKey",
+                "offset": 32,
+                "type": "System.String",
+                "value": "宝物_35_Name"
+              },
+              {
+                "name": "_Desc",
+                "offset": 40,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_DescLocKey",
+                "offset": 48,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "CanBuy",
+                "offset": 56,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "Price",
+                "offset": 64,
+                "type": "System.String",
+                "value": "1,100000000"
+              },
+              {
+                "name": "EffectAtrri",
+                "offset": 72,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "AtrriParam",
+                "offset": 80,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "SkillId",
+                "offset": 88,
+                "type": "System.String",
+                "value": "30000035"
+              },
+              {
+                "name": "_Tip",
+                "offset": 96,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_TipLocKey",
+                "offset": 104,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "TowerFloor",
+                "offset": 112,
+                "type": "System.Int32",
+                "value": 0
+              },
+              {
+                "name": "Icon",
+                "offset": 120,
+                "type": "System.String",
+                "value": "treasure_62016"
+              },
+              {
+                "name": "Rare",
+                "offset": 128,
+                "type": "System.Int32",
+                "value": 2
+              },
+              {
+                "name": "isOn",
+                "offset": 132,
+                "type": "System.Int32",
+                "value": 0
+              }
+            ]
+          },
+          {
+            "key": 41,
+            "fields": [
+              {
+                "name": "Id",
+                "offset": 16,
+                "type": "System.Int32",
+                "value": 41
+              },
+              {
+                "name": "_Name",
+                "offset": 24,
+                "type": "System.String",
+                "value": "毒沼铜匙"
+              },
+              {
+                "name": "_NameLocKey",
+                "offset": 32,
+                "type": "System.String",
+                "value": "宝物_41_Name"
+              },
+              {
+                "name": "_Desc",
+                "offset": 40,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_DescLocKey",
+                "offset": 48,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "CanBuy",
+                "offset": 56,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "Price",
+                "offset": 64,
+                "type": "System.String",
+                "value": "1,100000"
+              },
+              {
+                "name": "EffectAtrri",
+                "offset": 72,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "AtrriParam",
+                "offset": 80,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "SkillId",
+                "offset": 88,
+                "type": "System.String",
+                "value": "30000041"
+              },
+              {
+                "name": "_Tip",
+                "offset": 96,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_TipLocKey",
+                "offset": 104,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "TowerFloor",
+                "offset": 112,
+                "type": "System.Int32",
+                "value": 0
+              },
+              {
+                "name": "Icon",
+                "offset": 120,
+                "type": "System.String",
+                "value": "treasure_62209"
+              },
+              {
+                "name": "Rare",
+                "offset": 128,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "isOn",
+                "offset": 132,
+                "type": "System.Int32",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "key": 72,
+            "fields": [
+              {
+                "name": "Id",
+                "offset": 16,
+                "type": "System.Int32",
+                "value": 72
+              },
+              {
+                "name": "_Name",
+                "offset": 24,
+                "type": "System.String",
+                "value": "雷霆宝石"
+              },
+              {
+                "name": "_NameLocKey",
+                "offset": 32,
+                "type": "System.String",
+                "value": "宝物_72_Name"
+              },
+              {
+                "name": "_Desc",
+                "offset": 40,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_DescLocKey",
+                "offset": 48,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "CanBuy",
+                "offset": 56,
+                "type": "System.Int32",
+                "value": 1
+              },
+              {
+                "name": "Price",
+                "offset": 64,
+                "type": "System.String",
+                "value": "1,100000000"
+              },
+              {
+                "name": "EffectAtrri",
+                "offset": 72,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "AtrriParam",
+                "offset": 80,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "SkillId",
+                "offset": 88,
+                "type": "System.String",
+                "value": "30000063"
+              },
+              {
+                "name": "_Tip",
+                "offset": 96,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "_TipLocKey",
+                "offset": 104,
+                "type": "System.String",
+                "value": ""
+              },
+              {
+                "name": "TowerFloor",
+                "offset": 112,
+                "type": "System.Int32",
+                "value": 0
+              },
+              {
+                "name": "Icon",
+                "offset": 120,
+                "type": "System.String",
+                "value": "treasure_62702"
+              },
+              {
+                "name": "Rare",
+                "offset": 128,
+                "type": "System.Int32",
+                "value": 2
+              },
+              {
+                "name": "isOn",
+                "offset": 132,
+                "type": "System.Int32",
+                "value": 0
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "fieldMetadata": {
+    "SkillManager": [
+      {
+        "name": "_db",
+        "offset": 16,
+        "type": "SkillConfigDatabase",
+        "static": false
+      },
+      {
+        "name": "_byId",
+        "offset": 24,
+        "type": "System.Collections.Generic.Dictionary<System.String,SkillConfigRow>",
+        "static": false
+      },
+      {
+        "name": "_byGroupId",
+        "offset": 32,
+        "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<SkillConfigRow>>",
+        "static": false
+      },
+      {
+        "name": "_otherDb",
+        "offset": 40,
+        "type": "OtherSkillConfigDatabase",
+        "static": false
+      },
+      {
+        "name": "_otherById",
+        "offset": 48,
+        "type": "System.Collections.Generic.Dictionary<System.String,OtherSkillConfigRow>",
+        "static": false
+      },
+      {
+        "name": "_otherByGroupId",
+        "offset": 56,
+        "type": "System.Collections.Generic.Dictionary<System.Int32,System.Collections.Generic.List<OtherSkillConfigRow>>",
+        "static": false
+      },
+      {
+        "name": "OtherSkillsChanged",
+        "offset": 0,
+        "type": "System.Action",
+        "static": true
+      },
+      {
+        "name": "instance",
+        "offset": 0,
+        "type": "SkillManager",
+        "static": true
+      }
+    ],
+    "TreasureManager": [
+      {
+        "name": "TowerRewardFloorRegex",
+        "offset": 0,
+        "type": "System.Text.RegularExpressions.Regex",
+        "static": true
+      },
+      {
+        "name": "treasureDb",
+        "offset": 16,
+        "type": "TreasureConfigDatabase",
+        "static": false
+      },
+      {
+        "name": "_byId",
+        "offset": 24,
+        "type": "System.Collections.Generic.Dictionary<System.Int32,TreasureConfigRow>",
+        "static": false
+      },
+      {
+        "name": "_all",
+        "offset": 32,
+        "type": "System.Collections.Generic.List<TreasureConfigRow>",
+        "static": false
+      },
+      {
+        "name": "<IsInited>k__BackingField",
+        "offset": 40,
+        "type": "System.Boolean",
+        "static": false
+      },
+      {
+        "name": "OnTreasureChanged",
+        "offset": 48,
+        "type": "System.Action",
+        "static": false
+      },
+      {
+        "name": "verboseLog",
+        "offset": 56,
+        "type": "System.Boolean",
+        "static": false
+      },
+      {
+        "name": "_readOnlyQueryDepth",
+        "offset": 60,
+        "type": "System.Int32",
+        "static": false
+      },
+      {
+        "name": "_readOnlySave",
+        "offset": 64,
+        "type": "SaveData",
+        "static": false
+      },
+      {
+        "name": "_readOnlyTreasure",
+        "offset": 72,
+        "type": "TreasureData",
+        "static": false
+      },
+      {
+        "name": "TreasureEquipSlotUnlockFuncName",
+        "offset": 0,
+        "type": "System.String",
+        "static": true
+      },
+      {
+        "name": "EquipSlotCount",
+        "offset": 0,
+        "type": "System.Int32",
+        "static": true
+      },
+      {
+        "name": "_refreshingEquipSlots",
+        "offset": 80,
+        "type": "System.Boolean",
+        "static": false
+      },
+      {
+        "name": "instance",
+        "offset": 0,
+        "type": "TreasureManager",
+        "static": true
+      }
+    ],
+    "TreasureSkillFireGem30000031": [
+      {
+        "name": "TreasureId",
+        "offset": 0,
+        "type": "System.Int32",
+        "static": true
+      },
+      {
+        "name": "OtherSkillGroupId",
+        "offset": 0,
+        "type": "System.Int32",
+        "static": true
+      },
+      {
+        "name": "SummonDisplayName",
+        "offset": 0,
+        "type": "System.String",
+        "static": true
+      },
+      {
+        "name": "_spawnedThisBattle",
+        "offset": 0,
+        "type": "System.Boolean",
+        "static": true
+      },
+      {
+        "name": "_spawnInProgress",
+        "offset": 1,
+        "type": "System.Boolean",
+        "static": true
+      }
+    ]
+  },
+  "methodMetadata": [
+    {
+      "class": "TreasureManager",
+      "name": "TryGetEquippedSlot",
+      "rva": "0x816620",
+      "parameters": [
+        {
+          "name": "treasureId",
+          "type": "System.Int32"
+        },
+        {
+          "name": "slotIndex",
+          "type": "System.Int32&"
+        }
+      ]
+    },
+    {
+      "class": "TreasureManager",
+      "name": "Equip",
+      "rva": "0x813e70",
+      "parameters": [
+        {
+          "name": "slotIndex",
+          "type": "System.Int32"
+        },
+        {
+          "name": "treasureId",
+          "type": "System.Int32"
+        }
+      ]
+    },
+    {
+      "class": "TreasureSkillFireGem30000031",
+      "name": "IsEquipped",
+      "rva": "0x97d190",
+      "parameters": []
+    },
+    {
+      "class": "TreasureSkillFireGem30000031",
+      "name": "OnBattleStarted",
+      "rva": "0x97d1f0",
+      "parameters": []
+    }
+  ],
+  "nativeStaticReferences": [
+    {
+      "name": "FireGemGuards",
+      "slotRva": "0x40f44e0",
+      "class": "TreasureSkillFireGem30000031",
+      "fields": [
+        {
+          "name": "TreasureId",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 31
+        },
+        {
+          "name": "OtherSkillGroupId",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 30000031
+        },
+        {
+          "name": "SummonDisplayName",
+          "offset": 0,
+          "type": "System.String",
+          "value": "火元素"
+        },
+        {
+          "name": "_spawnedThisBattle",
+          "offset": 0,
+          "type": "System.Boolean",
+          "value": false
+        },
+        {
+          "name": "_spawnInProgress",
+          "offset": 1,
+          "type": "System.Boolean",
+          "value": false
+        }
+      ]
+    },
+    {
+      "name": "BattleGate",
+      "slotRva": "0x4108c20",
+      "class": "WaveSpawner",
+      "fields": [
+        {
+          "name": "OtherverseTicketItemId",
+          "offset": 0,
+          "type": "System.String",
+          "value": "2"
+        },
+        {
+          "name": "MonsterEnhancementMilestoneInterval",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 1000
+        },
+        {
+          "name": "OrcTokenMilestoneInterval",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 1000
+        },
+        {
+          "name": "OrcTokenItemId",
+          "offset": 0,
+          "type": "System.String",
+          "value": "5"
+        },
+        {
+          "name": "OrcTokenMilestoneRewardCount",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 1
+        },
+        {
+          "name": "MonsterEnhancementChancePerMonster",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.10000000149011612
+        },
+        {
+          "name": "<Instance>k__BackingField",
+          "offset": 0,
+          "type": "WaveSpawner",
+          "value": {
+            "pointer": "0x201189e4d20",
+            "type": "WaveSpawner"
+          }
+        },
+        {
+          "name": "InWave",
+          "offset": 8,
+          "type": "System.Boolean",
+          "value": true
+        },
+        {
+          "name": "MainlineSettlementPopupSuppressWaveCount",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 4
+        },
+        {
+          "name": "VictoryDiamondItemId",
+          "offset": 0,
+          "type": "System.String",
+          "value": "2"
+        },
+        {
+          "name": "VictoryDiamondCount",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 1
+        },
+        {
+          "name": "VictoryDiamondShowBeforeAbsorbSeconds",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.800000011920929
+        },
+        {
+          "name": "VictoryDiamondMinFlySeconds",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.75
+        },
+        {
+          "name": "OtherverseVictoryDiamondTotalSpawnSeconds",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.5
+        },
+        {
+          "name": "OtherverseVictoryDiamondScatterRadius",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.8999999761581421
+        },
+        {
+          "name": "OtherverseAutoReplayRewardWaitTimeout",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 8
+        },
+        {
+          "name": "VictoryClearStableRealtimeSeconds",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 0.5
+        },
+        {
+          "name": "PrewarmGroupSplitters",
+          "offset": 16,
+          "type": "System.Char[]",
+          "value": {
+            "pointer": "0x201189e2f90",
+            "type": "System.Char[]"
+          }
+        },
+        {
+          "name": "WaveSpawnIntervalSec",
+          "offset": 0,
+          "type": "System.Single",
+          "value": 1.2000000476837158
+        },
+        {
+          "name": "kInstanceID_None",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 0
+        },
+        {
+          "name": "OffsetOfInstanceIDInCPlusPlusObject",
+          "offset": 0,
+          "type": "System.Int32",
+          "value": 8
+        },
+        {
+          "name": "objectIsNullMessage",
+          "offset": 0,
+          "type": "System.String",
+          "value": "The Object you want to instantiate is null."
+        },
+        {
+          "name": "cloneDestroyedMessage",
+          "offset": 0,
+          "type": "System.String",
+          "value": "Instantiate failed because the clone was destroyed during creation. This can happen if DestroyImmediate is called in MonoBehaviour.Awake."
+        }
+      ]
+    }
+  ]
+}

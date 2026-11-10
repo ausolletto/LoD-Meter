@@ -1,0 +1,127 @@
+{
+  "updatedAt": "2026-11-10T00:35:57.309Z",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "commands": [
+    {
+      "command": "npm test",
+      "exitCode": 0,
+      "tests": 39,
+      "passed": 39,
+      "failed": 0,
+      "output": "research/tests-followup.tap"
+    },
+    {
+      "command": "node desktop-check.mjs",
+      "exitCode": 0
+    },
+    {
+      "command": "node research/validate-native-bytes.mjs",
+      "exitCode": 0,
+      "methods": 549,
+      "instructions": 59887,
+      "diskMemoryMismatches": 0
+    }
+  ],
+  "findings": {
+    "total": 54,
+    "statuses": {
+      "confirmed": 37,
+      "inferred": 6,
+      "unverified": 11
+    }
+  },
+  "nativeHelperFunctions": 7,
+  "nativeHelperNumericCases": 31,
+  "loadedSkillRows": 996,
+  "loadedPackagedFieldMismatches": 0,
+  "wikiPackagedDifferingRows": 10,
+  "observationalCombatCapturePerformed": true,
+  "controlledEquipmentExperimentPerformed": false,
+  "scalarValidation": {
+    "source": "research/combat-probe-2026-11-10T00-13-01-775Z.ndjson",
+    "scope": "All predeclared Fire/Lightning/Poison snapshots; effective upstream stats and modifier percentages only; finalDamage held out. Not hit attribution or full DPS validation.",
+    "groups": {
+      "毒": {
+        "count": 59,
+        "matched": 59,
+        "maxRelativeError": 8.752313272040411e-8
+      },
+      "火": {
+        "count": 149,
+        "matched": 149,
+        "maxRelativeError": 1.1096318942952884e-7
+      },
+      "雷": {
+        "count": 1107,
+        "matched": 1107,
+        "maxRelativeError": 2.01590396537148e-7
+      }
+    },
+    "rejectedUnresolvedElements": {
+      "物理": 1225,
+      "冰": 1105
+    }
+  },
+  "restorationDelivery": {
+    "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+    "events": 1223,
+    "actualRecoveryEvents": 854,
+    "zeroRecoveryEvents": 250,
+    "totals": {
+      "totalDamage": {
+        "http": 180264598.375,
+        "replay": 180264598.375
+      },
+      "hpRestored": {
+        "http": 0,
+        "replay": 0
+      },
+      "mpRestored": {
+        "http": 419664.0390625,
+        "replay": 419664.0390625
+      },
+      "lostEvents": {
+        "http": 0,
+        "replay": 0
+      }
+    },
+    "identical": true
+  },
+  "preparedHitComparison": {
+    "paired": 12103,
+    "matched": 9958,
+    "unmatched": 2145,
+    "scope": "conditional terminal model, not complete independent prediction"
+  },
+  "completeEquippedTeamAgreement": false,
+  "note": "Confirmed scopes are narrow. Positive HP recovery, zero-penetration/nonzero-independent live cases, delayed proc eligibility and unsupported element paths still need controlled trials.",
+  "artifactHashes": {
+    "mechanics.mjs": "3af976ecb346aad8d9fe1a4d9654a6affabe3e4c611a95af1583a71603d2742d",
+    "combat-mechanics.mjs": "7afcb34995e51703f57f5542051ebfcafd6734daefe0248ec8d934767f1004ac",
+    "mechanics-database.json": "6c8d653825867548963879fdf0258f74c19d39a5abc254ef3c958ec720a5699d",
+    "simulator.mjs": "ee0a3ec1633daa9cb31a354301f41de6f611a23863e37486e58f321332e188eb",
+    "live-agent.js": "df2fb235221a5d7ac416a5374f5ba71e15aca37ec0e31743d8cb303043050af8",
+    "recovery-hooks.js": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+    "capture.mjs": "9f400314ba63591cab36759dfc3b44079a3686646fccf50758d79bdcb14fc620",
+    "research/config-tables.json": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/native-byte-validation.json": "b8015aecfe4dc927730ceca3f9c8e62faafefd0d9c02f654ceec2dcb78322b87",
+    "research/loaded-skill-config.json": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c",
+    "research/native-math-samples.json": "1dcf69d8ec902fd76f3e72d5dd9d5c463f46ae771412e75cbcd49a03ca80c7e5",
+    "samples/live-scalar-fixtures.json": "1fd5ce93d68c0eb9a0094c5f6fc0e456565fc70874e4fc99db6689427fca5c0c",
+    "samples/live-restoration-events.json": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845",
+    "research/scalar-validation.json": "deae9b1f17a2b8590443411a4f1248adee91e3a8a136ed3f0ccef4bebb0a588e",
+    "research/restoration-event-validation.json": "18885b0f543b0b1b47580aa114f492c5389c691e3e22dcd40b93a24af9f284b5",
+    "research/restoration-delivery-validation.json": "61c01633c6c00e73be618cab956999e7dba2e7eb66b1c33d849b1a6cd223cacb",
+    "research/production-capture-validation.json": "66a86153bf9e204be97e636dc20575c8121e50ac9bba92379d7bf8a9290b1fe2",
+    "research/commit-pair-validation.json": "a74e44962429b45c0d5f041cc65dfddfe9c42e8e204e7dbc45081bb31860bad5",
+    "MECHANICS_VERIFICATION.md": "77db5078cad8ac0e09efc6596df96ac838a6c3044ef04d5395e640dfd7c4bdcb",
+    "SIMULATOR.md": "e86848891cfd55491fe181f2f13723183f386e164d4977eaaaee4351c5dcaa92",
+    "tests/combat-mechanics.test.mjs": "d55cdf2f94de45a56de29f8adc454bdf1bfc10c03cfba5a38c581cf954af2e4c",
+    "tests/recovery-hooks.test.mjs": "86bf527e31ab688c4afc086d1ba4f32b52769cf3dfbc7922be2d3864e47dd9a9",
+    "tests/live-restoration.test.mjs": "345cc6eebea2f10a11185da5babcd9c35245f192ee751093d3c70d0d9b07cf44"
+  }
+}

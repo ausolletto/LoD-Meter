@@ -1,0 +1,13 @@
+import fs from 'node:fs';import {test} from 'node:test';import assert from 'node:assert/strict';import {castleIncomingDamageF32,castleAttackerFlags} from '../castle-mechanics.mjs';import {loadMechanics,calculateVerified} from '../mechanics.mjs';
+const read=p=>JSON.parse(fs.readFileSync(new URL('../research/'+p,import.meta.url)));
+test('HR01 transcription matches all controlled native calls and observed mitigation results exactly',()=>{let count=0;for(const file of ['hr01-live-tests.json','hr01-live-tests-v2.json']){const x=read(file);assert.deepEqual(x.errors,[]);for(const c of x.controlled.cases){assert.equal(castleIncomingDamageF32(c.raw,...c.points,c.elite,c.ranged),c.result);count++;}for(const r of x.observed.rows.filter(r=>r.kind==='mitigation')){assert.equal(castleIncomingDamageF32(r.values[0],...r.total.slice(4,8),r.elite,r.ranged),r.values[1]);count++;}}assert.equal(count,42);});
+test('native contributor addition retains binary32 order in every CastleBonus field',()=>{const x=read('hr01-live-tests-v2.json');for(const c of x.controlled.aggregation){assert.equal(c.result.length,12);for(const value of c.result)assert.equal(value,Math.fround(Math.fround(c.left)+Math.fround(c.right)));}});
+test('elite predicate includes parent enhancement fallback and rejects missing observed state',()=>{const db=loadMechanics(),run=x=>calculateVerified(db,'mitigation.elite-predicate',[x],db.build.hashes).value;
+ assert.deepEqual(run({enemyValid:true,monsterRare:3,isRanged:true}),{isEliteOrBoss:true,isRanged:true});
+ assert.deepEqual(run({enemyValid:true,monsterRare:1,isRanged:true,enhancementPresent:true,isEnhanced:true}),{isEliteOrBoss:true,isRanged:true});
+ assert.equal(run({enemyValid:true,monsterRare:1,isRanged:false,enhancementPresent:false}).isEliteOrBoss,false);
+ assert.deepEqual(castleAttackerFlags({enemyValid:false}),{isEliteOrBoss:false,isRanged:false});
+ assert.throws(()=>run({enemyValid:true,monsterRare:1,isRanged:false}),/enhancement/);
+ assert.deepEqual(read('hr01-live-validation.json').predicateByteMismatches,[]);
+ assert.equal(read('hr01-live-tests-v2.json').controlled.componentMethod,'GetComponentInParent');
+});

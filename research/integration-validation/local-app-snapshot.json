@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "scope": "Existing implementation copied for isolated compatibility validation; no live instrumentation or shared writes.",
+  "files": [
+    {
+      "file": "attribution-hooks.js",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d",
+      "previousGitBlob": "cb6d33d8fa33673ef8ac33fe5a25ebef7795b62c",
+      "previousSha256": "7e493d7d55068f4dc75c18993c39049a592c53778e3d58f4c297d545a3e3f8c8"
+    },
+    {
+      "file": "castle-mechanics.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "cda7b628439d3e3531c8cb91e4bc2044b115830ba410cc7f50bb6b8c620c2fba",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "combat-mechanics.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "7afcb34995e51703f57f5542051ebfcafd6734daefe0248ec8d934767f1004ac",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "engine-base.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "2b207a05d34a8608e5662e324492f706c6894d0a505ad183c8bf586f74f53355",
+      "previousGitBlob": "943ac1e96186454f97ae84e8659668b94a169111",
+      "previousSha256": "afc82c920c1fe75876b55087ed882b329a22ee3137214a6fe4ab822fc50fa5dd"
+    },
+    {
+      "file": "index.html",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "4225c85b5a4b61d819af7ca7740419d07e62424d05982277f9008c7e727014fa",
+      "previousGitBlob": "cc1cecf6fb30a616eddca5b6724e5d67695df7e0",
+      "previousSha256": "255b70ccd78105191d6b0ab263ee47099081818ebc9aab5eabda3dbf4beb65cd"
+    },
+    {
+      "file": "live-agent.js",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+      "previousGitBlob": "19ee74d757104f636081654f8341c25ded7aa069",
+      "previousSha256": "df2fb235221a5d7ac416a5374f5ba71e15aca37ec0e31743d8cb303043050af8"
+    },
+    {
+      "file": "mechanics.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "397ccfd41dd22a64020f14f1aca568b45c5367ed001d255ab1e41987501abe84",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "meter.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "4493c8e74ed91d9fb9adb029a23d381d3a888b2503a962b1fe4391b131ca03e0",
+      "previousGitBlob": "506d924a1685034f3e41090f83a5caca4159cf45",
+      "previousSha256": "31b047d79d6c7c7022671a9efdef0ced3403d6bc34dadf226bbccfc86b3c1d49"
+    },
+    {
+      "file": "simulator.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "ee0a3ec1633daa9cb31a354301f41de6f611a23863e37486e58f321332e188eb",
+      "previousGitBlob": "44c30df80ad0cb05bedb51edef36be34be33285d",
+      "previousSha256": "52c2c1e1764451640e58e7eed06b116f887e4068ab7586f112d1078f46d04b6b"
+    },
+    {
+      "file": "tests/attribution.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "3eb5458f0097fab9f524d67aaf9ae334c2f8ba4756c2aef6b262e632464dcc37",
+      "previousGitBlob": "91679bc15d59c51ad11a3b77584a995ec85bccdc",
+      "previousSha256": "ed9c92d34a3896ea3f41c68b00a4e38070cb0e1ac9129c88d33b14b9526b58c8"
+    },
+    {
+      "file": "tests/castle-hr01-live.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "aaa86534764e2d4d226314b52000588f77a96b30e9058b45a1b3d1e5824516d4",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/castle-hr01-manual.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "7d2e8e174f831d96ab4eb48538fb7d4f47001c86789c66ed8ff966f291f2a45c",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/castle-hr01.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "72d129af7370df75acf1e3e83011974e0b88d8e09d76afba5813026f1f77dc22",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/combat-mechanics.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "d55cdf2f94de45a56de29f8adc454bdf1bfc10c03cfba5a38c581cf954af2e4c",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/live-restoration.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "345cc6eebea2f10a11185da5babcd9c35245f192ee751093d3c70d0d9b07cf44",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/mechanic-damage.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "1a353c4098601caf3e6d0d8593871583563c3eabcfcd14a113835004690b2f4c",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/mechanics.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "8a2f4aff846930835578e32b78115354eeacafbd823d81f31b7658e90c5e098d",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/poison-credit.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "eb92533a16d054381002d8146edb6efe37043c0dbe2489d1006c1432794e8f6b",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "tests/poison-reconciliation.test.mjs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "1e351d2bf43f022d5533f635de719a20e30638a150c0fc20c034801f3204f171",
+      "previousGitBlob": null,
+      "previousSha256": null
+    },
+    {
+      "file": "Desktop/build-desktop.ps1",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "263785d3cdd64d05c187b7e10e68d6566269128759442c5f0234678f4e13189b",
+      "previousGitBlob": "5ed472ee013fe128770413ea2876c27070faf6d6",
+      "previousSha256": "0723f6736745c59954db4f3b37ace54af4c6e04fbf2bd2b498b6af73a55077c8"
+    },
+    {
+      "file": "Desktop/LoDMeter.cs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "6b6592eba288eef1ecd8f66afece7d83437aa22d065138eedd3a8ca02f085c03",
+      "previousGitBlob": "b971ef3e79e8b5372fae9aecc606e36df42355e3",
+      "previousSha256": "67cd8bd69d18a6536ee641f69cf223354db9178c89fb16edcab33fd33656cf67"
+    },
+    {
+      "file": "Desktop/PortableRuntime.cs",
+      "source": "existing shared project; read-only snapshot",
+      "sourceSha256": "4f9e7f3d378373090d2768ce0003610bc3d82c985dc3f0e00b072009f7cff495",
+      "previousGitBlob": "d3c24b9cba94b7c4941a9361782082d4becc281b",
+      "previousSha256": "2862fa93e6b6a1bc64c39c8203b5bcfc0fafede52604606aa30e1785588ab7a4"
+    },
+    {
+      "file": "runtime-catalog.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "45b0605bc549811445913a42e992954c949821d2922df04922951611b63fa4ee",
+      "previousSha256": "216acd3f92058268752ed38116d2f21504932929b3e18691740faf78e24af038"
+    },
+    {
+      "file": "samples/captain-ownership-verified.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "9c563e62dbbd3d241793d009fecbda1dec33bffdab72e34cba81e7f87b341403",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/live-mechanics-pairs.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "4cd3a989ae71c9630f93768559ea2bc7f7844ed40d374a73e881847f516e7077",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/live-mechanics-snapshots.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "9f0685b870acede73db37e75a22c0f602e56275d8b70c11dc060a99e429b7739",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/live-restoration-events.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "7fb77e6ec80ff7c228bf34aa891ef316621228102b97dbc4df32419b25db5845",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/live-scalar-fixtures.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "1fd5ce93d68c0eb9a0094c5f6fc0e456565fc70874e4fc99db6689427fca5c0c",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/mechanic-buckets-verified.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "1911bb088de8e59d69edb58a167863b02b7edc2012badcdf83baf4d2a1e69ee0",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-credits-verified.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "9f7863b97a230ee7342b534508bd1bec168428cd926e8c3a43eead84bda3c027",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-denominator-correction-verified.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "92290397d860fcfa6da08417d4393cfec7db5ed780184976e8ae893af2777704",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-native-denominator.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "2cf8ce54453dce3505e63a7aba568df437de913ec8c908371c0349b67b7e3c4e",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-reconciliation-classification.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "3468fb9b8ffc67aa8f37d459d7dd148900c17fe82fb1b4a7d53a9ad0ae3203fc",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-reconciliation-limit.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "480b282b001feb5a8c3a7596c6ae6ff3950727e060356bf71e3970057763220c",
+      "previousSha256": null
+    },
+    {
+      "file": "samples/poison-residual-ownerless.ndjson",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "fab112e26b0fd8a8f2e649e53160ef4a25fc4f1f3e6eb48d5475bc845cfdc57e",
+      "previousSha256": null
+    },
+    {
+      "file": "research/hr01-before/mechanics-database.json",
+      "source": "existing project, bounded fixture/catalog dependency; read-only snapshot",
+      "sourceSha256": "6c8d653825867548963879fdf0258f74c19d39a5abc254ef3c958ec720a5699d",
+      "previousSha256": null
+    }
+  ],
+  "supersededBy": "Authoritative codex/dps-meter-0.6.1 at 83fcc200996a5b0c37968c25c02e1ec907b3cee4; shipping application files and tests restored from remote. Initial snapshot retained as provenance only."
+}

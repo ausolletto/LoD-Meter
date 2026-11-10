@@ -1,0 +1,21 @@
+{
+  "file": "research/attribution-validation-1794271355342.ndjson",
+  "damageEvents": 34874,
+  "totalDamage": 49906315490.55859,
+  "oldUnknownDamage": 1249955083.875,
+  "newUnknownDamage": 604623173.75,
+  "recoveredDamage": 645331910.125,
+  "recoveredEvents": 97,
+  "recoveredOwners": [
+    "2002"
+  ],
+  "changedKnownOwners": 0,
+  "droppedEvents": [],
+  "basis": [
+    "SkillGroup_TurretLaunch.ApplySkillDamageWithElementTint owner argument → StatOwnerHeroId"
+  ],
+  "remainingUnknownSources": [
+    "100007/毒",
+    "unknown/unknown"
+  ]
+}

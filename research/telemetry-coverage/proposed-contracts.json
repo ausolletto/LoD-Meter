@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "scope": "Research coordination only. These are proposed field names, not existing telemetry and not instructions to install hooks during reserved investigations.",
+  "contracts": [
+    {
+      "id": "trial-context",
+      "status": "proposed-not-installed",
+      "fields": [
+        "recordingId",
+        "trialId",
+        "actionId",
+        "actorId",
+        "runtimeClass",
+        "loadoutRevision",
+        "phase",
+        "gameTime",
+        "monotonicTime"
+      ],
+      "purpose": "Bind operator action, actual roster and loadout to observed events without treating saved candidates as current runtime."
+    },
+    {
+      "id": "causal-attack-context",
+      "status": "proposed-not-installed",
+      "fields": [
+        "rootAttackId",
+        "attackId",
+        "parentAttackId",
+        "scheduledChildId",
+        "projectileId",
+        "volleyId",
+        "sameVolley",
+        "hitId",
+        "targetLifeId",
+        "skillGroupId"
+      ],
+      "purpose": "Separate synchronous scopes from actual delayed scheduling and shared-volley inheritance."
+    },
+    {
+      "id": "resource-transaction",
+      "status": "proposed-not-installed",
+      "fields": [
+        "resourceEventId",
+        "triggerHitId",
+        "resource",
+        "before",
+        "after",
+        "maximum",
+        "requested",
+        "actualDelta",
+        "sourceActorKey",
+        "equipmentUid",
+        "attributeId",
+        "flatPiece",
+        "percentPiece",
+        "spendReason"
+      ],
+      "purpose": "Separate actual cap-limited restoration, per-item request calculation, passive regen and costs."
+    },
+    {
+      "id": "eligibility-and-outcome",
+      "status": "proposed-not-installed",
+      "fields": [
+        "checkId",
+        "effectGroupId",
+        "eligible",
+        "guardResults",
+        "rngOutcome",
+        "activationId",
+        "scheduledChildId",
+        "outcome",
+        "skipReason"
+      ],
+      "purpose": "Do not conflate runtime checks, eligible trials, successful scheduling, control application and damage-producing calls."
+    },
+    {
+      "id": "state-change",
+      "status": "proposed-not-installed",
+      "fields": [
+        "eventId",
+        "actorOrReceiverId",
+        "stateKind",
+        "numericConfigId",
+        "before",
+        "after",
+        "sourceOwnerId",
+        "expiry",
+        "reason"
+      ],
+      "purpose": "Represent status, cooldown, aura and summon state changes rather than infer from damage amounts."
+    },
+    {
+      "id": "reward-causality",
+      "status": "proposed-not-installed",
+      "fields": [
+        "awardId",
+        "itemId",
+        "amount",
+        "reason",
+        "causeDeathId",
+        "causeHitId",
+        "targetLifeId",
+        "monsterConfigId",
+        "dungeonId",
+        "resourceBefore",
+        "resourceAfter"
+      ],
+      "purpose": "Separate actual reward mutation from spending, deaths, display effects and victory."
+    }
+  ]
+}

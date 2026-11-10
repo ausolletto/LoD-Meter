@@ -1,0 +1,143 @@
+{
+  "scope": "Prepared handoff questions; no new live tests, hooks or native interpretation performed.",
+  "items": [
+    {
+      "id": "HR02-A",
+      "question": "Which actual target-stage branch produces the near-double residuals?",
+      "scope": "Descriptive ratio bucket only; no multiplier is adopted.",
+      "cases": [
+        {
+          "group": {
+            "source": "unknown",
+            "element": "冰",
+            "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+            "preparedElement": "冰"
+          },
+          "mismatches": 681,
+          "nearDouble": 680,
+          "example": "1794270232302:582"
+        },
+        {
+          "group": {
+            "source": "unknown",
+            "element": "火",
+            "callerScope": "CombatDamagePipeline.Commit",
+            "preparedElement": "火"
+          },
+          "mismatches": 481,
+          "nearDouble": 479,
+          "example": "1794270232302:20804"
+        },
+        {
+          "group": {
+            "source": "normal",
+            "element": "雷",
+            "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+            "preparedElement": null
+          },
+          "mismatches": 209,
+          "nearDouble": 33,
+          "example": "1794270232302:1148"
+        },
+        {
+          "group": {
+            "source": "normal",
+            "element": "冰",
+            "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+            "preparedElement": null
+          },
+          "mismatches": 178,
+          "nearDouble": 171,
+          "example": "1794270232302:154"
+        },
+        {
+          "group": {
+            "source": "normal",
+            "element": "毒",
+            "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+            "preparedElement": null
+          },
+          "mismatches": 102,
+          "nearDouble": 102,
+          "example": "1794270232302:15334"
+        },
+        {
+          "group": {
+            "source": "direct",
+            "element": "冰",
+            "callerScope": "unobserved",
+            "preparedElement": "冰"
+          },
+          "mismatches": 38,
+          "nearDouble": 38,
+          "example": "1794270232302:2921"
+        },
+        {
+          "group": {
+            "source": "normal",
+            "element": "物理",
+            "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+            "preparedElement": null
+          },
+          "mismatches": 27,
+          "nearDouble": 25,
+          "example": "1794270232302:8951"
+        }
+      ],
+      "neededSignals": [
+        "unique terminal hit ID",
+        "native requested incoming amount before/after each target stage",
+        "Death Gaze/mark identity and branch result",
+        "actual frozen and vulnerability stages under the same call",
+        "HP before/after and nested child IDs"
+      ],
+      "acceptance": "Predict held-out actual damage for all retained cases using verified branch inputs; never multiply by an empirically fitted ratio."
+    },
+    {
+      "id": "HR02-B",
+      "question": "Why does recorded normal/Fire differ in429 of433 paired calls?",
+      "scope": "Recorded source/element labels may be inherited; prepared.element is null in this group.",
+      "neededSignals": [
+        "actual source label/element argument at Commit and terminal API",
+        "formula/crit flags and prepared layout validation for the same build",
+        "direct native callsite RVA",
+        "parent normal attack context and child context boundaries"
+      ],
+      "acceptance": "Resolve source/context and stage inputs from native paths or controlled observations. Keep ambiguous labels unknown."
+    },
+    {
+      "id": "HR02-C",
+      "question": "Which uninstrumented caller frames explain nested-Commit and unobserved-scope cases?",
+      "scope": "Nearest hooked ancestor is not the immediate caller.",
+      "neededSignals": [
+        "Commit return-address RVA",
+        "complete per-hit parent/child identity",
+        "actual source HeroUnit and owner context"
+      ],
+      "acceptance": "Replace scope-only caller labels with observed native caller information; do not infer it from a compute snapshot return address."
+    },
+    {
+      "id": "HR02-D",
+      "question": "How should1865 unpaired positive damage events be covered?",
+      "scope": "These are recorded HP-loss events, not missing capture events by definition.",
+      "neededSignals": [
+        "same terminal source API hooks",
+        "positive HP-loss event identity",
+        "owner/source context and pipeline route"
+      ],
+      "acceptance": "Either establish valid pipeline pairs or explicitly document another damage route; preserve unknown ownership."
+    },
+    {
+      "id": "HR02-E",
+      "question": "Do apparent pair-consistency checks exclude all semantic mismatches?",
+      "scope": "All recorded pairs have one hit-input/damage per key, ordered chronology, same thread and same enemy lifetime; this does not prove complete formula capture.",
+      "neededSignals": [
+        "native hit ID",
+        "prepared field ABI and overload signatures",
+        "reentrant context transitions",
+        "terminal requested amount and actual delta"
+      ],
+      "acceptance": "Show each recorded input belongs to the same native terminal operation. Basic key uniqueness alone is insufficient."
+    }
+  ]
+}

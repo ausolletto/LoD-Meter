@@ -1,0 +1,37 @@
+[
+  {
+    "Rarity": 1,
+    "DropGroupID1": 3101,
+    "DropGroupID2": 3102,
+    "DropGroupID3": 3103,
+    "DropGroupIDRest": 3104
+  },
+  {
+    "Rarity": 2,
+    "DropGroupID1": 3201,
+    "DropGroupID2": 3202,
+    "DropGroupID3": 3203,
+    "DropGroupIDRest": 0
+  },
+  {
+    "Rarity": 3,
+    "DropGroupID1": 3301,
+    "DropGroupID2": 3302,
+    "DropGroupID3": 3303,
+    "DropGroupIDRest": 0
+  },
+  {
+    "Rarity": 4,
+    "DropGroupID1": 3401,
+    "DropGroupID2": 3402,
+    "DropGroupID3": 3403,
+    "DropGroupIDRest": 0
+  },
+  {
+    "Rarity": 5,
+    "DropGroupID1": 3501,
+    "DropGroupID2": 3502,
+    "DropGroupID3": 3503,
+    "DropGroupIDRest": 0
+  }
+]

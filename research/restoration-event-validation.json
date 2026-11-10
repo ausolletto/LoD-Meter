@@ -1,0 +1,338 @@
+{
+  "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "scope": "Observational active battle, unchanged equipment; callback counts are checks, not successful activations. Resource recovery is actual terminal delta, not a predicted proc count.",
+  "calls": {
+    "HeroStatSystem.ApplyNormalAttackDamageFromProjectile": 3320,
+    "WeaponSkillSpecialRuntime.TryOnNormalAttackResolved": 3316,
+    "HeroEquipStatResolver.RestoreCastleOnCriticalHit": 2502,
+    "WeaponSkillSpecialRuntime.TryOnNormalAttackFired": 1198,
+    "WeaponSkillSpecialRuntime.BeginWeaponAttack": 1198,
+    "WeaponSkillSpecialRuntime.TryProcAutoCore": 1198,
+    "WeaponSkillSpecialRuntime.TryProcRapidFire": 1198
+  },
+  "attackStateSamples": 10077,
+  "restoreStates": 833,
+  "restoreStatesObservedWithMultipleAttackObjects": 0,
+  "recoveries": [
+    {
+      "key": [
+        "mp",
+        "u:1024",
+        "装备_20000445_Name",
+        [
+          "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+        ]
+      ],
+      "count": 39,
+      "positive": 31,
+      "zero": 8,
+      "total": 55818.515625
+    },
+    {
+      "key": [
+        "mp",
+        "s:castleRegen",
+        "自带回蓝",
+        []
+      ],
+      "count": 264,
+      "positive": 264,
+      "zero": 0,
+      "total": 307743.6640625
+    },
+    {
+      "key": [
+        "mp",
+        "u:1006",
+        "装备_20000445_Name",
+        [
+          "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+        ]
+      ],
+      "count": 35,
+      "positive": 28,
+      "zero": 7,
+      "total": 50416.703125
+    },
+    {
+      "key": [
+        "hp",
+        "u:1007",
+        "装备_20000412_Name",
+        [
+          "HeroEquipStatResolver.RestoreCastleOnCriticalHit"
+        ]
+      ],
+      "count": 31,
+      "positive": 0,
+      "zero": 31,
+      "total": 0
+    },
+    {
+      "key": [
+        "mp",
+        "u:6002",
+        "装备_20000442_Name",
+        [
+          "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+        ]
+      ],
+      "count": 433,
+      "positive": 281,
+      "zero": 152,
+      "total": 5685.15625
+    },
+    {
+      "key": [
+        "hp",
+        "u:1031",
+        "装备_20000441_Name",
+        [
+          "HeroEquipStatResolver.RestoreCastleOnCriticalHit"
+        ]
+      ],
+      "count": 45,
+      "positive": 0,
+      "zero": 45,
+      "total": 0
+    },
+    {
+      "key": [
+        "hp",
+        "s:shatterGuard",
+        "天赋",
+        []
+      ],
+      "count": 7,
+      "positive": 0,
+      "zero": 7,
+      "total": 0
+    }
+  ],
+  "examples": [
+    {
+      "id": "1794270232302:170",
+      "t": 1167535.015,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 1800.6015625,
+      "actual": true,
+      "ownerId": "1024",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1024",
+      "sourceNote": "装备_20000445_Name",
+      "sourceDisplayName": "1024",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-37",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:396",
+      "t": 1167535.015,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 1800.6015625,
+      "actual": true,
+      "ownerId": "1024",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1024",
+      "sourceNote": "装备_20000445_Name",
+      "sourceDisplayName": "1024",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-101",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:1073",
+      "t": 1167535.062,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 12005,
+      "actual": true,
+      "ownerId": null,
+      "ownerBasis": null,
+      "sourceActorKey": "s:castleRegen",
+      "sourceNote": "自带回蓝",
+      "sourceDisplayName": "城堡",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": null,
+      "ancestry": []
+    },
+    {
+      "id": "1794270232302:1537",
+      "t": 1167535.093,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 1800.6015625,
+      "actual": true,
+      "ownerId": "1006",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1006",
+      "sourceNote": "装备_20000445_Name",
+      "sourceDisplayName": "1006",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-416",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:1549",
+      "t": 1167535.093,
+      "kind": "recovery",
+      "resource": "hp",
+      "amount": 0,
+      "actual": true,
+      "ownerId": "1007",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1007",
+      "sourceNote": "装备_20000412_Name",
+      "sourceDisplayName": "1007",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-421",
+      "ancestry": [
+        "HeroEquipStatResolver.RestoreCastleOnCriticalHit"
+      ]
+    },
+    {
+      "id": "1794270232302:1566",
+      "t": 1167535.093,
+      "kind": "recovery",
+      "resource": "hp",
+      "amount": 0,
+      "actual": true,
+      "ownerId": "1007",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1007",
+      "sourceNote": "装备_20000412_Name",
+      "sourceDisplayName": "1007",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-425",
+      "ancestry": [
+        "HeroEquipStatResolver.RestoreCastleOnCriticalHit"
+      ]
+    },
+    {
+      "id": "1794270232302:1642",
+      "t": 1167535.109,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 1800.6015625,
+      "actual": true,
+      "ownerId": "1006",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1006",
+      "sourceNote": "装备_20000445_Name",
+      "sourceDisplayName": "1006",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-443",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:1805",
+      "t": 1167535.109,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 20.234375,
+      "actual": true,
+      "ownerId": "6002",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:6002",
+      "sourceNote": "装备_20000442_Name",
+      "sourceDisplayName": "6002",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-479",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:1846",
+      "t": 1167535.109,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 20.234375,
+      "actual": true,
+      "ownerId": "6002",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:6002",
+      "sourceNote": "装备_20000442_Name",
+      "sourceDisplayName": "6002",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-491",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:1883",
+      "t": 1167535.109,
+      "kind": "recovery",
+      "resource": "mp",
+      "amount": 20.234375,
+      "actual": true,
+      "ownerId": "6002",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:6002",
+      "sourceNote": "装备_20000442_Name",
+      "sourceDisplayName": "6002",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-501",
+      "ancestry": [
+        "HeroStatSystem.ApplyNormalAttackDamageFromProjectile"
+      ]
+    },
+    {
+      "id": "1794270232302:3156",
+      "t": 1167535.203,
+      "kind": "recovery",
+      "resource": "hp",
+      "amount": 0,
+      "actual": true,
+      "ownerId": "1031",
+      "ownerBasis": "CastleRestoreSource.ForHero: u: + HeroUnit.CachedHeroId",
+      "sourceActorKey": "u:1031",
+      "sourceNote": "装备_20000441_Name",
+      "sourceDisplayName": "1031",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": "trace-853",
+      "ancestry": [
+        "HeroEquipStatResolver.RestoreCastleOnCriticalHit"
+      ]
+    },
+    {
+      "id": "1794270232302:6695",
+      "t": 1167535.578,
+      "kind": "recovery",
+      "resource": "hp",
+      "amount": 0,
+      "actual": true,
+      "ownerId": null,
+      "ownerBasis": null,
+      "sourceActorKey": "s:shatterGuard",
+      "sourceNote": "天赋",
+      "sourceDisplayName": "碎冰御敌",
+      "basis": "terminal Castle resource delta; nested same-resource deltas excluded",
+      "threadId": 22492,
+      "researchTraceId": null,
+      "ancestry": []
+    }
+  ]
+}

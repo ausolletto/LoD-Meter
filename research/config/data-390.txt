@@ -1,0 +1,146 @@
+[
+  {
+    "TagName": "攻击力",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "暴击率",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "暴击伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "独立伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "攻击速度",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "精英增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "最终伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "元素伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "火属性伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "冰属性伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "雷属性伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "毒属性伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "物理伤害",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "召唤增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "剑职增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "弓职增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "锤职增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "杖职增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "全员增伤",
+    "TagClassification": "副属性-伤害"
+  },
+  {
+    "TagName": "生命值",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "伤害减免",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "远程减免",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "普攻回血",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "暴击回血",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "精英减免",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "近战减免",
+    "TagClassification": "副属性-防御"
+  },
+  {
+    "TagName": "冷却时间",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "普攻金币",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "击杀金币",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "普攻回蓝",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率眩晕",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率中毒",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率撕裂",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率寒冷",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率感电",
+    "TagClassification": "副属性-辅助"
+  },
+  {
+    "TagName": "概率燃烧",
+    "TagClassification": "副属性-辅助"
+  }
+]

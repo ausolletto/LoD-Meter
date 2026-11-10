@@ -1,0 +1,475 @@
+
+> lod-combat-meter@0.2.0 test
+> node --test
+
+TAP version 13
+# Subtest: native positive-only minimum preserves zero and negative values
+ok 1 - native positive-only minimum preserves zero and negative values
+  ---
+  duration_ms: 1.2851
+  type: 'test'
+  ...
+# Subtest: missing or incompatible branch inputs never silently become identity
+ok 2 - missing or incompatible branch inputs never silently become identity
+  ---
+  duration_ms: 0.4238
+  type: 'test'
+  ...
+# Subtest: Death Gaze and frozen are conditional and ordered around the positive clamp
+ok 3 - Death Gaze and frozen are conditional and ordered around the positive clamp
+  ---
+  duration_ms: 1.8285
+  type: 'test'
+  ...
+# Subtest: HP-write validation distinguishes float32 subtraction from real arithmetic
+ok 4 - HP-write validation distinguishes float32 subtraction from real arithmetic
+  ---
+  duration_ms: 0.4159
+  type: 'test'
+  ...
+# Subtest: all historical matches and failures retain uncertainty and provenance
+ok 5 - all historical matches and failures retain uncertainty and provenance
+  ---
+  duration_ms: 531.7482
+  type: 'test'
+  ...
+# Subtest: optional hooks match catalog signatures and synchronous scopes unwind
+ok 6 - optional hooks match catalog signatures and synchronous scopes unwind
+  ---
+  duration_ms: 6.0129
+  type: 'test'
+  ...
+# Subtest: missing optional methods leave the HP capture pipeline available
+ok 7 - missing optional methods leave the HP capture pipeline available
+  ---
+  duration_ms: 3.1438
+  type: 'test'
+  ...
+# Subtest: turret impacts use the explicit source argument and unwind nested scopes
+ok 8 - turret impacts use the explicit source argument and unwind nested scopes
+  ---
+  duration_ms: 3.6702
+  type: 'test'
+  ...
+# Subtest: periodic status ticks are labelled without assigning a representative owner
+ok 9 - periodic status ticks are labelled without assigning a representative owner
+  ---
+  duration_ms: 3.2809
+  type: 'test'
+  ...
+# Subtest: Absolute Zero execution scopes take only the explicit attacker
+ok 10 - Absolute Zero execution scopes take only the explicit attacker
+  ---
+  duration_ms: 3.0361
+  type: 'test'
+  ...
+# Subtest: captain damage resolves the current explicit ownerHero field, never captain identity
+ok 11 - captain damage resolves the current explicit ownerHero field, never captain identity
+  ---
+  duration_ms: 3.2932
+  type: 'test'
+  ...
+# Subtest: Lightning Barrier reflection is source-labelled without inventing a hero owner
+ok 12 - Lightning Barrier reflection is source-labelled without inventing a hero owner
+  ---
+  duration_ms: 2.8024
+  type: 'test'
+  ...
+# Subtest: captured captain ownership conserves damage and restores only explicit owner credits
+ok 13 - captured captain ownership conserves damage and restores only explicit owner credits
+  ---
+  duration_ms: 6.9797
+  type: 'test'
+  ...
+# Subtest: HR01 transcription matches all controlled native calls and observed mitigation results exactly
+ok 14 - HR01 transcription matches all controlled native calls and observed mitigation results exactly
+  ---
+  duration_ms: 43.5335
+  type: 'test'
+  ...
+# Subtest: native contributor addition retains binary32 order in every CastleBonus field
+ok 15 - native contributor addition retains binary32 order in every CastleBonus field
+  ---
+  duration_ms: 22.5291
+  type: 'test'
+  ...
+# Subtest: elite predicate includes parent enhancement fallback and rejects missing observed state
+ok 16 - elite predicate includes parent enhancement fallback and rejects missing observed state
+  ---
+  duration_ms: 40.5095
+  type: 'test'
+  ...
+# Subtest: Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+ok 17 - Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+  ---
+  duration_ms: 8.458
+  type: 'test'
+  ...
+# Subtest: temporary non-equipment HP contribution is kept separate from captain equipment restoration
+ok 18 - temporary non-equipment HP contribution is kept separate from captain equipment restoration
+  ---
+  duration_ms: 17.9893
+  type: 'test'
+  ...
+# Subtest: Castle binary32 path preserves category precedence and exposes floating-point saturation
+ok 19 - Castle binary32 path preserves category precedence and exposes floating-point saturation
+  ---
+  duration_ms: 2.3995
+  type: 'test'
+  ...
+# Subtest: Castle max-HP updates preserve damage ratio unless explicitly refilled
+ok 20 - Castle max-HP updates preserve damage ratio unless explicitly refilled
+  ---
+  duration_ms: 1.3932
+  type: 'test'
+  ...
+# Subtest: HR01 update preserves all unrelated findings and corrects Castle registration source
+ok 21 - HR01 update preserves all unrelated findings and corrects Castle registration source
+  ---
+  duration_ms: 11.5158
+  type: 'test'
+  ...
+# (node:16704) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: held-out native finalDamage agrees for every supported-element live snapshot
+ok 22 - held-out native finalDamage agrees for every supported-element live snapshot
+  ---
+  duration_ms: 11.7479
+  type: 'test'
+  ...
+# Subtest: scalar profile rejects unresolved elements and missing inputs
+ok 23 - scalar profile rejects unresolved elements and missing inputs
+  ---
+  duration_ms: 0.8427
+  type: 'test'
+  ...
+# Subtest: simulator consumes build-bound scalar profile and requires matching hashes
+ok 24 - simulator consumes build-bound scalar profile and requires matching hashes
+  ---
+  duration_ms: 18.3867
+  type: 'test'
+  ...
+# Subtest: native resistance branch transcription keeps independent percentage separate from defense
+ok 25 - native resistance branch transcription keeps independent percentage separate from defense
+  ---
+  duration_ms: 0.3372
+  type: 'test'
+  ...
+# Subtest: HP damage, attribution overlap, IDs, pooled deaths and proc counts
+ok 26 - HP damage, attribution overlap, IDs, pooled deaths and proc counts
+  ---
+  duration_ms: 7.5889
+  type: 'test'
+  ...
+# Subtest: unobserved crit and recovery stay null; genuine zero restoration becomes observable
+ok 27 - unobserved crit and recovery stay null; genuine zero restoration becomes observable
+  ---
+  duration_ms: 3.1189
+  type: 'test'
+  ...
+# Subtest: explicit pauses exclude idle time, duplicate controls are ignored
+ok 28 - explicit pauses exclude idle time, duplicate controls are ignored
+  ---
+  duration_ms: 0.762
+  type: 'test'
+  ...
+# Subtest: invalid events do not consume IDs or alter accounting
+ok 29 - invalid events do not consume IDs or alter accounting
+  ---
+  duration_ms: 0.6911
+  type: 'test'
+  ...
+# Subtest: reward rates and encounter dimensions require captured evidence
+ok 30 - reward rates and encounter dimensions require captured evidence
+  ---
+  duration_ms: 1.5236
+  type: 'test'
+  ...
+# Subtest: rolling kill shares retain uncredited denominator and expire by time
+ok 31 - rolling kill shares retain uncredited denominator and expire by time
+  ---
+  duration_ms: 0.8226
+  type: 'test'
+  ...
+# Subtest: observed Rift health samples support survival and depletion estimates
+ok 32 - observed Rift health samples support survival and depletion estimates
+  ---
+  duration_ms: 1.1343
+  type: 'test'
+  ...
+# Subtest: recorded live resource events preserve cap zeros, unit attribution and system regeneration
+ok 33 - recorded live resource events preserve cap zeros, unit attribution and system regeneration
+  ---
+  duration_ms: 27.1903
+  type: 'test'
+  ...
+# Subtest: mechanics are separate from heroes and unknown without changing damage or dedup
+ok 34 - mechanics are separate from heroes and unknown without changing damage or dedup
+  ---
+  duration_ms: 4.7514
+  type: 'test'
+  ...
+# Subtest: hero poison credit, verified mechanic credit and residual share one HP-loss event
+ok 35 - hero poison credit, verified mechanic credit and residual share one HP-loss event
+  ---
+  duration_ms: 0.8232
+  type: 'test'
+  ...
+# Subtest: unverified and excess mechanic credits fail before mutation
+ok 36 - unverified and excess mechanic credits fail before mutation
+  ---
+  duration_ms: 0.5853
+  type: 'test'
+  ...
+# Subtest: native share formula requires complete identity proof and exact HP/denominator agreement
+ok 37 - native share formula requires complete identity proof and exact HP/denominator agreement
+  ---
+  duration_ms: 2.5114
+  type: 'test'
+  ...
+# Subtest: only newly observed talent stacks qualify; weak identity cannot follow address reuse
+ok 38 - only newly observed talent stacks qualify; weak identity cannot follow address reuse
+  ---
+  duration_ms: 2.4412
+  type: 'test'
+  ...
+# Subtest: pre-existing or untrusted stacks remain unknown and handles release on stop
+ok 39 - pre-existing or untrusted stacks remain unknown and handles release on stop
+  ---
+  duration_ms: 1.4778
+  type: 'test'
+  ...
+# Subtest: transcriptions match numeric outputs from seven real native helpers
+ok 40 - transcriptions match numeric outputs from seven real native helpers
+  ---
+  duration_ms: 1.9386
+  type: 'test'
+  ...
+# Subtest: Castle category precedence and HP/MP order distinguish competing formulas
+ok 41 - Castle category precedence and HP/MP order distinguish competing formulas
+  ---
+  duration_ms: 0.3088
+  type: 'test'
+  ...
+# Subtest: calculator refuses unknown mechanics and mismatched builds
+ok 42 - calculator refuses unknown mechanics and mismatched builds
+  ---
+  duration_ms: 0.573
+  type: 'test'
+  ...
+# Subtest: every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+not ok 43 - every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+  ---
+  duration_ms: 7.2117
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\tests\\mechanics.test.mjs:9:1'
+  failureType: 'testCodeFailure'
+  error: 'e.instructionRange is not iterable'
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/tests/mechanics.test.mjs:9:661)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: all 996 loaded skill rows match serialized tables for independently captured fields
+ok 44 - all 996 loaded skill rows match serialized tables for independently captured fields
+  ---
+  duration_ms: 60.1906
+  type: 'test'
+  ...
+# Subtest: native instruction evidence matches installed image validation and contains DR constants
+ok 45 - native instruction evidence matches installed image validation and contains DR constants
+  ---
+  duration_ms: 1.1888
+  type: 'test'
+  ...
+# Subtest: gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+ok 46 - gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+  ---
+  duration_ms: 0.7007
+  type: 'test'
+  ...
+# Subtest: poison credits preserve explicit amounts and reject unsafe evidence
+ok 47 - poison credits preserve explicit amounts and reject unsafe evidence
+  ---
+  duration_ms: 4.2888
+  type: 'test'
+  ...
+# Subtest: shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+ok 48 - shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+  ---
+  duration_ms: 3.7341
+  type: 'test'
+  ...
+# Subtest: malformed allocations fail atomically without consuming event IDs
+ok 49 - malformed allocations fail atomically without consuming event IDs
+  ---
+  duration_ms: 0.7923
+  type: 'test'
+  ...
+# Subtest: native credit pairing waits until tick returns and preserves the measured event
+ok 50 - native credit pairing waits until tick returns and preserves the measured event
+  ---
+  duration_ms: 4.8361
+  type: 'test'
+  ...
+# Subtest: native byte mismatch disables optional credit handling
+ok 51 - native byte mismatch disables optional credit handling
+  ---
+  duration_ms: 2.5265
+  type: 'test'
+  ...
+# Subtest: multiple hits in a tick fail closed and retain all original damage
+ok 52 - multiple hits in a tick fail closed and retain all original damage
+  ---
+  duration_ms: 4.6784
+  type: 'test'
+  ...
+# Subtest: captured native poison credits conserve actual HP loss and retain uncovered damage
+ok 53 - captured native poison credits conserve actual HP loss and retain uncovered damage
+  ---
+  duration_ms: 3.5398
+  type: 'test'
+  ...
+# Subtest: stopping capture drains pending HP loss without fabricated ownership or duplication
+ok 54 - stopping capture drains pending HP loss without fabricated ownership or duplication
+  ---
+  duration_ms: 3.0365
+  type: 'test'
+  ...
+# Subtest: known owners and other damage inside a poison frame are not reassigned
+ok 55 - known owners and other damage inside a poison frame are not reassigned
+  ---
+  duration_ms: 2.5075
+  type: 'test'
+  ...
+# Subtest: real ownerless poison contributions remain residual instead of being assigned to credited heroes
+ok 56 - real ownerless poison contributions remain residual instead of being assigned to credited heroes
+  ---
+  duration_ms: 7.6899
+  type: 'test'
+  ...
+# Subtest: recording metadata updates without overwriting raw capture
+ok 57 - recording metadata updates without overwriting raw capture
+  ---
+  duration_ms: 13.8543
+  type: 'test'
+  ...
+# Subtest: terminal recovery measures capped deltas, preserves unit source, and records observed zero
+ok 58 - terminal recovery measures capped deltas, preserves unit source, and records observed zero
+  ---
+  duration_ms: 4.1887
+  type: 'test'
+  ...
+# Subtest: nested resource recovery subtracts child delta to prevent duplicate accounting
+ok 59 - nested resource recovery subtracts child delta to prevent duplicate accounting
+  ---
+  duration_ms: 4.5871
+  type: 'test'
+  ...
+# Subtest: unrecognized source remains unattributed; HP and MP frames are separate
+ok 60 - unrecognized source remains unattributed; HP and MP frames are separate
+  ---
+  duration_ms: 1.9489
+  type: 'test'
+  ...
+# Subtest: unknown source ABI fails closed without enabling recovery capability
+ok 61 - unknown source ABI fails closed without enabling recovery capability
+  ---
+  duration_ms: 1.3489
+  type: 'test'
+  ...
+# Subtest: reference-style damage rows conserve totals across sources and elements
+ok 62 - reference-style damage rows conserve totals across sources and elements
+  ---
+  duration_ms: 5.1306
+  type: 'test'
+  ...
+# Subtest: proc checks and damage calls never manufacture control landing percentages
+ok 63 - proc checks and damage calls never manufacture control landing percentages
+  ---
+  duration_ms: 2.3881
+  type: 'test'
+  ...
+# Subtest: verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+ok 64 - verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+  ---
+  duration_ms: 1.3947
+  type: 'test'
+  ...
+# Subtest: defense remains unavailable in older captures; latest valid observation wins
+ok 65 - defense remains unavailable in older captures; latest valid observation wins
+  ---
+  duration_ms: 0.7066
+  type: 'test'
+  ...
+# Subtest: optional defense sampler rejects absent bindings; combination uses two layers
+ok 66 - optional defense sampler rejects absent bindings; combination uses two layers
+  ---
+  duration_ms: 1.9123
+  type: 'test'
+  ...
+# Subtest: installed recovery capabilities do not manufacture zero without resource events
+ok 67 - installed recovery capabilities do not manufacture zero without resource events
+  ---
+  duration_ms: 1.0773
+  type: 'test'
+  ...
+# Subtest: CLI defaults preserve existing capture paths and viewer port
+ok 68 - CLI defaults preserve existing capture paths and viewer port
+  ---
+  duration_ms: 1.3826
+  type: 'test'
+  ...
+# Subtest: desktop capture separates writable data and selects an isolated endpoint
+ok 69 - desktop capture separates writable data and selects an isolated endpoint
+  ---
+  duration_ms: 0.7442
+  type: 'test'
+  ...
+# Subtest: versioned real-event excerpt preserves pinned totals and unavailable metrics
+ok 70 - versioned real-event excerpt preserves pinned totals and unavailable metrics
+  ---
+  duration_ms: 18.3238
+  type: 'test'
+  ...
+# Subtest: authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+ok 71 - authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+  ---
+  duration_ms: 328.6562
+  type: 'test'
+  ...
+# (node:1956) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite horizon expected crit damage agrees with independently constructed hits
+ok 72 - finite horizon expected crit damage agrees with independently constructed hits
+  ---
+  duration_ms: 13.0252
+  type: 'test'
+  ...
+# Subtest: missing effective stats or specialized skills do not produce invented zero predictions
+ok 73 - missing effective stats or specialized skills do not produce invented zero predictions
+  ---
+  duration_ms: 24.2693
+  type: 'test'
+  ...
+# Subtest: SQLite roster and equipment are loaded read-only without changing save bytes
+ok 74 - SQLite roster and equipment are loaded read-only without changing save bytes
+  ---
+  duration_ms: 327.4168
+  type: 'test'
+  ...
+1..74
+# tests 74
+# suites 0
+# pass 73
+# fail 1
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 966.5294

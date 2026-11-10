@@ -1,0 +1,28 @@
+{
+  "file": "research/unknown-pass5-1794276010032.ndjson",
+  "diagnosticTicks": 103,
+  "groups": {
+    "classified; rounding remainder": {
+      "ticks": 48,
+      "unknownDamage": 23.1055908203125
+    },
+    "computed shares exceed measured HP loss": {
+      "ticks": 38,
+      "unknownDamage": 20396694.6484375
+    },
+    "incomplete ownerless provenance": {
+      "ticks": 5,
+      "unknownDamage": 1542623.4921875
+    },
+    "incomplete ownerless provenance; computed shares exceed measured HP loss": {
+      "ticks": 3,
+      "unknownDamage": 550745.4609375
+    }
+  },
+  "numericExcess": {
+    "min": 0.0078125,
+    "max": 2.875,
+    "total": 13.462890625
+  },
+  "lossEvents": []
+}

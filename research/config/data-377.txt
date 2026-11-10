@@ -1,0 +1,32 @@
+[
+  {
+    "Rarity": 1,
+    "DropGroupID1": 1000,
+    "DropGroupID2": 0,
+    "DropGroupID3": 0
+  },
+  {
+    "Rarity": 2,
+    "DropGroupID1": 5000,
+    "DropGroupID2": 0,
+    "DropGroupID3": 0
+  },
+  {
+    "Rarity": 3,
+    "DropGroupID1": 10000,
+    "DropGroupID2": 31,
+    "DropGroupID3": 5
+  },
+  {
+    "Rarity": 4,
+    "DropGroupID1": 50000,
+    "DropGroupID2": 32,
+    "DropGroupID3": 5
+  },
+  {
+    "Rarity": 5,
+    "DropGroupID1": 100000,
+    "DropGroupID2": 33,
+    "DropGroupID3": 5
+  }
+]

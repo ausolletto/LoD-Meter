@@ -1,0 +1,128 @@
+
+> test:review
+> node --test review/counterexamples.test.mjs review/snapshot/tests/hr02-telemetry.test.mjs
+
+TAP version 13
+# Subtest: counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+ok 1 - counterexample: rejected readiness barrier still leaves core ready and later rows flagged ready
+  ---
+  duration_ms: 2.918
+  type: 'test'
+  ...
+# Subtest: counterexample: dispose stops at first throwing fake detach and loses retry tokens
+ok 2 - counterexample: dispose stops at first throwing fake detach and loses retry tokens
+  ---
+  duration_ms: 0.5614
+  type: 'test'
+  ...
+# Subtest: counterexample: failed install rollback also discards failed-detach tokens
+ok 3 - counterexample: failed install rollback also discards failed-detach tokens
+  ---
+  duration_ms: 0.2575
+  type: 'test'
+  ...
+# Subtest: counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+ok 4 - counterexample: per-field stage read failure taints hit but stage exit still says incomplete=false
+  ---
+  duration_ms: 0.7712
+  type: 'test'
+  ...
+# Subtest: import/factory/default activation are inert
+ok 5 - import/factory/default activation are inert
+  ---
+  duration_ms: 1.7258
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 6 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.4076
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 7 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.5235
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 8 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 1.0769
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 9 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 4.1911
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 10 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 0.8608
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 11 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 0.9845
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 12 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.5699
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 13 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 0.8476
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 14 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 1.5612
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 15 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 0.789
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 16 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.456
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 17 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.2681
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 18 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.4476
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 19 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.3913
+  type: 'test'
+  ...
+1..19
+# tests 19
+# suites 0
+# pass 19
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 116.6119

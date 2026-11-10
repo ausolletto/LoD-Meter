@@ -1,0 +1,8 @@
+{
+  paired: 12103,
+  matches: 9958,
+  failures: 2145,
+  unpaired: 1865,
+  optimizerEligible: 0,
+  sourceInputsUnchanged: true
+}

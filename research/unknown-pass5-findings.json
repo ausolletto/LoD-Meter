@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "scope": "remaining-unknown-poison-reconciliation-limits",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "findings": [
+    {
+      "id": "poison.remaining-unknown-partition",
+      "status": "Confirmed",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "trigger": "Previously unknown poison HP-loss hit with native credit snapshot",
+      "evidence": [
+        {
+          "file": "research/unknown-pass4-validation.json"
+        },
+        {
+          "file": "research/unknown-pass5-1794276010032.ndjson"
+        },
+        {
+          "file": "research/unknown-pass5-analysis.json"
+        }
+      ],
+      "statement": "The prior 22.75M residual was 29 unclassified partially credited poison hits plus 13.203125 units of classified-hit remainders. A fresh clean window separates numeric excess from incomplete provenance.",
+      "compatibility": "Pinned Windows x64 binary/metadata and unchanged native guards",
+      "knownConflicts": [
+        "Different windows cannot be treated as an exact decomposition of the same historical damage total."
+      ]
+    },
+    {
+      "id": "poison.oversubscribed-native-partition",
+      "status": "Confirmed",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "evidence": [
+        {
+          "file": "research/unknown-pass5-1794276010032.ndjson"
+        },
+        {
+          "file": "samples/poison-reconciliation-limit.ndjson"
+        },
+        {
+          "file": "research/attribution2-disassembly.json",
+          "rvas": [
+            "0xa10483",
+            "0xa10488"
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "function": "ApplyStackSourceBonusesCore",
+          "rvas": [
+            "0xa10c37",
+            "0xa10d25"
+          ]
+        }
+      ],
+      "statement": "In 38 ticks with otherwise verified source evidence, native-derived component plus preserved game hero credits exceeded measured HP loss; assigning the whole mechanic component would violate damage conservation.",
+      "trigger": "All ownership/provenance checks pass but known+computed mechanic > actual HP loss",
+      "knownConflicts": [
+        "Dropping or scaling a component to fit selects a reconciliation policy not supplied by the native events."
+      ]
+    },
+    {
+      "id": "poison.rounding-residual-owner",
+      "status": "Unverified",
+      "gameIds": [
+        146,
+        100007
+      ],
+      "statement": "The native evidence does not specify which source should absorb the component rounding difference.",
+      "compatibility": "Current captured game-credit and aggregate HP-loss events",
+      "evidence": [
+        {
+          "file": "samples/poison-reconciliation-limit.ndjson"
+        }
+      ],
+      "trigger": "Oversubscribed native component partition",
+      "knownConflicts": [
+        "A known source does not certify an exact amount after components exceed total HP loss.",
+        "No hero or mechanic credit was changed in this investigation."
+      ]
+    }
+  ],
+  "analysis": {
+    "file": "research/unknown-pass5-1794276010032.ndjson",
+    "diagnosticTicks": 103,
+    "groups": {
+      "classified; rounding remainder": {
+        "ticks": 48,
+        "unknownDamage": 23.1055908203125
+      },
+      "computed shares exceed measured HP loss": {
+        "ticks": 38,
+        "unknownDamage": 20396694.6484375
+      },
+      "incomplete ownerless provenance": {
+        "ticks": 5,
+        "unknownDamage": 1542623.4921875
+      },
+      "incomplete ownerless provenance; computed shares exceed measured HP loss": {
+        "ticks": 3,
+        "unknownDamage": 550745.4609375
+      }
+    },
+    "numericExcess": {
+      "min": 0.0078125,
+      "max": 2.875,
+      "total": 13.462890625
+    },
+    "lossEvents": []
+  },
+  "applicationLogicChanged": false,
+  "existingCapturesModified": false,
+  "gameSavesModified": false,
+  "git": {
+    "committed": false,
+    "reason": "No assigned branch/worktree; local research outputs only."
+  },
+  "validation": {
+    "focusedTests": {
+      "passed": 29,
+      "failed": 0,
+      "file": "research/unknown-pass5-focused-tests.txt"
+    },
+    "diagnosticLossEvents": 0,
+    "collectorSourceMatchesInstalledPackage": true,
+    "collectorSha256": "de5579890483ecc988a2c88822b66e76e07fb1f865bb103afbedb456212bd4ba"
+  }
+}

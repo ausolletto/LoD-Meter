@@ -1,0 +1,7 @@
+[
+  {
+    "id": "COW_STAGE_INITRATE",
+    "desc": "奶牛关的初始概率，以万分比记",
+    "param": "1"
+  }
+]

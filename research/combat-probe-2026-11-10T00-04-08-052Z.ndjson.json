@@ -1,0 +1,60 @@
+{
+  "file": "research/combat-probe-2026-11-10T00-04-08-052Z.ndjson",
+  "duration": 15,
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "hooks": {
+    "attached": 35,
+    "attributionHooks": {
+      "installed": [
+        "SummonTreasureDamageRuntime.ApplyHit",
+        "WeaponSkillLightningChainCombat.ApplyLightningDamage",
+        "ElementDebuffDamageRuntime.ApplyDamageAndNotify"
+      ],
+      "unavailable": []
+    },
+    "recoveryHooks": {
+      "installed": [
+        "CastleBase.Heal",
+        "CastleBase.RestoreMP"
+      ],
+      "unavailable": []
+    },
+    "mode": "HP loss and game lethal-attacker capture",
+    "limitations": [
+      "Kill Gold reward ownership is not verified",
+      "Delayed proc damage may remain unattributed to its originating proc",
+      "Proc checks are not proc activations",
+      "Recovery ownership is available only for numeric unit ActorKeys; other sources remain explicit"
+    ]
+  },
+  "before": {
+    "castle": {
+      "hp": 17080184,
+      "mp": 120809.671875,
+      "maxHp": 17080184,
+      "maxMp": 180060
+    },
+    "restoreGuardClass": "SummonTreasureDamageRuntime"
+  },
+  "after": {
+    "castle": {
+      "hp": 17080184,
+      "mp": 180060,
+      "maxHp": 17080184,
+      "maxMp": 180060
+    },
+    "restoreGuardClass": "SummonTreasureDamageRuntime"
+  },
+  "counts": {
+    "damage": 8380,
+    "capability": 23,
+    "proc": 3055,
+    "research": 28572,
+    "recovery": 542,
+    "death": 209
+  },
+  "errors": []
+}

@@ -1,0 +1,35 @@
+{
+  "createdAt": "2026-11-10T01:23:55.608Z",
+  "success": true,
+  "sourceFilesUnchanged": true,
+  "exactArchivedCounts": true,
+  "archivedFailureExamplesReproduced": true,
+  "uniquePairIds": true,
+  "partitionsConserveCounts": true,
+  "rawEventLineLocatorsResolve": true,
+  "allJsonParses": [
+    "archive-notes.json",
+    "examples.json",
+    "groups.json",
+    "native-context.json",
+    "next-analysis.json",
+    "summary.json"
+  ],
+  "totals": {
+    "damageEvents": 13968,
+    "paired": 12103,
+    "matched": 9958,
+    "mismatched": 2145,
+    "unpaired": 1865,
+    "lossEvents": 0,
+    "ambiguousRepeatedKey": 0,
+    "enemyLifetimeMismatches": 0,
+    "threadMismatches": 0,
+    "chronologyFailures": 0,
+    "unknownImmediateCallerReturnRva": 12103,
+    "nearestCallerScopeUnobserved": 425,
+    "pairedActualDamage": 14334656967.859375,
+    "allActualDamage": 18719036109.685547
+  },
+  "scope": "Offline provenance/reconciliation checks, not new mechanic verification. No HR01-specific file/capture access or live game attachment."
+}

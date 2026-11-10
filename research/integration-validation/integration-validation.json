@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Offline JSON, evidence-file joins, matching binary identity and exact archived instruction bytes. No new gameplay claim.",
+  "applicationBaseline": {
+    "branch": "codex/dps-meter-0.6.1",
+    "commit": "83fcc200996a5b0c37968c25c02e1ec907b3cee4",
+    "exactUnchangedBlobs": 82,
+    "intentionalMetadataOverlaps": [
+      ".gitattributes",
+      ".gitignore",
+      "README.md",
+      "package.json"
+    ]
+  },
+  "jsonFilesParsed": 230,
+  "nativeFunctions": 549,
+  "nativeInstructions": 59887,
+  "nativeBytesCompared": 265340,
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "mechanicFindings": 63,
+  "synergyFindings": 43,
+  "hr02ConditionalRules": 7,
+  "registryEntries": 113,
+  "optimizerEligible": 0,
+  "evidenceMetadataVariants": [
+    {
+      "id": "castle.live-solar-eligibility",
+      "scope": "Evidence metadata differs, substantive claim agrees; both source documents retained."
+    }
+  ],
+  "liveExperiments": 0,
+  "hooksInstalled": 0
+}

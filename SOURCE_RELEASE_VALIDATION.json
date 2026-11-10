@@ -1,0 +1,20 @@
+{
+  "version": "0.6.1",
+  "applicationTests": {
+    "passed": 59,
+    "failed": 0,
+    "command": "npm test"
+  },
+  "windowsSourcePackage": {
+    "built": true,
+    "selfTestPassed": true,
+    "bundledNode": "v22.21.0",
+    "systemNodeRequired": false,
+    "gameAttached": false,
+    "realReplayDamage": 211815796,
+    "realReplayUnitRows": 11
+  },
+  "sourceOrigin": "Tested 0.6.1 portable release runtime and matching desktop source; package metadata and test runner updated for source checkout.",
+  "includedFixtures": "Synthetic new cases only; previously published baseline replay excerpt inherited unchanged",
+  "researchBranchUntouched": true
+}

@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "counts": {
+    "tests": 38,
+    "requirementRows": 298,
+    "uniqueRequirements": 30,
+    "signalAtoms": 47,
+    "findings": 13,
+    "nativeEntryReferences": 14,
+    "samples": 5
+  },
+  "changedInputs": [],
+  "areas": {
+    "Castle defense": 10,
+    "HP/MP restoration": 16,
+    "Orange/support interactions": 9,
+    "Rift farming": 3
+  }
+}

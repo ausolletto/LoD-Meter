@@ -1,0 +1,151 @@
+[
+  {
+    "id": "castle.live-war-giant-eligibility",
+    "topic": "castle",
+    "status": "confirmed",
+    "gameIds": [
+      1031
+    ],
+    "gameIdNamespace": "CharactorConfig.HeroId",
+    "statement": "In the controlled equipped War Giant test, benching removed its Castle equipment contribution; redeploying the same hero in the same slot restored it exactly under a new instance contributor key. Preview PushCastleHpBonus calls with _isPanelPreview=true did not change EquipmentTotal. This establishes eligibility for this observed hero/setup, not all classes.",
+    "formula": "bench: Total and EquipmentTotal minus observed contribution; redeploy: add same contribution exactly",
+    "condition": "Observed War Giant1031 with enableEquipSnapshot=true and unchanged gear/slot.",
+    "evidence": [
+      {
+        "kind": "controlled-live-test",
+        "file": "research/hr01-war-giant-test.json",
+        "removeSeq": 13292,
+        "addSeq": 16209
+      }
+    ],
+    "conflicts": [],
+    "reproducibleTest": "With unchanged gear and other slots, preview War Giant, bench it for10seconds, then redeploy in the same slot. Verify matched contributor keys/deltas, new instance key and restored totals.",
+    "calculatorSafe": false
+  },
+  {
+    "id": "castle.live-solar-eligibility",
+    "topic": "castle",
+    "status": "confirmed",
+    "gameIds": [
+      2013
+    ],
+    "gameIdNamespace": "CharactorConfig.HeroId",
+    "statement": "Controlled benching of equipped Solar removed its Castle equipment contribution; redeployment in the same slot restored Total and EquipmentTotal exactly with a new instance key. Panel-preview calls changed neither pool. Raw contribution was 225.8000030517578 HP points, 22 general DR, 29.899999618530273 boss and ranged DR, and 15 melee DR; other fields zero. Confirms this setup only.",
+    "formula": "For each observed pool/field: beforeBench-afterBench = afterRedeploy-beforeRedeploy; afterRedeploy = beforeBench. Raw contribution and aggregate differences are not necessarily identical in binary32.",
+    "condition": "Observed Solar2013, non-preview, enableEquipSnapshot=true, unchanged gear and slot.",
+    "evidence": [
+      {
+        "kind": "controlled-live-test",
+        "file": "research/hr01-solar-test.json",
+        "removeSeq": 41794,
+        "addSeq": 44907,
+        "releaseSeq": 41795,
+        "pushSeq": 44908
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "PushCastleHpBonus",
+        "rva": "0x550510"
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "ReleaseGlobalBonusContributions",
+        "rva": "0x5523b0"
+      }
+    ],
+    "conflicts": [
+      "Treating displayed decimal points or a raw contributor as an exact binary64 aggregate delta would disagree with the recorded binary32 pools."
+    ],
+    "reproducibleTest": "With other units and gear unchanged, preview Solar for5s, bench10s, then redeploy same slot10s. Pair HeroId2013 lifecycle objects and contributor keys, verify symmetric deltas and exact restored pools. Keep distinct Solar-named instances separate.",
+    "calculatorSafe": false
+  },
+  {
+    "id": "castle.live-archangel-registration",
+    "topic": "castle",
+    "status": "confirmed",
+    "gameIds": [
+      3005
+    ],
+    "gameIdNamespace": "CharactorConfig.HeroId",
+    "statement": "Observed deployed Archangel calls PushCastleHpBonus and SetEquipmentContributor with a zero-valued 12-field bonus. Bench ReleaseGlobalBonusContributions clears old key -13994; redeployment registers key -981206. Neither operation immediately changes either Castle pool. This confirms this captain registration lifecycle, not a nonzero equipment effect or captain exclusion.",
+    "formula": "Observed bonus[field]=0 for all 12 CastleBonus fields; Release clears old contributor key; redeploy SetEquipmentContributor uses a new instance key.",
+    "condition": "Observed Archangel3005, _isPanelPreview=false, enableEquipSnapshot=true, same slot and unchanged equipment as reported by user.",
+    "evidence": [
+      {
+        "kind": "controlled-live-test",
+        "file": "research/hr01-archangel-test.json",
+        "preSetSeq": 87819,
+        "releaseSeq": 88847,
+        "addSeq": 89947,
+        "pushSeq": 89948
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "PushCastleHpBonus",
+        "rva": "0x550510"
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "ReleaseGlobalBonusContributions",
+        "rva": "0x5523b0"
+      }
+    ],
+    "conflicts": [
+      "A zero pool delta cannot establish that captains are excluded: this Archangel explicitly calls SetEquipmentContributor.",
+      "The separate 30-point HP fluctuation belongs to non-equipment key -2200452, not the observed Archangel equipment key."
+    ],
+    "reproducibleTest": "Equip Archangel with one unused item carrying a nonzero HP% affix, leaving other deployed units unchanged. Wait10s, bench10s, redeploy same slot10s. Check raw bonus, instance key and EquipmentTotal; distinguish other temporary contributors. If affix still produces zero, inspect resolver inputs before claiming exclusion.",
+    "calculatorSafe": false
+  },
+  {
+    "id": "castle.live-archangel-nonzero-eligibility",
+    "topic": "castle",
+    "status": "confirmed",
+    "gameIds": [
+      3005
+    ],
+    "gameIdNamespace": "CharactorConfig.HeroId",
+    "statement": "After the reported Ever Faith equip, Archangel registers96 HP points,4 general DR points,15 each boss/melee/ranged DR points, and zero in other CastleBonus fields. Each raw field equals the immediate Total and EquipmentTotal delta on equip, negative delta on bench and positive delta on redeploy. New instance key is used. Both equipment and settled total/HP return exactly. This resolves nonzero eligibility for this captain/setup.",
+    "formula": "Observed contribution={hpPctPoints:96,dmgReducePctPoints:4,bossDmgReducePctPoints:15,meleeDmgReducePctPoints:15,rangedDmgReducePctPoints:15,otherFields:0}; equip/redeploy delta=contribution; bench delta=-contribution.",
+    "condition": "Archangel3005, non-preview with enableEquipSnapshot=true, reported Ever Faith HP50+46 item, otherwise unchanged same-slot test.",
+    "evidence": [
+      {
+        "kind": "controlled-live-test",
+        "file": "research/hr01-archangel-hp-test.json",
+        "equipSeq": 115440,
+        "removeSeq": 117558,
+        "releaseSeq": 117559,
+        "addSeq": 118456,
+        "pushSeq": 118457
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "PushCastleHpBonus",
+        "rva": "0x550510"
+      },
+      {
+        "kind": "native",
+        "file": "research/native-functions.json",
+        "class": "HeroStatSystem",
+        "function": "ReleaseGlobalBonusContributions",
+        "rva": "0x5523b0"
+      }
+    ],
+    "conflicts": [
+      "Captain exclusion inferred from the previous zero-valued Archangel bonus is contradicted by this nonzero registration.",
+      "A separate temporary30 HP-point contributor changes overall maxHP between lifecycle events; immediate equipment deltas and settled totals disambiguate it."
+    ],
+    "reproducibleTest": "With other deployed gear unchanged, equip an unused HP50+46 item on Archangel, wait10s, bench10s, redeploy same slot10s. Match instance keys and all12 raw fields against immediate pool changes; account separately for key-2200452.",
+    "calculatorSafe": false
+  }
+]

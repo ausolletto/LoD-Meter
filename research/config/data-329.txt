@@ -1,0 +1,112 @@
+[
+  {
+    "Id": "1001",
+    "Name": "LV1",
+    "NameLocKey": "抽卡_1001_Name",
+    "GachaLevel": 1,
+    "GachaFee": 10,
+    "GachaGroupId": 1,
+    "GachaLast": 40,
+    "GachaLevelup": 20,
+    "UpgradeGacha": 1002
+  },
+  {
+    "Id": "1002",
+    "Name": "LV2",
+    "NameLocKey": "抽卡_1002_Name",
+    "GachaLevel": 2,
+    "GachaFee": 10,
+    "GachaGroupId": 2,
+    "GachaLast": 40,
+    "GachaLevelup": 40,
+    "UpgradeGacha": 1003
+  },
+  {
+    "Id": "1003",
+    "Name": "LV3",
+    "NameLocKey": "抽卡_1003_Name",
+    "GachaLevel": 3,
+    "GachaFee": 10,
+    "GachaGroupId": 3,
+    "GachaLast": 40,
+    "GachaLevelup": 80,
+    "UpgradeGacha": 1004
+  },
+  {
+    "Id": "1004",
+    "Name": "LV4",
+    "NameLocKey": "抽卡_1004_Name",
+    "GachaLevel": 4,
+    "GachaFee": 10,
+    "GachaGroupId": 4,
+    "GachaLast": 40,
+    "GachaLevelup": 120,
+    "UpgradeGacha": 1005
+  },
+  {
+    "Id": "1005",
+    "Name": "LV5",
+    "NameLocKey": "抽卡_1005_Name",
+    "GachaLevel": 5,
+    "GachaFee": 10,
+    "GachaGroupId": 5,
+    "GachaLast": 40,
+    "GachaLevelup": 200,
+    "UpgradeGacha": 1006
+  },
+  {
+    "Id": "1006",
+    "Name": "LV6",
+    "NameLocKey": "抽卡_1006_Name",
+    "GachaLevel": 6,
+    "GachaFee": 10,
+    "GachaGroupId": 6,
+    "GachaLast": 40,
+    "GachaLevelup": 280,
+    "UpgradeGacha": 1007
+  },
+  {
+    "Id": "1007",
+    "Name": "LV7",
+    "NameLocKey": "抽卡_1007_Name",
+    "GachaLevel": 7,
+    "GachaFee": 10,
+    "GachaGroupId": 7,
+    "GachaLast": 40,
+    "GachaLevelup": 440,
+    "UpgradeGacha": 1008
+  },
+  {
+    "Id": "1008",
+    "Name": "LV8",
+    "NameLocKey": "抽卡_1008_Name",
+    "GachaLevel": 8,
+    "GachaFee": 10,
+    "GachaGroupId": 8,
+    "GachaLast": 40,
+    "GachaLevelup": 600,
+    "UpgradeGacha": 1009
+  },
+  {
+    "Id": "1009",
+    "Name": "LV9",
+    "NameLocKey": "抽卡_1009_Name",
+    "GachaLevel": 9,
+    "GachaFee": 10,
+    "GachaGroupId": 9,
+    "GachaLast": 40,
+    "GachaLevelup": 1000,
+    "UpgradeGacha": 1010
+  },
+  {
+    "Id": "1010",
+    "Name": "LV10",
+    "NameLocKey": "抽卡_1010_Name",
+    "GachaLevel": 10,
+    "GachaFee": 10,
+    "GachaGroupId": 10,
+    "GachaLast": 40,
+    "GachaLevelup": -1,
+    "UpgradeGacha": 0
+  }
+]

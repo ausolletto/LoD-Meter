@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "createdAt": "2026-11-10T01:52:52.624Z",
+  "builder": {
+    "file": "research/gear-description-conflicts/build.mjs",
+    "sha256": "9a08d172828f0e430f522dc4ace116a1f204bd8e4f24e3fbea2dcbdc9140cc29"
+  },
+  "inputs": {
+    "research/config-tables.json": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+    "C:/Users/theod/Documents/Codex/2026-11-09/new-chat-3/work/armory-data.json": "b6ca8cb8727ce85b5e27257ebfa25c946dd582ce93b144ffbc8356cfe2e6a297",
+    "C:/Users/theod/Documents/Codex/2026-11-09/new-chat-3/work/wiki-data.json": "26e71ce155374a15e9d069ede23b2a61f0b0626d52567073814b53f56294d50e",
+    "research/loaded-skill-config.json": "1fa2022818e9bf6e272f86a108131111faf4fa73984a69ec1728915e890e841c",
+    "research/native-functions.json": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+    "research/native-catalog.json": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+    "research/preset-catalog.json": "8648727b062a09e586aab4a723ae343b0756856e9e9efc349bfff808359726d9"
+  },
+  "outputs": [
+    {
+      "file": "research/gear-description-conflicts/REPORT.md",
+      "sha256": "ef863eec70f991824c2edbaaae251e66e6eedf481dfee2d8c1dec8a600d56665",
+      "bytes": 5092
+    },
+    {
+      "file": "research/gear-description-conflicts/DETAILS.md",
+      "sha256": "8c0b8113a1afa5ac473bbf7c0b2d808eabbf740208efcb2e1d5dd1b1e79ce08f",
+      "bytes": 114802
+    },
+    {
+      "file": "research/gear-description-conflicts/catalog.json",
+      "sha256": "3d75c39ce0d24220802871e24f07ea381c04ee80f6740d621490457bfaf3760e",
+      "bytes": 753605
+    },
+    {
+      "file": "research/gear-description-conflicts/source-records.json",
+      "sha256": "17945aa90c1a6806ef9b33b5a96a2cd989d7bfa6fdf8e98a28e1a33115368fbf",
+      "bytes": 941162
+    },
+    {
+      "file": "research/gear-description-conflicts/native-reference-index.json",
+      "sha256": "b638af87ac4c88368b602be9cecc1f09b18bab1fcd9ab9591b7c1f05a1a54890",
+      "bytes": 83781
+    },
+    {
+      "file": "research/gear-description-conflicts/validation.json",
+      "sha256": "39f7c9d8269ffe3ca5ecbf1ffad329ffd7466c3912c340e4f3c285ab88e3dd8b",
+      "bytes": 2318
+    }
+  ]
+}

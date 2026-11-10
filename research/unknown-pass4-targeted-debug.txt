@@ -1,0 +1,97 @@
+TAP version 13
+# Subtest: mechanics are separate from heroes and unknown without changing damage or dedup
+ok 1 - mechanics are separate from heroes and unknown without changing damage or dedup
+  ---
+  duration_ms: 3.8926
+  type: 'test'
+  ...
+# Subtest: hero poison credit, verified mechanic credit and residual share one HP-loss event
+ok 2 - hero poison credit, verified mechanic credit and residual share one HP-loss event
+  ---
+  duration_ms: 0.6704
+  type: 'test'
+  ...
+# Subtest: unverified and excess mechanic credits fail before mutation
+ok 3 - unverified and excess mechanic credits fail before mutation
+  ---
+  duration_ms: 0.4467
+  type: 'test'
+  ...
+# Subtest: native share formula requires complete identity proof and exact HP/denominator agreement
+not ok 4 - native share formula requires complete identity proof and exact HP/denominator agreement
+  ---
+  duration_ms: 1.6699
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\tests\\mechanic-damage.test.mjs:7:1'
+  failureType: 'testCodeFailure'
+  error: "Cannot read properties of undefined (reading 'amount')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/tests/mechanic-damage.test.mjs:7:402)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: only newly observed talent stacks qualify; weak identity cannot follow address reuse
+ok 5 - only newly observed talent stacks qualify; weak identity cannot follow address reuse
+  ---
+  duration_ms: 2.055
+  type: 'test'
+  ...
+# Subtest: pre-existing or untrusted stacks remain unknown and handles release on stop
+ok 6 - pre-existing or untrusted stacks remain unknown and handles release on stop
+  ---
+  duration_ms: 1.1426
+  type: 'test'
+  ...
+# Subtest: real mechanic shares conserve total and hero damage while reducing only unknown damage
+ok 7 - real mechanic shares conserve total and hero damage while reducing only unknown damage
+  ---
+  duration_ms: 4.5772
+  type: 'test'
+  ...
+# Subtest: legacy numeric hero IDs remain supported beside mechanic buckets
+ok 8 - legacy numeric hero IDs remain supported beside mechanic buckets
+  ---
+  duration_ms: 0.3436
+  type: 'test'
+  ...
+# Subtest: captured native denominator handles regrouping roundoff without changing credits or filling residuals
+not ok 9 - captured native denominator handles regrouping roundoff without changing credits or filling residuals
+  ---
+  duration_ms: 10.4153
+  type: 'test'
+  location: 'C:\\Users\\<USER>\\Documents\\ChatGPT\\Legend of Defenders\\tests\\mechanic-damage.test.mjs:17:1'
+  failureType: 'testCodeFailure'
+  error: |-
+    The expression evaluated to a falsy value:
+    
+      assert.ok(count>0)
+    
+  code: 'ERR_ASSERTION'
+  name: 'AssertionError'
+  expected: true
+  actual: false
+  operator: '=='
+  stack: |-
+    TestContext.<anonymous> (file:///C:/Users/<USER>/Documents/ChatGPT/Legend%20of%20Defenders/tests/mechanic-damage.test.mjs:17:1138)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 7
+# fail 2
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 122.2078

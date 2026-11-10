@@ -1,0 +1,445 @@
+{
+  "schemaVersion": 1,
+  "branch": "codex/dps-meter-0.6.1",
+  "commit": "83fcc200996a5b0c37968c25c02e1ec907b3cee4",
+  "tree": "659d65a0b8619b1f15defafa1954ac25f5b505c7",
+  "allowedIntegrationOverlaps": [
+    ".gitattributes",
+    ".gitignore",
+    "README.md",
+    "package.json"
+  ],
+  "scope": "All other 0.6.1 file blobs, including mechanics-database.json, packaging code, telemetry and tests, must be byte-identical.",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha": "ae65b770a6931f0554a913d761748d12eacb0c8e",
+      "size": 173
+    },
+    {
+      "path": ".github/workflows/tests.yml",
+      "sha": "79b305feaf33b3f06ef1ccc17f92d1f0fd113e1e",
+      "size": 541
+    },
+    {
+      "path": ".github/workflows/windows-desktop.yml",
+      "sha": "d57fe3261b7a3051ff6befe9941c66378ae68bd3",
+      "size": 593
+    },
+    {
+      "path": ".gitignore",
+      "sha": "c0d22e298c063489821b066659f60d57817f454c",
+      "size": 565
+    },
+    {
+      "path": "DEVELOPMENT_PLAN.md",
+      "sha": "57516a436a5867d021129dfee981fa6fd89e684c",
+      "size": 5148
+    },
+    {
+      "path": "Desktop/Launch LoD Meter.cmd",
+      "sha": "b3d8e40685830fee72cd3f1ecaa46ea3370cf4f5",
+      "size": 725
+    },
+    {
+      "path": "Desktop/Launch_LoD_Meter.cmd",
+      "sha": "1276e0044f2bfe1c2f144e3b282214a38aab22a4",
+      "size": 725
+    },
+    {
+      "path": "Desktop/LoD Meter.exe.config",
+      "sha": "386c6526b90e9bbd448f609093562548db21748d",
+      "size": 158
+    },
+    {
+      "path": "Desktop/LoDMeter.cs",
+      "sha": "4b504259543330a9cc77ba25fa14e200858234f5",
+      "size": 18224
+    },
+    {
+      "path": "Desktop/PORTABLE_README.txt",
+      "sha": "47c8d5a9c682849ce429e8cb2190d950d2f7963e",
+      "size": 2286
+    },
+    {
+      "path": "Desktop/PortableRuntime.cs",
+      "sha": "c96aa84b1abd85ede6c81be84e0be64e01fcef30",
+      "size": 14665
+    },
+    {
+      "path": "Desktop/README.txt",
+      "sha": "43757f85b9309dbef86c37915e1df22044ec7da5",
+      "size": 2239
+    },
+    {
+      "path": "Desktop/ReferenceReports.cs",
+      "sha": "e4fa099ecf6f3cc1540ab7bf21f900201810f0c9",
+      "size": 10737
+    },
+    {
+      "path": "Desktop/THIRD_PARTY_NOTICES.md",
+      "sha": "558c1b706b50eb70e5fec05420df05875a0bb6dd",
+      "size": 965
+    },
+    {
+      "path": "Desktop/app.manifest",
+      "sha": "d4daaee5a2832782a06316aaae9fb2abe3b44e17",
+      "size": 747
+    },
+    {
+      "path": "Desktop/build-desktop.ps1",
+      "sha": "71c10fb724dcbdeb7ed2aef0aa2ec7e1e1790a6e",
+      "size": 5419
+    },
+    {
+      "path": "Desktop/reports-validation.json",
+      "sha": "851c619fecb7800226b952addb0a4e08c2b71f7d",
+      "size": 1760
+    },
+    {
+      "path": "Desktop/validation.json",
+      "sha": "6c234a2a6eed11e01fc01d20324119044434d875",
+      "size": 861
+    },
+    {
+      "path": "EVENT_SCHEMA.md",
+      "sha": "d8830d8e0c70c77610615b16d6aaa88a77f7277d",
+      "size": 8272
+    },
+    {
+      "path": "LIVE_VALIDATION.json",
+      "sha": "3cf3e41cd4acbce37f6c78c5fdb8b7d5b41a5a86",
+      "size": 360
+    },
+    {
+      "path": "MIGRATION.md",
+      "sha": "0d811f19e0d71f8aa8a410891d11763ec3be3a22",
+      "size": 2680
+    },
+    {
+      "path": "README.md",
+      "sha": "b49eace88602256b7c7f8b8cb5e35217bfd9a7bc",
+      "size": 9151
+    },
+    {
+      "path": "RELEASE_NOTES_0.6.1.md",
+      "sha": "8a6d7f4169213ae1dca75c597e4306cbd610e41c",
+      "size": 1662
+    },
+    {
+      "path": "SIMULATOR.md",
+      "sha": "460aff09bbefd4307cc3a3a2130e9ed981d77314",
+      "size": 5485
+    },
+    {
+      "path": "SOURCE_RELEASE_VALIDATION.json",
+      "sha": "c46cc8b9ca0adff0294d552ad0a31913b5d0d26b",
+      "size": 651
+    },
+    {
+      "path": "VALIDATION.json",
+      "sha": "abcf31dd90cfe9d388762f930a55c242579e6a6d",
+      "size": 376
+    },
+    {
+      "path": "VALIDATION_v0_2.json",
+      "sha": "b8f7c499aec86be2be7519721d885dbb242e40f4",
+      "size": 329
+    },
+    {
+      "path": "attribution-hooks.js",
+      "sha": "2dd8208f255e47356295dd667972c690d689f020",
+      "size": 15086
+    },
+    {
+      "path": "audit-capture.mjs",
+      "sha": "d1ddf54242b7397481da61c3ef783a2b53c583df",
+      "size": 819
+    },
+    {
+      "path": "benchmark.mjs",
+      "sha": "32771c40fd9a8b3f7d3c2f8bcc6be880c836ee9b",
+      "size": 1911
+    },
+    {
+      "path": "benchmarks/live-smoke.json",
+      "sha": "827012a0d2ac0c17b38b9dab8d547a863176e0ef",
+      "size": 1889
+    },
+    {
+      "path": "benchmarks/original-capture.json",
+      "sha": "f00a9141f9a4f111141b99afb0924783e4c4335c",
+      "size": 30165
+    },
+    {
+      "path": "benchmarks/preservation.json",
+      "sha": "d2203a595e6247932d4092003f16c632943e9144",
+      "size": 482
+    },
+    {
+      "path": "benchmarks/regression.json",
+      "sha": "1cef2fa4f1292bf732598b5c6ea9f959ae57b34a",
+      "size": 468
+    },
+    {
+      "path": "capture.mjs",
+      "sha": "b21c5092cb8620e60faeae18a1988da91ebfe1bb",
+      "size": 4863
+    },
+    {
+      "path": "captures/manifest.json",
+      "sha": "4a0ce3557790d2664c74745ce3636fedb19014e3",
+      "size": 593
+    },
+    {
+      "path": "castle-mechanics.mjs",
+      "sha": "91e7684cea9edf77e37de9c87bf376313e75dbc6",
+      "size": 2009
+    },
+    {
+      "path": "combat-mechanics.mjs",
+      "sha": "aa3acf12b12de24aa516d824b7cde6a9b556a657",
+      "size": 2659
+    },
+    {
+      "path": "defense-agent.js",
+      "sha": "dfe0c891e986f18ca0446da5c937a90784c28be3",
+      "size": 2873
+    },
+    {
+      "path": "desktop-check.mjs",
+      "sha": "912de0d63a8c01c23e898aa547fa39936798a74f",
+      "size": 560
+    },
+    {
+      "path": "discover-agent.js",
+      "sha": "f5cd84ed23e2cedcbdf7db6e587c9b3d1cd4ff2d",
+      "size": 3114
+    },
+    {
+      "path": "discover.mjs",
+      "sha": "c237582c9007f1775bd8967bbbc178875d7fcac3",
+      "size": 1204
+    },
+    {
+      "path": "engine-base.mjs",
+      "sha": "e382ad3b9f270797227adfee91b04d018b1f5af8",
+      "size": 5486
+    },
+    {
+      "path": "engine-live.mjs",
+      "sha": "84626a559ea9967d782ce3998abb2127f03769c3",
+      "size": 51
+    },
+    {
+      "path": "engine-v02.mjs",
+      "sha": "84626a559ea9967d782ce3998abb2127f03769c3",
+      "size": 51
+    },
+    {
+      "path": "engine.mjs",
+      "sha": "9cff3763d86f778b9873de7ad23498829ce91908",
+      "size": 50
+    },
+    {
+      "path": "index.html",
+      "sha": "a122795d1622b5bb3c48f5692a06a6cdca80ae6e",
+      "size": 9462
+    },
+    {
+      "path": "licenses/frida-LGPL-2.0.txt",
+      "sha": "843b00b561a44454249f6554c609b2899251b3fd",
+      "size": 24877
+    },
+    {
+      "path": "licenses/frida-WxWindows-exception.txt",
+      "sha": "9e71b0ae3f49531676f26ec74d71a52199b921bc",
+      "size": 1267
+    },
+    {
+      "path": "live-agent.js",
+      "sha": "ab97b763e51cb50b948f043d6d85344fd4f85439",
+      "size": 14210
+    },
+    {
+      "path": "mechanics-database.json",
+      "sha": "2cb746da603e7151660056bf83aa35ed743670a1",
+      "size": 534171
+    },
+    {
+      "path": "mechanics.mjs",
+      "sha": "be824a0e4ddd3bec529fe9859f6e115ffdfe96be",
+      "size": 4060
+    },
+    {
+      "path": "meter.mjs",
+      "sha": "6cd22ac8ba701e0aa038210352f60c8c68eca581",
+      "size": 12628
+    },
+    {
+      "path": "package-lock.json",
+      "sha": "24952afaa936582f84ed97091d6cd05b24b7f1c4",
+      "size": 18035
+    },
+    {
+      "path": "package.json",
+      "sha": "a2d54b0f5033b18dc05ede430c229a9dec1db619",
+      "size": 430
+    },
+    {
+      "path": "predict.mjs",
+      "sha": "ff1f1677fb23967a9195a6a4a1ad08e65b3e61f4",
+      "size": 608
+    },
+    {
+      "path": "prepare-model.mjs",
+      "sha": "ca255bcf7a28c02edb2dd7529887209e34a4af0d",
+      "size": 952
+    },
+    {
+      "path": "recording.mjs",
+      "sha": "9c014d021018b512e7dfd6ff9b3ae9be645eb115",
+      "size": 635
+    },
+    {
+      "path": "recovery-hooks.js",
+      "sha": "841768aabb8d1b8f16ffbb23741830483f59d722",
+      "size": 2719
+    },
+    {
+      "path": "replay.mjs",
+      "sha": "cf2c4917eca54c35b799166cefa1a291c5fc8f95",
+      "size": 233
+    },
+    {
+      "path": "reporting.mjs",
+      "sha": "f0330a0e1ceb2fa67cfc0ac99b7b1970cef82ef1",
+      "size": 3102
+    },
+    {
+      "path": "runtime-catalog.json",
+      "sha": "904907ae1947839685b089a4e308fbc6056cfd8d",
+      "size": 526488
+    },
+    {
+      "path": "runtime-config.mjs",
+      "sha": "60ec3d7b1d27cd6e5a1251454b3858d4a4dd11a2",
+      "size": 607
+    },
+    {
+      "path": "samples/combat-first-200-events.ndjson",
+      "sha": "e1fe505e5b78d1cdd1a478954c0a258c402eb615",
+      "size": 46766
+    },
+    {
+      "path": "saved-history.json",
+      "sha": "d28baa7cde7a2200328bb26f34ea6e6a80d76320",
+      "size": 56074
+    },
+    {
+      "path": "scripts/run-tests.mjs",
+      "sha": "9ae63d6dbfb52c2a9047021b53542e18856d7d0f",
+      "size": 496
+    },
+    {
+      "path": "server-live.mjs",
+      "sha": "07b553e9fd95e8e51294d1377e0e0e3253fd6949",
+      "size": 291
+    },
+    {
+      "path": "server.mjs",
+      "sha": "6eda56979a44d0903f6562019056079f5befeaa3",
+      "size": 2778
+    },
+    {
+      "path": "session.mjs",
+      "sha": "5b6728334a580705256fb7572ac774d182bd35a5",
+      "size": 851
+    },
+    {
+      "path": "simulator.mjs",
+      "sha": "a1a39176dcbc7ca59fc1a8976d04285e7b5aab5d",
+      "size": 8169
+    },
+    {
+      "path": "tests/attribution.test.mjs",
+      "sha": "432fa19216eee60df43d4f1c73d4c2e21dc07772",
+      "size": 6998
+    },
+    {
+      "path": "tests/engine.test.mjs",
+      "sha": "4eb58c3e1e04210c9cb3f44085a5b1ba34dec2e0",
+      "size": 4047
+    },
+    {
+      "path": "tests/mechanic-damage.test.mjs",
+      "sha": "39788a28af84cbf4f8dfba4f1d26a7362e52acb8",
+      "size": 9283
+    },
+    {
+      "path": "tests/poison-credit.test.mjs",
+      "sha": "1a00e9db8c60cffa70a5f09819f1890f92899a1f",
+      "size": 6985
+    },
+    {
+      "path": "tests/poison-reconciliation.test.mjs",
+      "sha": "f3cb5d25572fe7f485e3fff8a434dcc5f69925bc",
+      "size": 3840
+    },
+    {
+      "path": "tests/recording.test.mjs",
+      "sha": "5078bd1486078787de0261f534b338f317b03690",
+      "size": 791
+    },
+    {
+      "path": "tests/recovery-hooks.test.mjs",
+      "sha": "1769a7c578415f78e8f0586832efa7a3c1fbe354",
+      "size": 2778
+    },
+    {
+      "path": "tests/reporting.test.mjs",
+      "sha": "65aaaeb66f953066b16183c0fbfeea394462bb6b",
+      "size": 4646
+    },
+    {
+      "path": "tests/runtime-config.test.mjs",
+      "sha": "514feec524942ae7afecf9397cbfc6754cd6c907",
+      "size": 875
+    },
+    {
+      "path": "tests/sample.test.mjs",
+      "sha": "374f6c87622144445da5fc71b4eeace92fa8b6f8",
+      "size": 911
+    },
+    {
+      "path": "tests/server.test.mjs",
+      "sha": "0c634e79838b488a9a8a4dc830c08d2f958e9bc2",
+      "size": 2207
+    },
+    {
+      "path": "tests/simulator.test.mjs",
+      "sha": "c8acf944288a193f5f76de29d8a8553385638f53",
+      "size": 2653
+    },
+    {
+      "path": "tests/synthetic-combat-fixtures.mjs",
+      "sha": "cfe8550b2c8d7c884f93c8862e8cb4def3532155",
+      "size": 2932
+    },
+    {
+      "path": "unit-names.json",
+      "sha": "0f04b2056b0d9fceed0a5bee616ea57978168dc5",
+      "size": 1597
+    },
+    {
+      "path": "validate-live.mjs",
+      "sha": "896d0dd6a9c1e8b1c644fa3a9e6447685d2a3fe4",
+      "size": 2005
+    },
+    {
+      "path": "viewer-server.mjs",
+      "sha": "07b553e9fd95e8e51294d1377e0e0e3253fd6949",
+      "size": 291
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+TAP version 13
+# Subtest: optional hooks match catalog signatures and synchronous scopes unwind
+ok 1 - optional hooks match catalog signatures and synchronous scopes unwind
+  ---
+  duration_ms: 3.4831
+  type: 'test'
+  ...
+# Subtest: missing optional methods leave the HP capture pipeline available
+ok 2 - missing optional methods leave the HP capture pipeline available
+  ---
+  duration_ms: 1.0052
+  type: 'test'
+  ...
+# Subtest: turret impacts use the explicit source argument and unwind nested scopes
+ok 3 - turret impacts use the explicit source argument and unwind nested scopes
+  ---
+  duration_ms: 1.1947
+  type: 'test'
+  ...
+# Subtest: periodic status ticks are labelled without assigning a representative owner
+ok 4 - periodic status ticks are labelled without assigning a representative owner
+  ---
+  duration_ms: 0.9886
+  type: 'test'
+  ...
+# Subtest: Absolute Zero execution scopes take only the explicit attacker
+ok 5 - Absolute Zero execution scopes take only the explicit attacker
+  ---
+  duration_ms: 1.0059
+  type: 'test'
+  ...
+# Subtest: captain damage resolves the current explicit ownerHero field, never captain identity
+ok 6 - captain damage resolves the current explicit ownerHero field, never captain identity
+  ---
+  duration_ms: 1.1986
+  type: 'test'
+  ...
+# Subtest: Lightning Barrier reflection is source-labelled without inventing a hero owner
+ok 7 - Lightning Barrier reflection is source-labelled without inventing a hero owner
+  ---
+  duration_ms: 1.0363
+  type: 'test'
+  ...
+# Subtest: captured captain ownership conserves damage and restores only explicit owner credits
+ok 8 - captured captain ownership conserves damage and restores only explicit owner credits
+  ---
+  duration_ms: 3.4433
+  type: 'test'
+  ...
+# Subtest: mechanics are separate from heroes and unknown without changing damage or dedup
+ok 9 - mechanics are separate from heroes and unknown without changing damage or dedup
+  ---
+  duration_ms: 3.2529
+  type: 'test'
+  ...
+# Subtest: hero poison credit, verified mechanic credit and residual share one HP-loss event
+ok 10 - hero poison credit, verified mechanic credit and residual share one HP-loss event
+  ---
+  duration_ms: 0.6099
+  type: 'test'
+  ...
+# Subtest: unverified and excess mechanic credits fail before mutation
+ok 11 - unverified and excess mechanic credits fail before mutation
+  ---
+  duration_ms: 0.3848
+  type: 'test'
+  ...
+# Subtest: native share formula requires complete identity proof and exact HP/denominator agreement
+ok 12 - native share formula requires complete identity proof and exact HP/denominator agreement
+  ---
+  duration_ms: 1.4706
+  type: 'test'
+  ...
+# Subtest: only newly observed talent stacks qualify; weak identity cannot follow address reuse
+ok 13 - only newly observed talent stacks qualify; weak identity cannot follow address reuse
+  ---
+  duration_ms: 1.6121
+  type: 'test'
+  ...
+# Subtest: pre-existing or untrusted stacks remain unknown and handles release on stop
+ok 14 - pre-existing or untrusted stacks remain unknown and handles release on stop
+  ---
+  duration_ms: 0.8249
+  type: 'test'
+  ...
+# Subtest: real mechanic shares conserve total and hero damage while reducing only unknown damage
+ok 15 - real mechanic shares conserve total and hero damage while reducing only unknown damage
+  ---
+  duration_ms: 4.634
+  type: 'test'
+  ...
+# Subtest: legacy numeric hero IDs remain supported beside mechanic buckets
+ok 16 - legacy numeric hero IDs remain supported beside mechanic buckets
+  ---
+  duration_ms: 0.2745
+  type: 'test'
+  ...
+# Subtest: captured native denominator handles regrouping roundoff without changing credits or filling residuals
+ok 17 - captured native denominator handles regrouping roundoff without changing credits or filling residuals
+  ---
+  duration_ms: 4.0864
+  type: 'test'
+  ...
+# Subtest: real denominator-correction hits preserve every hero amount and actual damage event
+ok 18 - real denominator-correction hits preserve every hero amount and actual damage event
+  ---
+  duration_ms: 4.3801
+  type: 'test'
+  ...
+# Subtest: poison credits preserve explicit amounts and reject unsafe evidence
+ok 19 - poison credits preserve explicit amounts and reject unsafe evidence
+  ---
+  duration_ms: 2.202
+  type: 'test'
+  ...
+# Subtest: shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+ok 20 - shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+  ---
+  duration_ms: 2.4295
+  type: 'test'
+  ...
+# Subtest: malformed allocations fail atomically without consuming event IDs
+ok 21 - malformed allocations fail atomically without consuming event IDs
+  ---
+  duration_ms: 0.528
+  type: 'test'
+  ...
+# Subtest: native credit pairing waits until tick returns and preserves the measured event
+ok 22 - native credit pairing waits until tick returns and preserves the measured event
+  ---
+  duration_ms: 3.0903
+  type: 'test'
+  ...
+# Subtest: native byte mismatch disables optional credit handling
+ok 23 - native byte mismatch disables optional credit handling
+  ---
+  duration_ms: 1.0003
+  type: 'test'
+  ...
+# Subtest: multiple hits in a tick fail closed and retain all original damage
+ok 24 - multiple hits in a tick fail closed and retain all original damage
+  ---
+  duration_ms: 2.1782
+  type: 'test'
+  ...
+# Subtest: captured native poison credits conserve actual HP loss and retain uncovered damage
+ok 25 - captured native poison credits conserve actual HP loss and retain uncovered damage
+  ---
+  duration_ms: 1.9866
+  type: 'test'
+  ...
+# Subtest: stopping capture drains pending HP loss without fabricated ownership or duplication
+ok 26 - stopping capture drains pending HP loss without fabricated ownership or duplication
+  ---
+  duration_ms: 1.1606
+  type: 'test'
+  ...
+# Subtest: known owners and other damage inside a poison frame are not reassigned
+ok 27 - known owners and other damage inside a poison frame are not reassigned
+  ---
+  duration_ms: 1.1578
+  type: 'test'
+  ...
+# Subtest: real ownerless poison contributions remain residual instead of being assigned to credited heroes
+ok 28 - real ownerless poison contributions remain residual instead of being assigned to credited heroes
+  ---
+  duration_ms: 4.7949
+  type: 'test'
+  ...
+1..28
+# tests 28
+# suites 0
+# pass 28
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 126.6112

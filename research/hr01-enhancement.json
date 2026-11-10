@@ -1,0 +1,188 @@
+{
+  "mode": "discovery-only",
+  "module": "GameAssembly.dll",
+  "classes": [
+    {
+      "namespace": "",
+      "name": "MonsterEnhancementRuntime",
+      "methods": [
+        {
+          "name": "get_IsEnhanced",
+          "parameters": [],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "GetRandomResistanceBuffId",
+          "parameters": [],
+          "returns": "System.String"
+        },
+        {
+          "name": "GetMilestoneResistanceBuffId",
+          "parameters": [
+            {
+              "name": "stage",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "name": "PrepareRootForSpawn",
+          "parameters": [
+            {
+              "name": "pooledRoot",
+              "type": "UnityEngine.GameObject"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "name": "IsEnhancedEnemy",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            }
+          ],
+          "returns": "System.Boolean"
+        },
+        {
+          "name": "ResolveDisplayIconBuffId",
+          "parameters": [
+            {
+              "name": "buffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.String"
+        },
+        {
+          "name": "Apply",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "resistanceBuffId",
+              "type": "System.String"
+            }
+          ],
+          "returns": "System.Void"
+        },
+        {
+          "name": "PrepareForSpawn",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "CacheOriginalScale",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": "CoScaleRootAroundSortPivot",
+          "parameters": [
+            {
+              "name": "enemy",
+              "type": "SimpleEnemy"
+            },
+            {
+              "name": "version",
+              "type": "System.Int32"
+            }
+          ],
+          "returns": "System.Collections.IEnumerator"
+        },
+        {
+          "name": "OnDisable",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": ".ctor",
+          "parameters": [],
+          "returns": "System.Void"
+        },
+        {
+          "name": ".cctor",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": [
+        {
+          "offset": 0,
+          "name": "GrowthBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "PhysicalResistBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "FireResistBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "IceResistBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "LightningResistBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "PoisonResistBuffId",
+          "type": "System.String"
+        },
+        {
+          "offset": 0,
+          "name": "RootScaleMultiplier",
+          "type": "System.Single"
+        },
+        {
+          "offset": 0,
+          "name": "SortPivotWaitFrameCount",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 0,
+          "name": "RandomResistanceBuffIds",
+          "type": "System.String[]"
+        },
+        {
+          "offset": 32,
+          "name": "_originalLocalScale",
+          "type": "UnityEngine.Vector3"
+        },
+        {
+          "offset": 44,
+          "name": "_originalScaleCached",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 45,
+          "name": "_isEnhanced",
+          "type": "System.Boolean"
+        },
+        {
+          "offset": 48,
+          "name": "_applyVersion",
+          "type": "System.Int32"
+        },
+        {
+          "offset": 56,
+          "name": "_scaleRoutine",
+          "type": "UnityEngine.Coroutine"
+        }
+      ]
+    }
+  ],
+  "warning": "Names and signatures are not proof of damage semantics or kill/reward ownership."
+}

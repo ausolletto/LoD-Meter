@@ -1,0 +1,14 @@
+{
+  "name": "lod-hr02-conditional-diagnostics",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "validate:archive": "node scripts/validate-archive.mjs",
+    "test:review": "node --test review/counterexamples.test.mjs review/snapshot/tests/hr02-telemetry.test.mjs",
+    "review:static": "node scripts/review-telemetry.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

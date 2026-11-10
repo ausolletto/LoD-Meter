@@ -1,0 +1,4696 @@
+{
+  "createdAt": "2026-11-10T01:23:54.211Z",
+  "source": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+  "groups": [
+    {
+      "group": {
+        "source": "unknown",
+        "element": "冰",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": "冰"
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:582",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-156",
+          "enemyLifeId": "0x28e40420800:302:0",
+          "traceChain": [
+            {
+              "traceId": "trace-153",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:569",
+              "line": 569,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 582,
+            "preparedLine": 580,
+            "hitInputLine": 581
+          },
+          "preparedEvent": {
+            "id": "1794270232302:580",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-156",
+            "parentTraceId": "trace-153",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "ownerId": "1010",
+            "damage": 102773.8359375,
+            "element": "冰",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-156"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:581",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "traceId": "commit-156",
+            "hp": 74013224,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-156"
+          },
+          "damageEvent": {
+            "id": "1794270232302:582",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 267208,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "unknown",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-156"
+          },
+          "prediction": {
+            "amount": 133605.9818181116,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 133602.0181818884,
+            "absoluteRelativeError": 0.4999925832381081,
+            "actualOverPredicted": 1.9999703333924927,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-156:0x28e40420800:302:0"
+        },
+        {
+          "pairId": "1794270232302:587",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-157",
+          "enemyLifeId": "0x28e3f469800:285:0",
+          "traceChain": [
+            {
+              "traceId": "trace-153",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:569",
+              "line": 569,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 587,
+            "preparedLine": 585,
+            "hitInputLine": 586
+          },
+          "preparedEvent": {
+            "id": "1794270232302:585",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-157",
+            "parentTraceId": "trace-153",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "ownerId": "1010",
+            "damage": 102773.8359375,
+            "element": "冰",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-157"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:586",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "traceId": "commit-157",
+            "hp": 74179088,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-157"
+          },
+          "damageEvent": {
+            "id": "1794270232302:587",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 267208,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "unknown",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-157"
+          },
+          "prediction": {
+            "amount": 133605.9818181116,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 133602.0181818884,
+            "absoluteRelativeError": 0.4999925832381081,
+            "actualOverPredicted": 1.9999703333924927,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-157:0x28e3f469800:285:0"
+        },
+        {
+          "pairId": "1794270232302:592",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-158",
+          "enemyLifeId": "0x28c001ad000:298:0",
+          "traceChain": [
+            {
+              "traceId": "trace-153",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:569",
+              "line": 569,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 592,
+            "preparedLine": 590,
+            "hitInputLine": 591
+          },
+          "preparedEvent": {
+            "id": "1794270232302:590",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-158",
+            "parentTraceId": "trace-153",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "ownerId": "1010",
+            "damage": 102773.8359375,
+            "element": "冰",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-158"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:591",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "traceId": "commit-158",
+            "hp": 75831576,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-158"
+          },
+          "damageEvent": {
+            "id": "1794270232302:592",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 267208,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "unknown",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-158"
+          },
+          "prediction": {
+            "amount": 133605.9818181116,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 133602.0181818884,
+            "absoluteRelativeError": 0.4999925832381081,
+            "actualOverPredicted": 1.9999703333924927,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-158:0x28c001ad000:298:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:602",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-160",
+          "enemyLifeId": "0x28c01a0d000:359:0",
+          "traceChain": [
+            {
+              "traceId": "trace-153",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:569",
+              "line": 569,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 602,
+            "preparedLine": 600,
+            "hitInputLine": 601
+          },
+          "preparedEvent": {
+            "id": "1794270232302:600",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-160",
+            "parentTraceId": "trace-153",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "ownerId": "1010",
+            "damage": 157586.5625,
+            "element": "冰",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-160"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:601",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "traceId": "commit-160",
+            "hp": 31769110,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-160"
+          },
+          "damageEvent": {
+            "id": "1794270232302:602",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 245836,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "unknown",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-160"
+          },
+          "prediction": {
+            "amount": 245835.03825143093,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": 0.9617485690687317,
+            "absoluteRelativeError": 0.000003912155132156119,
+            "actualOverPredicted": 1.0000039121704372,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-160:0x28c01a0d000:359:0"
+        },
+        {
+          "pairId": "1794270232302:627",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-165",
+          "enemyLifeId": "0x28e55848800:322:0",
+          "traceChain": [
+            {
+              "traceId": "trace-153",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:569",
+              "line": 569,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 627,
+            "preparedLine": 625,
+            "hitInputLine": 626
+          },
+          "preparedEvent": {
+            "id": "1794270232302:625",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-165",
+            "parentTraceId": "trace-153",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e55848800:322:0",
+            "ownerId": "1010",
+            "damage": 100489.96875,
+            "element": "冰",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-165"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:626",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e55848800:322:0",
+            "traceId": "commit-165",
+            "hp": 1918721.125,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-165"
+          },
+          "damageEvent": {
+            "id": "1794270232302:627",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 156764.375,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "unknown",
+            "enemyLifeId": "0x28e55848800:322:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-165"
+          },
+          "prediction": {
+            "amount": 156764.35172917327,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": 0.023270826728548855,
+            "absoluteRelativeError": 1.4844461140197735e-7,
+            "actualOverPredicted": 1.0000001484446335,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-165:0x28e55848800:322:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "unknown",
+        "element": "火",
+        "callerScope": "CombatDamagePipeline.Commit",
+        "preparedElement": "火"
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:20804",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": "火",
+          "ownerId": "6002",
+          "callerScope": "CombatDamagePipeline.Commit",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0xcd60c0",
+              "parameters": [
+                {
+                  "name": "hit",
+                  "type": "CombatDamagePipeline.PreparedHit&"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-5148",
+          "enemyLifeId": "0x28e40073000:293:1",
+          "traceChain": [
+            {
+              "traceId": "commit-5144",
+              "function": "CombatDamagePipeline.Commit",
+              "eventId": "1794270232302:20787",
+              "line": 20787,
+              "threadId": 22492,
+              "parentTraceId": "trace-5143"
+            },
+            {
+              "traceId": "trace-5143",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:20784",
+              "line": 20784,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 20804,
+            "preparedLine": 20802,
+            "hitInputLine": 20803
+          },
+          "preparedEvent": {
+            "id": "1794270232302:20802",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-5148",
+            "parentTraceId": "commit-5144",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "ownerId": "6002",
+            "damage": 352409.375,
+            "element": "火",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-5148"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:20803",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "traceId": "commit-5148",
+            "hp": 104409432,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-5148"
+          },
+          "damageEvent": {
+            "id": "1794270232302:20804",
+            "t": 1167537.39,
+            "kind": "damage",
+            "amount": 916264,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "unknown",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-5148"
+          },
+          "prediction": {
+            "amount": 458132.1706958115,
+            "tolerance": 9.162640000000001,
+            "matched": false,
+            "residualActualMinusPredicted": 458131.8293041885,
+            "absoluteRelativeError": 0.49999981370455293,
+            "actualOverPredicted": 1.9999992548184893,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-5148:0x28e40073000:293:1"
+        },
+        {
+          "pairId": "1794270232302:20808",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": "火",
+          "ownerId": "6002",
+          "callerScope": "CombatDamagePipeline.Commit",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0xcd60c0",
+              "parameters": [
+                {
+                  "name": "hit",
+                  "type": "CombatDamagePipeline.PreparedHit&"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-5149",
+          "enemyLifeId": "0x28e562ea800:309:1",
+          "traceChain": [
+            {
+              "traceId": "commit-5144",
+              "function": "CombatDamagePipeline.Commit",
+              "eventId": "1794270232302:20787",
+              "line": 20787,
+              "threadId": 22492,
+              "parentTraceId": "trace-5143"
+            },
+            {
+              "traceId": "trace-5143",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:20784",
+              "line": 20784,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 20808,
+            "preparedLine": 20806,
+            "hitInputLine": 20807
+          },
+          "preparedEvent": {
+            "id": "1794270232302:20806",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-5149",
+            "parentTraceId": "commit-5144",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e562ea800:309:1",
+            "ownerId": "6002",
+            "damage": 352409.375,
+            "element": "火",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-5149"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:20807",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e562ea800:309:1",
+            "traceId": "commit-5149",
+            "hp": 112542536,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-5149"
+          },
+          "damageEvent": {
+            "id": "1794270232302:20808",
+            "t": 1167537.39,
+            "kind": "damage",
+            "amount": 916264,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "unknown",
+            "enemyLifeId": "0x28e562ea800:309:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-5149"
+          },
+          "prediction": {
+            "amount": 458132.1706958115,
+            "tolerance": 9.162640000000001,
+            "matched": false,
+            "residualActualMinusPredicted": 458131.8293041885,
+            "absoluteRelativeError": 0.49999981370455293,
+            "actualOverPredicted": 1.9999992548184893,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-5149:0x28e562ea800:309:1"
+        },
+        {
+          "pairId": "1794270232302:20936",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": "火",
+          "ownerId": "6002",
+          "callerScope": "CombatDamagePipeline.Commit",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0xcd60c0",
+              "parameters": [
+                {
+                  "name": "hit",
+                  "type": "CombatDamagePipeline.PreparedHit&"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-5181",
+          "enemyLifeId": "0x28e40073000:293:1",
+          "traceChain": [
+            {
+              "traceId": "commit-5177",
+              "function": "CombatDamagePipeline.Commit",
+              "eventId": "1794270232302:20919",
+              "line": 20919,
+              "threadId": 22492,
+              "parentTraceId": "trace-5176"
+            },
+            {
+              "traceId": "trace-5176",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:20916",
+              "line": 20916,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 20936,
+            "preparedLine": 20934,
+            "hitInputLine": 20935
+          },
+          "preparedEvent": {
+            "id": "1794270232302:20934",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-5181",
+            "parentTraceId": "commit-5177",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "ownerId": "6002",
+            "damage": 352409.375,
+            "element": "火",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-5181"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:20935",
+            "t": 1167537.39,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "traceId": "commit-5181",
+            "hp": 103493168,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-5181"
+          },
+          "damageEvent": {
+            "id": "1794270232302:20936",
+            "t": 1167537.39,
+            "kind": "damage",
+            "amount": 916264,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "unknown",
+            "enemyLifeId": "0x28e40073000:293:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-5181"
+          },
+          "prediction": {
+            "amount": 458132.1706958115,
+            "tolerance": 9.162640000000001,
+            "matched": false,
+            "residualActualMinusPredicted": 458131.8293041885,
+            "absoluteRelativeError": 0.49999981370455293,
+            "actualOverPredicted": 1.9999992548184893,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-5181:0x28e40073000:293:1"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:1767",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": "火",
+          "ownerId": "6002",
+          "callerScope": "CombatDamagePipeline.Commit",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0xcd60c0",
+              "parameters": [
+                {
+                  "name": "hit",
+                  "type": "CombatDamagePipeline.PreparedHit&"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-481",
+          "enemyLifeId": "0x28c01a0d000:359:0",
+          "traceChain": [
+            {
+              "traceId": "commit-480",
+              "function": "CombatDamagePipeline.Commit",
+              "eventId": "1794270232302:1762",
+              "line": 1762,
+              "threadId": 22492,
+              "parentTraceId": "trace-479"
+            },
+            {
+              "traceId": "trace-479",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1759",
+              "line": 1759,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1767,
+            "preparedLine": 1765,
+            "hitInputLine": 1766
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1765",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-481",
+            "parentTraceId": "commit-480",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "ownerId": "6002",
+            "damage": 482529.78125,
+            "element": "火",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-481"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1766",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "traceId": "commit-481",
+            "hp": 20944978,
+            "incomingVulnerabilityMultiplier": 1.6899998188018799,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-481"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1767",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 815476,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "unknown",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-481"
+          },
+          "prediction": {
+            "amount": 815475.2428790107,
+            "tolerance": 8.154760000000001,
+            "matched": true,
+            "residualActualMinusPredicted": 0.7571209892630577,
+            "absoluteRelativeError": 9.284405540605214e-7,
+            "actualOverPredicted": 1.000000928441416,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-481:0x28c01a0d000:359:0"
+        },
+        {
+          "pairId": "1794270232302:1772",
+          "source": "unknown",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": "火",
+          "ownerId": "6002",
+          "callerScope": "CombatDamagePipeline.Commit",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0xcd60c0",
+              "parameters": [
+                {
+                  "name": "hit",
+                  "type": "CombatDamagePipeline.PreparedHit&"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-482",
+          "enemyLifeId": "0x28f7b1a2000:343:0",
+          "traceChain": [
+            {
+              "traceId": "commit-480",
+              "function": "CombatDamagePipeline.Commit",
+              "eventId": "1794270232302:1762",
+              "line": 1762,
+              "threadId": 22492,
+              "parentTraceId": "trace-479"
+            },
+            {
+              "traceId": "trace-479",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1759",
+              "line": 1759,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1772,
+            "preparedLine": 1769,
+            "hitInputLine": 1770
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1769",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-482",
+            "parentTraceId": "commit-480",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28f7b1a2000:343:0",
+            "ownerId": "6002",
+            "damage": 346987.71875,
+            "element": "火",
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-482"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1770",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28f7b1a2000:343:0",
+            "traceId": "commit-482",
+            "hp": 166857.09375,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-482"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1772",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 166857.09375,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "unknown",
+            "enemyLifeId": "0x28f7b1a2000:343:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-482"
+          },
+          "prediction": {
+            "amount": 166857.09375,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": 0,
+            "absoluteRelativeError": 0,
+            "actualOverPredicted": 1,
+            "hpLimited": true
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-482:0x28f7b1a2000:343:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "normal",
+        "element": "火",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:1803",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": null,
+          "ownerId": "6002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-480",
+          "enemyLifeId": "0x28e40d4d800:323:0",
+          "traceChain": [
+            {
+              "traceId": "trace-479",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1759",
+              "line": 1759,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1803,
+            "preparedLine": 1762,
+            "hitInputLine": 1763
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1762",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-480",
+            "parentTraceId": "trace-479",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "ownerId": null,
+            "damage": 156015.765625,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-480"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1763",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "traceId": "commit-480",
+            "hp": 22102880,
+            "incomingVulnerabilityMultiplier": 1.6899998188018799,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-480"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1803",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 316400,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "normal",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-480"
+          },
+          "prediction": {
+            "amount": 263666.61563648656,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 52733.38436351344,
+            "absoluteRelativeError": 0.16666682795042173,
+            "actualOverPredicted": 1.2000002322486523,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-480:0x28e40d4d800:323:0"
+        },
+        {
+          "pairId": "1794270232302:1844",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": null,
+          "ownerId": "6002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-492",
+          "enemyLifeId": "0x28e405fb800:309:0",
+          "traceChain": [
+            {
+              "traceId": "trace-491",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1810",
+              "line": 1810,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1844,
+            "preparedLine": 1813,
+            "hitInputLine": 1814
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1813",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-492",
+            "parentTraceId": "trace-491",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "ownerId": null,
+            "damage": 156015.765625,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-492"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1814",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "traceId": "commit-492",
+            "hp": 43565480,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-492"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1844",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 187220,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "normal",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-492"
+          },
+          "prediction": {
+            "amount": 156015.765625,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 31204.234375,
+            "absoluteRelativeError": 0.16667147940925114,
+            "actualOverPredicted": 1.2000069303893466,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-492:0x28e405fb800:309:0"
+        },
+        {
+          "pairId": "1794270232302:1881",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": null,
+          "ownerId": "6002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-502",
+          "enemyLifeId": "0x28f7b2cb000:295:0",
+          "traceChain": [
+            {
+              "traceId": "trace-501",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1851",
+              "line": 1851,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1881,
+            "preparedLine": 1854,
+            "hitInputLine": 1855
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1854",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-502",
+            "parentTraceId": "trace-501",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "ownerId": null,
+            "damage": 156015.765625,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-502"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1855",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "traceId": "commit-502",
+            "hp": 43946936,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-502"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1881",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 187220,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "normal",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-502"
+          },
+          "prediction": {
+            "amount": 156015.765625,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 31204.234375,
+            "absoluteRelativeError": 0.16667147940925114,
+            "actualOverPredicted": 1.2000069303893466,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-502:0x28f7b2cb000:295:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:21767",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": null,
+          "ownerId": "6002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-5366",
+          "enemyLifeId": "0x28e4516e000:244:1",
+          "traceChain": [
+            {
+              "traceId": "trace-5365",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:21665",
+              "line": 21665,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 21767,
+            "preparedLine": 21668,
+            "hitInputLine": 21669
+          },
+          "preparedEvent": {
+            "id": "1794270232302:21668",
+            "t": 1167537.437,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-5366",
+            "parentTraceId": "trace-5365",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e4516e000:244:1",
+            "ownerId": null,
+            "damage": 1223212.5,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-5366"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:21669",
+            "t": 1167537.437,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e4516e000:244:1",
+            "traceId": "commit-5366",
+            "hp": 1830742.375,
+            "incomingVulnerabilityMultiplier": 1.6899998188018799,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-5366"
+          },
+          "damageEvent": {
+            "id": "1794270232302:21767",
+            "t": 1167537.437,
+            "kind": "damage",
+            "amount": 1830742.375,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "normal",
+            "enemyLifeId": "0x28e4516e000:244:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-5366"
+          },
+          "prediction": {
+            "amount": 1830742.375,
+            "tolerance": 18.30742375,
+            "matched": true,
+            "residualActualMinusPredicted": 0,
+            "absoluteRelativeError": 0,
+            "actualOverPredicted": 1,
+            "hpLimited": true
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-5366:0x28e4516e000:244:1"
+        },
+        {
+          "pairId": "1794270232302:29001",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "火",
+          "preparedElement": null,
+          "ownerId": "6002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-7150",
+          "enemyLifeId": "0x28e41561800:371:1",
+          "traceChain": [
+            {
+              "traceId": "trace-7149",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:28963",
+              "line": 28963,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 29001,
+            "preparedLine": 28966,
+            "hitInputLine": 28967
+          },
+          "preparedEvent": {
+            "id": "1794270232302:28966",
+            "t": 1167537.968,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-7150",
+            "parentTraceId": "trace-7149",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e41561800:371:1",
+            "ownerId": null,
+            "damage": 673246.125,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-7150"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:28967",
+            "t": 1167537.968,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e41561800:371:1",
+            "traceId": "commit-7150",
+            "hp": 953727.75,
+            "incomingVulnerabilityMultiplier": 1.6899998188018799,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-7150"
+          },
+          "damageEvent": {
+            "id": "1794270232302:29001",
+            "t": 1167537.968,
+            "kind": "damage",
+            "amount": 953727.75,
+            "actual": true,
+            "ownerId": "6002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "火",
+            "source": "normal",
+            "enemyLifeId": "0x28e41561800:371:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-7150"
+          },
+          "prediction": {
+            "amount": 953727.75,
+            "tolerance": 9.5372775,
+            "matched": true,
+            "residualActualMinusPredicted": 0,
+            "absoluteRelativeError": 0,
+            "actualOverPredicted": 1,
+            "hpLimited": true
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-7150:0x28e41561800:371:1"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "normal",
+        "element": "雷",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:1148",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "雷",
+          "preparedElement": null,
+          "ownerId": "6003",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-282",
+          "enemyLifeId": "0x28f7b2cb000:295:0",
+          "traceChain": [
+            {
+              "traceId": "trace-281",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1138",
+              "line": 1138,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1148,
+            "preparedLine": 1143,
+            "hitInputLine": 1144
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1143",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-282",
+            "parentTraceId": "trace-281",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "ownerId": null,
+            "damage": 691244.1875,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-282"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1144",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "traceId": "commit-282",
+            "hp": 45980780,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-282"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1148",
+            "t": 1167535.062,
+            "kind": "damage",
+            "amount": 933180,
+            "actual": true,
+            "ownerId": "6003",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "雷",
+            "source": "normal",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-282"
+          },
+          "prediction": {
+            "amount": 691244.1875,
+            "tolerance": 9.331800000000001,
+            "matched": false,
+            "residualActualMinusPredicted": 241935.8125,
+            "absoluteRelativeError": 0.2592595346021132,
+            "actualOverPredicted": 1.3500005018125378,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-282:0x28f7b2cb000:295:0"
+        },
+        {
+          "pairId": "1794270232302:1161",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "雷",
+          "preparedElement": null,
+          "ownerId": "6003",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-286",
+          "enemyLifeId": "0x28e40d4d800:323:0",
+          "traceChain": [
+            {
+              "traceId": "trace-285",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1154",
+              "line": 1154,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1161,
+            "preparedLine": 1159,
+            "hitInputLine": 1160
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1159",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-286",
+            "parentTraceId": "trace-285",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "ownerId": null,
+            "damage": 154047.90625,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-286"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1160",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "traceId": "commit-286",
+            "hp": 26259442,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-286"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1161",
+            "t": 1167535.062,
+            "kind": "damage",
+            "amount": 270354,
+            "actual": true,
+            "ownerId": "6003",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "雷",
+            "source": "normal",
+            "enemyLifeId": "0x28e40d4d800:323:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-286"
+          },
+          "prediction": {
+            "amount": 200262.27077942342,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 70091.72922057658,
+            "absoluteRelativeError": 0.2592590796532568,
+            "actualOverPredicted": 1.3499996726681398,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-286:0x28e40d4d800:323:0"
+        },
+        {
+          "pairId": "1794270232302:1198",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "雷",
+          "preparedElement": null,
+          "ownerId": "6003",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-297",
+          "enemyLifeId": "0x28f7b2cb000:295:0",
+          "traceChain": [
+            {
+              "traceId": "trace-296",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1191",
+              "line": 1191,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1198,
+            "preparedLine": 1196,
+            "hitInputLine": 1197
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1196",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-297",
+            "parentTraceId": "trace-296",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "ownerId": null,
+            "damage": 154640.75,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-297"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1197",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "traceId": "commit-297",
+            "hp": 45047600,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-297"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1198",
+            "t": 1167535.062,
+            "kind": "damage",
+            "amount": 208764,
+            "actual": true,
+            "ownerId": "6003",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "雷",
+            "source": "normal",
+            "enemyLifeId": "0x28f7b2cb000:295:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-297"
+          },
+          "prediction": {
+            "amount": 154640.75,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 54123.25,
+            "absoluteRelativeError": 0.25925566668582706,
+            "actualOverPredicted": 1.3499934525666748,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-297:0x28f7b2cb000:295:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:1177",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "雷",
+          "preparedElement": null,
+          "ownerId": "6003",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-289",
+          "enemyLifeId": "0x28e405fb800:309:0",
+          "traceChain": [
+            {
+              "traceId": "trace-288",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1167",
+              "line": 1167,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1177,
+            "preparedLine": 1172,
+            "hitInputLine": 1173
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1172",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-289",
+            "parentTraceId": "trace-288",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "ownerId": null,
+            "damage": 691244.1875,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-289"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1173",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "traceId": "commit-289",
+            "hp": 45980780,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-289"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1177",
+            "t": 1167535.062,
+            "kind": "damage",
+            "amount": 691244,
+            "actual": true,
+            "ownerId": "6003",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "雷",
+            "source": "normal",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-289"
+          },
+          "prediction": {
+            "amount": 691244.1875,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": -0.1875,
+            "absoluteRelativeError": 2.712500940333659e-7,
+            "actualOverPredicted": 0.9999997287499796,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-289:0x28e405fb800:309:0"
+        },
+        {
+          "pairId": "1794270232302:1227",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "雷",
+          "preparedElement": null,
+          "ownerId": "6003",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-303",
+          "enemyLifeId": "0x28e405fb800:309:0",
+          "traceChain": [
+            {
+              "traceId": "trace-302",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1217",
+              "line": 1217,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1227,
+            "preparedLine": 1222,
+            "hitInputLine": 1223
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1222",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-303",
+            "parentTraceId": "trace-302",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "ownerId": null,
+            "damage": 691244.1875,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-303"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1223",
+            "t": 1167535.062,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "traceId": "commit-303",
+            "hp": 45289536,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-303"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1227",
+            "t": 1167535.062,
+            "kind": "damage",
+            "amount": 691244,
+            "actual": true,
+            "ownerId": "6003",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "雷",
+            "source": "normal",
+            "enemyLifeId": "0x28e405fb800:309:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-303"
+          },
+          "prediction": {
+            "amount": 691244.1875,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": -0.1875,
+            "absoluteRelativeError": 2.712500940333659e-7,
+            "actualOverPredicted": 0.9999997287499796,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-303:0x28e405fb800:309:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "normal",
+        "element": "冰",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:154",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": null,
+          "ownerId": "2002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-34",
+          "enemyLifeId": "0x28c01a0d000:359:0",
+          "traceChain": [
+            {
+              "traceId": "trace-33",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:146",
+              "line": 146,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 154,
+            "preparedLine": 149,
+            "hitInputLine": 150
+          },
+          "preparedEvent": {
+            "id": "1794270232302:149",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-34",
+            "parentTraceId": "trace-33",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "ownerId": null,
+            "damage": 784564.3125,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-34"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:150",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "traceId": "commit-34",
+            "hp": 41194924,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-34"
+          },
+          "damageEvent": {
+            "id": "1794270232302:154",
+            "t": 1167535.015,
+            "kind": "damage",
+            "amount": 5544360,
+            "actual": true,
+            "ownerId": "2002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "normal",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-34"
+          },
+          "prediction": {
+            "amount": 1223920.3312410924,
+            "tolerance": 55.4436,
+            "matched": false,
+            "residualActualMinusPredicted": 4320439.668758907,
+            "absoluteRelativeError": 0.7792494839366324,
+            "actualOverPredicted": 4.530000734915361,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-34:0x28c01a0d000:359:0"
+        },
+        {
+          "pairId": "1794270232302:1582",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": null,
+          "ownerId": "2002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-428",
+          "enemyLifeId": "0x28c01bc2800:251:0",
+          "traceChain": [
+            {
+              "traceId": "trace-427",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1574",
+              "line": 1574,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1582,
+            "preparedLine": 1577,
+            "hitInputLine": 1578
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1577",
+            "t": 1167535.093,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-428",
+            "parentTraceId": "trace-427",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "ownerId": null,
+            "damage": 506587.71875,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-428"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1578",
+            "t": 1167535.093,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "traceId": "commit-428",
+            "hp": 35536968,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-428"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1582",
+            "t": 1167535.093,
+            "kind": "damage",
+            "amount": 3579954,
+            "actual": true,
+            "ownerId": "2002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "normal",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-428"
+          },
+          "prediction": {
+            "amount": 790276.8436655974,
+            "tolerance": 35.79954,
+            "matched": false,
+            "residualActualMinusPredicted": 2789677.1563344025,
+            "absoluteRelativeError": 0.7792494418460132,
+            "actualOverPredicted": 4.529999871177858,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-428:0x28c01bc2800:251:0"
+        },
+        {
+          "pairId": "1794270232302:1596",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": null,
+          "ownerId": "2002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-432",
+          "enemyLifeId": "0x28c01bc2800:251:0",
+          "traceChain": [
+            {
+              "traceId": "trace-431",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1588",
+              "line": 1588,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1596,
+            "preparedLine": 1591,
+            "hitInputLine": 1592
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1591",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-432",
+            "parentTraceId": "trace-431",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "ownerId": null,
+            "damage": 506587.71875,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-432"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1592",
+            "t": 1167535.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "traceId": "commit-432",
+            "hp": 31957014,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-432"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1596",
+            "t": 1167535.109,
+            "kind": "damage",
+            "amount": 3579954,
+            "actual": true,
+            "ownerId": "2002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "normal",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-432"
+          },
+          "prediction": {
+            "amount": 790276.8436655974,
+            "tolerance": 35.79954,
+            "matched": false,
+            "residualActualMinusPredicted": 2789677.1563344025,
+            "absoluteRelativeError": 0.7792494418460132,
+            "actualOverPredicted": 4.529999871177858,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-432:0x28c01bc2800:251:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:380",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": null,
+          "ownerId": "2002",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-98",
+          "enemyLifeId": "0x28e40118000:268:0",
+          "traceChain": [
+            {
+              "traceId": "trace-97",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:372",
+              "line": 372,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 380,
+            "preparedLine": 375,
+            "hitInputLine": 376
+          },
+          "preparedEvent": {
+            "id": "1794270232302:375",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-98",
+            "parentTraceId": "trace-97",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40118000:268:0",
+            "ownerId": null,
+            "damage": 2432227.5,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-98"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:376",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40118000:268:0",
+            "traceId": "commit-98",
+            "hp": 4589708.5,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-98"
+          },
+          "damageEvent": {
+            "id": "1794270232302:380",
+            "t": 1167535.015,
+            "kind": "damage",
+            "amount": 3161895.75,
+            "actual": true,
+            "ownerId": "2002",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "normal",
+            "enemyLifeId": "0x28e40118000:268:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-98"
+          },
+          "prediction": {
+            "amount": 3161895.634022355,
+            "tolerance": 31.618957500000004,
+            "matched": true,
+            "residualActualMinusPredicted": 0.11597764492034912,
+            "absoluteRelativeError": 3.6679781400240387e-8,
+            "actualOverPredicted": 1.0000000366797828,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-98:0x28e40118000:268:0"
+        },
+        {
+          "pairId": "1794270232302:535",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": null,
+          "ownerId": "1010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-142",
+          "enemyLifeId": "0x28e4e2f6800:59:0",
+          "traceChain": [
+            {
+              "traceId": "trace-141",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:527",
+              "line": 527,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 535,
+            "preparedLine": 530,
+            "hitInputLine": 531
+          },
+          "preparedEvent": {
+            "id": "1794270232302:530",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-142",
+            "parentTraceId": "trace-141",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e4e2f6800:59:0",
+            "ownerId": null,
+            "damage": 925385.3125,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-142"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:531",
+            "t": 1167535.031,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e4e2f6800:59:0",
+            "traceId": "commit-142",
+            "hp": 94552320,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-142"
+          },
+          "damageEvent": {
+            "id": "1794270232302:535",
+            "t": 1167535.031,
+            "kind": "damage",
+            "amount": 1203000,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "normal",
+            "enemyLifeId": "0x28e4e2f6800:59:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-142"
+          },
+          "prediction": {
+            "amount": 1203000.8621241897,
+            "tolerance": 12.030000000000001,
+            "matched": true,
+            "residualActualMinusPredicted": -0.8621241897344589,
+            "absoluteRelativeError": 7.166452117493425e-7,
+            "actualOverPredicted": 0.9999992833553019,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-142:0x28e4e2f6800:59:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "normal",
+        "element": "毒",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:15334",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "毒",
+          "preparedElement": null,
+          "ownerId": "1024",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-3816",
+          "enemyLifeId": "0x28e40007800:243:1",
+          "traceChain": [
+            {
+              "traceId": "trace-3815",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:15326",
+              "line": 15326,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 15334,
+            "preparedLine": 15329,
+            "hitInputLine": 15330
+          },
+          "preparedEvent": {
+            "id": "1794270232302:15329",
+            "t": 1167536.859,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-3816",
+            "parentTraceId": "trace-3815",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40007800:243:1",
+            "ownerId": null,
+            "damage": 1687166.5,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-3816"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:15330",
+            "t": 1167536.859,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40007800:243:1",
+            "traceId": "commit-3816",
+            "hp": 119130192,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-3816"
+          },
+          "damageEvent": {
+            "id": "1794270232302:15334",
+            "t": 1167536.859,
+            "kind": "damage",
+            "amount": 3374336,
+            "actual": true,
+            "ownerId": "1024",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "毒",
+            "source": "normal",
+            "enemyLifeId": "0x28e40007800:243:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-3816"
+          },
+          "prediction": {
+            "amount": 1687166.5,
+            "tolerance": 33.74336,
+            "matched": false,
+            "residualActualMinusPredicted": 1687169.5,
+            "absoluteRelativeError": 0.500000444531902,
+            "actualOverPredicted": 2.000001778129189,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-3816:0x28e40007800:243:1"
+        },
+        {
+          "pairId": "1794270232302:15349",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "毒",
+          "preparedElement": null,
+          "ownerId": "1024",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-3820",
+          "enemyLifeId": "0x28e408f0000:319:1",
+          "traceChain": [
+            {
+              "traceId": "trace-3819",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:15341",
+              "line": 15341,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 15349,
+            "preparedLine": 15344,
+            "hitInputLine": 15345
+          },
+          "preparedEvent": {
+            "id": "1794270232302:15344",
+            "t": 1167536.859,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-3820",
+            "parentTraceId": "trace-3819",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "ownerId": null,
+            "damage": 1687166.5,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-3820"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:15345",
+            "t": 1167536.859,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "traceId": "commit-3820",
+            "hp": 119130192,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-3820"
+          },
+          "damageEvent": {
+            "id": "1794270232302:15349",
+            "t": 1167536.859,
+            "kind": "damage",
+            "amount": 3374336,
+            "actual": true,
+            "ownerId": "1024",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "毒",
+            "source": "normal",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-3820"
+          },
+          "prediction": {
+            "amount": 1687166.5,
+            "tolerance": 33.74336,
+            "matched": false,
+            "residualActualMinusPredicted": 1687169.5,
+            "absoluteRelativeError": 0.500000444531902,
+            "actualOverPredicted": 2.000001778129189,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-3820:0x28e408f0000:319:1"
+        },
+        {
+          "pairId": "1794270232302:16032",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "毒",
+          "preparedElement": null,
+          "ownerId": "1024",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-4010",
+          "enemyLifeId": "0x28e408f0000:319:1",
+          "traceChain": [
+            {
+              "traceId": "trace-4009",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:16027",
+              "line": 16027,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 16032,
+            "preparedLine": 16030,
+            "hitInputLine": 16031
+          },
+          "preparedEvent": {
+            "id": "1794270232302:16030",
+            "t": 1167537,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-4010",
+            "parentTraceId": "trace-4009",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "ownerId": null,
+            "damage": 377442.15625,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-4010"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:16031",
+            "t": 1167537,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "traceId": "commit-4010",
+            "hp": 113659824,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-4010"
+          },
+          "damageEvent": {
+            "id": "1794270232302:16032",
+            "t": 1167537,
+            "kind": "damage",
+            "amount": 754888,
+            "actual": true,
+            "ownerId": "1024",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "毒",
+            "source": "normal",
+            "enemyLifeId": "0x28e408f0000:319:1",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-4010"
+          },
+          "prediction": {
+            "amount": 377442.15625,
+            "tolerance": 8,
+            "matched": false,
+            "residualActualMinusPredicted": 377445.84375,
+            "absoluteRelativeError": 0.5000024424152987,
+            "actualOverPredicted": 2.0000097697089183,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-4010:0x28e408f0000:319:1"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:81",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "毒",
+          "preparedElement": null,
+          "ownerId": "1024",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-15",
+          "enemyLifeId": "0x28c01bc2800:251:0",
+          "traceChain": [
+            {
+              "traceId": "trace-14",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:76",
+              "line": 76,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 81,
+            "preparedLine": 79,
+            "hitInputLine": 80
+          },
+          "preparedEvent": {
+            "id": "1794270232302:79",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-15",
+            "parentTraceId": "trace-14",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "ownerId": null,
+            "damage": 349603.125,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-15"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:80",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "traceId": "commit-15",
+            "hp": 40728760,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-15"
+          },
+          "damageEvent": {
+            "id": "1794270232302:81",
+            "t": 1167535.015,
+            "kind": "damage",
+            "amount": 545380,
+            "actual": true,
+            "ownerId": "1024",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "毒",
+            "source": "normal",
+            "enemyLifeId": "0x28c01bc2800:251:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-15"
+          },
+          "prediction": {
+            "amount": 545380.8766670368,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": -0.8766670367913321,
+            "absoluteRelativeError": 0.0000016074425846040047,
+            "actualOverPredicted": 0.9999983925599992,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-15:0x28c01bc2800:251:0"
+        },
+        {
+          "pairId": "1794270232302:92",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "毒",
+          "preparedElement": null,
+          "ownerId": "1024",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-18",
+          "enemyLifeId": "0x28e40a9c000:320:0",
+          "traceChain": [
+            {
+              "traceId": "trace-17",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:87",
+              "line": 87,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 92,
+            "preparedLine": 90,
+            "hitInputLine": 91
+          },
+          "preparedEvent": {
+            "id": "1794270232302:90",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-18",
+            "parentTraceId": "trace-17",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40a9c000:320:0",
+            "ownerId": null,
+            "damage": 349603.125,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-18"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:91",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40a9c000:320:0",
+            "traceId": "commit-18",
+            "hp": 40728760,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1.2000000476837158,
+            "threadId": 22492,
+            "researchTraceId": "commit-18"
+          },
+          "damageEvent": {
+            "id": "1794270232302:92",
+            "t": 1167535.015,
+            "kind": "damage",
+            "amount": 545380,
+            "actual": true,
+            "ownerId": "1024",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "毒",
+            "source": "normal",
+            "enemyLifeId": "0x28e40a9c000:320:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-18"
+          },
+          "prediction": {
+            "amount": 545380.8766670368,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": -0.8766670367913321,
+            "absoluteRelativeError": 0.0000016074425846040047,
+            "actualOverPredicted": 0.9999983925599992,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-18:0x28e40a9c000:320:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "direct",
+        "element": "冰",
+        "callerScope": "unobserved",
+        "preparedElement": "冰"
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:2921",
+          "source": "direct",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "unobserved",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-797",
+          "enemyLifeId": "0x28e40420800:302:0",
+          "traceChain": [],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 2921,
+            "preparedLine": 2919,
+            "hitInputLine": 2920
+          },
+          "preparedEvent": {
+            "id": "1794270232302:2919",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-797",
+            "parentTraceId": null,
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "ownerId": "1010",
+            "damage": 4940649,
+            "element": "冰",
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-797"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:2920",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "traceId": "commit-797",
+            "hp": 73211600,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-797"
+          },
+          "damageEvent": {
+            "id": "1794270232302:2921",
+            "t": 1167535.171,
+            "kind": "damage",
+            "amount": 12845688,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "direct",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-797"
+          },
+          "prediction": {
+            "amount": 6422843.464411497,
+            "tolerance": 128.45688,
+            "matched": false,
+            "residualActualMinusPredicted": 6422844.535588503,
+            "absoluteRelativeError": 0.5000000416940301,
+            "actualOverPredicted": 2.0000001667761347,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-797:0x28e40420800:302:0"
+        },
+        {
+          "pairId": "1794270232302:2926",
+          "source": "direct",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "unobserved",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-798",
+          "enemyLifeId": "0x28e3f469800:285:0",
+          "traceChain": [],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 2926,
+            "preparedLine": 2924,
+            "hitInputLine": 2925
+          },
+          "preparedEvent": {
+            "id": "1794270232302:2924",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-798",
+            "parentTraceId": null,
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "ownerId": "1010",
+            "damage": 4940649,
+            "element": "冰",
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-798"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:2925",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "traceId": "commit-798",
+            "hp": 73377464,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-798"
+          },
+          "damageEvent": {
+            "id": "1794270232302:2926",
+            "t": 1167535.171,
+            "kind": "damage",
+            "amount": 12845688,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "direct",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-798"
+          },
+          "prediction": {
+            "amount": 6422843.464411497,
+            "tolerance": 128.45688,
+            "matched": false,
+            "residualActualMinusPredicted": 6422844.535588503,
+            "absoluteRelativeError": 0.5000000416940301,
+            "actualOverPredicted": 2.0000001667761347,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-798:0x28e3f469800:285:0"
+        },
+        {
+          "pairId": "1794270232302:2931",
+          "source": "direct",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "unobserved",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-799",
+          "enemyLifeId": "0x28c001ad000:298:0",
+          "traceChain": [],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 2931,
+            "preparedLine": 2929,
+            "hitInputLine": 2930
+          },
+          "preparedEvent": {
+            "id": "1794270232302:2929",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-799",
+            "parentTraceId": null,
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "ownerId": "1010",
+            "damage": 4940649,
+            "element": "冰",
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-799"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:2930",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "traceId": "commit-799",
+            "hp": 75029952,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-799"
+          },
+          "damageEvent": {
+            "id": "1794270232302:2931",
+            "t": 1167535.171,
+            "kind": "damage",
+            "amount": 12845688,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "direct",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-799"
+          },
+          "prediction": {
+            "amount": 6422843.464411497,
+            "tolerance": 128.45688,
+            "matched": false,
+            "residualActualMinusPredicted": 6422844.535588503,
+            "absoluteRelativeError": 0.5000000416940301,
+            "actualOverPredicted": 2.0000001667761347,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-799:0x28c001ad000:298:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:2941",
+          "source": "direct",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "unobserved",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-801",
+          "enemyLifeId": "0x28c01a0d000:359:0",
+          "traceChain": [],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 2941,
+            "preparedLine": 2939,
+            "hitInputLine": 2940
+          },
+          "preparedEvent": {
+            "id": "1794270232302:2939",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-801",
+            "parentTraceId": null,
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "ownerId": "1010",
+            "damage": 6879552.5,
+            "element": "冰",
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-801"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:2940",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "traceId": "commit-801",
+            "hp": 16343492,
+            "incomingVulnerabilityMultiplier": 1.6899998188018799,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-801"
+          },
+          "damageEvent": {
+            "id": "1794270232302:2941",
+            "t": 1167535.171,
+            "kind": "damage",
+            "amount": 11626443,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "direct",
+            "enemyLifeId": "0x28c01a0d000:359:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-801"
+          },
+          "prediction": {
+            "amount": 11626442.47843802,
+            "tolerance": 116.26443,
+            "matched": true,
+            "residualActualMinusPredicted": 0.5215619802474976,
+            "absoluteRelativeError": 4.485997826226797e-8,
+            "actualOverPredicted": 1.0000000448599802,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-801:0x28c01a0d000:359:0"
+        },
+        {
+          "pairId": "1794270232302:2966",
+          "source": "direct",
+          "observedCritical": null,
+          "element": "冰",
+          "preparedElement": "冰",
+          "ownerId": "1010",
+          "callerScope": "unobserved",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-806",
+          "enemyLifeId": "0x28e3fa8d800:258:0",
+          "traceChain": [],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 2966,
+            "preparedLine": 2964,
+            "hitInputLine": 2965
+          },
+          "preparedEvent": {
+            "id": "1794270232302:2964",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-806",
+            "parentTraceId": null,
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e3fa8d800:258:0",
+            "ownerId": "1010",
+            "damage": 4390337,
+            "element": "冰",
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-806"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:2965",
+            "t": 1167535.171,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e3fa8d800:258:0",
+            "traceId": "commit-806",
+            "hp": 24479778,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-806"
+          },
+          "damageEvent": {
+            "id": "1794270232302:2966",
+            "t": 1167535.171,
+            "kind": "damage",
+            "amount": 5707438,
+            "actual": true,
+            "ownerId": "1010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "冰",
+            "source": "direct",
+            "enemyLifeId": "0x28e3fa8d800:258:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-806"
+          },
+          "prediction": {
+            "amount": 5707437.890652418,
+            "tolerance": 57.074380000000005,
+            "matched": true,
+            "residualActualMinusPredicted": 0.10934758186340332,
+            "absoluteRelativeError": 1.915878575700749e-8,
+            "actualOverPredicted": 1.0000000191587861,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-806:0x28e3fa8d800:258:0"
+        }
+      ]
+    },
+    {
+      "group": {
+        "source": "normal",
+        "element": "物理",
+        "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+        "preparedElement": null
+      },
+      "selectionRule": "First three chronological mismatches and first two chronological matches, without outcome-based removal from full partitions.",
+      "mismatches": [
+        {
+          "pairId": "1794270232302:8951",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "物理",
+          "preparedElement": null,
+          "ownerId": "2013",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-2256",
+          "enemyLifeId": "0x28c001ad000:298:0",
+          "traceChain": [
+            {
+              "traceId": "trace-2255",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:8946",
+              "line": 8946,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 8951,
+            "preparedLine": 8949,
+            "hitInputLine": 8950
+          },
+          "preparedEvent": {
+            "id": "1794270232302:8949",
+            "t": 1167535.968,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-2256",
+            "parentTraceId": "trace-2255",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "ownerId": null,
+            "damage": 556083.1875,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-2256"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:8950",
+            "t": 1167535.968,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "traceId": "commit-2256",
+            "hp": 42458596,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-2256"
+          },
+          "damageEvent": {
+            "id": "1794270232302:8951",
+            "t": 1167535.968,
+            "kind": "damage",
+            "amount": 1112168,
+            "actual": true,
+            "ownerId": "2013",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "物理",
+            "source": "normal",
+            "enemyLifeId": "0x28c001ad000:298:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-2256"
+          },
+          "prediction": {
+            "amount": 556083.1875,
+            "tolerance": 11.121680000000001,
+            "matched": false,
+            "residualActualMinusPredicted": 556084.8125,
+            "absoluteRelativeError": 0.500000730555096,
+            "actualOverPredicted": 2.000002922224654,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-2256:0x28c001ad000:298:0"
+        },
+        {
+          "pairId": "1794270232302:9047",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "物理",
+          "preparedElement": null,
+          "ownerId": "1006",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-2279",
+          "enemyLifeId": "0x28e40420800:302:0",
+          "traceChain": [
+            {
+              "traceId": "trace-2278",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:9039",
+              "line": 9039,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 9047,
+            "preparedLine": 9042,
+            "hitInputLine": 9043
+          },
+          "preparedEvent": {
+            "id": "1794270232302:9042",
+            "t": 1167536,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-2279",
+            "parentTraceId": "trace-2278",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "ownerId": null,
+            "damage": 1853030.75,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-2279"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:9043",
+            "t": 1167536,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "traceId": "commit-2279",
+            "hp": 47990560,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-2279"
+          },
+          "damageEvent": {
+            "id": "1794270232302:9047",
+            "t": 1167536,
+            "kind": "damage",
+            "amount": 3706060,
+            "actual": true,
+            "ownerId": "1006",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "物理",
+            "source": "normal",
+            "enemyLifeId": "0x28e40420800:302:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-2279"
+          },
+          "prediction": {
+            "amount": 1853030.75,
+            "tolerance": 37.0606,
+            "matched": false,
+            "residualActualMinusPredicted": 1853029.25,
+            "absoluteRelativeError": 0.4999997976287486,
+            "actualOverPredicted": 1.999999190515322,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-2279:0x28e40420800:302:0"
+        },
+        {
+          "pairId": "1794270232302:9788",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "物理",
+          "preparedElement": null,
+          "ownerId": "2010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-2443",
+          "enemyLifeId": "0x28e3f469800:285:0",
+          "traceChain": [
+            {
+              "traceId": "trace-2442",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:9783",
+              "line": 9783,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 9788,
+            "preparedLine": 9786,
+            "hitInputLine": 9787
+          },
+          "preparedEvent": {
+            "id": "1794270232302:9786",
+            "t": 1167536.109,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-2443",
+            "parentTraceId": "trace-2442",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "ownerId": null,
+            "damage": 652419.4375,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-2443"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:9787",
+            "t": 1167536.109,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "traceId": "commit-2443",
+            "hp": 42686676,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-2443"
+          },
+          "damageEvent": {
+            "id": "1794270232302:9788",
+            "t": 1167536.109,
+            "kind": "damage",
+            "amount": 1304840,
+            "actual": true,
+            "ownerId": "2010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "物理",
+            "source": "normal",
+            "enemyLifeId": "0x28e3f469800:285:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-2443"
+          },
+          "prediction": {
+            "amount": 652419.4375,
+            "tolerance": 13.0484,
+            "matched": false,
+            "residualActualMinusPredicted": 652420.5625,
+            "absoluteRelativeError": 0.5000004310873364,
+            "actualOverPredicted": 2.0000017243508323,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-2443:0x28e3f469800:285:0"
+        }
+      ],
+      "matches": [
+        {
+          "pairId": "1794270232302:140",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "物理",
+          "preparedElement": null,
+          "ownerId": "2010",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-30",
+          "enemyLifeId": "0x28e5c144000:334:0",
+          "traceChain": [
+            {
+              "traceId": "trace-29",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:131",
+              "line": 131,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 140,
+            "preparedLine": 134,
+            "hitInputLine": 135
+          },
+          "preparedEvent": {
+            "id": "1794270232302:134",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-30",
+            "parentTraceId": "trace-29",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e5c144000:334:0",
+            "ownerId": null,
+            "damage": 2812710.75,
+            "element": null,
+            "critical": true,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-30"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:135",
+            "t": 1167535.015,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e5c144000:334:0",
+            "traceId": "commit-30",
+            "hp": 1756911.125,
+            "incomingVulnerabilityMultiplier": 1.2999999523162842,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-30"
+          },
+          "damageEvent": {
+            "id": "1794270232302:140",
+            "t": 1167535.015,
+            "kind": "damage",
+            "amount": 1756911.125,
+            "actual": true,
+            "ownerId": "2010",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "物理",
+            "source": "normal",
+            "enemyLifeId": "0x28e5c144000:334:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-30"
+          },
+          "prediction": {
+            "amount": 1756911.125,
+            "tolerance": 17.569111250000002,
+            "matched": true,
+            "residualActualMinusPredicted": 0,
+            "absoluteRelativeError": 0,
+            "actualOverPredicted": 1,
+            "hpLimited": true
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-30:0x28e5c144000:334:0"
+        },
+        {
+          "pairId": "1794270232302:1458",
+          "source": "normal",
+          "observedCritical": null,
+          "element": "物理",
+          "preparedElement": null,
+          "ownerId": "3005",
+          "callerScope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+          "callerKind": "Nearest recorded enclosing hooked frame; not guaranteed immediate native caller",
+          "callerEntryCandidates": [
+            {
+              "rva": "0x540560",
+              "parameters": [
+                {
+                  "name": "proj",
+                  "type": "Projectile2D"
+                },
+                {
+                  "name": "target",
+                  "type": "IDamageable"
+                },
+                {
+                  "name": "dmgMul",
+                  "type": "System.Single"
+                },
+                {
+                  "name": "dpsOwnerOverride",
+                  "type": "HeroUnit"
+                }
+              ]
+            }
+          ],
+          "immediateCallerReturnRva": null,
+          "traceId": "commit-394",
+          "enemyLifeId": "0x28e3f35b000:341:0",
+          "traceChain": [
+            {
+              "traceId": "trace-393",
+              "function": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile",
+              "eventId": "1794270232302:1451",
+              "line": 1451,
+              "threadId": 22492,
+              "parentTraceId": null
+            }
+          ],
+          "sourceLocators": {
+            "file": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson",
+            "damageLine": 1458,
+            "preparedLine": 1456,
+            "hitInputLine": 1457
+          },
+          "preparedEvent": {
+            "id": "1794270232302:1456",
+            "t": 1167535.078,
+            "kind": "research",
+            "phase": "prepared-hit",
+            "traceId": "commit-394",
+            "parentTraceId": "trace-393",
+            "function": "CombatDamagePipeline.Commit",
+            "enemyLifeId": "0x28e3f35b000:341:0",
+            "ownerId": null,
+            "damage": 498559.46875,
+            "element": null,
+            "critical": false,
+            "normal": false,
+            "equipmentApplied": false,
+            "threadId": 22492,
+            "researchTraceId": "commit-394"
+          },
+          "hitInputEvent": {
+            "id": "1794270232302:1457",
+            "t": 1167535.078,
+            "kind": "research",
+            "phase": "hit-input",
+            "enemyLifeId": "0x28e3f35b000:341:0",
+            "traceId": "commit-394",
+            "hp": 59112048,
+            "incomingVulnerabilityMultiplier": 1,
+            "frozenMultiplier": 1,
+            "threadId": 22492,
+            "researchTraceId": "commit-394"
+          },
+          "damageEvent": {
+            "id": "1794270232302:1458",
+            "t": 1167535.078,
+            "kind": "damage",
+            "amount": 498560,
+            "actual": true,
+            "ownerId": "3005",
+            "ownerBasis": "CombatSkillDamageDebug.CurrentAttacker → StatOwnerHeroId",
+            "attributionReason": null,
+            "element": "物理",
+            "source": "normal",
+            "enemyLifeId": "0x28e3f35b000:341:0",
+            "basis": "observed HP removed; nested same-target losses excluded",
+            "threadId": 22492,
+            "researchTraceId": "commit-394"
+          },
+          "prediction": {
+            "amount": 498559.46875,
+            "tolerance": 8,
+            "matched": true,
+            "residualActualMinusPredicted": 0.53125,
+            "absoluteRelativeError": 0.000001065568838254172,
+            "actualOverPredicted": 1.0000010655699736,
+            "hpLimited": false
+          },
+          "pairingDiagnostics": {
+            "sameEnemyLifetime": true,
+            "sameThread": true,
+            "hitInputsSeenAtPairTime": 1,
+            "damageUsesSeenAtPairTime": 1,
+            "chronologyOrdered": true,
+            "totalHitInputsForKey": 1,
+            "totalDamageEventsForKey": 1,
+            "ambiguousRepeatedKey": false
+          },
+          "pairingKey": "commit-394:0x28e3f35b000:341:0"
+        }
+      ]
+    }
+  ],
+  "fullDataset": "pairs.ndjson"
+}

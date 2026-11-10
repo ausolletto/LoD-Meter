@@ -1,0 +1,82 @@
+[
+  {
+    "Level": 1,
+    "FunctionList": "1,2",
+    "Condition": "1,100",
+    "LevelUp2Enchance": "1",
+    "LevelUp2Cell": "1",
+    "LevelUp2Craft": ""
+  },
+  {
+    "Level": 2,
+    "FunctionList": "1,2",
+    "Condition": "1,400",
+    "LevelUp2Enchance": "1",
+    "LevelUp2Cell": "2",
+    "LevelUp2Craft": ""
+  },
+  {
+    "Level": 3,
+    "FunctionList": "1,2,4",
+    "Condition": "2,400",
+    "LevelUp2Enchance": "2",
+    "LevelUp2Cell": "3",
+    "LevelUp2Craft": ""
+  },
+  {
+    "Level": 4,
+    "FunctionList": "1,2,4",
+    "Condition": "2,1000",
+    "LevelUp2Enchance": "2",
+    "LevelUp2Cell": "4",
+    "LevelUp2Craft": ""
+  },
+  {
+    "Level": 5,
+    "FunctionList": "1,2,4",
+    "Condition": "3,1000",
+    "LevelUp2Enchance": "3",
+    "LevelUp2Cell": "5",
+    "LevelUp2Craft": ""
+  },
+  {
+    "Level": 6,
+    "FunctionList": "1,2,3,4",
+    "Condition": "3,1500",
+    "LevelUp2Enchance": "3",
+    "LevelUp2Cell": "6",
+    "LevelUp2Craft": "-2"
+  },
+  {
+    "Level": 7,
+    "FunctionList": "1,2,3,4",
+    "Condition": "4,1500",
+    "LevelUp2Enchance": "4",
+    "LevelUp2Cell": "7",
+    "LevelUp2Craft": "-4"
+  },
+  {
+    "Level": 8,
+    "FunctionList": "1,2,3,4",
+    "Condition": "4,5000",
+    "LevelUp2Enchance": "4",
+    "LevelUp2Cell": "8",
+    "LevelUp2Craft": "-6"
+  },
+  {
+    "Level": 9,
+    "FunctionList": "1,2,3,4",
+    "Condition": "5,10000",
+    "LevelUp2Enchance": "5",
+    "LevelUp2Cell": "9",
+    "LevelUp2Craft": "-8"
+  },
+  {
+    "Level": 10,
+    "FunctionList": "1,2,3,4",
+    "Condition": "",
+    "LevelUp2Enchance": "6",
+    "LevelUp2Cell": "10",
+    "LevelUp2Craft": "-10"
+  }
+]

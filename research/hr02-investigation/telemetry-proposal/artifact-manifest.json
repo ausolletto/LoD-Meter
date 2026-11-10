@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "file": "build-plan.mjs",
+      "sha256": "5a19f56914cfe3b37b0e62b0941f9a6c05c7cac1f7be4896f41bf3638692aeae"
+    },
+    {
+      "file": "verify-proposal.mjs",
+      "sha256": "b570ec84e4617604a0cfa0fea42ed1504a9d3d736ff6eda17c06dcd3027ad855"
+    },
+    {
+      "file": "coverage.json",
+      "sha256": "61e1ccdc9996f29bb23e95204c22c4599faf1413ab3734e6df4bb6000f10535c"
+    },
+    {
+      "file": "review-base.json",
+      "sha256": "62bcdec057650a5914f742ee34a884beccc9ca976ea9743ad2aaded7b3a464a1"
+    },
+    {
+      "file": "validation.json",
+      "sha256": "19ec5de5030e4511c36338b6faf3a19b46a0b8f2c00e94af8ebbe67116b187b0"
+    },
+    {
+      "file": "tests.tap",
+      "sha256": "e5f7f68a5e3a498782e2fe9414856129663207a0b4d9bd9ece6b69b8de42d210"
+    },
+    {
+      "file": "research/hr02-telemetry-core.mjs",
+      "sha256": "a949357c290f09e5dbb9756bc4939242b3189001e82006714d7112c76743608f"
+    },
+    {
+      "file": "research/hr02-telemetry-plan.json",
+      "sha256": "06baf33ec8b8042c0403eadf88b2f80e46513c32a28cc03298648881cb581f3e"
+    },
+    {
+      "file": "research/hr02-telemetry-adapter-contract.json",
+      "sha256": "0e63b5a741807eb1bad478622221b3a2c3fef1f4e5d518976d406000f0e9d5d9"
+    },
+    {
+      "file": "research/hr02-telemetry-README.md",
+      "sha256": "3fc016e3d69f268e433c78ef0478d6b3f5179060c8e8bd993ae85ed36505b620"
+    },
+    {
+      "file": "tests/hr02-telemetry.test.mjs",
+      "sha256": "8c74c4aee3d43c174cee39ddcea0b0abb067519221973022195a7deb085c3c20"
+    },
+    {
+      "file": "../TELEMETRY_PATCH_REVIEW.md",
+      "sha256": "f9cf34d3fe85083c3c0d6de895dcf5e9ab4b6c759a8dbd933541d35ff50ed35c"
+    },
+    {
+      "file": "../proposed-telemetry.patch",
+      "sha256": "7b615501e5a00d66fc17b937ffb762ef7aa802eb21f4058729fcfd74c76211e6"
+    }
+  ]
+}

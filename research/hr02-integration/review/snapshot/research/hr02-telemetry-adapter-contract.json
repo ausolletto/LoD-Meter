@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "proposalStatus": "Unverified runtime adapter; intentionally not implemented",
+  "eventSchema": "hr02.native-stages.v1",
+  "activationDefault": false,
+  "requiredAttestation": {
+    "platform": "windows-x64",
+    "scalarXmmReaderVerified": true,
+    "memoryOnlyReaders": true,
+    "pointContextVerified": true,
+    "lifecycleVerified": true,
+    "instrumentationPreservesState": true,
+    "siteCoexistenceVerified": true,
+    "buildHashes": "Exact keys and SHA256 values from hr02-telemetry-plan.json",
+    "evidenceReference": "Reviewed adapter verification artifact; a boolean assertion alone is not evidence",
+    "observerSourceHash": "SHA256 of the complete observer bundle including adapter, core and plan",
+    "configHashes": "Named hashes for extracted AND actually loaded config; unknown loaded state prevents complete coverage"
+  },
+  "methods": {
+    "bytesAtRva(rva, length)": "Return original image bytes as number[]. Exact build must be verified before any observation registration. Existing patches/other hooks cause rejection, not fallback.",
+    "attach(rva, callbacks)": "Future observation-registration boundary, not necessarily a detour. Entry/point callbacks run BEFORE the specified instruction. Function-exit callback runs after the original return value exists. Use the same per-invocation this object for onEnter/onLeave, with threadId. Return this observer's detach() token. No implementation is supplied.",
+    "regPointer(inv, register)": "Read original native GPR pointer value at this exact site, without invoking game code.",
+    "regU32(inv, register)": "Read low uint32 bits of original GPR; no float conversion or ownership inference.",
+    "xmmU32(inv, register)": "Read exact low 32-bit lane of the original XMM register before point instruction, at entry, or at original function return. Generic args/retval wrappers do not satisfy this contract.",
+    "returnAddressRva(inv)": "Original immediate native return address minus verified module base, hex string, or explicit null for an address outside that module. Never substitute nearest hooked scope.",
+    "isNullPointer(pointer)": "Null test without dereference; null pointers remain null.",
+    "pointerText(pointer)": "Stable lossless pointer string within this session, not a persistent entity identifier.",
+    "readU32(pointer, offset)": "Memory-only uint32 little-endian read, preserving float bits when requested.",
+    "readU8(pointer, offset)": "Memory-only byte read.",
+    "readPointer(pointer, offset)": "Memory-only native pointer read, no boxed-header adjustment unless the metadata explicitly identifies a boxed value type.",
+    "readBytesHex(pointer, offset, length)": "Exactly length bytes as lowercase hex, no truncation presented as success.",
+    "readManagedString(pointer)": "Validated memory-only IL2CPP string decoding; throw on unreadable or incomplete strings, never call ToString or getters.",
+    "isSimpleEnemy(pointer)": "Memory-only verified class/assignability check; PreparedHit target is IDamageable and cannot be blindly cast.",
+    "describeTarget(pointer)": "Return {enemyLifeId, spawnSerial, targetInstanceId, hp:{bits:uint32}, ...optional metadata}. IDs and spawn generation require verified lifecycle evidence. Explicit unknown identity is an error for loss accounting. Never derive identity/type from damage or HP magnitude.",
+    "readDebugContext(inv)": "Return {values, missing, provenance}; values contain only observed memory fields, and provenance contains context origin/parent IDs where known. Required fields are current attacker pointer/hero ID, element, normal/direct, equipment-applied, ignore amplification, transfer, shield-ignore and boss-cap flags. Do not call getters; return missing fields explicitly.",
+    "emit(row)": "Synchronously copy immutable row to a nonblocking loss-accounted sink. Return true only after acceptance. A separate reliable sink status/close manifest is required to detect failures that also lose status events. No sampling of failures, matches or unpaired events."
+  },
+  "invocationSemantics": {
+    "entry": "A fresh invocation object per native call, per thread; recursion-safe. Preexisting frames and installation-window events are excluded explicitly.",
+    "point": "Original register/stack state BEFORE instruction execution. Owning function invocation must be visible; orphan events are retained.",
+    "exit": "Same invocation object as entry; native float return in XMM0, including zero/negative/NaN. Preserve general registers, full SIMD state, stack alignment, flags and original control flow.",
+    "exception": "Prove native unwinds are handled or mark the session incomplete; stale frames cannot be silently reused.",
+    "concurrency": "Serialize observer bookkeeping without altering native game behavior; source/target lifecycle state cannot be inferred from pointer reuse. Cross-thread same-target HP spans are invalid for exclusive attribution.",
+    "adjacentSites": "Several sites are less than the size of an ordinary detour apart. Prove coexistence/relocation for the whole site set, including return sites. Expected byte windows are guards, not reserved hook footprints."
+  },
+  "eventConventions": {
+    "allRows": ["schema", "captureSessionId", "sequence", "phase", "captureReady", "coverage=partial", "independentDps=false", "optimizerEligible=false"],
+    "correlatedRows": ["threadId", "commitId|null", "parentCommitId|null", "hitId|null", "parentHitId|null", "stageInvocationId|null", "parentStageInvocationId|null", "target|null", "targetBasis"],
+    "phases": ["capture-ready", "enter", "point", "exit", "observer-error", "orphan-site", "stack-error", "concurrent-target", "observer-status", "install-failed"],
+    "float": "{bits:0x00000000,value:number|null,special:null|nan|+infinity|-infinity|-zero}. Bits are authoritative, including NaN payloads and signed zero.",
+    "identity": "Observer-generated session/thread invocation IDs do not claim a native game event ID. Source trace references in the handoff remain separate.",
+    "pointAbsence": "Unknown, never evidence that a branch was skipped. Native actual inputs are observations, not an independent DPS prediction.",
+    "hpLoss": "Positive entry/exit HP decrease only, with each nested same-lifetime inclusive child delta subtracted once. Raw before/after HP remains available. Healing or unobserved mutations can confound attribution. valid=true only means local bookkeeping checks passed, not complete causal coverage.",
+    "context": "Prepared null source/element are never replaced by debug context. Context and own return RVA have separate provenance. Missing context is not false eligibility."
+  },
+  "notProvided": [
+    "A real adapter, attach command, launcher, automatic start/stop or capture output destination",
+    "Confirmed Fire Mark ownership, mark membership or selected config row",
+    "Complete scope constructor/restore semantics or every branch gate",
+    "Buff/talent/mark transitions outside observed Process spans",
+    "Byte-pinned wrapper 0x58d5d0 or complete interface route identity",
+    "A guarantee that instrumentation is behavior-neutral or complete"
+  ]
+}

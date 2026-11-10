@@ -1,0 +1,34 @@
+{
+  "file": "research/mechanic-validation-1794274567300.ndjson",
+  "damageEvents": 67618,
+  "totalBefore": 85415216849.16602,
+  "totalAfter": 85415216849.16602,
+  "heroBefore": 85359236484.04102,
+  "heroAfter": 85359236484.04102,
+  "unknownBefore": 55980365.125,
+  "unknownAfter": 35629223.578125,
+  "mechanicDamage": 20351141.546875,
+  "mechanics": [
+    {
+      "id": "poison-mist-defense",
+      "name": "Poison Mist Defense",
+      "damage": 20210341.546875,
+      "dps": 435511.3896218473,
+      "hits": 21,
+      "share": 0.00023661289278893087,
+      "ownerId": null,
+      "verified": true
+    },
+    {
+      "id": "lightning-barrier",
+      "name": "Lightning Barrier",
+      "damage": 140800,
+      "dps": 3034.090419329783,
+      "hits": 1,
+      "share": 0.0000016484182232849386,
+      "ownerId": null,
+      "verified": true
+    }
+  ],
+  "lossEvents": []
+}

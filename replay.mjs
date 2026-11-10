@@ -1,1 +1,4 @@
-import fs from 'node:fs';import {Meter} from './engine.mjs';const m=new Meter();if(!process.argv[2])throw Error('Usage: node replay.mjs events.ndjson');for(const [i,line]of fs.readFileSync(process.argv[2],'utf8').split(/\r?\n/).entries()){if(!line.trim())continue;try{m.ingest(JSON.parse(line));}catch(e){throw Error('Line '+(i+1)+': '+e.message);}}console.log(JSON.stringify(m.snapshot(),null,2));
+import {replay} from './session.mjs';
+if(!process.argv[2])throw Error('Usage: node replay.mjs events.ndjson');
+const {snapshot,...recording}=await replay(process.argv[2]);
+console.log(JSON.stringify({...snapshot,recording},null,2));

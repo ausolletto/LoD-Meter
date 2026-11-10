@@ -1,0 +1,1 @@
+{"checks":11,"sourcePointers":2826,"nativeRanges":120,"uniqueNativeFunctions":110,"nativeBytesCompared":62867,"heroes":71,"skillEntries":195,"gearEffects":98,"findings":43,"combinations":15}

@@ -1,0 +1,24 @@
+{
+  "controlled": 24,
+  "matched": 24,
+  "live": 18,
+  "liveMatched": 18,
+  "predicateInstructions": 92,
+  "predicateByteMismatches": [],
+  "aggregationCases": 3,
+  "aggregationFields": 36,
+  "contributorActions": {
+    "SetContributor": 1475,
+    "RemoveContributor": 1435
+  },
+  "contributorEventsChangingTotal": 6,
+  "predicateCategories": [
+    "[1,0,false]",
+    "[1,1,false]",
+    "[null,null,false]",
+    "[3,1,true]"
+  ],
+  "castleHpEvents": 9,
+  "scope": "Controlled native math/struct calls and observational combat; no controlled deployment/bench matrix or enhancement-only live case.",
+  "uiBlocker": "Game screenshot capture timed out twice, including after Raise; no reliable deployment controls available."
+}

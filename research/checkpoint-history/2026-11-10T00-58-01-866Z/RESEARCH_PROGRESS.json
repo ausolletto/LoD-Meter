@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "checkpointAt": "2026-11-10T00:54:24.737Z",
+  "projectRoot": "C:\\Users\\theod\\Documents\\ChatGPT\\Legend of Defenders",
+  "phase": "HR01_blocked_missing_controlled_test",
+  "automaticModelSwitch": false,
+  "higherReasoningLaunched": false,
+  "existingResearchPreserved": true,
+  "gameAttachedDuringCheckpoint": false,
+  "build": {
+    "hashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    }
+  },
+  "summary": {
+    "total": 58,
+    "statuses": {
+      "confirmed": 41,
+      "inferred": 6,
+      "unverified": 11
+    }
+  },
+  "validation": {
+    "reference": "research/validation.json",
+    "recordedAt": "2026-11-10T00:35:57.309Z",
+    "tests": {
+      "passed": 39,
+      "total": 39
+    },
+    "rerunDuringCheckpoint": false,
+    "fullEquippedTeamAgreement": false,
+    "latestHr01": {
+      "command": "npm test",
+      "passed": 44,
+      "failed": 0,
+      "output": "research/hr01-tests.tap"
+    }
+  },
+  "checkpointFiles": [
+    "RESEARCH_CHECKPOINT.md",
+    "MECHANICS_EVIDENCE.json",
+    "HIGH_REASONING_TASKS.md",
+    "RESEARCH_PROGRESS.json"
+  ],
+  "routineWork": {
+    "modelPreference": "Sol-Light requested. No model switch or sub-agent launched; model identity is not asserted by this checkpoint.",
+    "completed": [
+      "Indexed existing configuration rows and original descriptions/localization keys; no extraction repeated.",
+      "Indexed already decoded native methods, direct-call references and unresolved targets.",
+      "Separated project English aliases from independently verified localization.",
+      "Preserved existing raw captures, failed comparisons, fixtures and source."
+    ],
+    "next": [
+      "Map remaining English orange/boss labels to localization keys and numeric groups; never guess.",
+      "Locate actual ten-preset definitions; data/scenario.json currently has an empty units object.",
+      "Resolve existing call-target metadata references before requesting more extraction.",
+      "Prepare isolated HR01/HR04 event matrices and fixtures without launching expensive investigations."
+    ]
+  },
+  "higherReasoningTasks": [
+    {
+      "id": "HR01",
+      "priority": 1,
+      "title": "Castle contributor eligibility, attacker classification and rounding",
+      "impact": "Highest: affects survival/EHP ranking across all ten presets. Exact preset scores unavailable: current scenario has no units.",
+      "question": "Which deployed hero/tower/captain/summon sources register, which special pool applies to each attack, and where does float rounding occur?",
+      "findingIds": [
+        "castle.contributor-sum",
+        "castle.hp",
+        "castle.deployed-eligibility",
+        "mitigation.points",
+        "mitigation.categories",
+        "mitigation.attacker-classification"
+      ],
+      "unknown": "Registration lifecycle; boss/elite/ranged flags by incoming path; rounding, shields and bypass outside the verified helper.",
+      "whyHigherReasoning": "Cross-caller lifetime and classification analysis is needed; P/(100+P) itself is already native-verified.",
+      "nextStep": "Trace ApplyIfCastleTarget and SimpleEnemy classification into ApplyFromStatBonus. Pair contributor keys with deploy/bench changes.",
+      "validation": "Record raw damage, flags, chosen pool/rates and Castle HP delta. Use general100/elite100/ranged900 as a discriminating helper case; isolate healing/shields.",
+      "calculatorBlocking": "Blocks reliable survival optimization; not outgoing scalar damage.",
+      "dependencies": [],
+      "status": "blocked_missing_controlled_test"
+    },
+    {
+      "id": "HR02",
+      "priority": 2,
+      "title": "Terminal PreparedHit-to-HP discrepancy",
+      "impact": "High: all damage presets and measured/simulated agreement.",
+      "question": "What explains2145 unmatched calls of12103 paired terminal calls?",
+      "findingIds": [
+        "damage.complete-order",
+        "damage.minimum-one",
+        "status.rend-vulnerability",
+        "status.paralysis-vulnerability",
+        "rift.resistance-clamp"
+      ],
+      "unknown": "Death Gaze/mark state; target multipliers; nested pairing, lifetime identity, overkill and flags.",
+      "whyHigherReasoning": "Must distinguish mechanics from telemetry mispairing without fitting correction ratios.",
+      "nextStep": "Carry unique hit IDs across Commit, final resolved amount and HP mutation. Observe mark selection without invoking mutating helpers.",
+      "validation": "Retain all pairs/failures; compare held-out HP deltas with target state, nested deltas and min-one/frozen order.",
+      "calculatorBlocking": "Blocks full independent DPS agreement.",
+      "dependencies": []
+    },
+    {
+      "id": "HR03",
+      "priority": 2,
+      "title": "Physical/Ice, crit, final and true damage branches",
+      "impact": "High: unsupported damage profiles and stat-derived prediction.",
+      "question": "Which direct bonuses remain outside ApplyMulPercent, and how do crit, elite/boss, final and true sources compose?",
+      "findingIds": [
+        "damage.scalar-profile",
+        "damage.independent-resistance",
+        "damage.true",
+        "damage.bonus-pools",
+        "damage.combined-mitigation"
+      ],
+      "unknown": "Physical/Ice direct additions; Crit Rate/Damage derivation; zero-penetration/nonzero-independent live coverage; source-specific true bypass/caps/rounding.",
+      "whyHigherReasoning": "Large branched dataflow across multiple routes; labels are insufficient.",
+      "nextStep": "Trace by-reference writes in ComputeHeroSkillDamageForPurpose on one carrier/target before extending supported profiles.",
+      "validation": "Predeclare profiles; hold finalDamage out. Vary defense, resistance, penetration, independent component and crit separately; retain every row.",
+      "calculatorBlocking": "Blocks unsupported profiles and equipped-stat calculator.",
+      "dependencies": [
+        "HR02"
+      ]
+    },
+    {
+      "id": "HR04",
+      "priority": 3,
+      "title": "Restoration activation matrix and latch ownership",
+      "impact": "High: sustain, attack-speed value and farming survival.",
+      "question": "Which basic, bonus, chain, skill, summon, tower and cannon events consume crit-HP/percent-MP latches, and which flat pieces repeat?",
+      "findingIds": [
+        "restore.crit-formula-latch",
+        "restore.crit-event",
+        "restore.basic-mana",
+        "restore.shared-volley-state",
+        "restore.actual-vs-requested",
+        "restore.live-terminal-events"
+      ],
+      "unknown": "Carrier/copy/suppression eligibility; AoE frequency; multiple affixes; ICD/caps beyond latches; positive HP recovery live coverage.",
+      "whyHigherReasoning": "Needs context identity across asynchronous children; checks and requested amounts are insufficient.",
+      "nextStep": "Record guard/latch before and after in a depleted-resource single-carrier matrix, preserving item notes and regen separation.",
+      "validation": "Basic crit, AoE1/3 targets, same/fresh volley, Rapid Fire, chain, Ice Rift, ultimate, DoT, summon, tower/cannon, immunity and miss; compare actual deltas including zero.",
+      "calculatorBlocking": "Blocks sustain and resource scheduling.",
+      "dependencies": []
+    },
+    {
+      "id": "HR05",
+      "priority": 4,
+      "title": "Orange cooldown interactions, duplicates and support redundancy",
+      "impact": "High: skill/support preset ranking; exact ten-preset definitions not located.",
+      "question": "How do Radiant Combat/Time Bard, Command Aura/Hen Gen, duplicate orange skills and automatic ultimates compose?",
+      "findingIds": [
+        "gear.auto-core-icd",
+        "cooldown.complete-schedule",
+        "cooldown.helper",
+        "cooldown.core-overload",
+        "gear.recursion"
+      ],
+      "unknown": "English/localization/group mappings; reset versus reduction/shared-CD; one/two copies and carriers; Command Aura/Hen Gen redundancy.",
+      "whyHigherReasoning": "Requires successful-cast, timer-write and shared-state analysis, not description arithmetic.",
+      "nextStep": "Map numeric groups first, then timer writes and TwinStarChain/Spellwarden callers. Names remain candidates.",
+      "validation": "One/two copies and carriers; cooldown boundary, busy/failed cast and mana shortage; count actual casts/timer transitions.",
+      "calculatorBlocking": "Blocks orange/support loadout and ultimate scheduling.",
+      "dependencies": [
+        "HR07"
+      ]
+    },
+    {
+      "id": "HR06",
+      "priority": 4,
+      "title": "Elemental proc/status interactions and retrigger eligibility",
+      "impact": "High: Lightning, Rend, Fire/Poison and automatic-proc presets.",
+      "question": "Which callbacks retrigger Thunder Mark/Spirit Link/Paralysis, Moonlit Reverie/Rend, and Fire/Poison detonation?",
+      "findingIds": [
+        "retrigger.rapidfire-fired",
+        "gear.recursion",
+        "status.poison-base",
+        "status.poison-damage",
+        "status.rend-vulnerability",
+        "status.paralysis-vulnerability",
+        "status.interactions.100005",
+        "status.interactions.100011",
+        "status.interactions.100013"
+      ],
+      "unknown": "Named group IDs; delayed origin; snapshots/retention/detonation/true conversion; Freeze/Chill/Paralysis refresh/immunity/break.",
+      "whyHigherReasoning": "Effect-specific callback graphs and guards are needed; Rapid Fire does not prove a universal rule.",
+      "nextStep": "Build event matrix by numeric group, distinguishing eligibility, scheduling, hit and successful effect.",
+      "validation": "Single carrier/target then status pairs; below/at cap; bonus, chain and auto callbacks. Retain checks separately.",
+      "calculatorBlocking": "Blocks elemental proc, DoT and CC builds.",
+      "dependencies": [
+        "HR02",
+        "HR04"
+      ]
+    },
+    {
+      "id": "HR07",
+      "priority": 5,
+      "title": "Cadence, projectile timing and cooldown scheduling",
+      "impact": "High: high-speed presets and attack-versus-hit frequency.",
+      "question": "How do cycle/animation/projectile state, cancellation, frame backlog and resets produce attack and hit times?",
+      "findingIds": [
+        "cadence.attack-interval",
+        "cadence.speed-limit",
+        "cadence.scheduler",
+        "cooldown.complete-schedule"
+      ],
+      "unknown": "First hit; event budget/catch-up; class-specific speed applicability; Time Bard reset/pending cast; projectile delay.",
+      "whyHigherReasoning": "State-machine reconstruction is necessary; reciprocal APS alone is insufficient.",
+      "nextStep": "Read CombatAttackCadence.Advance and callers, then align fired/resolved/hit clocks. Reuse projectile/frame artifacts.",
+      "validation": "Low/high/capped speed, penalties, cap exemption20000504, pauses/backlog, target death and busy casts.",
+      "calculatorBlocking": "Blocks time-based DPS scheduling.",
+      "dependencies": []
+    },
+    {
+      "id": "HR08",
+      "priority": 6,
+      "title": "Summon limits, inheritance, lifetime, Archangel and stacking",
+      "impact": "High: summon presets and ownership accuracy.",
+      "question": "How do Summon Frenzy/Advanced Summoning combine with count/replacement, lifetime, inherited owner stats and Archangel?",
+      "findingIds": [
+        "summon.growth",
+        "summon.timer",
+        "summon.crit",
+        "summon.owner",
+        "summon.count-lifetime",
+        "summon.archangel"
+      ],
+      "unknown": "Named numeric groups; effective level; count caps/replacement; lifetime override composition; gear snapshots; eligible flags/routes.",
+      "whyHigherReasoning": "Needs spawn/despawn state plus owner context across damage bridges.",
+      "nextStep": "Trace setup/count/lifetime callers and two-owner identical-summon paths. Never derive owner from summon type.",
+      "validation": "One/two copies and carriers; expiration/replacement; post-spawn gear change; Archangel range/expiry; source damage/crit/restoration.",
+      "calculatorBlocking": "Blocks summon simulator and summon preset ranking.",
+      "dependencies": [
+        "HR04"
+      ]
+    },
+    {
+      "id": "HR09",
+      "priority": 7,
+      "title": "Rift living-boss diamonds and non-lethal farming",
+      "impact": "High for farming; no safe damage threshold is verified.",
+      "question": "Which mode/boss IDs govern Fallen Angel/Pirate King/Prime Demon, rewards, termination and efficiency beyond60s?",
+      "findingIds": [
+        "rift.nonlethal-diamonds",
+        "rift.resistance-clamp",
+        "rift.execute-id-conflict"
+      ],
+      "unknown": "Localized mode IDs; damage/time/attack/victory award trigger; Mirror/Solar/Photosynthesis201302; execution20000409 versus20000422.",
+      "whyHigherReasoning": "Must separate award mutations from visual tips and victory-only routes; community strategy is not proof.",
+      "nextStep": "Trace item2 mutations/reasons in actual mode, boss lifetime/victory/elapsed branches. Do not assume all Rift equals Otherverse.",
+      "validation": "Same boss/duration: zero/minimal damage, Mirror/Solar/Photosynthesis on/off, one/two copies; award reasons, attacks, time, HP and termination.",
+      "calculatorBlocking": "Blocks verified farming optimization.",
+      "dependencies": [
+        "HR01",
+        "HR02",
+        "HR04"
+      ]
+    },
+    {
+      "id": "HR10",
+      "priority": 8,
+      "title": "Telemetry ownership, completeness and comparison boundaries",
+      "impact": "Cross-cutting: all measured comparisons.",
+      "question": "Which delayed orange, summon and DoT damage is unattributed, misclassified, duplicated or omitted?",
+      "findingIds": [
+        "summon.owner",
+        "restore.live-terminal-events",
+        "gear.recursion"
+      ],
+      "unknown": "Delayed origin linkage; conflicting owners; crit edge coverage after low-byte ABI fix; synchronized encounters and matching-cell coverage.",
+      "whyHigherReasoning": "Conflicting valid contexts must stay unknown; forcing ownership conceals errors.",
+      "nextStep": "Audit hooks and fixtures; add source-specific parent IDs, preserve unknown buckets and conservation.",
+      "validation": "Total HP loss equals disjoint buckets; nested/lifetime cases; two identical summons with different owners; delayed proc/DoT owner cases.",
+      "calculatorBlocking": "Blocks trustworthy complete encounter comparisons.",
+      "dependencies": [
+        "HR02",
+        "HR06",
+        "HR08"
+      ]
+    }
+  ],
+  "blockers": [
+    "Ten actual preset definitions not located; scenario.units is empty.",
+    "2145 terminal mismatches.",
+    "Positive HP and zero-penetration/nonzero-independent live coverage absent.",
+    "Requested English effect/boss names need verified numerical mapping."
+  ],
+  "resumeOrder": [
+    "RESEARCH_CHECKPOINT.md",
+    "MECHANICS_EVIDENCE.json",
+    "HIGH_REASONING_TASKS.md",
+    "RESEARCH_PROGRESS.json"
+  ],
+  "validationOutput": "research/checkpoint-validation.json",
+  "hr01Result": {
+    "updatedAt": "2026-11-10T00:54:24.737Z",
+    "status": "blocked_missing_controlled_test",
+    "report": "research/HR01_RESULT.md",
+    "newConfirmedFindingIds": [
+      "castle.registration-lifecycle",
+      "mitigation.runtime-ranged-flag",
+      "mitigation.binary32-order",
+      "castle.hp-transition-binary32"
+    ],
+    "correctedFindingIds": [
+      "castle.deployed-eligibility"
+    ],
+    "gameProcessAvailableAtCheck": false,
+    "liveTestPerformed": false,
+    "tests": {
+      "command": "npm test",
+      "passed": 44,
+      "failed": 0,
+      "output": "research/hr01-tests.tap"
+    },
+    "blockingTests": [
+      "Deploy/bench/preview/destroy contributor matrix for hero, tower, captain and summon.",
+      "Resolve callee0x5a2230 and capture attacker classification with actual Castle HP deltas.",
+      "Native binary32 and damaged-Castle HP ratio controlled comparisons."
+    ],
+    "nextTask": "HR01 only",
+    "otherAgentsLaunched": false
+  },
+  "activeTask": "HR01"
+}

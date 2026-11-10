@@ -1,0 +1,20 @@
+{
+  "runtime": {
+    "node": "v22.21.0",
+    "architecture": "x64",
+    "frida": true,
+    "assetRoot": "<ISOLATED_BUILD>/app/",
+    "gameAttached": false
+  },
+  "nativeReplayDamage": 211815796,
+  "nativeReplayUnitRows": 11,
+  "damageBreakdownUnitRows": 11,
+  "sourceAndElementViews": true,
+  "missingControlOutcomesUnavailable": true,
+  "compactModeSwitch": true,
+  "nativeWindowConstructed": true,
+  "bundledNodeResolved": true,
+  "systemNodeRequired": false,
+  "gameAttached": false,
+  "passed": true
+}
