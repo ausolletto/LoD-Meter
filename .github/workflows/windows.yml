@@ -30,10 +30,12 @@ jobs:
           $csc = Join-Path $env:WINDIR 'Microsoft.NET/Framework64/v4.0.30319/csc.exe'
           if (!(Test-Path $csc)) { throw 'Windows .NET Framework compiler is missing' }
           $app = Join-Path $env:RUNNER_TEMP 'LoD_Meter.exe'
-          & $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll Desktop/LoDMeter.cs
+          $source = (Resolve-Path -LiteralPath '.\Desktop\LoDMeter.cs').Path
+          $testSource = (Resolve-Path -LiteralPath '.\test\DesktopAuthentication.cs').Path
+          & $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll "$source"
           if ($LASTEXITCODE -ne 0) { throw 'WinForms compilation failed' }
           $harness = Join-Path $env:RUNNER_TEMP 'DesktopAuthentication.exe'
-          & $csc /nologo /target:exe /platform:x64 /codepage:65001 "/out:$harness" "/reference:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Net.Http.dll test/DesktopAuthentication.cs
+          & $csc /nologo /target:exe /platform:x64 /codepage:65001 "/out:$harness" "/reference:$app" /reference:System.dll /reference:System.Core.dll /reference:System.Net.Http.dll "$testSource"
           if ($LASTEXITCODE -ne 0) { throw 'Authentication harness compilation failed' }
           & $harness
           if ($LASTEXITCODE -ne 0) { throw 'Desktop authentication regression failed' }
