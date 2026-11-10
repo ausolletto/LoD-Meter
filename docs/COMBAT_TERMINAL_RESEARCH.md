@@ -12,7 +12,7 @@ This package extends the existing observational HP and Die callbacks only in an 
 
 The HP and Die callbacks are extended in place; no second interceptor is installed at either address. Commit reuses the existing research interceptor. Unmodified baseline DPS, attribution, proc and recovery callbacks remain present. Gold research scopes are not installed by this host. Contract methods include verification-only legacy methods; the preparation output's `hooks` list describes ABI verification, not additional Gold instrumentation.
 
-All 1,497 previous research byte ranges are retained, with two additional argument/store guards at `0xcd6335` (20 bytes) and `0x5733d6` (34 bytes). There are 15 verified method prefixes, including HP, Die and the read-only identity getters. All **1,514** ranges are compared again through the independent probe after observation-script unload. Exact byte arrays, signatures and field layouts are in `app/research/combat-coverage/native-contract.json` in this package (`research/combat-coverage/native-contract.json` in source). No guard is bypassed.
+All 1,497 previous research byte ranges are retained, with two additional argument/store guards at `0xcd6335` (20 bytes) and `0x5733d6` (34 bytes). There are 15 verified method prefixes, including HP, Die and the read-only identity getters. All **1,514** ranges are compared again through the independent probe after observation-script unload. Exact added byte arrays, signatures and field layouts are in `app/research/combat-coverage/native-contract.json`; the unchanged inherited ranges are in `app/research/phase51/native-contract.json`. The loader verifies a canonical SHA-256 of the inherited contract before composing them, so a changed base guard cannot be silently accepted. No guard is bypassed.
 
 Identity getter prefixes:
 - HeroUnit.get_StatOwnerHeroId, 0x527e80: `40 53 48 83 ec 20 80 3d 28 91 e3 03 00 48 8b d9`.
@@ -78,11 +78,12 @@ Require byte-identical raw/journal data, identical replay snapshots and determin
 
 If the game is absent, capture is active, cleanup history is unclear or preflight fails, stop before attachment. A successful offline package test is not approval or proof of live behavior.
 Local validation before live approval:
-- Node 22: 351/351 application tests, including 30 new terminal/lifecycle tests.
+- Node 22: 352/352 application tests, including 31 new terminal/lifecycle tests.
 - Diagnostics: 54/54.
 - All six recent/recovered captures have entire replay outputs identical to PR #17, with unchanged source hashes.
 - Historical 2,600,347-event accounting matches 0.6.1.
-- A concurrent local run encountered EADDRINUSE on the cooperative observer-lock port. No observer remained at the read-only recheck; all 351 tests passed on the serialized rerun. No process was stopped to free the port.
+- A concurrent local run encountered EADDRINUSE on the cooperative observer-lock port. No observer remained at the read-only recheck; all 352 tests passed on the serialized rerun. No process was stopped to free the port.
 - Windows normal/research package self-tests and Node 22/24 CI results are recorded in the stacked pull request.
 
 If the original kill mapper itself throws, the research bundle retains the native death diagnostic as an uncounted capability record, then preserves the existing loss/incomplete behavior. It does not invent a counted death or silently rewrite old kill accounting.
+

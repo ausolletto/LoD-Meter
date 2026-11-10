@@ -22,5 +22,5 @@ function inspectCombatTarget(p){if(p.isNull())return {targetPointer:p.toString()
  s=replace(s,"attempt('research stop',()=>phase51?.stop());", "attempt('combat research stop',()=>combatResearch?.stop());attempt('research stop',()=>phase51?.stop());");
  s=replace(s,"criticalRoutes:['normal call site 0x54174e only'],goldCoverage:'partial; Cow and deferred ownership unresolved'","criticalRoutes:['independent HP terminal flags; N/A unavailable'],goldCoverage:'not observed by combat-only research'");
  const agentFile=path.join(root,'research/combat-coverage/agent.js');
- return {source:fs.readFileSync(agentFile,'utf8')+'\n'+s,agentFiles:[...bundle.agentFiles,agentFile,path.join(root,'research/combat-coverage/native-contract.json'),path.join(root,'research/combat-coverage/bundle.mjs')]};
+ return {source:fs.readFileSync(agentFile,'utf8')+'\n'+s,agentFiles:[...bundle.agentFiles,agentFile,path.join(root,'research/combat-coverage/native-contract.json'),path.join(root,'research/combat-coverage/bundle.mjs'),path.join(root,'research/combat-coverage/contract.mjs')]};
 }

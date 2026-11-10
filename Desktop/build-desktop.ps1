@@ -57,7 +57,7 @@ Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_FAILED_CAPTURE_022B
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase51\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase51.ps1')
 if($CombatResearch){
  New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\combat-coverage') | Out-Null
- foreach($researchFile in @('agent.js','adapter.mjs','observe.mjs','bundle.mjs','terminal-correlation.mjs','native-contract.json','analyze.mjs')){Copy-Item -LiteralPath (Join-Path $projectRoot ('research\combat-coverage\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\combat-coverage')}
+ foreach($researchFile in @('agent.js','adapter.mjs','observe.mjs','bundle.mjs','contract.mjs','terminal-correlation.mjs','native-contract.json','analyze.mjs')){Copy-Item -LiteralPath (Join-Path $projectRoot ('research\combat-coverage\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\combat-coverage')}
  Copy-Item -LiteralPath (Join-Path $projectRoot 'research\combat-coverage\run-research.ps1') -Destination (Join-Path $destination 'Run-CombatResearch.ps1')
  Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\COMBAT_TERMINAL_RESEARCH.md') -Destination $destination
 }
