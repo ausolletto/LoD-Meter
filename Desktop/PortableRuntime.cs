@@ -47,12 +47,15 @@ namespace LoDMeter {
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
      window.CheckFarmingReport(report);
      window.CheckDiagnosticsReport(report);
+     window.CheckCombatReport(report);
      if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
      report["captureFailureLabels"]=true;
      window.CheckOwnedProcessStop(report);
      if(Environment.GetEnvironmentVariable("LOD_RENDER_PREVIEW")=="1"){
+      var previewSave=Environment.GetEnvironmentVariable("LOD_RENDER_SAVE");if(!String.IsNullOrEmpty(previewSave))window.LoadSaveReference(previewSave).GetAwaiter().GetResult();
       var previewRecording=Environment.GetEnvironmentVariable("LOD_RENDER_RECORDING");if(!String.IsNullOrEmpty(previewRecording)){window.state=window.ReadReplayFile(previewRecording).GetAwaiter().GetResult();window.replayName=Path.GetFileName(previewRecording);window.Render();}
       window.StartPosition=FormStartPosition.Manual;window.Location=new Point(-32000,-32000);window.ShowInTaskbar=false;window.Show();window.timer.Stop();Application.DoEvents();
+      window.Size=new Size(1580,1000);window.combatViews.SelectedIndex=0;window.ExportReportPreview("Combat analysis",Path.Combine(Path.GetDirectoryName(reportFile),"combat-overview.png"));window.combatViews.SelectedIndex=1;window.ExportReportPreview("Combat analysis",Path.Combine(Path.GetDirectoryName(reportFile),"combat-heroes.png"));window.combatViews.SelectedIndex=2;window.ExportReportPreview("Combat analysis",Path.Combine(Path.GetDirectoryName(reportFile),"combat-critical-hits.png"));window.combatViews.SelectedIndex=3;window.ExportReportPreview("Combat analysis",Path.Combine(Path.GetDirectoryName(reportFile),"combat-history.png"));window.combatViews.SelectedIndex=0;
       window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"breakdown-preview.png"));
       window.effectGrouping.SelectedIndex=0;window.ExportReportPreview("Effects",Path.Combine(Path.GetDirectoryName(reportFile),"effects-preview.png"));
       window.ExportReportPreview("Reconciliation",Path.Combine(Path.GetDirectoryName(reportFile),"reconciliation-preview.png"));
@@ -239,13 +242,13 @@ namespace LoDMeter {
     if(dialog.ShowDialog(this)!=DialogResult.OK)return;
     operationPending=true;UpdateManagedControls();connection.Text="Replaying recording…";
     try{
-     state=await ReadReplayFile(dialog.FileName);state["connected"]=false;replayMode=true;replayName=Path.GetFileName(dialog.FileName);lastCaptureError="";Render();
+     state=await ReadReplayFile(dialog.FileName);loadedRecording=dialog.FileName;state["connected"]=false;replayMode=true;replayName=Path.GetFileName(dialog.FileName);lastCaptureError="";Render();
     }catch(Exception ex){MessageBox.Show(this,ex.Message,"Replay failed",MessageBoxButtons.OK,MessageBoxIcon.Error);}
     finally{operationPending=false;UpdateManagedControls();}
    }
   }
   async Task<Dictionary<string,object>> ReadReplayFile(string file) {
-   using(var p=new Process {StartInfo=NodeInfo("replay.mjs"," \""+file+"\"")}){
+   using(var p=new Process {StartInfo=NodeInfo("replay.mjs"," \""+file+"\""+(String.IsNullOrEmpty(referenceFile)?"":" --reference \""+referenceFile+"\""))}){
     p.Start();var output=p.StandardOutput.ReadToEndAsync();var error=p.StandardError.ReadToEndAsync();
     await Task.WhenAll(output,error).ConfigureAwait(false);await Task.Run(()=>p.WaitForExit()).ConfigureAwait(false);
     if(p.ExitCode!=0)throw new InvalidOperationException(error.Result);

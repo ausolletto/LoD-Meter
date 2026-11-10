@@ -1,0 +1,7 @@
+{"kind":"damage","id":"a","sessionId":"synthetic-combat","t":1,"amount":100,"actual":true,"ownerId":"1011","hitId":"a","attackId":"a","hitRoute":"normal","enemyLifeId":"a"}
+{"kind":"crit_observation","id":"acrit","sessionId":"synthetic-combat","t":1,"hitTime":1,"hitId":"a","attackId":"a","route":"normal","enemyLifeId":"a","ownerId":"1011","crit":true,"verified":true,"basis":"Synthetic UI fixture, not native evidence"}
+{"kind":"death","id":"adeath","sessionId":"synthetic-combat","t":1.1,"enemyLifeId":"a","ownerId":"1011","creditConfirmed":true,"creditBasis":"Synthetic confirmed ownership"}
+{"kind":"damage","id":"b","sessionId":"synthetic-combat","t":2,"amount":100,"actual":true,"ownerId":"1014","hitId":"b","attackId":"b","hitRoute":"normal","enemyLifeId":"b"}
+{"kind":"crit_observation","id":"bcrit","sessionId":"synthetic-combat","t":2,"hitTime":2,"hitId":"b","attackId":"b","route":"normal","enemyLifeId":"b","ownerId":"1014","crit":false,"verified":true,"basis":"Synthetic UI fixture, not native evidence"}
+{"kind":"death","id":"bdeath","sessionId":"synthetic-combat","t":2.1,"enemyLifeId":"b","ownerId":"1014","creditConfirmed":true,"creditBasis":"Synthetic confirmed ownership"}
+{"kind":"damage","id":"unknowncrit","sessionId":"synthetic-combat","t":3,"amount":50,"actual":true,"ownerId":"1014"}

@@ -1,3 +1,4 @@
+import {finalizeCombat} from './combat-analysis.mjs';
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
@@ -32,7 +33,7 @@ export function recordingSnapshot(snapshot,file,explicitError=null,identity=null
     snapshot.capture={sessionId:manifest.sessionId,status:manifest.status,complete,error:error??manifest.error??null,recovery:manifest.recovery??null,capturedEvents:manifest.capturedEvents??null,deliveredEvents:manifest.deliveredEvents??null,undeliveredEvents:manifest.undeliveredEvents??null,cleanupConfirmed:manifest.cleanupConfirmed??null};
     if(!complete)invalidateCompleteness(snapshot);
   }else if(error){snapshot.capture={status:'incomplete',complete:false,error};invalidateCompleteness(snapshot);}
-  snapshot.diagnostics=diagnostics(snapshot);return snapshot;
+  snapshot.diagnostics=diagnostics(snapshot);return finalizeCombat(snapshot);
 }
 
 function invalidateCompleteness(snapshot){
