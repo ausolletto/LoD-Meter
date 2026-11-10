@@ -29,6 +29,7 @@ function setup(t,settings={}){
   startViewer:options=>{const writer=openJournal(options.journal,{sessionId:options.sessionId});viewer={writer,ready:Promise.resolve(),url:'fake',close:async()=>{calls.close++;writer.close();}};return viewer;},
   deliver:async(_,batch,{deliveryId}={})=>{calls.deliver++;if(settings.authFailure&&!batch.length)throw Error('authentication failure');if(settings.deliveryFailure&&batch.length)throw Error('receiver unavailable');if(deliveryId&&deliveries.has(deliveryId))return;viewer.writer.append(settings.mutateTransport?batch.map(e=>({...e,ownerBasis:'corrupted description'})):batch);if(deliveryId)deliveries.add(deliveryId);if(settings.ackLoss&&!settings.ackLost&&batch.length){settings.ackLost=true;throw Error('ack lost after durable commit');}},
   ...(settings.monitorFailure?{monitor:async()=>{throw Error('game restarted');}}:{}),
+  ...(settings.restoration?{verifyRestored:async()=>{assert.equal(calls.unload,1);assert.equal(calls.detach,0);return settings.restoration;}}:{}),
   ...(settings.rawFailure?{openRaw:(file,opts)=>{const writer=openJournal(file,opts);return {...writer,append:()=>{throw Error('raw disk failure');}};}}:{})
  };
  instance=new CaptureLifecycle({dataDir,sessionId:crypto.randomUUID(),port:0,hashes:{},agentFiles:[],agentSource:'TEST ONLY; never evaluated',startupMs:5000,cleanupMs:100,drainMs:30,durationMs:10,pumpMs:2,monitorMs:2,maxPending:3,...settings.options},adapters);
@@ -40,6 +41,16 @@ test('bounded completion drains and closes once; run and repeated stop are idemp
  assert.equal(result.status,'completed');assert.equal(result.complete,true);assert.equal(calls.stop,1);assert.equal(calls.unload,1);assert.equal(calls.detach,1);assert.equal(calls.close,1);assert.equal(calls.release,1);
  const raw=await replay(result.rawFile),journal=await replay(result.journalFile);assert.deepEqual(raw.snapshot,journal.snapshot);assert.equal(raw.snapshot.totalDamage,100);assert.equal(raw.snapshot.capture.complete,true);
  instance.requestStop();instance.requestStop();assert.equal(await instance.run(),result);assert.equal(calls.stop,1);
+});
+
+test('native restoration is checked after unload, including partial startup failure',async t=>{
+ const {instance,calls}=setup(t,{startFailure:true,restoration:{ok:true,rangesChecked:1507}}),r=await instance.run();assert.equal(r.complete,false);assert.equal(r.cleanupConfirmed,true);assert.equal(calls.detach,1);assert.equal(r.restoration.ok,true);assert(r.cleanupStages.some(s=>s.stage==='Native restoration'&&s.ok));
+});
+test('persistent native mismatch remains incomplete with evidence and held lease',async t=>{
+ const proof={ok:false,mismatches:[{rva:'0xcd60c0',expected:[72],observed:[233]}]},h=setup(t,{restoration:proof}),r=await h.instance.run();assert.equal(r.cleanupConfirmed,false);assert.equal(r.complete,false);assert.equal(h.calls.detach,1);assert.equal(h.calls.release,0);assert.deepEqual(r.restoration,proof);assert(r.cleanupStages.some(s=>s.stage==='Native restoration'&&!s.ok));
+});
+test('failed unload cannot be mistaken for verified native restoration',async t=>{
+ const h=setup(t,{unloadFailure:true,restoration:{ok:true}}),r=await h.instance.run();assert.equal(r.cleanupConfirmed,false);assert.equal(r.restoration,undefined);assert.match(r.error,/Cannot verify after failed unload/);assert.equal(h.calls.detach,1);assert.equal(h.calls.release,0);
 });
 
 test('user stop has its own terminal status and no synthetic completion',async t=>{

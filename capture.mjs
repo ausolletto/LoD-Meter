@@ -5,7 +5,7 @@ import {captureOptions} from './runtime-config.mjs';
 import {CaptureLifecycle} from './capture-lifecycle.mjs';
 import {StorageGuard,storagePolicy,configureProcessTemp} from './storage-guard.mjs';
 import {deliverEvents} from './server.mjs';
-import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease} from './target-guard.mjs';
+import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease,assertPriorCleanup,captureHistoryRoot} from './target-guard.mjs';
 
 export async function main(){
   const root=path.dirname(fileURLToPath(import.meta.url)),options=captureOptions(root);
@@ -22,6 +22,7 @@ export async function main(){
     acquireLease:()=>acquireObserverLease(),
     preflight:async()=>{
       const {observers,...target}=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{parentPid:options.parentPid});
+      assertPriorCleanup(target,captureHistoryRoot(options.dataDir));
       return {target,files:verifyBuild(path.dirname(target.path),catalog.hashes)};
     },
     attach:(pid,cancel)=>frida.attach(pid,{},cancel),

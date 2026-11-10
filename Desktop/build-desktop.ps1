@@ -48,6 +48,7 @@ foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs',
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase5\observation-bridge.mjs') -Destination (Join-Path $app.FullName 'research\phase5')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') -Destination (Join-Path $destination 'RESEARCH_TEST.md')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
+Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_FAILED_CAPTURE_022B99EB.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase51\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase51.ps1')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null

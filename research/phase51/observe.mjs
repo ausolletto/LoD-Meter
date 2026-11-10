@@ -1,6 +1,6 @@
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import vm from 'node:vm';import {fileURLToPath,pathToFileURL} from 'node:url';
 import {CaptureLifecycle} from '../../capture-lifecycle.mjs';
-import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease} from '../../target-guard.mjs';
+import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease,assertPriorCleanup,captureHistoryRoot} from '../../target-guard.mjs';
 import {buildResearchBundle} from './bundle.mjs';
 import {ResearchAdapter} from './adapter.mjs';
 import {openJournal,writeAll} from '../../journal.mjs';
@@ -56,13 +56,21 @@ export class ResearchLifecycle extends CaptureLifecycle {
 export function windowsAdapters(frida,options){
  return {
   cancellable:()=>frida.current===null?undefined:new (frida.current??frida).Cancellable(),acquireLease:()=>acquireObserverLease(),
-  preflight:async()=>{const {observers,...target}=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{parentPid:options.parentPid});return {target,files:verifyBuild(path.dirname(target.path),contract.hashes)};},
+  preflight:async()=>{const {observers,...target}=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{parentPid:options.parentPid});assertPriorCleanup(target,captureHistoryRoot(options.dataDir));return {target,files:verifyBuild(path.dirname(target.path),contract.hashes)};},
   attach:(pid,cancel)=>(frida.current??frida).attach(pid,{},cancel),
   verifyAttached:async(verified,attached)=>{const current=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached,checkInstrumentation:false,parentPid:options.parentPid});const assembly=attached.modules.find(m=>m.name.toLowerCase()==='gameassembly.dll');return {pid:current.pid,startedAt:current.startedAt,files:verifyBuild(path.dirname(assembly.path),contract.hashes),basis:'Phase 4 attached PID/module and on-disk SHA-256; research agent also verifies live signatures/layout/bytes before hooks'};},
   monitor:async(verified,probe)=>{checkFilesUnchanged(verified.files);verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached:await probe.exports.identity(),checkInstrumentation:false,parentPid:options.parentPid});},
+  verifyRestored:async(verified,probe)=>{checkFilesUnchanged(verified.files);verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached:await probe.exports.identity(),checkInstrumentation:false,parentPid:options.parentPid});return compareNativeRestoration(await probe.exports.readCode(restorationRanges().map(g=>({rva:g.rva,length:g.bytes.length}))));},
   deliver:deliverEvents,
   log:message=>console.log(message)
  };
+}
+
+export function restorationRanges(){return [...contract.methods.map(m=>({rva:m.rva,bytes:m.prefix})),...contract.guards];}
+export function compareNativeRestoration(rows){
+ const ranges=restorationRanges();if(!Array.isArray(rows)||rows.length!==ranges.length)throw Error('Incomplete native restoration response');
+ const mismatches=[];for(let i=0;i<ranges.length;i++){const g=ranges[i],r=rows[i];if(r?.rva!==g.rva||!Array.isArray(r.observed)||r.observed.length!==g.bytes.length||r.observed.some(b=>!Number.isInteger(b)||b<0||b>255))throw Error('Invalid native restoration range');if(g.bytes.some((b,j)=>b!==r.observed[j]))mismatches.push({rva:g.rva,expected:g.bytes,observed:r.observed});}
+ return {phase:'after-observation-script-unload',ok:mismatches.length===0,rangesChecked:ranges.length,mismatches,methodBytes:rows.slice(0,contract.methods.length)};
 }
 
 export async function main(argv=process.argv.slice(2)){
@@ -75,7 +83,7 @@ export async function main(argv=process.argv.slice(2)){
  const plan={sessionId:options.sessionId,output:options.dataDir,temp:options.tempDir,storagePolicy:options.policy,storageVolumes:storage.preflight(),seconds:60,maxEvents:150000,maxEvidence:contract.limits.maxEvidence,guardRanges:contract.guards.length,buildHashes:contract.hashes,agentSha256:crypto.createHash('sha256').update(bundle.source).digest('hex'),hooks:contract.methods.map(m=>({class:m.className,name:m.name,rva:m.rva,parameters:m.parameters,returns:m.returns,static:m.isStatic})),productionEnabled:false,gameAttached:false};
  if(options.mode==='prepare'){
   if(options.checkProcess){plan.ready=true;plan.preflightErrors=[];
-   try{const target=await inspectWindowsTarget(options.parentPid);plan.target={pid:target.pid,startedAt:target.startedAt,path:target.path,assembly:target.modules.find(m=>m.name.toLowerCase()==='gameassembly.dll'),knownInstrumentation:target.modules.filter(m=>/frida.*(?:agent|gadget)|MonoDataCollector/i.test(m.name)).map(m=>m.name)};verifyTarget(target,options.gameRoot,{parentPid:options.parentPid});}catch(error){plan.ready=false;plan.preflightErrors.push(error.message);}
+   try{const target=await inspectWindowsTarget(options.parentPid);plan.target={pid:target.pid,startedAt:target.startedAt,path:target.path,assembly:target.modules.find(m=>m.name.toLowerCase()==='gameassembly.dll'),knownInstrumentation:target.modules.filter(m=>/frida.*(?:agent|gadget)|MonoDataCollector/i.test(m.name)).map(m=>m.name)};verifyTarget(target,options.gameRoot,{parentPid:options.parentPid});plan.cleanupHistory=assertPriorCleanup(target,captureHistoryRoot(options.dataDir));}catch(error){plan.ready=false;plan.preflightErrors.push(error.message);}
    for(const port of [39617,0])try{const lease=await acquireObserverLease({port});await lease.release();(plan.availablePorts??=[]).push(port===0?'ephemeral viewer':port);}catch(error){plan.ready=false;plan.preflightErrors.push('Port '+port+': '+error.message);}
   }return plan;
  }
