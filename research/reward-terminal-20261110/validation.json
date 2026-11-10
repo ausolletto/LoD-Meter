@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "status": "partial-native-validation-publishing-disabled",
+  "prHead": "cec426ab1251384e00cfa39c59e31c0478aacf32",
+  "software": {
+    "prTests": {
+      "passed": 70,
+      "failed": 0,
+      "command": "npm test --prefix integration/reward-validation-20261110",
+      "note": "Isolated copy of published 0.6.1 source with all 16 PR changed files overlaid; not a clean checkout"
+    },
+    "offlineTests": {
+      "passed": 8,
+      "failed": 0,
+      "command": "node --test research/reward-terminal-20261110/offline.test.mjs"
+    }
+  },
+  "nativeDiagnostic": {
+    "userAuthorized": true,
+    "seconds": 30,
+    "hooks": 6,
+    "truncated": false,
+    "observations": {
+      "castleExpCommits": 793,
+      "castleExpWriteMismatches": 0,
+      "goldStackableReturns": 45,
+      "diamondStackableReturns": 31,
+      "goldBatchSetterReturns": 0
+    },
+    "rawTracePublished": false,
+    "acceptedTotalsPublished": false,
+    "productionRewardEventsEmitted": false
+  },
+  "restoration": {
+    "instructionRanges": 400,
+    "mismatches": [],
+    "additionalHooksInstalled": false
+  },
+  "unverified": [
+    "No controlled rejection/spending/purchase/save-load scenarios exercised.",
+    "No production reward events enabled.",
+    "Gold pending-batch path not observed.",
+    "Source mode and transaction provenance unverified.",
+    "Totals are diagnostic observations, not a complete earned-income ledger."
+  ]
+}

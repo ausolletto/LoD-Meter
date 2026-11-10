@@ -1,0 +1,71 @@
+{
+  "hashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "classes": [
+    {
+      "namespace": "",
+      "name": "SimpleEnemy",
+      "methods": [
+        {
+          "rva": "0x57c100",
+          "flags": 129,
+          "name": "GrantExpRewards",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": []
+    },
+    {
+      "namespace": "",
+      "name": "CastleData",
+      "methods": [],
+      "fields": [
+        {
+          "offset": 24,
+          "name": "castleExp",
+          "type": "System.Int64"
+        }
+      ]
+    },
+    {
+      "namespace": "",
+      "name": "BackpackManager",
+      "methods": [
+        {
+          "rva": "0x729710",
+          "flags": 129,
+          "name": "AddStackableItem",
+          "parameters": [
+            {
+              "name": "itemId",
+              "type": "System.String"
+            },
+            {
+              "name": "addCount",
+              "type": "System.Int64"
+            }
+          ],
+          "returns": "System.Int64"
+        }
+      ],
+      "fields": []
+    },
+    {
+      "namespace": "",
+      "name": "CoinGrantUtil",
+      "methods": [
+        {
+          "rva": "0x7c9e00",
+          "flags": 145,
+          "name": "FlushPendingCoinGoldInternal",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "fields": []
+    }
+  ]
+}

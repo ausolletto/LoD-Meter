@@ -1,0 +1,22 @@
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+import frida from 'frida';
+const out='research/reward-terminal-20261110/',root='E:/SteamLibrary/steamapps/common/Legend of Defenders/';
+const hashes=JSON.parse(fs.readFileSync('research/reward-terminal-20261110/findings.json')).compatibility.hashes;
+for(const [p,h] of Object.entries(hashes))if(crypto.createHash('sha256').update(fs.readFileSync(root+p)).digest('hex')!==h)throw Error('Build mismatch');
+const processes=JSON.parse(execFileSync('powershell',['-NoProfile','-Command',`@(Get-CimInstance Win32_Process -ErrorAction Stop | Where-Object { $_.Name -eq 'node.exe' -and $_.CommandLine -match '(capture|validate-live|inspect-native)\\.mjs' } | Select-Object ProcessId) | ConvertTo-Json -Compress`],{encoding:'utf8'}).trim()||'[]');
+if(processes.length||processes.ProcessId)throw Error('Active collector detected; refusing overlapping hooks');
+let source=fs.readFileSync('discover-agent.js','utf8');
+source=source.replace(/const wanted=new Set\(\[[\s\S]*?\]\);/,"const wanted=new Set(['BackpackManager','CastleData','CoinGrantUtil','SimpleEnemy']);");
+source=source.replace('name:methodName(m).readUtf8String(),parameters:args',"rva:m.readPointer().sub(module.base).toString(),flags:api('method_get_flags','uint',['pointer','pointer'])(m,ptr(0)),name:methodName(m).readUtf8String(),parameters:args");
+source=source.replace('name:fieldName(f).readUtf8String(),type:type(fieldType(f))',"offset:api('field_get_offset','int',['pointer'])(f),name:fieldName(f).readUtf8String(),type:type(fieldType(f))");
+const offline=JSON.parse(fs.readFileSync(out+'native-offline.json')).methods;
+const guards=offline.filter(m=>['0x729710','0x57c100','0x7c9e00'].includes(m.rva)).flatMap(m=>m.instructions.map(i=>({rva:i.rva,bytes:i.bytes})));
+source+='\n'+fs.readFileSync(out+'diagnostic-agent.js','utf8').replace('GUARD_BYTES',JSON.stringify(guards));
+const session=await frida.attach('Legend of Defenders.exe'),events=[];let script;
+try{script=await session.createScript(source);script.message.connect(m=>events.push(m));await script.load();const catalog=await script.exports.discover();const signatures=catalog.classes.map(c=>({...c,methods:c.methods.filter(m=>['0x729710','0x57c100','0x7c9e00'].includes(m.rva)),fields:c.fields.filter(f=>f.name==='castleExp')})).filter(c=>c.methods.length||c.fields.length);fs.writeFileSync(out+'live-signatures.json',JSON.stringify({hashes,classes:signatures},null,2));
+const stack=catalog.classes.find(c=>c.name==='BackpackManager')?.methods.find(m=>m.rva==='0x729710');if(!stack||stack.name!=='AddStackableItem'||stack.returns!=='System.Int64'||stack.parameters.map(p=>p.type).join(',')!=='System.String,System.Int64'||(stack.flags&16))throw Error('Stackable ABI mismatch');
+const field=catalog.classes.find(c=>c.name==='CastleData')?.fields.find(f=>f.name==='castleExp');if(field?.offset!==24||field.type!=='System.Int64')throw Error('EXP layout mismatch');
+const started=await script.exports.start();await new Promise(r=>setTimeout(r,30000));const stopped=await script.exports.stop();fs.writeFileSync(out+'diagnostic-local.json',JSON.stringify({hashes,durationSeconds:30,started,stopped,events,notice:'Local diagnostic only; not production reward events or a complete income ledger.'},null,2));console.log(JSON.stringify({started,stopped,messages:events.length,payloadTypes:events.reduce((a,m)=>{const k=m.payload?.kind||m.type;a[k]=(a[k]||0)+1;return a;},{})}));
+}finally{if(script)await script.unload();await session.detach();}

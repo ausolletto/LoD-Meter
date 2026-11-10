@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-10",
+  "pr": 6,
+  "sourceCommit": "cec426ab1251384e00cfa39c59e31c0478aacf32",
+  "status": "native-reward-publishing-disabled",
+  "compatibility": {
+    "hashes": {
+      "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    },
+    "architecture": "Windows x64 IL2CPP metadata v31",
+    "requirements": [
+      "Exact disk hashes and live signature/field verification",
+      "Exact native byte verification; no existing hooks at target ranges",
+      "No overlapping collectors; user permission before diagnostic attachment",
+      "Int64 decoding with BigInt; fail closed beyond Number.MAX_SAFE_INTEGER",
+      "No assumption that Otherverse equals Rift"
+    ],
+    "conflicts": [
+      "Backpack.Add wrapper and AddStackableItem represent the same stackable award",
+      "Gold batches bypass Backpack.Add",
+      "Gold batches can contain multiple drops; drop count is not transaction count",
+      "EXP notification passes total castle EXP, not accepted income",
+      "Existing save/load and purchases have not been excluded by controlled runtime tests"
+    ]
+  },
+  "findings": [
+    {
+      "id": "diamond.add-identity",
+      "status": "Confirmed",
+      "statement": "0x7297e0 is BackpackManager.Add; it forwards to AddInternal 0x728880. 0x729e60 is BackpackManager.GetCount, not a mutation.",
+      "sources": [
+        "targeted-symbols.json: BackpackManager tokens 0x6002297 / 0x6002281",
+        "native-offline.json: 0x7297fb, 0x729ec4"
+      ]
+    },
+    {
+      "id": "currency.stackable-commit",
+      "status": "Confirmed",
+      "statement": "AddStackableItem(String itemId, Int64 addCount) -> Int64 at 0x729710 clamps via WarehouseData.AllowedGain, writes dictionary via 0x1d63090, returns accepted Int64, or zero on rejection.",
+      "sources": [
+        "live-signatures.json: BackpackManager.AddStackableItem",
+        "native-offline.json: 0x72978d, 0x7297af, 0x7297b4, 0x7297cc"
+      ]
+    },
+    {
+      "id": "currency.ids",
+      "status": "Confirmed",
+      "statement": "Gold uses item string 1; victory Diamonds use item string 2. Numeric-looking IDs are strings, not enum integers.",
+      "sources": [
+        "native-offline.json: 0x57caf7, 0x5eeee2, 0x7ca02d",
+        "existing build-matched literal annotations at RVA 0x41498c0 and 0x4156390",
+        "authorized diagnostic: both item strings observed at terminal stackable commit"
+      ]
+    },
+    {
+      "id": "currency.acceptance",
+      "status": "Confirmed",
+      "statement": "AddInternal gates stackable grants through DemoDiamondLimit.AllowedGain 0x67bbe0 before AddStackableItem. That gate uses WarehouseData.AllowedGain 0x629720 and has a demo-mode conditional limit of 100000; do not count wrapper input.",
+      "sources": [
+        "native-offline.json: 0x7289cf, 0x7289e8, 0x67bc38, 0x67bc5f, 0x67bc97"
+      ]
+    },
+    {
+      "id": "gold.immediate",
+      "status": "Confirmed",
+      "statement": "SimpleEnemy.GrantGoldRewards immediate branch clamps requested reward to signed Int32 max before Backpack.Add. Terminal accepted return is the capture candidate, not computed preview.",
+      "sources": [
+        "native-offline.json: 0x57cae5 through 0x57cb0e",
+        "authorized diagnostic: Gold stackable commits observed"
+      ]
+    },
+    {
+      "id": "gold.deferred",
+      "status": "Confirmed",
+      "statement": "CoinDrop.GrantAndRecycle accumulates pending coin Gold and calls TryFlushPendingCoinGoldIfReady. FlushPendingCoinGoldInternal clears pending accumulator, applies transformation 0xc8cc20 and AllowedGain then writes Gold dictionary directly, bypassing Backpack.Add.",
+      "sources": [
+        "native-offline.json: 0x7c7b87, 0x7c7ba5, 0x7c7c96, 0x7ca1f0, 0x7c9e82, 0x7c9faa, 0x7c9fff, 0x7ca034"
+      ]
+    },
+    {
+      "id": "gold.deferred-runtime",
+      "status": "Unverified",
+      "statement": "No pending-batch Gold commits observed during the 30-second diagnostic. Batch acceptance, provenance, timing and transform semantics remain unvalidated at runtime.",
+      "sources": [
+        "validation.json"
+      ]
+    },
+    {
+      "id": "exp.pool",
+      "status": "Confirmed",
+      "statement": "GrantExpRewards directly writes CastleData.castleExp at offset 0x18 using AllowedGain return. The following notification passes the new total, then requests deferred save. This is castle EXP, not hero EXP.",
+      "sources": [
+        "live-signatures.json: CastleData.castleExp Int64 offset 24",
+        "native-offline.json: 0x57c462, 0x57c46e, 0x57c484, 0x57c48e",
+        "authorized diagnostic: all sampled EXP writes matched commit value"
+      ]
+    },
+    {
+      "id": "transaction.identity",
+      "status": "Inferred",
+      "statement": "Use one occurrence ID for each successful terminal invocation/write, scoped by recording session, thread and sequence. No native durable transaction ID has been established. Drop lifetimes and wrapper identities are not equivalent to terminal transaction IDs.",
+      "sources": [
+        "diagnostic-agent.js",
+        "docs/FARMING_CAPTURE_VALIDATION.md at pinned PR commit"
+      ]
+    },
+    {
+      "id": "spending.exclusions",
+      "status": "Unverified",
+      "statement": "Positive-only terminal acceptance excludes negative requests statically, but purchases/refunds/save-load/initialization source exclusions and cross-path duplication require controlled live scenarios before publication.",
+      "sources": [
+        "native-offline.json: 0x62974c through 0x629754",
+        "validation.json"
+      ]
+    },
+    {
+      "id": "balance-read-is-income",
+      "status": "Contradicted",
+      "statement": "GetCount and CallExpChangedEvent are balance/total reads or notifications, not accepted award amounts.",
+      "sources": [
+        "native-offline.json: 0x729ecd, 0x57c47e, 0x57c484"
+      ]
+    }
+  ],
+  "triggerConditions": {
+    "diamonds": "Successful item string 2 stackable mutation; source mode unknown without contextual evidence",
+    "gold": "Successful item string 1 stackable mutation OR direct pending-batch dictionary commit, never both for one terminal occurrence",
+    "exp": "Successful castleExp write in GrantExpRewards after AllowedGain; do not sum hero EXP or total-valued notifications"
+  },
+  "remainingGates": [
+    "Controlled spending, rejection, zero, saturation, load and duplicate scenarios",
+    "Verify batched Gold runtime path and 0xc8cc20 transform",
+    "Resolve native transaction identity or prove occurrence dedup boundaries across reentrancy and callbacks",
+    "Resolve source context, pooling lifetime, deferred provenance, actual mode IDs",
+    "Confirm full reward-path coverage and pause/restart semantics",
+    "Exact real capture-to-replay reconciliation before enabling capability flags"
+  ]
+}
