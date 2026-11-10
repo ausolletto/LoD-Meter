@@ -3,10 +3,12 @@ import {validateReward,farmingSnapshot} from './farming.mjs';
 import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
 import {damageReports,procReports,controlReports} from './reporting.mjs';
 import {newIdentity,validateIdentity,rememberIdentity,previewIdentity} from './event-identity.mjs';
+import {Telemetry,telemetryKinds,validateTelemetry,relevant} from './telemetry.mjs';
+import {diagnostics} from './diagnostics.mjs';
 
 export function validateEvent(e) {
  if (!e || typeof e !== 'object' || !Number.isFinite(e.t) || e.t < 0) throw Error('Event needs nonnegative monotonic seconds');
- if(!['damage','buff_attribution','death','proc','recovery','reward','capability','loss','pause','encounter','vitals','control','defense','diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)) throw Error('Unknown event kind');
+ if(!['damage','buff_attribution','death','proc','recovery','reward','capability','loss','pause','encounter','vitals','control','defense','diamond_transaction','rift_mission','rift_coverage',...telemetryKinds].includes(e.kind)) throw Error('Unknown event kind');
  if(['damage','buff_attribution','recovery'].includes(e.kind)&&(!Number.isFinite(e.amount)||e.amount<0))throw Error('Invalid amount');
  if(e.kind==='damage'&&e.actual!==true)throw Error('Damage must be actual HP loss, not requested damage');
  if(e.allocations!==undefined){
@@ -26,7 +28,7 @@ export function validateEvent(e) {
  if(e.kind==='death'&&!e.enemyLifeId)throw Error('Death needs enemy lifetime id');
  if(e.kind==='recovery'&&!['hp','mp'].includes(e.resource))throw Error('Unknown recovery resource');
  if(e.kind==='reward'&&!['gold','diamonds','exp'].includes(e.resource))throw Error('Unknown reward resource');
- validateReward(e);validateRift(e);
+ validateReward(e);validateRift(e);validateTelemetry(e);
  if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)&&typeof e.available!=='boolean')throw Error('Reward capability needs boolean availability');
  if(e.kind==='loss'&&(!Number.isSafeInteger(e.count)||e.count<0))throw Error('Invalid loss count');
  if(e.kind==='pause'&&typeof e.paused!=='boolean')throw Error('Pause needs boolean paused');
@@ -43,6 +45,7 @@ export function validateEvent(e) {
 export class Meter extends OriginalMeter {
  constructor(){super();this.riftProfit=new RiftProfit();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
  identity=newIdentity();
+ telemetry=new Telemetry();
  ingest(e){
   validateEvent(e);
   if(!validateIdentity(e,this.identity))return false;
@@ -52,6 +55,8 @@ export class Meter extends OriginalMeter {
  }
  ingestRecord(e){
   validateEvent(e);
+  if(relevant(e))this.telemetry.check(e);
+  if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id))&&(telemetryKinds.includes(e.kind)!==this.telemetry.ids.has(e.id))&&(telemetryKinds.includes(e.kind)||this.telemetry.ids.has(e.id)))throw Error('Conflicting telemetry/global event ID');
   if(!e.id||!this.seen.has(e.id)&&!this.extraSeen.has(e.id))this.riftProfit.validateRelated(e);
   if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id))&&['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)&&!this.riftProfit.events.has(e.id))throw Error('Conflicting global event ID');
   if(e.id&&this.riftProfit.events.has(e.id)&&!['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind))throw Error('Conflicting global event ID');
@@ -59,6 +64,7 @@ export class Meter extends OriginalMeter {
   if(['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)){const accepted=this.riftProfit.ingest(e);if(accepted){this.extraSeen.add(e.id);this.first=this.first===null?e.t:Math.min(this.first,e.t);this.last=this.last===null?e.t:Math.max(this.last,e.t);}return accepted;}
   const extra=['pause','encounter','vitals','control','defense'].includes(e.kind);
   if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))return false;
+  if(telemetryKinds.includes(e.kind)){this.telemetry.ingest(e);this.extraSeen.add(e.id);return true;}
   if(e.kind==='reward'){
    if(e.sessionId&&this.farmingSessionId&&e.sessionId!==this.farmingSessionId)throw Error('Reward session changed; start a new recording');
    if(e.awardId&&this.rewardAwardIds.has(JSON.stringify([e.resource,e.awardId])))return false;
@@ -86,6 +92,7 @@ export class Meter extends OriginalMeter {
    return true;
   }
   const accepted=super.ingest(e);if(!accepted)return false;
+  this.telemetry.ingest(e);
   if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)){
    const resource=e.metric.slice(7);
    if(e.available&&!this.rewardCoverageSince.has(resource))this.rewardCoverageSince.set(resource,this.rewardObserved.has(resource)?this.first:e.t);
@@ -111,14 +118,18 @@ export class Meter extends OriginalMeter {
   const scope=previewIdentity(this.identity),ids=new Map();let controlTime=this.controlTime??-Infinity;
   const relevant=batch.some(e=>['diamond_transaction','rift_mission','rift_coverage'].includes(e?.kind)||e?.riftMissionId);
   const profit=relevant?this.riftProfit.clone():null;
+  const telemetry=this.telemetry.preview();
   for(const e of batch){
    validateEvent(e);if(!validateIdentity(e,scope))continue;
    const rift=['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind);
    const duplicate=e.id&&(ids.has(e.id)||this.seen.has(e.id)||this.extraSeen.has(e.id));
+   if(duplicate&&(telemetryKinds.includes(e.kind)!==telemetry.ids.has(e.id))&&(telemetryKinds.includes(e.kind)||telemetry.ids.has(e.id)))throw Error('Conflicting telemetry/global event ID');
+   if(duplicate&&telemetryKinds.includes(e.kind))telemetry.ingest(e);
    const wasRift=ids.has(e.id)?ids.get(e.id):this.riftProfit.events.has(e.id);
    if(duplicate&&rift!==wasRift&&(rift||wasRift))throw Error('Conflicting global event ID');
    if(duplicate&&e.captureSequence!==undefined)throw Error('New sequence reused an event ID');
    if(!duplicate||rift){
+    telemetry.ingest(e);
     (profit??this.riftProfit).validateRelated(e);
     if(profit)profit.ingest(e);
     if(['pause','encounter','vitals'].includes(e.kind)){
@@ -154,6 +165,8 @@ export class Meter extends OriginalMeter {
   s.rift.bossTimeToKillBasis=s.rift.bossTimeToKillSeconds===null?null:'linear observed HP depletion; assumes same boss and unchanged damage/healing';
   s.farming=farmingSnapshot(this,until,intervals);s.riftProfit=this.riftProfit.snapshot();
   s.quality={droppedEvents:this.lost,complete:this.lost===0,critKnownHits:s.units.reduce((n,u)=>n+u.critKnownHits,0),predictionReady:false};
+  s.telemetry=this.telemetry.snapshot(this.first,until,s.duration);
+  s.diagnostics=diagnostics(s);
   return s;
  }
 }

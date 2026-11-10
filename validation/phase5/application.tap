@@ -1,0 +1,1254 @@
+
+> lod-combat-meter@0.6.1 test
+> node scripts/run-tests.mjs
+
+TAP version 13
+# Subtest: optional hooks match catalog signatures and synchronous scopes unwind
+ok 1 - optional hooks match catalog signatures and synchronous scopes unwind
+  ---
+  duration_ms: 5.2549
+  type: 'test'
+  ...
+# Subtest: missing optional methods leave the HP capture pipeline available
+ok 2 - missing optional methods leave the HP capture pipeline available
+  ---
+  duration_ms: 2.81
+  type: 'test'
+  ...
+# Subtest: turret impacts use the explicit source argument and unwind nested scopes
+ok 3 - turret impacts use the explicit source argument and unwind nested scopes
+  ---
+  duration_ms: 2.6459
+  type: 'test'
+  ...
+# Subtest: periodic status ticks are labelled without assigning a representative owner
+ok 4 - periodic status ticks are labelled without assigning a representative owner
+  ---
+  duration_ms: 1.8414
+  type: 'test'
+  ...
+# Subtest: Absolute Zero execution scopes take only the explicit attacker
+ok 5 - Absolute Zero execution scopes take only the explicit attacker
+  ---
+  duration_ms: 1.5223
+  type: 'test'
+  ...
+# Subtest: captain damage resolves the current explicit ownerHero field, never captain identity
+ok 6 - captain damage resolves the current explicit ownerHero field, never captain identity
+  ---
+  duration_ms: 2.0259
+  type: 'test'
+  ...
+# Subtest: Lightning Barrier reflection is source-labelled without inventing a hero owner
+ok 7 - Lightning Barrier reflection is source-labelled without inventing a hero owner
+  ---
+  duration_ms: 2.0322
+  type: 'test'
+  ...
+# Subtest: synthetic captain replay conserves explicit owner credits
+ok 8 - synthetic captain replay conserves explicit owner credits
+  ---
+  duration_ms: 11.295
+  type: 'test'
+  ...
+# Subtest: bounded completion drains and closes once; run and repeated stop are idempotent
+ok 9 - bounded completion drains and closes once; run and repeated stop are idempotent
+  ---
+  duration_ms: 118.1062
+  type: 'test'
+  ...
+# Subtest: user stop has its own terminal status and no synthetic completion
+ok 10 - user stop has its own terminal status and no synthetic completion
+  ---
+  duration_ms: 59.8125
+  type: 'test'
+  ...
+# Subtest: preflight hash failure is never successful
+ok 11 - preflight hash failure is never successful
+  ---
+  duration_ms: 20.9675
+  type: 'test'
+  ...
+# Subtest: attachment failure is never successful
+ok 12 - attachment failure is never successful
+  ---
+  duration_ms: 29.4357
+  type: 'test'
+  ...
+# Subtest: startup failure is never successful
+ok 13 - startup failure is never successful
+  ---
+  duration_ms: 48.3833
+  type: 'test'
+  ...
+# Subtest: startup timeout is never successful
+ok 14 - startup timeout is never successful
+  ---
+  duration_ms: 170.7734
+  type: 'test'
+  ...
+# Subtest: agent error is never successful
+ok 15 - agent error is never successful
+  ---
+  duration_ms: 30.1437
+  type: 'test'
+  ...
+# Subtest: attached module mismatch is never successful
+ok 16 - attached module mismatch is never successful
+  ---
+  duration_ms: 21.292
+  type: 'test'
+  ...
+# Subtest: viewer authentication failure is never successful
+ok 17 - viewer authentication failure is never successful
+  ---
+  duration_ms: 20.6762
+  type: 'test'
+  ...
+# Subtest: raw write failure is never successful
+ok 18 - raw write failure is never successful
+  ---
+  duration_ms: 24.929
+  type: 'test'
+  ...
+# Subtest: late attachment after timeout is detached before releasing the observer lease
+ok 19 - late attachment after timeout is detached before releasing the observer lease
+  ---
+  duration_ms: 53.867
+  type: 'test'
+  ...
+# Subtest: backlog overflow autonomously stops and preserves replayable raw events
+ok 20 - backlog overflow autonomously stops and preserves replayable raw events
+  ---
+  duration_ms: 65.3233
+  type: 'test'
+  ...
+# Subtest: lost HTTP acknowledgement retries without adding damage or changing replay
+ok 21 - lost HTTP acknowledgement retries without adding damage or changing replay
+  ---
+  duration_ms: 51.4873
+  type: 'test'
+  ...
+# Subtest: repeated agent delivery retains the original capture sequence
+ok 22 - repeated agent delivery retains the original capture sequence
+  ---
+  duration_ms: 57.1492
+  type: 'test'
+  ...
+# Subtest: stopFailure is incomplete and never releases an uncertain observer lease
+ok 23 - stopFailure is incomplete and never releases an uncertain observer lease
+  ---
+  duration_ms: 44.8579
+  type: 'test'
+  ...
+# Subtest: unloadFailure is incomplete and never releases an uncertain observer lease
+ok 24 - unloadFailure is incomplete and never releases an uncertain observer lease
+  ---
+  duration_ms: 47.563
+  type: 'test'
+  ...
+# Subtest: detachFailure is incomplete and never releases an uncertain observer lease
+ok 25 - detachFailure is incomplete and never releases an uncertain observer lease
+  ---
+  duration_ms: 46.8611
+  type: 'test'
+  ...
+# Subtest: unexpected detach marks capture incomplete and does not reattach
+ok 26 - unexpected detach marks capture incomplete and does not reattach
+  ---
+  duration_ms: 32.8205
+  type: 'test'
+  ...
+# Subtest: monitor rejects restart and converges on the same shutdown path
+ok 27 - monitor rejects restart and converges on the same shutdown path
+  ---
+  duration_ms: 37.7774
+  type: 'test'
+  ...
+# Subtest: existing recording is never overwritten, even on startup failure
+ok 28 - existing recording is never overwritten, even on startup failure
+  ---
+  duration_ms: 4.5476
+  type: 'test'
+  ...
+# Subtest: a stop requested during startup prevents a later attachment
+ok 29 - a stop requested during startup prevents a later attachment
+  ---
+  duration_ms: 15.5694
+  type: 'test'
+  ...
+# Subtest: HR01 transcription matches all controlled native calls and observed mitigation results exactly
+ok 30 - HR01 transcription matches all controlled native calls and observed mitigation results exactly
+  ---
+  duration_ms: 48.2977
+  type: 'test'
+  ...
+# Subtest: native contributor addition retains binary32 order in every CastleBonus field
+ok 31 - native contributor addition retains binary32 order in every CastleBonus field
+  ---
+  duration_ms: 19.1737
+  type: 'test'
+  ...
+# Subtest: elite predicate includes parent enhancement fallback and rejects missing observed state
+ok 32 - elite predicate includes parent enhancement fallback and rejects missing observed state
+  ---
+  duration_ms: 29.6772
+  type: 'test'
+  ...
+# Subtest: Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+ok 33 - Archangel zero-bonus registration is followed by a verified nonzero equipment contribution
+  ---
+  duration_ms: 8.5774
+  type: 'test'
+  ...
+# Subtest: temporary non-equipment HP contribution is kept separate from captain equipment restoration
+ok 34 - temporary non-equipment HP contribution is kept separate from captain equipment restoration
+  ---
+  duration_ms: 11.8933
+  type: 'test'
+  ...
+# Subtest: Castle binary32 path preserves category precedence and exposes floating-point saturation
+ok 35 - Castle binary32 path preserves category precedence and exposes floating-point saturation
+  ---
+  duration_ms: 2.1413
+  type: 'test'
+  ...
+# Subtest: Castle max-HP updates preserve damage ratio unless explicitly refilled
+ok 36 - Castle max-HP updates preserve damage ratio unless explicitly refilled
+  ---
+  duration_ms: 1.7405
+  type: 'test'
+  ...
+# Subtest: HR01 update preserves all unrelated findings and corrects Castle registration source
+ok 37 - HR01 update preserves all unrelated findings and corrects Castle registration source
+  ---
+  duration_ms: 11.7941
+  type: 'test'
+  ...
+# (node:15068) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: held-out native finalDamage agrees for every supported-element live snapshot
+ok 38 - held-out native finalDamage agrees for every supported-element live snapshot
+  ---
+  duration_ms: 9.3181
+  type: 'test'
+  ...
+# Subtest: scalar profile rejects unresolved elements and missing inputs
+ok 39 - scalar profile rejects unresolved elements and missing inputs
+  ---
+  duration_ms: 0.7234
+  type: 'test'
+  ...
+# Subtest: simulator consumes build-bound scalar profile and requires matching hashes
+ok 40 - simulator consumes build-bound scalar profile and requires matching hashes
+  ---
+  duration_ms: 16.6244
+  type: 'test'
+  ...
+# Subtest: native resistance branch transcription keeps independent percentage separate from defense
+ok 41 - native resistance branch transcription keeps independent percentage separate from defense
+  ---
+  duration_ms: 0.3088
+  type: 'test'
+  ...
+# Subtest: HP damage, attribution overlap, IDs, pooled deaths and proc counts
+ok 42 - HP damage, attribution overlap, IDs, pooled deaths and proc counts
+  ---
+  duration_ms: 11.6749
+  type: 'test'
+  ...
+# Subtest: unobserved crit and recovery stay null; genuine zero restoration becomes observable
+ok 43 - unobserved crit and recovery stay null; genuine zero restoration becomes observable
+  ---
+  duration_ms: 2.8969
+  type: 'test'
+  ...
+# Subtest: explicit pauses exclude idle time, duplicate controls are ignored
+ok 44 - explicit pauses exclude idle time, duplicate controls are ignored
+  ---
+  duration_ms: 0.9333
+  type: 'test'
+  ...
+# Subtest: invalid events do not consume IDs or alter accounting
+ok 45 - invalid events do not consume IDs or alter accounting
+  ---
+  duration_ms: 0.9366
+  type: 'test'
+  ...
+# Subtest: reward rates and encounter dimensions require captured evidence
+ok 46 - reward rates and encounter dimensions require captured evidence
+  ---
+  duration_ms: 4.297
+  type: 'test'
+  ...
+# Subtest: rolling kill shares retain uncredited denominator and expire by time
+ok 47 - rolling kill shares retain uncredited denominator and expire by time
+  ---
+  duration_ms: 1.4983
+  type: 'test'
+  ...
+# Subtest: observed Rift health samples support survival and depletion estimates
+ok 48 - observed Rift health samples support survival and depletion estimates
+  ---
+  duration_ms: 0.9326
+  type: 'test'
+  ...
+# Subtest: unsupported rewards remain null, supported zero is distinct and warmup rates use observed time
+ok 49 - unsupported rewards remain null, supported zero is distinct and warmup rates use observed time
+  ---
+  duration_ms: 14.4212
+  type: 'test'
+  ...
+# Subtest: session, rolling one/five-minute rates and all hourly projections use exact half-open windows
+ok 50 - session, rolling one/five-minute rates and all hourly projections use exact half-open windows
+  ---
+  duration_ms: 6.0177
+  type: 'test'
+  ...
+# Subtest: award identity and event IDs deduplicate nested delivery and independent resources stay separate
+ok 51 - award identity and event IDs deduplicate nested delivery and independent resources stay separate
+  ---
+  duration_ms: 5.8167
+  type: 'test'
+  ...
+# Subtest: requested amounts, spending, malformed transaction/source evidence never enter accounting
+ok 52 - requested amounts, spending, malformed transaction/source evidence never enter accounting
+  ---
+  duration_ms: 1.6377
+  type: 'test'
+  ...
+# Subtest: only explicit native evidence classifies combat, Rift, Treasure and other sources
+ok 53 - only explicit native evidence classifies combat, Rift, Treasure and other sources
+  ---
+  duration_ms: 3.2396
+  type: 'test'
+  ...
+# Subtest: explicit pauses freeze active-time windows; idle heartbeats decay them after resume
+ok 54 - explicit pauses freeze active-time windows; idle heartbeats decay them after resume
+  ---
+  duration_ms: 3.1133
+  type: 'test'
+  ...
+# Subtest: session identity rejects restarts in the same meter; a new recording starts clean; encounters do not reset totals
+ok 55 - session identity rejects restarts in the same meter; a new recording starts clean; encounters do not reset totals
+  ---
+  duration_ms: 3.8411
+  type: 'test'
+  ...
+# Subtest: lost events and coverage interruptions retain observed totals but suppress projections
+ok 56 - lost events and coverage interruptions retain observed totals but suppress projections
+  ---
+  duration_ms: 2.2807
+  type: 'test'
+  ...
+# Subtest: legacy reward schema and buffered timestamp ordering preserve accounting
+ok 57 - legacy reward schema and buffered timestamp ordering preserve accounting
+  ---
+  duration_ms: 3.5622
+  type: 'test'
+  ...
+# Subtest: recorded synthetic rewards replay deterministically, including pause, source and duplicates
+ok 58 - recorded synthetic rewards replay deterministically, including pause, source and duplicates
+  ---
+  duration_ms: 21.9722
+  type: 'test'
+  ...
+# Subtest: HTTP farming batches reject mixed sessions before journal/state changes and replay accepted income
+ok 59 - HTTP farming batches reject mixed sessions before journal/state changes and replay accepted income
+  ---
+  duration_ms: 104.7101
+  type: 'test'
+  ...
+# Subtest: journal restart is explicit and rehydrates before accepting a repeated batch
+ok 60 - journal restart is explicit and rehydrates before accepting a repeated batch
+  ---
+  duration_ms: 151.2743
+  type: 'test'
+  ...
+# Subtest: truncated and corrupt journals are never appendable; recovery preserves original bytes
+ok 61 - truncated and corrupt journals are never appendable; recovery preserves original bytes
+  ---
+  duration_ms: 25.3106
+  type: 'test'
+  ...
+# Subtest: corruption in the middle stops recovery; later valid events are not silently spliced
+ok 62 - corruption in the middle stops recovery; later valid events are not silently spliced
+  ---
+  duration_ms: 18.7302
+  type: 'test'
+  ...
+# Subtest: partial write poisons the writer and HTTP refuses every later batch
+ok 63 - partial write poisons the writer and HTTP refuses every later batch
+  ---
+  duration_ms: 44.8789
+  type: 'test'
+  ...
+# Subtest: fsync failure never acknowledges a batch as successful
+ok 64 - fsync failure never acknowledges a batch as successful
+  ---
+  duration_ms: 26.8335
+  type: 'test'
+  ...
+# Subtest: exclusive writer prevents concurrent append and releases cleanly
+ok 65 - exclusive writer prevents concurrent append and releases cleanly
+  ---
+  duration_ms: 7.2552
+  type: 'test'
+  ...
+# Subtest: unknown crashed lease is not erased; recovery writes a different journal
+ok 66 - unknown crashed lease is not erased; recovery writes a different journal
+  ---
+  duration_ms: 4.5285
+  type: 'test'
+  ...
+# Subtest: two recordings count reused enemy lifetimes independently and reject mixing before mutation
+ok 67 - two recordings count reused enemy lifetimes independently and reject mixing before mutation
+  ---
+  duration_ms: 3.9379
+  type: 'test'
+  ...
+# Subtest: new captures reject sequence gaps, conflicting retries, unscoped records and reused IDs
+ok 68 - new captures reject sequence gaps, conflicting retries, unscoped records and reused IDs
+  ---
+  duration_ms: 1.4363
+  type: 'test'
+  ...
+# Subtest: reward and boss events from another session cannot alter a settled result
+ok 69 - reward and boss events from another session cannot alter a settled result
+  ---
+  duration_ms: 3.8777
+  type: 'test'
+  ...
+# Subtest: Rift IDs cannot collide with combat IDs in direct or batch ingestion
+ok 70 - Rift IDs cannot collide with combat IDs in direct or batch ingestion
+  ---
+  duration_ms: 1.103
+  type: 'test'
+  ...
+# Subtest: large historical fractions keep exact totals and omit lossy Number projection
+ok 71 - large historical fractions keep exact totals and omit lossy Number projection
+  ---
+  duration_ms: 2.0693
+  type: 'test'
+  ...
+# Subtest: collector crash is incomplete even with an intact replayable journal
+ok 72 - collector crash is incomplete even with an intact replayable journal
+  ---
+  duration_ms: 24.305
+  type: 'test'
+  ...
+# Subtest: manifest-free sequenced captures and recovered Rift rows cannot claim completeness
+ok 73 - manifest-free sequenced captures and recovered Rift rows cannot claim completeness
+  ---
+  duration_ms: 11.9198
+  type: 'test'
+  ...
+# Subtest: legacy final records remain readable but new unterminated records require recovery
+ok 74 - legacy final records remain readable but new unterminated records require recovery
+  ---
+  duration_ms: 8.752
+  type: 'test'
+  ...
+# Subtest: completed sessions are sealed and missing complete records invalidate manifest claims
+ok 75 - completed sessions are sealed and missing complete records invalidate manifest claims
+  ---
+  duration_ms: 22.0811
+  type: 'test'
+  ...
+# Subtest: semantic duplicate deaths still reserve their event identities
+ok 76 - semantic duplicate deaths still reserve their event identities
+  ---
+  duration_ms: 0.4634
+  type: 'test'
+  ...
+# Subtest: outside file modification poisons the writer instead of silently appending
+ok 77 - outside file modification poisons the writer instead of silently appending
+  ---
+  duration_ms: 5.901
+  type: 'test'
+  ...
+# Subtest: forced termination cannot retain a successful manifest status
+ok 78 - forced termination cannot retain a successful manifest status
+  ---
+  duration_ms: 8.6446
+  type: 'test'
+  ...
+# Subtest: historical failed-session metadata stays readable but cannot claim completeness
+ok 79 - historical failed-session metadata stays readable but cannot claim completeness
+  ---
+  duration_ms: 6.4289
+  type: 'test'
+  ...
+# Subtest: recorded live resource events preserve cap zeros, unit attribution and system regeneration
+ok 80 - recorded live resource events preserve cap zeros, unit attribution and system regeneration
+  ---
+  duration_ms: 44.9031
+  type: 'test'
+  ...
+# Subtest: mechanics are separate from heroes and unknown without changing damage or dedup
+ok 81 - mechanics are separate from heroes and unknown without changing damage or dedup
+  ---
+  duration_ms: 10.0915
+  type: 'test'
+  ...
+# Subtest: hero poison credit, verified mechanic credit and residual share one HP-loss event
+ok 82 - hero poison credit, verified mechanic credit and residual share one HP-loss event
+  ---
+  duration_ms: 1.4011
+  type: 'test'
+  ...
+# Subtest: unverified and excess mechanic credits fail before mutation
+ok 83 - unverified and excess mechanic credits fail before mutation
+  ---
+  duration_ms: 0.6434
+  type: 'test'
+  ...
+# Subtest: native share formula requires complete identity proof and exact HP/denominator agreement
+ok 84 - native share formula requires complete identity proof and exact HP/denominator agreement
+  ---
+  duration_ms: 2.7089
+  type: 'test'
+  ...
+# Subtest: only newly observed talent stacks qualify; weak identity cannot follow address reuse
+ok 85 - only newly observed talent stacks qualify; weak identity cannot follow address reuse
+  ---
+  duration_ms: 2.8906
+  type: 'test'
+  ...
+# Subtest: pre-existing or untrusted stacks remain unknown and handles release on stop
+ok 86 - pre-existing or untrusted stacks remain unknown and handles release on stop
+  ---
+  duration_ms: 1.3755
+  type: 'test'
+  ...
+# Subtest: synthetic mechanic shares conserve total and hero damage while reducing only unknown damage
+ok 87 - synthetic mechanic shares conserve total and hero damage while reducing only unknown damage
+  ---
+  duration_ms: 3.3842
+  type: 'test'
+  ...
+# Subtest: legacy numeric hero IDs remain supported beside mechanic buckets
+ok 88 - legacy numeric hero IDs remain supported beside mechanic buckets
+  ---
+  duration_ms: 2.562
+  type: 'test'
+  ...
+# Subtest: synthetic native denominator handles regrouping roundoff without changing credits or filling residuals
+ok 89 - synthetic native denominator handles regrouping roundoff without changing credits or filling residuals
+  ---
+  duration_ms: 2.139
+  type: 'test'
+  ...
+# Subtest: synthetic denominator-correction hits preserve every hero amount and actual damage event
+ok 90 - synthetic denominator-correction hits preserve every hero amount and actual damage event
+  ---
+  duration_ms: 3.0444
+  type: 'test'
+  ...
+# Subtest: verified-source poison with oversubscribed amounts stays unknown without rounding repair
+ok 91 - verified-source poison with oversubscribed amounts stays unknown without rounding repair
+  ---
+  duration_ms: 3.6347
+  type: 'test'
+  ...
+# Subtest: transcriptions match numeric outputs from seven real native helpers
+ok 92 - transcriptions match numeric outputs from seven real native helpers
+  ---
+  duration_ms: 1.981
+  type: 'test'
+  ...
+# Subtest: Castle category precedence and HP/MP order distinguish competing formulas
+ok 93 - Castle category precedence and HP/MP order distinguish competing formulas
+  ---
+  duration_ms: 0.3054
+  type: 'test'
+  ...
+# Subtest: calculator refuses unknown mechanics and mismatched builds
+ok 94 - calculator refuses unknown mechanics and mismatched builds
+  ---
+  duration_ms: 0.6276
+  type: 'test'
+  ...
+# Subtest: every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+ok 95 - every finding has IDs, evidence, explicit uncertainty, conflicts and a resolving test
+  ---
+  duration_ms: 6.3699
+  type: 'test'
+  ...
+# Subtest: all 996 loaded skill rows match serialized tables for independently captured fields
+ok 96 - all 996 loaded skill rows match serialized tables for independently captured fields
+  ---
+  duration_ms: 93.4969
+  type: 'test'
+  ...
+# Subtest: native instruction evidence matches installed image validation and contains DR constants
+ok 97 - native instruction evidence matches installed image validation and contains DR constants
+  ---
+  duration_ms: 1.57
+  type: 'test'
+  ...
+# Subtest: gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+ok 98 - gear records preserve null activation, stacking and eligibility rather than assuming descriptions
+  ---
+  duration_ms: 0.4366
+  type: 'test'
+  ...
+# Subtest: 60s accepted native rewards retain precision and do not manufacture Rift profit
+ok 99 - 60s accepted native rewards retain precision and do not manufacture Rift profit
+  ---
+  duration_ms: 215.2838
+  type: 'test'
+  ...
+# Subtest: 120s accepted native rewards retain precision and do not manufacture Rift profit
+ok 100 - 120s accepted native rewards retain precision and do not manufacture Rift profit
+  ---
+  duration_ms: 200.9526
+  type: 'test'
+  ...
+# Subtest: new bridge is disabled by default and never loaded by production capture
+ok 101 - new bridge is disabled by default and never loaded by production capture
+  ---
+  duration_ms: 6.6721
+  type: 'test'
+  ...
+# Subtest: native-frame correlation publishes one sidecar, preserving actual damage
+ok 102 - native-frame correlation publishes one sidecar, preserving actual damage
+  ---
+  duration_ms: 11.3834
+  type: 'test'
+  ...
+# Subtest: thread, nested frame, reused target and conflicting owner cannot steal crit evidence
+ok 103 - thread, nested frame, reused target and conflicting owner cannot steal crit evidence
+  ---
+  duration_ms: 1.1025
+  type: 'test'
+  ...
+# Subtest: unverified route and source are not inferred from damage magnitude
+ok 104 - unverified route and source are not inferred from damage magnitude
+  ---
+  duration_ms: 0.3388
+  type: 'test'
+  ...
+# Subtest: terminal adapter rejects pending rewards, excludes rejected returns, and deduplicates exact callbacks
+ok 105 - terminal adapter rejects pending rewards, excludes rejected returns, and deduplicates exact callbacks
+  ---
+  duration_ms: 0.9514
+  type: 'test'
+  ...
+# Subtest: distinct normal-attack Gold call sites classify source without assuming attacker owns award
+ok 106 - distinct normal-attack Gold call sites classify source without assuming attacker owns award
+  ---
+  duration_ms: 0.9147
+  type: 'test'
+  ...
+# Subtest: crit identity for verified normal annotates, never adds damage
+ok 107 - crit identity for verified normal annotates, never adds damage
+  ---
+  duration_ms: 11.2644
+  type: 'test'
+  ...
+# Subtest: crit identity for verified bonus annotates, never adds damage
+ok 108 - crit identity for verified bonus annotates, never adds damage
+  ---
+  duration_ms: 1.6815
+  type: 'test'
+  ...
+# Subtest: crit identity for verified dot annotates, never adds damage
+ok 109 - crit identity for verified dot annotates, never adds damage
+  ---
+  duration_ms: 2.6075
+  type: 'test'
+  ...
+# Subtest: crit identity for verified summon annotates, never adds damage
+ok 110 - crit identity for verified summon annotates, never adds damage
+  ---
+  duration_ms: 1.1267
+  type: 'test'
+  ...
+# Subtest: crit identity for verified skill annotates, never adds damage
+ok 111 - crit identity for verified skill annotates, never adds damage
+  ---
+  duration_ms: 0.8142
+  type: 'test'
+  ...
+# Subtest: unknown critical flags are unavailable, never zero measured crits
+ok 112 - unknown critical flags are unavailable, never zero measured crits
+  ---
+  duration_ms: 0.9572
+  type: 'test'
+  ...
+# Subtest: noncritical, critical and unsupported hits use known denominator
+ok 113 - noncritical, critical and unsupported hits use known denominator
+  ---
+  duration_ms: 1.0384
+  type: 'test'
+  ...
+# Subtest: delayed/out of order crit and legacy flags are not counted twice
+ok 114 - delayed/out of order crit and legacy flags are not counted twice
+  ---
+  duration_ms: 2.1012
+  type: 'test'
+  ...
+# Subtest: same evidence and damage delivery deduplicate; conflicting annotation fails closed
+ok 115 - same evidence and damage delivery deduplicate; conflicting annotation fails closed
+  ---
+  duration_ms: 2.4049
+  type: 'test'
+  ...
+# Subtest: crit rejects mismatched attackId before changing totals
+ok 116 - crit rejects mismatched attackId before changing totals
+  ---
+  duration_ms: 1.0707
+  type: 'test'
+  ...
+# Subtest: crit rejects mismatched ownerId before changing totals
+ok 117 - crit rejects mismatched ownerId before changing totals
+  ---
+  duration_ms: 0.5845
+  type: 'test'
+  ...
+# Subtest: crit rejects mismatched enemyLifeId before changing totals
+ok 118 - crit rejects mismatched enemyLifeId before changing totals
+  ---
+  duration_ms: 0.4785
+  type: 'test'
+  ...
+# Subtest: crit rejects mismatched route before changing totals
+ok 119 - crit rejects mismatched route before changing totals
+  ---
+  duration_ms: 0.4549
+  type: 'test'
+  ...
+# Subtest: crit rejects mismatched hitTime before changing totals
+ok 120 - crit rejects mismatched hitTime before changing totals
+  ---
+  duration_ms: 0.4666
+  type: 'test'
+  ...
+# Subtest: separate sessions reject cross-session annotations and isolate reused enemy IDs
+ok 121 - separate sessions reject cross-session annotations and isolate reused enemy IDs
+  ---
+  duration_ms: 1.0447
+  type: 'test'
+  ...
+# Subtest: Gold ownership is independent of lethal attacker and proc checks
+ok 122 - Gold ownership is independent of lethal attacker and proc checks
+  ---
+  duration_ms: 3.662
+  type: 'test'
+  ...
+# Subtest: Gold modifier context cannot create money or establish coverage
+ok 123 - Gold modifier context cannot create money or establish coverage
+  ---
+  duration_ms: 2.163
+  type: 'test'
+  ...
+# Subtest: Int64 amounts and cumulative totals beyond Int64 remain exact
+ok 124 - Int64 amounts and cumulative totals beyond Int64 remain exact
+  ---
+  duration_ms: 2.1966
+  type: 'test'
+  ...
+# Subtest: credited Basic Attack Gold needs trigger and independent owner evidence
+ok 125 - credited Basic Attack Gold needs trigger and independent owner evidence
+  ---
+  duration_ms: 1.6866
+  type: 'test'
+  ...
+# Subtest: deferred Gold counts only terminal commit; residual ownership remains unknown
+ok 126 - deferred Gold counts only terminal commit; residual ownership remains unknown
+  ---
+  duration_ms: 1.2958
+  type: 'test'
+  ...
+# Subtest: over-allocation and conflicting accepted transactions reject atomically
+ok 127 - over-allocation and conflicting accepted transactions reject atomically
+  ---
+  duration_ms: 1.1674
+  type: 'test'
+  ...
+# Subtest: duplicate callbacks and attribution partitions cannot double-count
+ok 128 - duplicate callbacks and attribution partitions cannot double-count
+  ---
+  duration_ms: 1.3845
+  type: 'test'
+  ...
+# Subtest: covered zero differs from missing observations; gaps and loss invalidate rates
+ok 129 - covered zero differs from missing observations; gaps and loss invalidate rates
+  ---
+  duration_ms: 4.0655
+  type: 'test'
+  ...
+# Subtest: mining and Demon Tower rewards stay distinct; unknown remains explicit
+ok 130 - mining and Demon Tower rewards stay distinct; unknown remains explicit
+  ---
+  duration_ms: 1.8668
+  type: 'test'
+  ...
+# Subtest: pauses reduce active time; source-specific rates need source coverage
+ok 131 - pauses reduce active time; source-specific rates need source coverage
+  ---
+  duration_ms: 1.2791
+  type: 'test'
+  ...
+# Subtest: Diamond transactions and Rift totals remain independent
+ok 132 - Diamond transactions and Rift totals remain independent
+  ---
+  duration_ms: 0.5839
+  type: 'test'
+  ...
+# Subtest: journal preflight rejects invalid correlations before writing any batch bytes
+ok 133 - journal preflight rejects invalid correlations before writing any batch bytes
+  ---
+  duration_ms: 13.2793
+  type: 'test'
+  ...
+# Subtest: journal restart/repeated batches match live and replay; tail recovery preserves source
+ok 134 - journal restart/repeated batches match live and replay; tail recovery preserves source
+  ---
+  duration_ms: 43.499
+  type: 'test'
+  ...
+# Subtest: failed manifest invalidates crit all-hit rate and Gold rates, preserving known subtotals
+ok 135 - failed manifest invalidates crit all-hit rate and Gold rates, preserving known subtotals
+  ---
+  duration_ms: 6.1338
+  type: 'test'
+  ...
+# Subtest: packaged synthetic fixture has exact Gold and deterministic crit data
+ok 136 - packaged synthetic fixture has exact Gold and deterministic crit data
+  ---
+  duration_ms: 3.6304
+  type: 'test'
+  ...
+# Subtest: late sidecar arrival cannot extend combat time or reduce DPS
+ok 137 - late sidecar arrival cannot extend combat time or reduce DPS
+  ---
+  duration_ms: 0.8403
+  type: 'test'
+  ...
+# Subtest: global IDs cannot alias a telemetry event to damage, directly or in batches
+ok 138 - global IDs cannot alias a telemetry event to damage, directly or in batches
+  ---
+  duration_ms: 0.6991
+  type: 'test'
+  ...
+# Subtest: caller mutation cannot alter accepted telemetry or its replay meaning
+ok 139 - caller mutation cannot alter accepted telemetry or its replay meaning
+  ---
+  duration_ms: 1.0347
+  type: 'test'
+  ...
+# Subtest: unmatched telemetry prevents full coverage claims
+ok 140 - unmatched telemetry prevents full coverage claims
+  ---
+  duration_ms: 1.0777
+  type: 'test'
+  ...
+# Subtest: poison credits preserve explicit amounts and reject unsafe evidence
+ok 141 - poison credits preserve explicit amounts and reject unsafe evidence
+  ---
+  duration_ms: 4.9007
+  type: 'test'
+  ...
+# Subtest: shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+ok 142 - shared credits redistribute one measured hit; residual, replay dedup and total stay correct
+  ---
+  duration_ms: 12.1308
+  type: 'test'
+  ...
+# Subtest: malformed allocations fail atomically without consuming event IDs
+ok 143 - malformed allocations fail atomically without consuming event IDs
+  ---
+  duration_ms: 1.4235
+  type: 'test'
+  ...
+# Subtest: native credit pairing waits until tick returns and preserves the measured event
+ok 144 - native credit pairing waits until tick returns and preserves the measured event
+  ---
+  duration_ms: 4.7862
+  type: 'test'
+  ...
+# Subtest: native byte mismatch disables optional credit handling
+ok 145 - native byte mismatch disables optional credit handling
+  ---
+  duration_ms: 2.1643
+  type: 'test'
+  ...
+# Subtest: multiple hits in a tick fail closed and retain all original damage
+ok 146 - multiple hits in a tick fail closed and retain all original damage
+  ---
+  duration_ms: 1.9529
+  type: 'test'
+  ...
+# Subtest: synthetic poison credits conserve HP loss and retain uncovered damage
+ok 147 - synthetic poison credits conserve HP loss and retain uncovered damage
+  ---
+  duration_ms: 5.518
+  type: 'test'
+  ...
+# Subtest: stopping capture drains pending HP loss without fabricated ownership or duplication
+ok 148 - stopping capture drains pending HP loss without fabricated ownership or duplication
+  ---
+  duration_ms: 4.5199
+  type: 'test'
+  ...
+# Subtest: known owners and other damage inside a poison frame are not reassigned
+ok 149 - known owners and other damage inside a poison frame are not reassigned
+  ---
+  duration_ms: 2.7491
+  type: 'test'
+  ...
+# Subtest: synthetic ownerless poison contributions remain residual instead of being assigned to credited heroes
+ok 150 - synthetic ownerless poison contributions remain residual instead of being assigned to credited heroes
+  ---
+  duration_ms: 5.3115
+  type: 'test'
+  ...
+# Subtest: verified-source reconciliation is separate without changing hero, mechanic or total damage
+ok 151 - verified-source reconciliation is separate without changing hero, mechanic or total damage
+  ---
+  duration_ms: 20.1451
+  type: 'test'
+  ...
+# Subtest: rejected native component remains unassigned instead of becoming mechanic damage
+ok 152 - rejected native component remains unassigned instead of becoming mechanic damage
+  ---
+  duration_ms: 1.8859
+  type: 'test'
+  ...
+# Subtest: missing source proof stays unknown and legacy captures are not relabelled
+ok 153 - missing source proof stays unknown and legacy captures are not relabelled
+  ---
+  duration_ms: 3.1293
+  type: 'test'
+  ...
+# Subtest: duplicates and pauses preserve reconciliation accounting
+ok 154 - duplicates and pauses preserve reconciliation accounting
+  ---
+  duration_ms: 3.1938
+  type: 'test'
+  ...
+# Subtest: malformed reconciliation metadata fails before damage or IDs are consumed
+ok 155 - malformed reconciliation metadata fails before damage or IDs are consumed
+  ---
+  duration_ms: 1.2369
+  type: 'test'
+  ...
+# Subtest: recording metadata updates without overwriting raw capture
+ok 156 - recording metadata updates without overwriting raw capture
+  ---
+  duration_ms: 15.3983
+  type: 'test'
+  ...
+# Subtest: terminal recovery measures capped deltas, preserves unit source, and records observed zero
+ok 157 - terminal recovery measures capped deltas, preserves unit source, and records observed zero
+  ---
+  duration_ms: 4.4775
+  type: 'test'
+  ...
+# Subtest: nested resource recovery subtracts child delta to prevent duplicate accounting
+ok 158 - nested resource recovery subtracts child delta to prevent duplicate accounting
+  ---
+  duration_ms: 4.0718
+  type: 'test'
+  ...
+# Subtest: unrecognized source remains unattributed; HP and MP frames are separate
+ok 159 - unrecognized source remains unattributed; HP and MP frames are separate
+  ---
+  duration_ms: 1.8118
+  type: 'test'
+  ...
+# Subtest: unknown source ABI fails closed without enabling recovery capability
+ok 160 - unknown source ABI fails closed without enabling recovery capability
+  ---
+  duration_ms: 1.2958
+  type: 'test'
+  ...
+# Subtest: reference-style damage rows conserve totals across sources and elements
+ok 161 - reference-style damage rows conserve totals across sources and elements
+  ---
+  duration_ms: 11.5438
+  type: 'test'
+  ...
+# Subtest: proc checks and damage calls never manufacture control landing percentages
+ok 162 - proc checks and damage calls never manufacture control landing percentages
+  ---
+  duration_ms: 3.0706
+  type: 'test'
+  ...
+# Subtest: verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+ok 163 - verified CC outcomes, immunity, duplicates and unknown outcomes stay distinct
+  ---
+  duration_ms: 2.7503
+  type: 'test'
+  ...
+# Subtest: defense remains unavailable in older captures; latest valid observation wins
+ok 164 - defense remains unavailable in older captures; latest valid observation wins
+  ---
+  duration_ms: 1.2926
+  type: 'test'
+  ...
+# Subtest: optional defense sampler rejects absent bindings; combination uses two layers
+ok 165 - optional defense sampler rejects absent bindings; combination uses two layers
+  ---
+  duration_ms: 3.406
+  type: 'test'
+  ...
+# Subtest: installed recovery capabilities do not manufacture zero without resource events
+ok 166 - installed recovery capabilities do not manufacture zero without resource events
+  ---
+  duration_ms: 4.9595
+  type: 'test'
+  ...
+# Subtest: ordinary DPS batches do not clone the mission history
+ok 167 - ordinary DPS batches do not clone the mission history
+  ---
+  duration_ms: 2.5201
+  type: 'test'
+  ...
+# Subtest: observed 80 cost at 0 produces 40 net/min
+ok 168 - observed 80 cost at 0 produces 40 net/min
+  ---
+  duration_ms: 9.0083
+  type: 'test'
+  ...
+# Subtest: observed 80 cost at 60 produces 40 net/min
+ok 169 - observed 80 cost at 60 produces 40 net/min
+  ---
+  duration_ms: 2.3844
+  type: 'test'
+  ...
+# Subtest: no implicit 80: a covered zero-cost run has its full gross
+ok 170 - no implicit 80: a covered zero-cost run has its full gross
+  ---
+  duration_ms: 1.2873
+  type: 'test'
+  ...
+# Subtest: failed records actual expenses and remains in aggregate denominator
+ok 171 - failed records actual expenses and remains in aggregate denominator
+  ---
+  duration_ms: 1.5877
+  type: 'test'
+  ...
+# Subtest: abandoned records actual expenses and remains in aggregate denominator
+ok 172 - abandoned records actual expenses and remains in aggregate denominator
+  ---
+  duration_ms: 3.6005
+  type: 'test'
+  ...
+# Subtest: repeat success includes preparation, settlement and gaps in long-term efficiency
+ok 173 - repeat success includes preparation, settlement and gaps in long-term efficiency
+  ---
+  duration_ms: 1.4
+  type: 'test'
+  ...
+# Subtest: other purchase stays separate and reduces net wallet profit
+ok 174 - other purchase stays separate and reduces net wallet profit
+  ---
+  duration_ms: 0.6034
+  type: 'test'
+  ...
+# Subtest: transport duplicates, wrapper delivery and rejected transactions do not add money
+ok 175 - transport duplicates, wrapper delivery and rejected transactions do not add money
+  ---
+  duration_ms: 1.8282
+  type: 'test'
+  ...
+# Subtest: conflicting transaction and malformed signed amounts fail without changing state
+ok 176 - conflicting transaction and malformed signed amounts fail without changing state
+  ---
+  duration_ms: 6.4634
+  type: 'test'
+  ...
+# Subtest: missing income coverage blocks complete profit
+ok 177 - missing income coverage blocks complete profit
+  ---
+  duration_ms: 0.9132
+  type: 'test'
+  ...
+# Subtest: missing expenses coverage blocks complete profit
+ok 178 - missing expenses coverage blocks complete profit
+  ---
+  duration_ms: 0.6083
+  type: 'test'
+  ...
+# Subtest: missing attribution coverage blocks complete profit
+ok 179 - missing attribution coverage blocks complete profit
+  ---
+  duration_ms: 1.7478
+  type: 'test'
+  ...
+# Subtest: missing lifecycle coverage blocks complete profit
+ok 180 - missing lifecycle coverage blocks complete profit
+  ---
+  duration_ms: 0.4149
+  type: 'test'
+  ...
+# Subtest: missing clock coverage blocks complete profit
+ok 181 - missing clock coverage blocks complete profit
+  ---
+  duration_ms: 0.3071
+  type: 'test'
+  ...
+# Subtest: large Int64 values and cumulative sums stay exact across money and rewards
+ok 182 - large Int64 values and cumulative sums stay exact across money and rewards
+  ---
+  duration_ms: 2.3244
+  type: 'test'
+  ...
+# Subtest: numeric cumulative overflow no longer rounds and unsafe numeric input is rejected
+ok 183 - numeric cumulative overflow no longer rounds and unsafe numeric input is rejected
+  ---
+  duration_ms: 1.1501
+  type: 'test'
+  ...
+# Subtest: pauses are shown separately but total mission duration includes them
+ok 184 - pauses are shown separately but total mission duration includes them
+  ---
+  duration_ms: 0.7922
+  type: 'test'
+  ...
+# Subtest: restart needs a fresh recording
+ok 185 - restart needs a fresh recording
+  ---
+  duration_ms: 1.2936
+  type: 'test'
+  ...
+# Subtest: delayed reward keeps its mission identity and cannot arrive after settlement
+ok 186 - delayed reward keeps its mission identity and cannot arrive after settlement
+  ---
+  duration_ms: 1.7736
+  type: 'test'
+  ...
+# Subtest: no settlement and no prep prevent unsupported final or long-term totals
+ok 187 - no settlement and no prep prevent unsupported final or long-term totals
+  ---
+  duration_ms: 1.3068
+  type: 'test'
+  ...
+# Subtest: repeat gaps require continuous cycle coverage
+ok 188 - repeat gaps require continuous cycle coverage
+  ---
+  duration_ms: 1.1249
+  type: 'test'
+  ...
+# Subtest: loss markers and interrupted intervals prevent profit accounting
+ok 189 - loss markers and interrupted intervals prevent profit accounting
+  ---
+  duration_ms: 1.5593
+  type: 'test'
+  ...
+# Subtest: boss DPS and Castle survival need complete independent coverage
+ok 190 - boss DPS and Castle survival need complete independent coverage
+  ---
+  duration_ms: 2.5521
+  type: 'test'
+  ...
+# Subtest: unknown mission transactions block aggregate and overlapping attempts are rejected
+ok 191 - unknown mission transactions block aggregate and overlapping attempts are rejected
+  ---
+  duration_ms: 0.9033
+  type: 'test'
+  ...
+# Subtest: synthetic and verified-native records cannot form a purported verified result
+ok 192 - synthetic and verified-native records cannot form a purported verified result
+  ---
+  duration_ms: 0.5134
+  type: 'test'
+  ...
+# Subtest: direct ingestion, file replay and HTTP ingestion match; invalid batches are atomic
+ok 193 - direct ingestion, file replay and HTTP ingestion match; invalid batches are atomic
+  ---
+  duration_ms: 92.1925
+  type: 'test'
+  ...
+# Subtest: CLI defaults preserve existing capture paths and viewer port
+ok 194 - CLI defaults preserve existing capture paths and viewer port
+  ---
+  duration_ms: 2.5582
+  type: 'test'
+  ...
+# Subtest: desktop capture separates writable data and selects an isolated endpoint
+ok 195 - desktop capture separates writable data and selects an isolated endpoint
+  ---
+  duration_ms: 1.0666
+  type: 'test'
+  ...
+# Subtest: versioned real-event excerpt preserves pinned totals and unavailable metrics
+ok 196 - versioned real-event excerpt preserves pinned totals and unavailable metrics
+  ---
+  duration_ms: 24.0718
+  type: 'test'
+  ...
+# Subtest: authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+ok 197 - authenticated ingestion journals accepted batches; invalid batch leaves state untouched
+  ---
+  duration_ms: 109.0567
+  type: 'test'
+  ...
+# (node:11460) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: finite horizon expected crit damage agrees with independently constructed hits
+ok 198 - finite horizon expected crit damage agrees with independently constructed hits
+  ---
+  duration_ms: 18.9471
+  type: 'test'
+  ...
+# Subtest: missing effective stats or specialized skills do not produce invented zero predictions
+ok 199 - missing effective stats or specialized skills do not produce invented zero predictions
+  ---
+  duration_ms: 18.8134
+  type: 'test'
+  ...
+# Subtest: SQLite roster and equipment are loaded read-only without changing save bytes
+ok 200 - SQLite roster and equipment are loaded read-only without changing save bytes
+  ---
+  duration_ms: 64.9419
+  type: 'test'
+  ...
+# Subtest: target PID, creation identity, actual module path, base and architecture must agree
+ok 201 - target PID, creation identity, actual module path, base and architecture must agree
+  ---
+  duration_ms: 6.1522
+  type: 'test'
+  ...
+# Subtest: known or uninspectable conflicting observers fail closed
+ok 202 - known or uninspectable conflicting observers fail closed
+  ---
+  duration_ms: 3.2697
+  type: 'test'
+  ...
+# Subtest: module/file build hashes are mandatory and changes fail closed
+ok 203 - module/file build hashes are mandatory and changes fail closed
+  ---
+  duration_ms: 12.2254
+  type: 'test'
+  ...
+# Subtest: cooperative observer lease excludes a second host and releases idempotently
+ok 204 - cooperative observer lease excludes a second host and releases idempotently
+  ---
+  duration_ms: 22.3081
+  type: 'test'
+  ...
+# Subtest: verification bootstrap contains no hooks, native calls or game writes
+ok 205 - verification bootstrap contains no hooks, native calls or game writes
+  ---
+  duration_ms: 0.4479
+  type: 'test'
+  ...
+# Subtest: desktop exit and PID reuse cannot leave its collector observing indefinitely
+ok 206 - desktop exit and PID reuse cannot leave its collector observing indefinitely
+  ---
+  duration_ms: 0.5177
+  type: 'test'
+  ...
+1..206
+# tests 206
+# suites 0
+# pass 206
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1228.8918

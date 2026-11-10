@@ -1,0 +1,3952 @@
+{
+  "hashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "scope": "Read-only instruction bytes checked against installed files; no live behavior claim",
+  "ranges": [
+    {
+      "class": "HeroEquipStatResolver",
+      "method": "ParseEquipEffect",
+      "start": "0x5339ce",
+      "end": "0x5339f1",
+      "instructions": [
+        {
+          "rva": "0x5339ce",
+          "asm": "mov rdx, qword ptr [rip + 0x3c071a3]",
+          "bytes": [
+            72,
+            139,
+            21,
+            163,
+            113,
+            192,
+            3
+          ],
+          "literal": "普攻金币"
+        },
+        {
+          "rva": "0x5339d5",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x5339d8",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x5339db",
+          "asm": "call 0x7fff968408e0",
+          "bytes": [
+            232,
+            0,
+            207,
+            207,
+            1
+          ],
+          "target": "0x22308e0"
+        },
+        {
+          "rva": "0x5339e0",
+          "asm": "neg al",
+          "bytes": [
+            246,
+            216
+          ]
+        },
+        {
+          "rva": "0x5339e2",
+          "asm": "sbb eax, eax",
+          "bytes": [
+            27,
+            192
+          ]
+        },
+        {
+          "rva": "0x5339e4",
+          "asm": "and eax, 0x11",
+          "bytes": [
+            131,
+            224,
+            17
+          ]
+        },
+        {
+          "rva": "0x5339e7",
+          "asm": "mov rdi, qword ptr [rsp + 0x30]",
+          "bytes": [
+            72,
+            139,
+            124,
+            36,
+            48
+          ]
+        },
+        {
+          "rva": "0x5339ec",
+          "asm": "add rsp, 0x20",
+          "bytes": [
+            72,
+            131,
+            196,
+            32
+          ]
+        },
+        {
+          "rva": "0x5339f0",
+          "asm": "pop rbx",
+          "bytes": [
+            91
+          ]
+        },
+        {
+          "rva": "0x5339f1",
+          "asm": "ret",
+          "bytes": [
+            195
+          ]
+        }
+      ]
+    },
+    {
+      "class": "HeroEquipStatResolver",
+      "method": "AccumulateOnHitFromRolled",
+      "start": "0x52fea6",
+      "end": "0x52ffde",
+      "instructions": [
+        {
+          "rva": "0x52fea6",
+          "asm": "cmp eax, 0x11",
+          "bytes": [
+            131,
+            248,
+            17
+          ]
+        },
+        {
+          "rva": "0x52fea9",
+          "asm": "jne 0x7fff94b3ffde",
+          "bytes": [
+            15,
+            133,
+            47,
+            1,
+            0,
+            0
+          ],
+          "target": "0x52ffde"
+        },
+        {
+          "rva": "0x52feaf",
+          "asm": "mov rcx, qword ptr [rip + 0x3bcbcca]",
+          "bytes": [
+            72,
+            139,
+            13,
+            202,
+            188,
+            188,
+            3
+          ]
+        },
+        {
+          "rva": "0x52feb6",
+          "asm": "mov rdi, qword ptr [rsp + 0x48]",
+          "bytes": [
+            72,
+            139,
+            124,
+            36,
+            72
+          ]
+        },
+        {
+          "rva": "0x52febb",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x52fec2",
+          "asm": "jne 0x7fff94b3fec9",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x52fec9"
+        },
+        {
+          "rva": "0x52fec4",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            39,
+            155,
+            228,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x52fec9",
+          "asm": "movss xmm6, dword ptr [rsp + 0x58]",
+          "bytes": [
+            243,
+            15,
+            16,
+            116,
+            36,
+            88
+          ]
+        },
+        {
+          "rva": "0x52fecf",
+          "asm": "lea rax, [rsp + 0x30]",
+          "bytes": [
+            72,
+            141,
+            68,
+            36,
+            48
+          ]
+        },
+        {
+          "rva": "0x52fed4",
+          "asm": "movaps xmm1, xmm6",
+          "bytes": [
+            15,
+            40,
+            206
+          ]
+        },
+        {
+          "rva": "0x52fed7",
+          "asm": "mov qword ptr [rsp + 0x28], 0",
+          "bytes": [
+            72,
+            199,
+            68,
+            36,
+            40,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x52fee0",
+          "asm": "lea r9, [rsp + 0x38]",
+          "bytes": [
+            76,
+            141,
+            76,
+            36,
+            56
+          ]
+        },
+        {
+          "rva": "0x52fee5",
+          "asm": "mov qword ptr [rsp + 0x20], rax",
+          "bytes": [
+            72,
+            137,
+            68,
+            36,
+            32
+          ]
+        },
+        {
+          "rva": "0x52feea",
+          "asm": "lea r8, [rsp + 0xc8]",
+          "bytes": [
+            76,
+            141,
+            132,
+            36,
+            200,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x52fef2",
+          "asm": "mov rcx, rdi",
+          "bytes": [
+            72,
+            139,
+            207
+          ]
+        },
+        {
+          "rva": "0x52fef5",
+          "asm": "call 0x7fff94b42b20",
+          "bytes": [
+            232,
+            38,
+            44,
+            0,
+            0
+          ],
+          "target": "0x532b20"
+        },
+        {
+          "rva": "0x52fefa",
+          "asm": "lea ecx, [rbx - 0x11]",
+          "bytes": [
+            141,
+            75,
+            239
+          ]
+        },
+        {
+          "rva": "0x52fefd",
+          "asm": "test ecx, ecx",
+          "bytes": [
+            133,
+            201
+          ]
+        },
+        {
+          "rva": "0x52feff",
+          "asm": "je 0x7fff94b3ffb8",
+          "bytes": [
+            15,
+            132,
+            179,
+            0,
+            0,
+            0
+          ],
+          "target": "0x52ffb8"
+        },
+        {
+          "rva": "0x52ff05",
+          "asm": "sub ecx, 1",
+          "bytes": [
+            131,
+            233,
+            1
+          ]
+        },
+        {
+          "rva": "0x52ff08",
+          "asm": "je 0x7fff94b3ffde",
+          "bytes": [
+            15,
+            132,
+            208,
+            0,
+            0,
+            0
+          ],
+          "target": "0x52ffde"
+        },
+        {
+          "rva": "0x52ff0e",
+          "asm": "sub ecx, 1",
+          "bytes": [
+            131,
+            233,
+            1
+          ]
+        },
+        {
+          "rva": "0x52ff11",
+          "asm": "je 0x7fff94b3ff52",
+          "bytes": [
+            116,
+            63
+          ],
+          "target": "0x52ff52"
+        },
+        {
+          "rva": "0x52ff13",
+          "asm": "cmp ecx, 1",
+          "bytes": [
+            131,
+            249,
+            1
+          ]
+        },
+        {
+          "rva": "0x52ff16",
+          "asm": "jne 0x7fff94b3ffde",
+          "bytes": [
+            15,
+            133,
+            194,
+            0,
+            0,
+            0
+          ],
+          "target": "0x52ffde"
+        },
+        {
+          "rva": "0x52ff1c",
+          "asm": "movss xmm0, dword ptr [rsp + 0x30]",
+          "bytes": [
+            243,
+            15,
+            16,
+            68,
+            36,
+            48
+          ]
+        },
+        {
+          "rva": "0x52ff22",
+          "asm": "ucomiss xmm0, xmm7",
+          "bytes": [
+            15,
+            46,
+            199
+          ]
+        },
+        {
+          "rva": "0x52ff25",
+          "asm": "jp 0x7fff94b3ff29",
+          "bytes": [
+            122,
+            2
+          ],
+          "target": "0x52ff29"
+        },
+        {
+          "rva": "0x52ff27",
+          "asm": "je 0x7fff94b3ff2c",
+          "bytes": [
+            116,
+            3
+          ],
+          "target": "0x52ff2c"
+        },
+        {
+          "rva": "0x52ff29",
+          "asm": "movaps xmm6, xmm0",
+          "bytes": [
+            15,
+            40,
+            240
+          ]
+        },
+        {
+          "rva": "0x52ff2c",
+          "asm": "comiss xmm7, xmm6",
+          "bytes": [
+            15,
+            47,
+            254
+          ]
+        },
+        {
+          "rva": "0x52ff2f",
+          "asm": "movss xmm0, dword ptr [r13]",
+          "bytes": [
+            243,
+            65,
+            15,
+            16,
+            69,
+            0
+          ]
+        },
+        {
+          "rva": "0x52ff35",
+          "asm": "jbe 0x7fff94b3ff3a",
+          "bytes": [
+            118,
+            3
+          ],
+          "target": "0x52ff3a"
+        },
+        {
+          "rva": "0x52ff37",
+          "asm": "movaps xmm6, xmm7",
+          "bytes": [
+            15,
+            40,
+            247
+          ]
+        },
+        {
+          "rva": "0x52ff3a",
+          "asm": "mov rbx, qword ptr [rsp + 0x40]",
+          "bytes": [
+            72,
+            139,
+            92,
+            36,
+            64
+          ]
+        },
+        {
+          "rva": "0x52ff3f",
+          "asm": "addss xmm0, xmm6",
+          "bytes": [
+            243,
+            15,
+            88,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ff43",
+          "asm": "inc esi",
+          "bytes": [
+            255,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ff45",
+          "asm": "mov ecx, esi",
+          "bytes": [
+            139,
+            206
+          ]
+        },
+        {
+          "rva": "0x52ff47",
+          "asm": "movss dword ptr [r13], xmm0",
+          "bytes": [
+            243,
+            65,
+            15,
+            17,
+            69,
+            0
+          ]
+        },
+        {
+          "rva": "0x52ff4d",
+          "asm": "jmp 0x7fff94b3fdf5",
+          "bytes": [
+            233,
+            163,
+            254,
+            255,
+            255
+          ],
+          "target": "0x52fdf5"
+        },
+        {
+          "rva": "0x52ff52",
+          "asm": "cmp byte ptr [rsp + 0xc8], 0",
+          "bytes": [
+            128,
+            188,
+            36,
+            200,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x52ff5a",
+          "asm": "jne 0x7fff94b3ff92",
+          "bytes": [
+            117,
+            54
+          ],
+          "target": "0x52ff92"
+        },
+        {
+          "rva": "0x52ff5c",
+          "asm": "movss xmm0, dword ptr [rsp + 0x30]",
+          "bytes": [
+            243,
+            15,
+            16,
+            68,
+            36,
+            48
+          ]
+        },
+        {
+          "rva": "0x52ff62",
+          "asm": "ucomiss xmm0, xmm7",
+          "bytes": [
+            15,
+            46,
+            199
+          ]
+        },
+        {
+          "rva": "0x52ff65",
+          "asm": "jp 0x7fff94b3ff69",
+          "bytes": [
+            122,
+            2
+          ],
+          "target": "0x52ff69"
+        },
+        {
+          "rva": "0x52ff67",
+          "asm": "je 0x7fff94b3ff6c",
+          "bytes": [
+            116,
+            3
+          ],
+          "target": "0x52ff6c"
+        },
+        {
+          "rva": "0x52ff69",
+          "asm": "movaps xmm6, xmm0",
+          "bytes": [
+            15,
+            40,
+            240
+          ]
+        },
+        {
+          "rva": "0x52ff6c",
+          "asm": "comiss xmm7, xmm6",
+          "bytes": [
+            15,
+            47,
+            254
+          ]
+        },
+        {
+          "rva": "0x52ff6f",
+          "asm": "movss xmm0, dword ptr [r12]",
+          "bytes": [
+            243,
+            65,
+            15,
+            16,
+            4,
+            36
+          ]
+        },
+        {
+          "rva": "0x52ff75",
+          "asm": "jbe 0x7fff94b3ff7a",
+          "bytes": [
+            118,
+            3
+          ],
+          "target": "0x52ff7a"
+        },
+        {
+          "rva": "0x52ff77",
+          "asm": "movaps xmm6, xmm7",
+          "bytes": [
+            15,
+            40,
+            247
+          ]
+        },
+        {
+          "rva": "0x52ff7a",
+          "asm": "mov rbx, qword ptr [rsp + 0x40]",
+          "bytes": [
+            72,
+            139,
+            92,
+            36,
+            64
+          ]
+        },
+        {
+          "rva": "0x52ff7f",
+          "asm": "addss xmm0, xmm6",
+          "bytes": [
+            243,
+            15,
+            88,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ff83",
+          "asm": "inc esi",
+          "bytes": [
+            255,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ff85",
+          "asm": "mov ecx, esi",
+          "bytes": [
+            139,
+            206
+          ]
+        },
+        {
+          "rva": "0x52ff87",
+          "asm": "movss dword ptr [r12], xmm0",
+          "bytes": [
+            243,
+            65,
+            15,
+            17,
+            4,
+            36
+          ]
+        },
+        {
+          "rva": "0x52ff8d",
+          "asm": "jmp 0x7fff94b3fdf5",
+          "bytes": [
+            233,
+            99,
+            254,
+            255,
+            255
+          ],
+          "target": "0x52fdf5"
+        },
+        {
+          "rva": "0x52ff92",
+          "asm": "movss xmm0, dword ptr [rsp + 0x38]",
+          "bytes": [
+            243,
+            15,
+            16,
+            68,
+            36,
+            56
+          ]
+        },
+        {
+          "rva": "0x52ff98",
+          "asm": "comiss xmm7, xmm0",
+          "bytes": [
+            15,
+            47,
+            248
+          ]
+        },
+        {
+          "rva": "0x52ff9b",
+          "asm": "jbe 0x7fff94b3ffa0",
+          "bytes": [
+            118,
+            3
+          ],
+          "target": "0x52ffa0"
+        },
+        {
+          "rva": "0x52ff9d",
+          "asm": "movaps xmm0, xmm7",
+          "bytes": [
+            15,
+            40,
+            199
+          ]
+        },
+        {
+          "rva": "0x52ffa0",
+          "asm": "addss xmm0, dword ptr [r15]",
+          "bytes": [
+            243,
+            65,
+            15,
+            88,
+            7
+          ]
+        },
+        {
+          "rva": "0x52ffa5",
+          "asm": "mov rbx, qword ptr [rsp + 0x40]",
+          "bytes": [
+            72,
+            139,
+            92,
+            36,
+            64
+          ]
+        },
+        {
+          "rva": "0x52ffaa",
+          "asm": "inc esi",
+          "bytes": [
+            255,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ffac",
+          "asm": "mov ecx, esi",
+          "bytes": [
+            139,
+            206
+          ]
+        },
+        {
+          "rva": "0x52ffae",
+          "asm": "movss dword ptr [r15], xmm0",
+          "bytes": [
+            243,
+            65,
+            15,
+            17,
+            7
+          ]
+        },
+        {
+          "rva": "0x52ffb3",
+          "asm": "jmp 0x7fff94b3fdf5",
+          "bytes": [
+            233,
+            61,
+            254,
+            255,
+            255
+          ],
+          "target": "0x52fdf5"
+        },
+        {
+          "rva": "0x52ffb8",
+          "asm": "movss xmm0, dword ptr [rsp + 0x30]",
+          "bytes": [
+            243,
+            15,
+            16,
+            68,
+            36,
+            48
+          ]
+        },
+        {
+          "rva": "0x52ffbe",
+          "asm": "ucomiss xmm0, xmm7",
+          "bytes": [
+            15,
+            46,
+            199
+          ]
+        },
+        {
+          "rva": "0x52ffc1",
+          "asm": "jp 0x7fff94b3ffc5",
+          "bytes": [
+            122,
+            2
+          ],
+          "target": "0x52ffc5"
+        },
+        {
+          "rva": "0x52ffc3",
+          "asm": "je 0x7fff94b3ffc8",
+          "bytes": [
+            116,
+            3
+          ],
+          "target": "0x52ffc8"
+        },
+        {
+          "rva": "0x52ffc5",
+          "asm": "movaps xmm6, xmm0",
+          "bytes": [
+            15,
+            40,
+            240
+          ]
+        },
+        {
+          "rva": "0x52ffc8",
+          "asm": "comiss xmm7, xmm6",
+          "bytes": [
+            15,
+            47,
+            254
+          ]
+        },
+        {
+          "rva": "0x52ffcb",
+          "asm": "movss xmm0, dword ptr [r14]",
+          "bytes": [
+            243,
+            65,
+            15,
+            16,
+            6
+          ]
+        },
+        {
+          "rva": "0x52ffd0",
+          "asm": "jbe 0x7fff94b3ffd5",
+          "bytes": [
+            118,
+            3
+          ],
+          "target": "0x52ffd5"
+        },
+        {
+          "rva": "0x52ffd2",
+          "asm": "movaps xmm6, xmm7",
+          "bytes": [
+            15,
+            40,
+            247
+          ]
+        },
+        {
+          "rva": "0x52ffd5",
+          "asm": "addss xmm0, xmm6",
+          "bytes": [
+            243,
+            15,
+            88,
+            198
+          ]
+        },
+        {
+          "rva": "0x52ffd9",
+          "asm": "movss dword ptr [r14], xmm0",
+          "bytes": [
+            243,
+            65,
+            15,
+            17,
+            6
+          ]
+        },
+        {
+          "rva": "0x52ffde",
+          "asm": "mov rbx, qword ptr [rsp + 0x40]",
+          "bytes": [
+            72,
+            139,
+            92,
+            36,
+            64
+          ]
+        }
+      ]
+    },
+    {
+      "class": "HeroEquipStatResolver",
+      "method": "GetEquipOnHitRestore",
+      "start": "0x5326c0",
+      "end": "0x5326db",
+      "instructions": [
+        {
+          "rva": "0x5326c0",
+          "asm": "mov eax, dword ptr [rcx + 0x70]",
+          "bytes": [
+            139,
+            65,
+            112
+          ]
+        },
+        {
+          "rva": "0x5326c3",
+          "asm": "mov dword ptr [rdx], eax",
+          "bytes": [
+            137,
+            2
+          ]
+        },
+        {
+          "rva": "0x5326c5",
+          "asm": "mov eax, dword ptr [rcx + 0x74]",
+          "bytes": [
+            139,
+            65,
+            116
+          ]
+        },
+        {
+          "rva": "0x5326c8",
+          "asm": "mov dword ptr [r8], eax",
+          "bytes": [
+            65,
+            137,
+            0
+          ]
+        },
+        {
+          "rva": "0x5326cb",
+          "asm": "mov eax, dword ptr [rcx + 0x78]",
+          "bytes": [
+            139,
+            65,
+            120
+          ]
+        },
+        {
+          "rva": "0x5326ce",
+          "asm": "mov dword ptr [r9], eax",
+          "bytes": [
+            65,
+            137,
+            1
+          ]
+        },
+        {
+          "rva": "0x5326d1",
+          "asm": "mov rax, qword ptr [rsp + 0x28]",
+          "bytes": [
+            72,
+            139,
+            68,
+            36,
+            40
+          ]
+        },
+        {
+          "rva": "0x5326d6",
+          "asm": "mov ecx, dword ptr [rcx + 0x7c]",
+          "bytes": [
+            139,
+            73,
+            124
+          ]
+        },
+        {
+          "rva": "0x5326d9",
+          "asm": "mov dword ptr [rax], ecx",
+          "bytes": [
+            137,
+            8
+          ]
+        },
+        {
+          "rva": "0x5326db",
+          "asm": "ret",
+          "bytes": [
+            195
+          ]
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "PushCastleHpBonus",
+      "start": "0x5506d5",
+      "end": "0x55082a",
+      "instructions": [
+        {
+          "rva": "0x5506d5",
+          "asm": "lea rax, [rbp - 0x31]",
+          "bytes": [
+            72,
+            141,
+            69,
+            207
+          ]
+        },
+        {
+          "rva": "0x5506d9",
+          "asm": "mov qword ptr [rsp + 0x28], r15",
+          "bytes": [
+            76,
+            137,
+            124,
+            36,
+            40
+          ]
+        },
+        {
+          "rva": "0x5506de",
+          "asm": "lea r9, [rbp - 0x35]",
+          "bytes": [
+            76,
+            141,
+            77,
+            203
+          ]
+        },
+        {
+          "rva": "0x5506e2",
+          "asm": "mov qword ptr [rsp + 0x20], rax",
+          "bytes": [
+            72,
+            137,
+            68,
+            36,
+            32
+          ]
+        },
+        {
+          "rva": "0x5506e7",
+          "asm": "lea r8, [rbp - 0x39]",
+          "bytes": [
+            76,
+            141,
+            69,
+            199
+          ]
+        },
+        {
+          "rva": "0x5506eb",
+          "asm": "lea rdx, [rbp - 0x3d]",
+          "bytes": [
+            72,
+            141,
+            85,
+            195
+          ]
+        },
+        {
+          "rva": "0x5506ef",
+          "asm": "call 0x7fff94b426c0",
+          "bytes": [
+            232,
+            204,
+            31,
+            254,
+            255
+          ],
+          "target": "0x5326c0"
+        },
+        {
+          "rva": "0x5506f4",
+          "asm": "cmp byte ptr [rip + 0x3e108a6], r15b",
+          "bytes": [
+            68,
+            56,
+            61,
+            166,
+            8,
+            225,
+            3
+          ]
+        },
+        {
+          "rva": "0x5506fb",
+          "asm": "jne 0x7fff94b60710",
+          "bytes": [
+            117,
+            19
+          ],
+          "target": "0x550710"
+        },
+        {
+          "rva": "0x5506fd",
+          "asm": "lea rcx, [rip + 0x3bfa904]",
+          "bytes": [
+            72,
+            141,
+            13,
+            4,
+            169,
+            191,
+            3
+          ]
+        },
+        {
+          "rva": "0x550704",
+          "asm": "call 0x7fff949896b0",
+          "bytes": [
+            232,
+            167,
+            143,
+            226,
+            255
+          ],
+          "target": "0x3796b0"
+        },
+        {
+          "rva": "0x550709",
+          "asm": "mov byte ptr [rip + 0x3e10891], 1",
+          "bytes": [
+            198,
+            5,
+            145,
+            8,
+            225,
+            3,
+            1
+          ]
+        },
+        {
+          "rva": "0x550710",
+          "asm": "mov rax, qword ptr [rip + 0x3bfa8f1]",
+          "bytes": [
+            72,
+            139,
+            5,
+            241,
+            168,
+            191,
+            3
+          ]
+        },
+        {
+          "rva": "0x550717",
+          "asm": "mov rcx, qword ptr [rax + 0xb8]",
+          "bytes": [
+            72,
+            139,
+            136,
+            184,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x55071e",
+          "asm": "mov rdi, qword ptr [rcx]",
+          "bytes": [
+            72,
+            139,
+            57
+          ]
+        },
+        {
+          "rva": "0x550721",
+          "asm": "mov rcx, qword ptr [rip + 0x3be8c00]",
+          "bytes": [
+            72,
+            139,
+            13,
+            0,
+            140,
+            190,
+            3
+          ]
+        },
+        {
+          "rva": "0x550728",
+          "asm": "cmp dword ptr [rcx + 0xe4], r15d",
+          "bytes": [
+            68,
+            57,
+            185,
+            228,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x55072f",
+          "asm": "jne 0x7fff94b60736",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x550736"
+        },
+        {
+          "rva": "0x550731",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            186,
+            146,
+            226,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x550736",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x550739",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x55073b",
+          "asm": "mov rcx, rdi",
+          "bytes": [
+            72,
+            139,
+            207
+          ]
+        },
+        {
+          "rva": "0x55073e",
+          "asm": "call 0x7fff97620a60",
+          "bytes": [
+            232,
+            29,
+            3,
+            172,
+            2
+          ],
+          "target": "0x3010a60"
+        },
+        {
+          "rva": "0x550743",
+          "asm": "test al, al",
+          "bytes": [
+            132,
+            192
+          ]
+        },
+        {
+          "rva": "0x550745",
+          "asm": "jne 0x7fff94b6082f",
+          "bytes": [
+            15,
+            133,
+            228,
+            0,
+            0,
+            0
+          ],
+          "target": "0x55082f"
+        },
+        {
+          "rva": "0x55074b",
+          "asm": "mov rcx, qword ptr [rbx + 0x78]",
+          "bytes": [
+            72,
+            139,
+            75,
+            120
+          ]
+        },
+        {
+          "rva": "0x55074f",
+          "asm": "test rcx, rcx",
+          "bytes": [
+            72,
+            133,
+            201
+          ]
+        },
+        {
+          "rva": "0x550752",
+          "asm": "je 0x7fff94b60859",
+          "bytes": [
+            15,
+            132,
+            1,
+            1,
+            0,
+            0
+          ],
+          "target": "0x550859"
+        },
+        {
+          "rva": "0x550758",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x55075a",
+          "asm": "call 0x7fff9761e7c0",
+          "bytes": [
+            232,
+            97,
+            224,
+            171,
+            2
+          ],
+          "target": "0x300e7c0"
+        },
+        {
+          "rva": "0x55075f",
+          "asm": "mov rcx, qword ptr [rbx + 0x78]",
+          "bytes": [
+            72,
+            139,
+            75,
+            120
+          ]
+        },
+        {
+          "rva": "0x550763",
+          "asm": "mov esi, eax",
+          "bytes": [
+            139,
+            240
+          ]
+        },
+        {
+          "rva": "0x550765",
+          "asm": "test rcx, rcx",
+          "bytes": [
+            72,
+            133,
+            201
+          ]
+        },
+        {
+          "rva": "0x550768",
+          "asm": "je 0x7fff94b60859",
+          "bytes": [
+            15,
+            132,
+            235,
+            0,
+            0,
+            0
+          ],
+          "target": "0x550859"
+        },
+        {
+          "rva": "0x55076e",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x550770",
+          "asm": "call 0x7fff97620a50",
+          "bytes": [
+            232,
+            219,
+            2,
+            172,
+            2
+          ],
+          "target": "0x3010a50"
+        },
+        {
+          "rva": "0x550775",
+          "asm": "lea rcx, [rbx + 0xd0]",
+          "bytes": [
+            72,
+            141,
+            139,
+            208,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x55077c",
+          "asm": "mov dword ptr [rbx + 0xc0], esi",
+          "bytes": [
+            137,
+            179,
+            192,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x550782",
+          "asm": "mov rdx, rdi",
+          "bytes": [
+            72,
+            139,
+            215
+          ]
+        },
+        {
+          "rva": "0x550785",
+          "asm": "mov qword ptr [rbx + 0xd0], rdi",
+          "bytes": [
+            72,
+            137,
+            187,
+            208,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x55078c",
+          "asm": "mov r14, rax",
+          "bytes": [
+            76,
+            139,
+            240
+          ]
+        },
+        {
+          "rva": "0x55078f",
+          "asm": "call 0x7fff949889e0",
+          "bytes": [
+            232,
+            76,
+            130,
+            226,
+            255
+          ],
+          "target": "0x3789e0"
+        },
+        {
+          "rva": "0x550794",
+          "asm": "movss xmm0, dword ptr [rbp + 0x67]",
+          "bytes": [
+            243,
+            15,
+            16,
+            69,
+            103
+          ]
+        },
+        {
+          "rva": "0x550799",
+          "asm": "movss xmm1, dword ptr [rbp + 0x77]",
+          "bytes": [
+            243,
+            15,
+            16,
+            77,
+            119
+          ]
+        },
+        {
+          "rva": "0x55079e",
+          "asm": "movss dword ptr [rbp - 0x29], xmm0",
+          "bytes": [
+            243,
+            15,
+            17,
+            69,
+            215
+          ]
+        },
+        {
+          "rva": "0x5507a3",
+          "asm": "movss xmm0, dword ptr [rbp + 0x7f]",
+          "bytes": [
+            243,
+            15,
+            16,
+            69,
+            127
+          ]
+        },
+        {
+          "rva": "0x5507a8",
+          "asm": "movss dword ptr [rbp - 0x25], xmm1",
+          "bytes": [
+            243,
+            15,
+            17,
+            77,
+            219
+          ]
+        },
+        {
+          "rva": "0x5507ad",
+          "asm": "movss xmm1, dword ptr [rbp - 0x49]",
+          "bytes": [
+            243,
+            15,
+            16,
+            77,
+            183
+          ]
+        },
+        {
+          "rva": "0x5507b2",
+          "asm": "movss dword ptr [rbp - 0x19], xmm0",
+          "bytes": [
+            243,
+            15,
+            17,
+            69,
+            231
+          ]
+        },
+        {
+          "rva": "0x5507b7",
+          "asm": "movss xmm0, dword ptr [rbp - 0x45]",
+          "bytes": [
+            243,
+            15,
+            16,
+            69,
+            187
+          ]
+        },
+        {
+          "rva": "0x5507bc",
+          "asm": "movss dword ptr [rbp - 0x15], xmm1",
+          "bytes": [
+            243,
+            15,
+            17,
+            77,
+            235
+          ]
+        },
+        {
+          "rva": "0x5507c1",
+          "asm": "movss xmm1, dword ptr [rbp - 0x41]",
+          "bytes": [
+            243,
+            15,
+            16,
+            77,
+            191
+          ]
+        },
+        {
+          "rva": "0x5507c6",
+          "asm": "movss dword ptr [rbp - 0x11], xmm0",
+          "bytes": [
+            243,
+            15,
+            17,
+            69,
+            239
+          ]
+        },
+        {
+          "rva": "0x5507cb",
+          "asm": "movss xmm0, dword ptr [rbp - 0x3d]",
+          "bytes": [
+            243,
+            15,
+            16,
+            69,
+            195
+          ]
+        },
+        {
+          "rva": "0x5507d0",
+          "asm": "movss dword ptr [rbp - 0xd], xmm1",
+          "bytes": [
+            243,
+            15,
+            17,
+            77,
+            243
+          ]
+        },
+        {
+          "rva": "0x5507d5",
+          "asm": "movss xmm1, dword ptr [rbp - 0x39]",
+          "bytes": [
+            243,
+            15,
+            16,
+            77,
+            199
+          ]
+        },
+        {
+          "rva": "0x5507da",
+          "asm": "movss dword ptr [rbp - 9], xmm0",
+          "bytes": [
+            243,
+            15,
+            17,
+            69,
+            247
+          ]
+        },
+        {
+          "rva": "0x5507df",
+          "asm": "movss xmm0, dword ptr [rbp - 0x35]",
+          "bytes": [
+            243,
+            15,
+            16,
+            69,
+            203
+          ]
+        },
+        {
+          "rva": "0x5507e4",
+          "asm": "movss dword ptr [rbp - 5], xmm1",
+          "bytes": [
+            243,
+            15,
+            17,
+            77,
+            251
+          ]
+        },
+        {
+          "rva": "0x5507e9",
+          "asm": "movss xmm1, dword ptr [rbp - 0x31]",
+          "bytes": [
+            243,
+            15,
+            16,
+            77,
+            207
+          ]
+        },
+        {
+          "rva": "0x5507ee",
+          "asm": "movss dword ptr [rbp - 1], xmm0",
+          "bytes": [
+            243,
+            15,
+            17,
+            69,
+            255
+          ]
+        },
+        {
+          "rva": "0x5507f3",
+          "asm": "movss dword ptr [rbp + 3], xmm1",
+          "bytes": [
+            243,
+            15,
+            17,
+            77,
+            3
+          ]
+        },
+        {
+          "rva": "0x5507f8",
+          "asm": "mov qword ptr [rbp - 0x21], r15",
+          "bytes": [
+            76,
+            137,
+            125,
+            223
+          ]
+        },
+        {
+          "rva": "0x5507fc",
+          "asm": "test rdi, rdi",
+          "bytes": [
+            72,
+            133,
+            255
+          ]
+        },
+        {
+          "rva": "0x5507ff",
+          "asm": "je 0x7fff94b60859",
+          "bytes": [
+            116,
+            88
+          ],
+          "target": "0x550859"
+        },
+        {
+          "rva": "0x550801",
+          "asm": "movups xmm0, xmmword ptr [rbp - 0x29]",
+          "bytes": [
+            15,
+            16,
+            69,
+            215
+          ]
+        },
+        {
+          "rva": "0x550805",
+          "asm": "lea r9, [rbp + 7]",
+          "bytes": [
+            76,
+            141,
+            77,
+            7
+          ]
+        },
+        {
+          "rva": "0x550809",
+          "asm": "mov r8, r14",
+          "bytes": [
+            77,
+            139,
+            198
+          ]
+        },
+        {
+          "rva": "0x55080c",
+          "asm": "movups xmm1, xmmword ptr [rbp - 0x19]",
+          "bytes": [
+            15,
+            16,
+            77,
+            231
+          ]
+        },
+        {
+          "rva": "0x550810",
+          "asm": "mov edx, esi",
+          "bytes": [
+            139,
+            214
+          ]
+        },
+        {
+          "rva": "0x550812",
+          "asm": "mov rcx, rdi",
+          "bytes": [
+            72,
+            139,
+            207
+          ]
+        },
+        {
+          "rva": "0x550815",
+          "asm": "movaps xmmword ptr [rbp + 7], xmm0",
+          "bytes": [
+            15,
+            41,
+            69,
+            7
+          ]
+        },
+        {
+          "rva": "0x550819",
+          "asm": "movups xmm0, xmmword ptr [rbp - 9]",
+          "bytes": [
+            15,
+            16,
+            69,
+            247
+          ]
+        },
+        {
+          "rva": "0x55081d",
+          "asm": "mov qword ptr [rsp + 0x20], r15",
+          "bytes": [
+            76,
+            137,
+            124,
+            36,
+            32
+          ]
+        },
+        {
+          "rva": "0x550822",
+          "asm": "movaps xmmword ptr [rbp + 0x17], xmm1",
+          "bytes": [
+            15,
+            41,
+            77,
+            23
+          ]
+        },
+        {
+          "rva": "0x550826",
+          "asm": "movaps xmmword ptr [rbp + 0x27], xmm0",
+          "bytes": [
+            15,
+            41,
+            69,
+            39
+          ]
+        },
+        {
+          "rva": "0x55082a",
+          "asm": "call 0x7fff94b3d7d0",
+          "bytes": [
+            232,
+            161,
+            207,
+            253,
+            255
+          ],
+          "target": "0x52d7d0"
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "start": "0x541b86",
+      "end": "0x541dbd",
+      "instructions": [
+        {
+          "rva": "0x541b86",
+          "asm": "mov rax, qword ptr [rsp + 0x420]",
+          "bytes": [
+            72,
+            139,
+            132,
+            36,
+            32,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541b8e",
+          "asm": "movss xmm0, dword ptr [rax + 0x11c]",
+          "bytes": [
+            243,
+            15,
+            16,
+            128,
+            28,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541b96",
+          "asm": "comiss xmm0, xmm12",
+          "bytes": [
+            65,
+            15,
+            47,
+            196
+          ]
+        },
+        {
+          "rva": "0x541b9a",
+          "asm": "jbe 0x7fff94b51c7d",
+          "bytes": [
+            15,
+            134,
+            221,
+            0,
+            0,
+            0
+          ],
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541ba0",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2c2b1]",
+          "bytes": [
+            72,
+            139,
+            13,
+            177,
+            194,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x541ba7",
+          "asm": "call 0x7fff95e85130",
+          "bytes": [
+            232,
+            132,
+            53,
+            51,
+            1
+          ],
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x541bac",
+          "asm": "mov byte ptr [rsp + 0x90], r12b",
+          "bytes": [
+            68,
+            136,
+            164,
+            36,
+            144,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541bb4",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x541bb7",
+          "asm": "je 0x7fff94b51c7d",
+          "bytes": [
+            15,
+            132,
+            192,
+            0,
+            0,
+            0
+          ],
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541bbd",
+          "asm": "test rdi, rdi",
+          "bytes": [
+            72,
+            133,
+            255
+          ]
+        },
+        {
+          "rva": "0x541bc0",
+          "asm": "je 0x7fff94b52a32",
+          "bytes": [
+            15,
+            132,
+            108,
+            14,
+            0,
+            0
+          ],
+          "target": "0x542a32"
+        },
+        {
+          "rva": "0x541bc6",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x541bc8",
+          "asm": "mov rcx, rdi",
+          "bytes": [
+            72,
+            139,
+            207
+          ]
+        },
+        {
+          "rva": "0x541bcb",
+          "asm": "call 0x7fff94b8a480",
+          "bytes": [
+            232,
+            176,
+            136,
+            3,
+            0
+          ],
+          "target": "0x57a480"
+        },
+        {
+          "rva": "0x541bd0",
+          "asm": "mov rbx, rax",
+          "bytes": [
+            72,
+            139,
+            216
+          ]
+        },
+        {
+          "rva": "0x541bd3",
+          "asm": "mov byte ptr [rsp + 0x90], r12b",
+          "bytes": [
+            68,
+            136,
+            164,
+            36,
+            144,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541bdb",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x541bde",
+          "asm": "jle 0x7fff94b51c7d",
+          "bytes": [
+            15,
+            142,
+            153,
+            0,
+            0,
+            0
+          ],
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541be4",
+          "asm": "mov rcx, qword ptr [rsp + 0x420]",
+          "bytes": [
+            72,
+            139,
+            140,
+            36,
+            32,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541bec",
+          "asm": "movss xmm6, dword ptr [rcx + 0x11c]",
+          "bytes": [
+            243,
+            15,
+            16,
+            177,
+            28,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541bf4",
+          "asm": "mov rcx, qword ptr [rip + 0x3be8e6d]",
+          "bytes": [
+            72,
+            139,
+            13,
+            109,
+            142,
+            190,
+            3
+          ]
+        },
+        {
+          "rva": "0x541bfb",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c02",
+          "asm": "jne 0x7fff94b51c09",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x541c09"
+        },
+        {
+          "rva": "0x541c04",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            231,
+            125,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541c09",
+          "asm": "cvtps2pd xmm0, xmm6",
+          "bytes": [
+            15,
+            90,
+            198
+          ]
+        },
+        {
+          "rva": "0x541c0c",
+          "asm": "divsd xmm0, qword ptr [rip + 0x2ed529c]",
+          "bytes": [
+            242,
+            15,
+            94,
+            5,
+            156,
+            82,
+            237,
+            2
+          ]
+        },
+        {
+          "rva": "0x541c14",
+          "asm": "xorps xmm1, xmm1",
+          "bytes": [
+            15,
+            87,
+            201
+          ]
+        },
+        {
+          "rva": "0x541c17",
+          "asm": "cvtsi2sd xmm1, rbx",
+          "bytes": [
+            242,
+            72,
+            15,
+            42,
+            203
+          ]
+        },
+        {
+          "rva": "0x541c1c",
+          "asm": "mulsd xmm0, xmm1",
+          "bytes": [
+            242,
+            15,
+            89,
+            193
+          ]
+        },
+        {
+          "rva": "0x541c20",
+          "asm": "call 0x7fff94a206f0",
+          "bytes": [
+            232,
+            203,
+            234,
+            236,
+            255
+          ],
+          "target": "0x4106f0"
+        },
+        {
+          "rva": "0x541c25",
+          "asm": "movaps xmm6, xmm0",
+          "bytes": [
+            15,
+            40,
+            240
+          ]
+        },
+        {
+          "rva": "0x541c28",
+          "asm": "mov byte ptr [rsp + 0x90], r12b",
+          "bytes": [
+            68,
+            136,
+            164,
+            36,
+            144,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c30",
+          "asm": "cvttsd2si rax, xmm0",
+          "bytes": [
+            242,
+            72,
+            15,
+            44,
+            192
+          ]
+        },
+        {
+          "rva": "0x541c35",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x541c38",
+          "asm": "jle 0x7fff94b51c7d",
+          "bytes": [
+            126,
+            67
+          ],
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541c3a",
+          "asm": "mov rcx, qword ptr [rip + 0x3bbabdf]",
+          "bytes": [
+            72,
+            139,
+            13,
+            223,
+            171,
+            187,
+            3
+          ]
+        },
+        {
+          "rva": "0x541c41",
+          "asm": "mov byte ptr [rsp + 0x90], r12b",
+          "bytes": [
+            68,
+            136,
+            164,
+            36,
+            144,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c49",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c50",
+          "asm": "jne 0x7fff94b51c5f",
+          "bytes": [
+            117,
+            13
+          ],
+          "target": "0x541c5f"
+        },
+        {
+          "rva": "0x541c52",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            153,
+            125,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541c57",
+          "asm": "mov byte ptr [rsp + 0x90], r12b",
+          "bytes": [
+            68,
+            136,
+            164,
+            36,
+            144,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c5f",
+          "asm": "cvttsd2si rax, xmm6",
+          "bytes": [
+            242,
+            72,
+            15,
+            44,
+            198
+          ]
+        },
+        {
+          "rva": "0x541c64",
+          "asm": "cmp rax, 0x7fffffff",
+          "bytes": [
+            72,
+            61,
+            255,
+            255,
+            255,
+            127
+          ]
+        },
+        {
+          "rva": "0x541c6a",
+          "asm": "jge 0x7fff94b51d6f",
+          "bytes": [
+            15,
+            141,
+            255,
+            0,
+            0,
+            0
+          ],
+          "target": "0x541d6f"
+        },
+        {
+          "rva": "0x541c70",
+          "asm": "cvttsd2si rbx, xmm6",
+          "bytes": [
+            242,
+            72,
+            15,
+            44,
+            222
+          ]
+        },
+        {
+          "rva": "0x541c75",
+          "asm": "test ebx, ebx",
+          "bytes": [
+            133,
+            219
+          ]
+        },
+        {
+          "rva": "0x541c77",
+          "asm": "jg 0x7fff94b51d74",
+          "bytes": [
+            15,
+            143,
+            247,
+            0,
+            0,
+            0
+          ],
+          "target": "0x541d74"
+        },
+        {
+          "rva": "0x541c7d",
+          "asm": "mov r14, rdi",
+          "bytes": [
+            76,
+            139,
+            247
+          ]
+        },
+        {
+          "rva": "0x541c80",
+          "asm": "mov rdi, qword ptr [rsp + 0x430]",
+          "bytes": [
+            72,
+            139,
+            188,
+            36,
+            48,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c88",
+          "asm": "mov rax, qword ptr [rsp + 0x420]",
+          "bytes": [
+            72,
+            139,
+            132,
+            36,
+            32,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541c90",
+          "asm": "mov rbx, qword ptr [rax + 0x70]",
+          "bytes": [
+            72,
+            139,
+            88,
+            112
+          ]
+        },
+        {
+          "rva": "0x541c94",
+          "asm": "mov rcx, qword ptr [rip + 0x3bf768d]",
+          "bytes": [
+            72,
+            139,
+            13,
+            141,
+            118,
+            191,
+            3
+          ]
+        },
+        {
+          "rva": "0x541c9b",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541ca2",
+          "asm": "jne 0x7fff94b51ca9",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x541ca9"
+        },
+        {
+          "rva": "0x541ca4",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            71,
+            125,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541ca9",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x541cac",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x541cae",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x541cb1",
+          "asm": "call 0x7fff97620bf0",
+          "bytes": [
+            232,
+            58,
+            239,
+            172,
+            2
+          ],
+          "target": "0x3010bf0"
+        },
+        {
+          "rva": "0x541cb6",
+          "asm": "test al, al",
+          "bytes": [
+            132,
+            192
+          ]
+        },
+        {
+          "rva": "0x541cb8",
+          "asm": "je 0x7fff94b51ce9",
+          "bytes": [
+            116,
+            47
+          ],
+          "target": "0x541ce9"
+        },
+        {
+          "rva": "0x541cba",
+          "asm": "mov rax, qword ptr [rsp + 0x420]",
+          "bytes": [
+            72,
+            139,
+            132,
+            36,
+            32,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541cc2",
+          "asm": "mov rbx, qword ptr [rax + 0x70]",
+          "bytes": [
+            72,
+            139,
+            88,
+            112
+          ]
+        },
+        {
+          "rva": "0x541cc6",
+          "asm": "mov rcx, qword ptr [rip + 0x3c23793]",
+          "bytes": [
+            72,
+            139,
+            13,
+            147,
+            55,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x541ccd",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541cd4",
+          "asm": "jne 0x7fff94b51cdb",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x541cdb"
+        },
+        {
+          "rva": "0x541cd6",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            21,
+            125,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541cdb",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x541cde",
+          "asm": "mov rdx, rdi",
+          "bytes": [
+            72,
+            139,
+            215
+          ]
+        },
+        {
+          "rva": "0x541ce1",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x541ce4",
+          "asm": "call 0x7fff94ec3420",
+          "bytes": [
+            232,
+            55,
+            23,
+            55,
+            0
+          ],
+          "target": "0x8b3420"
+        },
+        {
+          "rva": "0x541ce9",
+          "asm": "mov rbx, qword ptr [rip + 0x3bbab30]",
+          "bytes": [
+            72,
+            139,
+            29,
+            48,
+            171,
+            187,
+            3
+          ]
+        },
+        {
+          "rva": "0x541cf0",
+          "asm": "cmp dword ptr [rbx + 0xe4], 0",
+          "bytes": [
+            131,
+            187,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541cf7",
+          "asm": "jne 0x7fff94b51d08",
+          "bytes": [
+            117,
+            15
+          ],
+          "target": "0x541d08"
+        },
+        {
+          "rva": "0x541cf9",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x541cfc",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            239,
+            124,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541d01",
+          "asm": "mov rbx, qword ptr [rip + 0x3bbab18]",
+          "bytes": [
+            72,
+            139,
+            29,
+            24,
+            171,
+            187,
+            3
+          ]
+        },
+        {
+          "rva": "0x541d08",
+          "asm": "mov rbx, qword ptr [rbx + 0xb8]",
+          "bytes": [
+            72,
+            139,
+            155,
+            184,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d0f",
+          "asm": "mov rbx, qword ptr [rbx + 0x20]",
+          "bytes": [
+            72,
+            139,
+            91,
+            32
+          ]
+        },
+        {
+          "rva": "0x541d13",
+          "asm": "test rbx, rbx",
+          "bytes": [
+            72,
+            133,
+            219
+          ]
+        },
+        {
+          "rva": "0x541d16",
+          "asm": "je 0x7fff94b51d22",
+          "bytes": [
+            116,
+            10
+          ],
+          "target": "0x541d22"
+        },
+        {
+          "rva": "0x541d18",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x541d1a",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x541d1d",
+          "asm": "call 0x7fff975a0210",
+          "bytes": [
+            232,
+            238,
+            228,
+            164,
+            2
+          ],
+          "target": "0x2f90210"
+        },
+        {
+          "rva": "0x541d22",
+          "asm": "mov qword ptr [rsp + 0x98], rbx",
+          "bytes": [
+            72,
+            137,
+            156,
+            36,
+            152,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d2a",
+          "asm": "mov qword ptr [rsp + 0xb8], r15",
+          "bytes": [
+            76,
+            137,
+            188,
+            36,
+            184,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d32",
+          "asm": "lea rax, [rsp + 0x98]",
+          "bytes": [
+            72,
+            141,
+            132,
+            36,
+            152,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d3a",
+          "asm": "mov qword ptr [rsp + 0xc0], rax",
+          "bytes": [
+            72,
+            137,
+            132,
+            36,
+            192,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d42",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x541d45",
+          "asm": "mov rdx, rdi",
+          "bytes": [
+            72,
+            139,
+            215
+          ]
+        },
+        {
+          "rva": "0x541d48",
+          "asm": "mov rcx, qword ptr [rsp + 0x420]",
+          "bytes": [
+            72,
+            139,
+            140,
+            36,
+            32,
+            4,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d50",
+          "asm": "call 0x7fff94b636e0",
+          "bytes": [
+            232,
+            139,
+            25,
+            1,
+            0
+          ],
+          "target": "0x5536e0"
+        },
+        {
+          "rva": "0x541d55",
+          "asm": "nop",
+          "bytes": [
+            144
+          ]
+        },
+        {
+          "rva": "0x541d56",
+          "asm": "mov rcx, qword ptr [rsp + 0x98]",
+          "bytes": [
+            72,
+            139,
+            140,
+            36,
+            152,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x541d5e",
+          "asm": "test rcx, rcx",
+          "bytes": [
+            72,
+            133,
+            201
+          ]
+        },
+        {
+          "rva": "0x541d61",
+          "asm": "je 0x7fff94b51d6a",
+          "bytes": [
+            116,
+            7
+          ],
+          "target": "0x541d6a"
+        },
+        {
+          "rva": "0x541d63",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x541d65",
+          "asm": "call 0x7fff975a05f0",
+          "bytes": [
+            232,
+            134,
+            232,
+            164,
+            2
+          ],
+          "target": "0x2f905f0"
+        },
+        {
+          "rva": "0x541d6a",
+          "asm": "jmp 0x7fff94b51f33",
+          "bytes": [
+            233,
+            196,
+            1,
+            0,
+            0
+          ],
+          "target": "0x541f33"
+        },
+        {
+          "rva": "0x541d6f",
+          "asm": "mov ebx, 0x7fffffff",
+          "bytes": [
+            187,
+            255,
+            255,
+            255,
+            127
+          ]
+        },
+        {
+          "rva": "0x541d74",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x541d77",
+          "asm": "mov edx, ebx",
+          "bytes": [
+            139,
+            211
+          ]
+        },
+        {
+          "rva": "0x541d79",
+          "asm": "mov rcx, rdi",
+          "bytes": [
+            72,
+            139,
+            207
+          ]
+        },
+        {
+          "rva": "0x541d7c",
+          "asm": "call 0x7fff94ca69d0",
+          "bytes": [
+            232,
+            79,
+            76,
+            21,
+            0
+          ],
+          "target": "0x6969d0"
+        },
+        {
+          "rva": "0x541d81",
+          "asm": "test al, al",
+          "bytes": [
+            132,
+            192
+          ]
+        },
+        {
+          "rva": "0x541d83",
+          "asm": "jne 0x7fff94b51c7d",
+          "bytes": [
+            15,
+            133,
+            244,
+            254,
+            255,
+            255
+          ],
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541d89",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2c0c8]",
+          "bytes": [
+            72,
+            139,
+            13,
+            200,
+            192,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x541d90",
+          "asm": "call 0x7fff95e85130",
+          "bytes": [
+            232,
+            155,
+            51,
+            51,
+            1
+          ],
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x541d95",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x541d98",
+          "asm": "je 0x7fff94b52a2d",
+          "bytes": [
+            15,
+            132,
+            143,
+            12,
+            0,
+            0
+          ],
+          "target": "0x542a2d"
+        },
+        {
+          "rva": "0x541d9e",
+          "asm": "mov qword ptr [rsp + 0x28], r15",
+          "bytes": [
+            76,
+            137,
+            124,
+            36,
+            40
+          ]
+        },
+        {
+          "rva": "0x541da3",
+          "asm": "mov byte ptr [rsp + 0x20], 0",
+          "bytes": [
+            198,
+            68,
+            36,
+            32,
+            0
+          ]
+        },
+        {
+          "rva": "0x541da8",
+          "asm": "xor r9d, r9d",
+          "bytes": [
+            69,
+            51,
+            201
+          ]
+        },
+        {
+          "rva": "0x541dab",
+          "asm": "mov r8d, ebx",
+          "bytes": [
+            68,
+            139,
+            195
+          ]
+        },
+        {
+          "rva": "0x541dae",
+          "asm": "mov rdx, qword ptr [rip + 0x3c07b0b]",
+          "bytes": [
+            72,
+            139,
+            21,
+            11,
+            123,
+            192,
+            3
+          ],
+          "literal": "1"
+        },
+        {
+          "rva": "0x541db5",
+          "asm": "mov rcx, rax",
+          "bytes": [
+            72,
+            139,
+            200
+          ]
+        },
+        {
+          "rva": "0x541db8",
+          "asm": "call 0x7fff94d397e0",
+          "bytes": [
+            232,
+            35,
+            122,
+            30,
+            0
+          ],
+          "target": "0x7297e0"
+        },
+        {
+          "rva": "0x541dbd",
+          "asm": "jmp 0x7fff94b51c7d",
+          "bytes": [
+            233,
+            187,
+            254,
+            255,
+            255
+          ],
+          "target": "0x541c7d"
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "start": "0x5423ee",
+      "end": "0x542536",
+      "instructions": [
+        {
+          "rva": "0x5423ee",
+          "asm": "comiss xmm7, xmm12",
+          "bytes": [
+            65,
+            15,
+            47,
+            252
+          ]
+        },
+        {
+          "rva": "0x5423f2",
+          "asm": "jbe 0x7fff94b526b0",
+          "bytes": [
+            15,
+            134,
+            184,
+            2,
+            0,
+            0
+          ],
+          "target": "0x5426b0"
+        },
+        {
+          "rva": "0x5423f8",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2ba59]",
+          "bytes": [
+            72,
+            139,
+            13,
+            89,
+            186,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x5423ff",
+          "asm": "call 0x7fff95e85130",
+          "bytes": [
+            232,
+            44,
+            45,
+            51,
+            1
+          ],
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x542404",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x542407",
+          "asm": "je 0x7fff94b526b0",
+          "bytes": [
+            15,
+            132,
+            163,
+            2,
+            0,
+            0
+          ],
+          "target": "0x5426b0"
+        },
+        {
+          "rva": "0x54240d",
+          "asm": "cmp byte ptr [rip + 0x3e1ec9e], 0",
+          "bytes": [
+            128,
+            61,
+            158,
+            236,
+            225,
+            3,
+            0
+          ]
+        },
+        {
+          "rva": "0x542414",
+          "asm": "jne 0x7fff94b52429",
+          "bytes": [
+            117,
+            19
+          ],
+          "target": "0x542429"
+        },
+        {
+          "rva": "0x542416",
+          "asm": "lea rcx, [rip + 0x3be864b]",
+          "bytes": [
+            72,
+            141,
+            13,
+            75,
+            134,
+            190,
+            3
+          ]
+        },
+        {
+          "rva": "0x54241d",
+          "asm": "call 0x7fff949896b0",
+          "bytes": [
+            232,
+            142,
+            114,
+            227,
+            255
+          ],
+          "target": "0x3796b0"
+        },
+        {
+          "rva": "0x542422",
+          "asm": "mov byte ptr [rip + 0x3e1ec89], 1",
+          "bytes": [
+            198,
+            5,
+            137,
+            236,
+            225,
+            3,
+            1
+          ]
+        },
+        {
+          "rva": "0x542429",
+          "asm": "mov rcx, qword ptr [rip + 0x3be8638]",
+          "bytes": [
+            72,
+            139,
+            13,
+            56,
+            134,
+            190,
+            3
+          ]
+        },
+        {
+          "rva": "0x542430",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0",
+          "bytes": [
+            131,
+            185,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x542437",
+          "asm": "jne 0x7fff94b5243e",
+          "bytes": [
+            117,
+            5
+          ],
+          "target": "0x54243e"
+        },
+        {
+          "rva": "0x542439",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            178,
+            117,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x54243e",
+          "asm": "xorps xmm0, xmm0",
+          "bytes": [
+            15,
+            87,
+            192
+          ]
+        },
+        {
+          "rva": "0x542441",
+          "asm": "cvtss2sd xmm0, xmm7",
+          "bytes": [
+            243,
+            15,
+            90,
+            199
+          ]
+        },
+        {
+          "rva": "0x542445",
+          "asm": "call 0x7fff94a206f0",
+          "bytes": [
+            232,
+            166,
+            226,
+            236,
+            255
+          ],
+          "target": "0x4106f0"
+        },
+        {
+          "rva": "0x54244a",
+          "asm": "cvttsd2si esi, xmm0",
+          "bytes": [
+            242,
+            15,
+            44,
+            240
+          ]
+        },
+        {
+          "rva": "0x54244e",
+          "asm": "cvttsd2si eax, xmm0",
+          "bytes": [
+            242,
+            15,
+            44,
+            192
+          ]
+        },
+        {
+          "rva": "0x542452",
+          "asm": "test eax, eax",
+          "bytes": [
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x542454",
+          "asm": "jle 0x7fff94b526b0",
+          "bytes": [
+            15,
+            142,
+            86,
+            2,
+            0,
+            0
+          ],
+          "target": "0x5426b0"
+        },
+        {
+          "rva": "0x54245a",
+          "asm": "mov rax, qword ptr [rsp + 0x1c0]",
+          "bytes": [
+            72,
+            139,
+            132,
+            36,
+            192,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x542462",
+          "asm": "mov r8, qword ptr [rax]",
+          "bytes": [
+            76,
+            139,
+            0
+          ]
+        },
+        {
+          "rva": "0x542465",
+          "asm": "mov rdx, qword ptr [rip + 0x3c21694]",
+          "bytes": [
+            72,
+            139,
+            21,
+            148,
+            22,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x54246c",
+          "asm": "movzx eax, byte ptr [rdx + 0x130]",
+          "bytes": [
+            15,
+            182,
+            130,
+            48,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x542473",
+          "asm": "cmp byte ptr [r8 + 0x130], al",
+          "bytes": [
+            65,
+            56,
+            128,
+            48,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x54247a",
+          "asm": "jb 0x7fff94b524a9",
+          "bytes": [
+            114,
+            45
+          ],
+          "target": "0x5424a9"
+        },
+        {
+          "rva": "0x54247c",
+          "asm": "movzx ecx, al",
+          "bytes": [
+            15,
+            182,
+            200
+          ]
+        },
+        {
+          "rva": "0x54247f",
+          "asm": "mov rax, qword ptr [r8 + 0xc8]",
+          "bytes": [
+            73,
+            139,
+            128,
+            200,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x542486",
+          "asm": "cmp qword ptr [rax + rcx*8 - 8], rdx",
+          "bytes": [
+            72,
+            57,
+            84,
+            200,
+            248
+          ]
+        },
+        {
+          "rva": "0x54248b",
+          "asm": "jne 0x7fff94b524a9",
+          "bytes": [
+            117,
+            28
+          ],
+          "target": "0x5424a9"
+        },
+        {
+          "rva": "0x54248d",
+          "asm": "cvttsd2si edx, xmm0",
+          "bytes": [
+            242,
+            15,
+            44,
+            208
+          ]
+        },
+        {
+          "rva": "0x542491",
+          "asm": "xor r8d, r8d",
+          "bytes": [
+            69,
+            51,
+            192
+          ]
+        },
+        {
+          "rva": "0x542494",
+          "asm": "mov rcx, qword ptr [rsp + 0x170]",
+          "bytes": [
+            72,
+            139,
+            140,
+            36,
+            112,
+            1,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x54249c",
+          "asm": "call 0x7fff94ca69d0",
+          "bytes": [
+            232,
+            47,
+            69,
+            21,
+            0
+          ],
+          "target": "0x6969d0"
+        },
+        {
+          "rva": "0x5424a1",
+          "asm": "test al, al",
+          "bytes": [
+            132,
+            192
+          ]
+        },
+        {
+          "rva": "0x5424a3",
+          "asm": "jne 0x7fff94b526b0",
+          "bytes": [
+            15,
+            133,
+            7,
+            2,
+            0,
+            0
+          ],
+          "target": "0x5426b0"
+        },
+        {
+          "rva": "0x5424a9",
+          "asm": "mov rbx, qword ptr [rip + 0x3bba370]",
+          "bytes": [
+            72,
+            139,
+            29,
+            112,
+            163,
+            187,
+            3
+          ]
+        },
+        {
+          "rva": "0x5424b0",
+          "asm": "cmp dword ptr [rbx + 0xe4], 0",
+          "bytes": [
+            131,
+            187,
+            228,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x5424b7",
+          "asm": "jne 0x7fff94b524c8",
+          "bytes": [
+            117,
+            15
+          ],
+          "target": "0x5424c8"
+        },
+        {
+          "rva": "0x5424b9",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x5424bc",
+          "asm": "call 0x7fff949899f0",
+          "bytes": [
+            232,
+            47,
+            117,
+            227,
+            255
+          ],
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x5424c1",
+          "asm": "mov rbx, qword ptr [rip + 0x3bba358]",
+          "bytes": [
+            72,
+            139,
+            29,
+            88,
+            163,
+            187,
+            3
+          ]
+        },
+        {
+          "rva": "0x5424c8",
+          "asm": "mov rbx, qword ptr [rbx + 0xb8]",
+          "bytes": [
+            72,
+            139,
+            155,
+            184,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x5424cf",
+          "asm": "mov rbx, qword ptr [rbx + 0x40]",
+          "bytes": [
+            72,
+            139,
+            91,
+            64
+          ]
+        },
+        {
+          "rva": "0x5424d3",
+          "asm": "test rbx, rbx",
+          "bytes": [
+            72,
+            133,
+            219
+          ]
+        },
+        {
+          "rva": "0x5424d6",
+          "asm": "je 0x7fff94b524e2",
+          "bytes": [
+            116,
+            10
+          ],
+          "target": "0x5424e2"
+        },
+        {
+          "rva": "0x5424d8",
+          "asm": "xor edx, edx",
+          "bytes": [
+            51,
+            210
+          ]
+        },
+        {
+          "rva": "0x5424da",
+          "asm": "mov rcx, rbx",
+          "bytes": [
+            72,
+            139,
+            203
+          ]
+        },
+        {
+          "rva": "0x5424dd",
+          "asm": "call 0x7fff975a0210",
+          "bytes": [
+            232,
+            46,
+            221,
+            164,
+            2
+          ],
+          "target": "0x2f90210"
+        },
+        {
+          "rva": "0x5424e2",
+          "asm": "mov qword ptr [rsp + 0x98], rbx",
+          "bytes": [
+            72,
+            137,
+            156,
+            36,
+            152,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x5424ea",
+          "asm": "mov qword ptr [rsp + 0xf0], r15",
+          "bytes": [
+            76,
+            137,
+            188,
+            36,
+            240,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x5424f2",
+          "asm": "lea rax, [rsp + 0x98]",
+          "bytes": [
+            72,
+            141,
+            132,
+            36,
+            152,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x5424fa",
+          "asm": "mov qword ptr [rsp + 0xf8], rax",
+          "bytes": [
+            72,
+            137,
+            132,
+            36,
+            248,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "rva": "0x542502",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2b94f]",
+          "bytes": [
+            72,
+            139,
+            13,
+            79,
+            185,
+            194,
+            3
+          ]
+        },
+        {
+          "rva": "0x542509",
+          "asm": "call 0x7fff95e85130",
+          "bytes": [
+            232,
+            34,
+            44,
+            51,
+            1
+          ],
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x54250e",
+          "asm": "test rax, rax",
+          "bytes": [
+            72,
+            133,
+            192
+          ]
+        },
+        {
+          "rva": "0x542511",
+          "asm": "je 0x7fff94b52a4d",
+          "bytes": [
+            15,
+            132,
+            54,
+            5,
+            0,
+            0
+          ],
+          "target": "0x542a4d"
+        },
+        {
+          "rva": "0x542517",
+          "asm": "mov qword ptr [rsp + 0x28], r15",
+          "bytes": [
+            76,
+            137,
+            124,
+            36,
+            40
+          ]
+        },
+        {
+          "rva": "0x54251c",
+          "asm": "mov byte ptr [rsp + 0x20], 0",
+          "bytes": [
+            198,
+            68,
+            36,
+            32,
+            0
+          ]
+        },
+        {
+          "rva": "0x542521",
+          "asm": "xor r9d, r9d",
+          "bytes": [
+            69,
+            51,
+            201
+          ]
+        },
+        {
+          "rva": "0x542524",
+          "asm": "mov r8d, esi",
+          "bytes": [
+            68,
+            139,
+            198
+          ]
+        },
+        {
+          "rva": "0x542527",
+          "asm": "mov rdx, qword ptr [rip + 0x3c07392]",
+          "bytes": [
+            72,
+            139,
+            21,
+            146,
+            115,
+            192,
+            3
+          ],
+          "literal": "1"
+        },
+        {
+          "rva": "0x54252e",
+          "asm": "mov rcx, rax",
+          "bytes": [
+            72,
+            139,
+            200
+          ]
+        },
+        {
+          "rva": "0x542531",
+          "asm": "call 0x7fff94d397e0",
+          "bytes": [
+            232,
+            170,
+            114,
+            30,
+            0
+          ],
+          "target": "0x7297e0"
+        },
+        {
+          "rva": "0x542536",
+          "asm": "nop",
+          "bytes": [
+            144
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "parentCommit": "a21ece28e7d891544bfdb412b733600830f71884",
+  "parentCheckoutClean": true,
+  "unchangedFiles": {
+    "live-agent.js": "2efde4c33632471c4cd0775ac1685765f4f9116f35172865a461be9830ff70a7",
+    "attribution-hooks.js": "b5b86af5feaab238379b1b181dabc450a6a3ce61c95c9ce283a15770cd21ec1d",
+    "recovery-hooks.js": "b6c1b972a9dcaf9bc79e6b0592e7b39e3bb4477173077adc7e923d81ad003562",
+    "defense-agent.js": "2632901299a44fb3ad668c5bd062fc85102095c9ad08f6094020e0566d9e2e86",
+    "runtime-catalog.json": "45b0605bc549811445913a42e992954c949821d2922df04922951611b63fa4ee",
+    "capture.mjs": "ee90850132207a0773b09680720bb6400c7bc3f6cc9779abeaf70771f3adfcd2",
+    "capture-lifecycle.mjs": "c0445c6ce4837b59fd3b827cfa1575e7cf0a331545cd01ef36f37e5c4e839f4e",
+    "target-guard.mjs": "e337e8dc9dcdeba3a0153d1899a78bcb21e87b99093b57577eae8fc540e612cc",
+    "event-identity.mjs": "2562705c0e85f0965e955452034a3afcb23e28ce16e552f17401d838a4b14202",
+    "journal.mjs": "fb972217c7772b6ad2b98d6132e9c51642738c2e37b9e775eba983d2735bf5ad",
+    "recover.mjs": "8ca64ee456feb6ff93f043002fca4f18b77379a22b4e79d50b9a1e27c89d1990",
+    "rift-profit.mjs": "39c52763f8da924bbd8e27577ac7f49ff54ca01f4a7d82f4e40344548ba9fb87",
+    "package-lock.json": "62e660e3bc3f82389bd68088b7fef16679e7ba6d14b9811c2bf1759e8308e6dc"
+  },
+  "privateCapturesCommitted": false,
+  "gameFilesModified": false,
+  "gameAttached": false
+}

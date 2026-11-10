@@ -46,6 +46,7 @@ namespace LoDMeter {
      window.compactToggle.Checked=true;window.compactToggle.Checked=false;
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
      window.CheckFarmingReport(report);
+     window.CheckDiagnosticsReport(report);
      if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
      report["captureFailureLabels"]=true;
      window.CheckOwnedProcessStop(report);
@@ -56,6 +57,7 @@ namespace LoDMeter {
       window.effectGrouping.SelectedIndex=0;window.ExportReportPreview("Effects",Path.Combine(Path.GetDirectoryName(reportFile),"effects-preview.png"));
       window.ExportReportPreview("Reconciliation",Path.Combine(Path.GetDirectoryName(reportFile),"reconciliation-preview.png"));
       window.ExportReportPreview("Mechanics",Path.Combine(Path.GetDirectoryName(reportFile),"mechanics-preview.png"));
+      window.ExportReportPreview("Diagnostics",Path.Combine(Path.GetDirectoryName(reportFile),"diagnostics-preview.png"));
       window.ExportReportPreview("Boss & defense",Path.Combine(Path.GetDirectoryName(reportFile),"boss-preview.png"));
       window.farmingViews.SelectedIndex=1;window.ExportReportPreview("Farming",Path.Combine(Path.GetDirectoryName(reportFile),"rift-profit-preview.png"));
       window.compactToggle.Checked=true;window.ExportReportPreview("Breakdown",Path.Combine(Path.GetDirectoryName(reportFile),"compact-preview.png"));
