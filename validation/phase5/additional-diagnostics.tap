@@ -1,0 +1,148 @@
+TAP version 13
+# Subtest: three observed summon profiles lack Castle registration components at sampled lifecycle stages
+ok 1 - three observed summon profiles lack Castle registration components at sampled lifecycle stages
+  ---
+  duration_ms: 3.1854
+  type: 'test'
+  ...
+# Subtest: typed query positive controls find the expected components on each source hero
+ok 2 - typed query positive controls find the expected components on each source hero
+  ---
+  duration_ms: 2.524
+  type: 'test'
+  ...
+# Subtest: captured summon caller edges agree with native opcodes and preserve separate spawn routes
+ok 3 - captured summon caller edges agree with native opcodes and preserve separate spawn routes
+  ---
+  duration_ms: 9.03
+  type: 'test'
+  ...
+# Subtest: sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body
+ok 4 - sampled Ice Pillar path is distinct from combat-controller summons and anonymous captain body
+  ---
+  duration_ms: 0.3861
+  type: 'test'
+  ...
+# Subtest: native call-site bytes are disk-verified; observer-patched entry is kept separate
+ok 5 - native call-site bytes are disk-verified; observer-patched entry is kept separate
+  ---
+  duration_ms: 2.0126
+  type: 'test'
+  ...
+# Subtest: Flame Gem identity and battle gates lead to the numbered opening request
+ok 6 - Flame Gem identity and battle gates lead to the numbered opening request
+  ---
+  duration_ms: 1.35
+  type: 'test'
+  ...
+# Subtest: two complete object generations lack Castle components and retain null sourceHero
+ok 7 - two complete object generations lack Castle components and retain null sourceHero
+  ---
+  duration_ms: 1.6102
+  type: 'test'
+  ...
+# Subtest: direct creation preserves pools without hiding unrelated HP contributor transitions
+ok 8 - direct creation preserves pools without hiding unrelated HP contributor transitions
+  ---
+  duration_ms: 5.1069
+  type: 'test'
+  ...
+# Subtest: import/factory/default activation are inert
+ok 9 - import/factory/default activation are inert
+  ---
+  duration_ms: 2.0734
+  type: 'test'
+  ...
+# Subtest: all byte guards run before any fake attachment
+ok 10 - all byte guards run before any fake attachment
+  ---
+  duration_ms: 1.2344
+  type: 'test'
+  ...
+# Subtest: build, ABI, coexistence and byte mismatch reject before attachment
+ok 11 - build, ABI, coexistence and byte mismatch reject before attachment
+  ---
+  duration_ms: 0.477
+  type: 'test'
+  ...
+# Subtest: partial install rolls back only owned listeners; no ready event
+ok 12 - partial install rolls back only owned listeners; no ready event
+  ---
+  duration_ms: 0.6334
+  type: 'test'
+  ...
+# Subtest: nested same-target grandchildren count once, distinct target excluded
+ok 13 - nested same-target grandchildren count once, distinct target excluded
+  ---
+  duration_ms: 3.5953
+  type: 'test'
+  ...
+# Subtest: zero and negative requested values retain entries/exits and original bits
+ok 14 - zero and negative requested values retain entries/exits and original bits
+  ---
+  duration_ms: 0.8617
+  type: 'test'
+  ...
+# Subtest: thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+ok 15 - thread stacks stay independent, cross-thread same-lifetime overlap invalidates
+  ---
+  duration_ms: 0.7786
+  type: 'test'
+  ...
+# Subtest: lifetime change invalidates child and parent loss
+ok 16 - lifetime change invalidates child and parent loss
+  ---
+  duration_ms: 0.5508
+  type: 'test'
+  ...
+# Subtest: failed stage read taints enclosing hit and still emits matched exits
+ok 17 - failed stage read taints enclosing hit and still emits matched exits
+  ---
+  duration_ms: 0.98
+  type: 'test'
+  ...
+# Subtest: native return RVA is independent of enclosing stage and point absence stays unknown
+ok 18 - native return RVA is independent of enclosing stage and point absence stays unknown
+  ---
+  duration_ms: 2.3415
+  type: 'test'
+  ...
+# Subtest: unboxed PreparedHit preserves null source/element separately from inherited context
+ok 19 - unboxed PreparedHit preserves null source/element separately from inherited context
+  ---
+  duration_ms: 0.9057
+  type: 'test'
+  ...
+# Subtest: float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+ok 20 - float32 raw bits preserve NaN/infinities/negative zero; nonfinite HP invalid
+  ---
+  duration_ms: 0.6148
+  type: 'test'
+  ...
+# Subtest: transport rejection is counted and checkpointed
+ok 21 - transport rejection is counted and checkpointed
+  ---
+  duration_ms: 0.5586
+  type: 'test'
+  ...
+# Subtest: out-of-order exits are invalid; active frames forbid disposal
+ok 22 - out-of-order exits are invalid; active frames forbid disposal
+  ---
+  duration_ms: 0.7076
+  type: 'test'
+  ...
+# Subtest: plan has pinned sites, input guards and no invented completion status
+ok 23 - plan has pinned sites, input guards and no invented completion status
+  ---
+  duration_ms: 0.5607
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 134.1218

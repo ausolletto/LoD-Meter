@@ -1,6 +1,8 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {fileURLToPath} from 'node:url';
+import {invalidateTelemetry} from './telemetry.mjs';
+import {diagnostics} from './diagnostics.mjs';
 
 export function writeJsonAtomic(file,state){
   const temporary=file+'.'+crypto.randomUUID()+'.tmp';
@@ -27,13 +29,14 @@ export function recordingSnapshot(snapshot,file,explicitError=null,identity=null
     if(identity&&manifest.sessionId&&identity.sessionId&&identity.sessionId!==manifest.sessionId)error??='Manifest session identity mismatch';
     if(identity&&manifest.complete===true&&(!Number.isSafeInteger(manifest.capturedEvents)||manifest.capturedEvents!==identity.lastSequence))error??='Final manifest event count mismatch';
     const complete=manifest.complete===true&&['completed','stopped_by_user'].includes(manifest.status)&&!error;
-    snapshot.capture={sessionId:manifest.sessionId,status:manifest.status,complete,error:error??manifest.error??null,recovery:manifest.recovery??null};
+    snapshot.capture={sessionId:manifest.sessionId,status:manifest.status,complete,error:error??manifest.error??null,recovery:manifest.recovery??null,capturedEvents:manifest.capturedEvents??null,deliveredEvents:manifest.deliveredEvents??null,undeliveredEvents:manifest.undeliveredEvents??null,cleanupConfirmed:manifest.cleanupConfirmed??null};
     if(!complete)invalidateCompleteness(snapshot);
   }else if(error){snapshot.capture={status:'incomplete',complete:false,error};invalidateCompleteness(snapshot);}
-  return snapshot;
+  snapshot.diagnostics=diagnostics(snapshot);return snapshot;
 }
 
 function invalidateCompleteness(snapshot){
+  invalidateTelemetry(snapshot);
   snapshot.quality={...snapshot.quality,complete:false};
   const invalidate=row=>{
     const copy={...row,available:false};

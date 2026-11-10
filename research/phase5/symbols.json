@@ -1,0 +1,3885 @@
+{
+  "schemaVersion": 1,
+  "status": "Confirmed",
+  "scope": "Scoped symbol identity from metadata token to Assembly-CSharp module method pointer; no runtime behavior inferred.",
+  "binaryPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/GameAssembly.dll",
+  "metadataPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat",
+  "binarySha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadataSha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "metadataVersion": 31,
+  "layout": {
+    "typeDefinitionSize": 88,
+    "methodDefinitionSize": 36,
+    "methodTokenOffset": 24
+  },
+  "module": {
+    "rva": "0x35710d0",
+    "methodCount": 23096,
+    "pointerArrayRva": "0x4074a10"
+  },
+  "classes": [
+    {
+      "name": "GainEffectUI",
+      "metadataTypeIndex": 5,
+      "metadataDefinitionFileOffset": 13809100,
+      "methods": [
+        {
+          "name": "SetupGoldAndStone",
+          "rva": "0x4d1d20",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9903564
+            },
+            {
+              "name": "stone",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9903576
+            }
+          ],
+          "metadataMethodIndex": 14,
+          "metadataDefinitionFileOffset": 3863836,
+          "metadataToken": "0x600000f",
+          "nativePointerFileOffset": 67578496,
+          "nextModuleMethodRva": "0x4d1f30"
+        },
+        {
+          "name": "IsGoldGainItem",
+          "rva": "0x4d0b10",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9903648
+            }
+          ],
+          "metadataMethodIndex": 18,
+          "metadataDefinitionFileOffset": 3863980,
+          "metadataToken": "0x6000013",
+          "nativePointerFileOffset": 67578528,
+          "nextModuleMethodRva": "0x4d0b70"
+        },
+        {
+          "name": "ResolveGoldItemIdStatic",
+          "rva": "0x4d1900",
+          "flags": 145,
+          "returnTypeIndex": 36121,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 20,
+          "metadataDefinitionFileOffset": 3864052,
+          "metadataToken": "0x6000015",
+          "nativePointerFileOffset": 67578544,
+          "nextModuleMethodRva": "0x4d19a0"
+        },
+        {
+          "name": "ResolveGoldItemId",
+          "rva": "0x4d19a0",
+          "flags": 145,
+          "returnTypeIndex": 36121,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 24,
+          "metadataDefinitionFileOffset": 3864196,
+          "metadataToken": "0x6000019",
+          "nativePointerFileOffset": 67578576,
+          "nextModuleMethodRva": "0x4d19b0"
+        }
+      ]
+    },
+    {
+      "name": "CastleBase",
+      "metadataTypeIndex": 59,
+      "metadataDefinitionFileOffset": 13813852,
+      "methods": [
+        {
+          "name": "AbsorbAllCoins",
+          "rva": "0x4db620",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 405,
+          "metadataDefinitionFileOffset": 3877912,
+          "metadataToken": "0x6000196",
+          "nativePointerFileOffset": 67581624,
+          "nextModuleMethodRva": "0x4db660"
+        }
+      ]
+    },
+    {
+      "name": "HeroSelectWeaponWarehouseEmbed",
+      "metadataTypeIndex": 155,
+      "metadataDefinitionFileOffset": 13822300,
+      "methods": [
+        {
+          "name": "CommitEquipTransfer",
+          "rva": "0x7aca50",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "equipUid",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9919944
+            }
+          ],
+          "metadataMethodIndex": 1620,
+          "metadataDefinitionFileOffset": 3921652,
+          "metadataToken": "0x6000655",
+          "nativePointerFileOffset": 67591344,
+          "nextModuleMethodRva": "0x7ace00"
+        }
+      ]
+    },
+    {
+      "name": "AttributeValueManager",
+      "metadataTypeIndex": 236,
+      "metadataDefinitionFileOffset": 13829428,
+      "methods": [
+        {
+          "name": "GetGoldGainPercent",
+          "rva": "0xb4efa0",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "defaultValue",
+              "typeIndex": 35271,
+              "metadataDefinitionFileOffset": 9928968
+            }
+          ],
+          "metadataMethodIndex": 2350,
+          "metadataDefinitionFileOffset": 3947932,
+          "metadataToken": "0x600092f",
+          "nativePointerFileOffset": 67597184,
+          "nextModuleMethodRva": "0xb4eff0"
+        },
+        {
+          "name": "GetManualWinExtraGoldPercent",
+          "rva": "0xb4f1d0",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "defaultValue",
+              "typeIndex": 35271,
+              "metadataDefinitionFileOffset": 9929268
+            }
+          ],
+          "metadataMethodIndex": 2375,
+          "metadataDefinitionFileOffset": 3948832,
+          "metadataToken": "0x6000948",
+          "nativePointerFileOffset": 67597384,
+          "nextModuleMethodRva": "0xb4f220"
+        }
+      ]
+    },
+    {
+      "name": "TalentRewardBonusRuntime",
+      "metadataTypeIndex": 272,
+      "metadataDefinitionFileOffset": 13832596,
+      "methods": [
+        {
+          "name": "ApplyInboundGold",
+          "rva": "0xc8cba0",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9932124
+            },
+            {
+              "name": "source",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9932136
+            }
+          ],
+          "metadataMethodIndex": 2646,
+          "metadataDefinitionFileOffset": 3958588,
+          "metadataToken": "0x6000a57",
+          "nativePointerFileOffset": 67599552,
+          "nextModuleMethodRva": "0xc8cc20"
+        },
+        {
+          "name": "ApplyInboundGold",
+          "rva": "0xc8cc20",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9932148
+            },
+            {
+              "name": "source",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9932160
+            }
+          ],
+          "metadataMethodIndex": 2647,
+          "metadataDefinitionFileOffset": 3958624,
+          "metadataToken": "0x6000a58",
+          "nativePointerFileOffset": 67599560,
+          "nextModuleMethodRva": "0xc8cc50"
+        },
+        {
+          "name": "ApplyGoldBonus",
+          "rva": "0xc8ca60",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9932172
+            }
+          ],
+          "metadataMethodIndex": 2648,
+          "metadataDefinitionFileOffset": 3958660,
+          "metadataToken": "0x6000a59",
+          "nativePointerFileOffset": 67599568,
+          "nextModuleMethodRva": "0xc8cac0"
+        },
+        {
+          "name": "ApplyGoldBonus",
+          "rva": "0xc8cac0",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9932184
+            }
+          ],
+          "metadataMethodIndex": 2649,
+          "metadataDefinitionFileOffset": 3958696,
+          "metadataToken": "0x6000a5a",
+          "nativePointerFileOffset": 67599576,
+          "nextModuleMethodRva": "0xc8cba0"
+        }
+      ]
+    },
+    {
+      "name": "PreparedHit",
+      "metadataTypeIndex": 300,
+      "metadataDefinitionFileOffset": 13835060,
+      "methods": [
+        {
+          "name": ".ctor",
+          "rva": "0xce7b00",
+          "flags": 6278,
+          "returnTypeIndex": 39291,
+          "parameterCount": 15,
+          "parameters": [
+            {
+              "name": "target",
+              "typeIndex": 29201,
+              "metadataDefinitionFileOffset": 9935652
+            },
+            {
+              "name": "damage",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9935664
+            },
+            {
+              "name": "source",
+              "typeIndex": 28828,
+              "metadataDefinitionFileOffset": 9935676
+            },
+            {
+              "name": "label",
+              "typeIndex": 36141,
+              "metadataDefinitionFileOffset": 9935688
+            },
+            {
+              "name": "element",
+              "typeIndex": 36141,
+              "metadataDefinitionFileOffset": 9935700
+            },
+            {
+              "name": "critical",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935712
+            },
+            {
+              "name": "useTint",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935724
+            },
+            {
+              "name": "tint",
+              "typeIndex": 24603,
+              "metadataDefinitionFileOffset": 9935736
+            },
+            {
+              "name": "showNumbers",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935748
+            },
+            {
+              "name": "direct",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935760
+            },
+            {
+              "name": "normal",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935772
+            },
+            {
+              "name": "equipmentApplied",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935784
+            },
+            {
+              "name": "formula",
+              "typeIndex": 42042,
+              "metadataDefinitionFileOffset": 9935796
+            },
+            {
+              "name": "enemyDamageApi",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935808
+            },
+            {
+              "name": "reportSkillDamage",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935820
+            }
+          ],
+          "metadataMethodIndex": 2962,
+          "metadataDefinitionFileOffset": 3969964,
+          "metadataToken": "0x6000b93",
+          "nativePointerFileOffset": 67602080,
+          "nextModuleMethodRva": "0xce7c00"
+        }
+      ]
+    },
+    {
+      "name": "CombatDamagePipeline",
+      "metadataTypeIndex": 301,
+      "metadataDefinitionFileOffset": 13835148,
+      "methods": [
+        {
+          "name": "Reset",
+          "rva": "0x4458b0",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 2949,
+          "metadataDefinitionFileOffset": 3969496,
+          "metadataToken": "0x6000b86",
+          "nativePointerFileOffset": 67601976,
+          "nextModuleMethodRva": "0x448600"
+        },
+        {
+          "name": "BeginReadOnlyPreparation",
+          "rva": "0xcd6020",
+          "flags": 150,
+          "returnTypeIndex": 42020,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "source",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9935280
+            }
+          ],
+          "metadataMethodIndex": 2950,
+          "metadataDefinitionFileOffset": 3969532,
+          "metadataToken": "0x6000b87",
+          "nativePointerFileOffset": 67601984,
+          "nextModuleMethodRva": "0xcd60c0"
+        },
+        {
+          "name": "ApplyOrderedArea",
+          "rva": null,
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "targets",
+              "typeIndex": 14650,
+              "metadataDefinitionFileOffset": 9935292
+            },
+            {
+              "name": "operation",
+              "typeIndex": 18555,
+              "metadataDefinitionFileOffset": 9935304
+            }
+          ],
+          "metadataMethodIndex": 2951,
+          "metadataDefinitionFileOffset": 3969568,
+          "metadataToken": "0x6000b88",
+          "nativePointerFileOffset": 67601992,
+          "nextModuleMethodRva": "0x443430"
+        },
+        {
+          "name": "BeginLegacyStagePreparation",
+          "rva": "0xcd5fb0",
+          "flags": 147,
+          "returnTypeIndex": 42020,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "source",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9935316
+            }
+          ],
+          "metadataMethodIndex": 2952,
+          "metadataDefinitionFileOffset": 3969604,
+          "metadataToken": "0x6000b89",
+          "nativePointerFileOffset": 67602000,
+          "nextModuleMethodRva": "0xcd6020"
+        },
+        {
+          "name": "Commit",
+          "rva": "0xcd60c0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "hit",
+              "typeIndex": 20374,
+              "metadataDefinitionFileOffset": 9935328
+            }
+          ],
+          "metadataMethodIndex": 2953,
+          "metadataDefinitionFileOffset": 3969640,
+          "metadataToken": "0x6000b8a",
+          "nativePointerFileOffset": 67602008,
+          "nextModuleMethodRva": "0xcd64d0"
+        },
+        {
+          "name": "SkillLabel",
+          "rva": "0xcd7a20",
+          "flags": 147,
+          "returnTypeIndex": 36121,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "element",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9935340
+            }
+          ],
+          "metadataMethodIndex": 2954,
+          "metadataDefinitionFileOffset": 3969676,
+          "metadataToken": "0x6000b8b",
+          "nativePointerFileOffset": 67602016,
+          "nextModuleMethodRva": "0xcd7bd0"
+        },
+        {
+          "name": "PrepareWeaponElementHit",
+          "rva": "0xcd6690",
+          "flags": 150,
+          "returnTypeIndex": 42021,
+          "parameterCount": 5,
+          "parameters": [
+            {
+              "name": "source",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9935352
+            },
+            {
+              "name": "target",
+              "typeIndex": 35229,
+              "metadataDefinitionFileOffset": 9935364
+            },
+            {
+              "name": "element",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9935376
+            },
+            {
+              "name": "percentPoints",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9935388
+            },
+            {
+              "name": "label",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9935400
+            }
+          ],
+          "metadataMethodIndex": 2955,
+          "metadataDefinitionFileOffset": 3969712,
+          "metadataToken": "0x6000b8c",
+          "nativePointerFileOffset": 67602024,
+          "nextModuleMethodRva": "0xcd6d00"
+        },
+        {
+          "name": "PrepareWeaponElementHitFromBase",
+          "rva": "0xcd64d0",
+          "flags": 147,
+          "returnTypeIndex": 42021,
+          "parameterCount": 6,
+          "parameters": [
+            {
+              "name": "source",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9935412
+            },
+            {
+              "name": "target",
+              "typeIndex": 35229,
+              "metadataDefinitionFileOffset": 9935424
+            },
+            {
+              "name": "element",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9935436
+            },
+            {
+              "name": "percentPoints",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9935448
+            },
+            {
+              "name": "label",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9935460
+            },
+            {
+              "name": "basis",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9935472
+            }
+          ],
+          "metadataMethodIndex": 2956,
+          "metadataDefinitionFileOffset": 3969748,
+          "metadataToken": "0x6000b8d",
+          "nativePointerFileOffset": 67602032,
+          "nextModuleMethodRva": "0xcd6690"
+        },
+        {
+          "name": "ResolveFireSkillHit",
+          "rva": "0xcd6d00",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 11,
+          "parameters": [
+            {
+              "name": "attacker",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9935484
+            },
+            {
+              "name": "target",
+              "typeIndex": 29201,
+              "metadataDefinitionFileOffset": 9935496
+            },
+            {
+              "name": "statSys",
+              "typeIndex": 28809,
+              "metadataDefinitionFileOffset": 9935508
+            },
+            {
+              "name": "damage",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9935520
+            },
+            {
+              "name": "isCritical",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9935532
+            },
+            {
+              "name": "triggerExplosionOnCrit",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9935544
+            },
+            {
+              "name": "damageNumberTintOverride",
+              "typeIndex": 15934,
+              "metadataDefinitionFileOffset": 9935556
+            },
+            {
+              "name": "showDamageNumbers",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935568
+            },
+            {
+              "name": "debugDamageSource",
+              "typeIndex": 36141,
+              "metadataDefinitionFileOffset": 9935580
+            },
+            {
+              "name": "alreadyCalculated",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935592
+            },
+            {
+              "name": "isDirectAttack",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9935604
+            }
+          ],
+          "metadataMethodIndex": 2957,
+          "metadataDefinitionFileOffset": 3969784,
+          "metadataToken": "0x6000b8e",
+          "nativePointerFileOffset": 67602040,
+          "nextModuleMethodRva": "0xcd7a20"
+        },
+        {
+          "name": ".cctor",
+          "rva": "0xcd7bd0",
+          "flags": 6289,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 2958,
+          "metadataDefinitionFileOffset": 3969820,
+          "metadataToken": "0x6000b8f",
+          "nativePointerFileOffset": 67602048,
+          "nextModuleMethodRva": "0xcd7c70"
+        }
+      ]
+    },
+    {
+      "name": "CombatFormulaBatch",
+      "metadataTypeIndex": 309,
+      "metadataDefinitionFileOffset": 13835852,
+      "methods": [
+        {
+          "name": "get_IsRootCommit",
+          "rva": "0xcd7ef0",
+          "flags": 2195,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 2965,
+          "metadataDefinitionFileOffset": 3970072,
+          "metadataToken": "0x6000b96",
+          "nativePointerFileOffset": 67602104,
+          "nextModuleMethodRva": "0xcd7fc0"
+        }
+      ]
+    },
+    {
+      "name": "HeroUnit",
+      "metadataTypeIndex": 394,
+      "metadataDefinitionFileOffset": 13843332,
+      "methods": [
+        {
+          "name": "CommitNormalAttackShot",
+          "rva": "0x501320",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 3711,
+          "metadataDefinitionFileOffset": 3996928,
+          "metadataToken": "0x6000e80",
+          "nativePointerFileOffset": 67608072,
+          "nextModuleMethodRva": "0x501380"
+        }
+      ]
+    },
+    {
+      "name": "HeroEquipStatResolver",
+      "metadataTypeIndex": 414,
+      "metadataDefinitionFileOffset": 13845092,
+      "methods": [
+        {
+          "name": "GetEquipOnKillGoldBonus",
+          "rva": "0x532700",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "killGoldPctPoints",
+              "typeIndex": 20107,
+              "metadataDefinitionFileOffset": 9947340
+            }
+          ],
+          "metadataMethodIndex": 3994,
+          "metadataDefinitionFileOffset": 4007116,
+          "metadataToken": "0x6000f9b",
+          "nativePointerFileOffset": 67610336,
+          "nextModuleMethodRva": "0x532710"
+        },
+        {
+          "name": "RestoreCastleOnCriticalHit",
+          "rva": "0x534950",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "attacker",
+              "typeIndex": 28820,
+              "metadataDefinitionFileOffset": 9947508
+            }
+          ],
+          "metadataMethodIndex": 4002,
+          "metadataDefinitionFileOffset": 4007404,
+          "metadataToken": "0x6000fa3",
+          "nativePointerFileOffset": 67610400,
+          "nextModuleMethodRva": "0x534d50"
+        },
+        {
+          "name": "AccumulateCriticalHeal",
+          "rva": "0x52f9b0",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "attrs",
+              "typeIndex": 14248,
+              "metadataDefinitionFileOffset": 9947520
+            },
+            {
+              "name": "flat",
+              "typeIndex": 20105,
+              "metadataDefinitionFileOffset": 9947532
+            },
+            {
+              "name": "percentPoints",
+              "typeIndex": 20105,
+              "metadataDefinitionFileOffset": 9947544
+            }
+          ],
+          "metadataMethodIndex": 4003,
+          "metadataDefinitionFileOffset": 4007440,
+          "metadataToken": "0x6000fa4",
+          "nativePointerFileOffset": 67610408,
+          "nextModuleMethodRva": "0x52fd10"
+        }
+      ]
+    },
+    {
+      "name": "HeroStatSystem",
+      "metadataTypeIndex": 425,
+      "metadataDefinitionFileOffset": 13846060,
+      "methods": [
+        {
+          "name": "SyncOnKillGoldBonus",
+          "rva": "0x553130",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4051,
+          "metadataDefinitionFileOffset": 4009168,
+          "metadataToken": "0x6000fd4",
+          "nativePointerFileOffset": 67610792,
+          "nextModuleMethodRva": "0x5531f0"
+        },
+        {
+          "name": "get_DebugOnKillGoldPctPoints",
+          "rva": "0x554680",
+          "flags": 2182,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4187,
+          "metadataDefinitionFileOffset": 4014064,
+          "metadataToken": "0x600105c",
+          "nativePointerFileOffset": 67611880,
+          "nextModuleMethodRva": "0x554690"
+        }
+      ]
+    },
+    {
+      "name": "TalentShowManager",
+      "metadataTypeIndex": 432,
+      "metadataDefinitionFileOffset": 13846676,
+      "methods": [
+        {
+          "name": "GetTalentGoldGainPercentPoints",
+          "rva": "0x567d10",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "heroTalentGroupId",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9953088
+            }
+          ],
+          "metadataMethodIndex": 4287,
+          "metadataDefinitionFileOffset": 4017664,
+          "metadataToken": "0x60010c0",
+          "nativePointerFileOffset": 67612680,
+          "nextModuleMethodRva": "0x567d60"
+        },
+        {
+          "name": "GetTalentGoldGainPercentPoints",
+          "rva": "0x567d60",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "heroTalentGroupId",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9953100
+            },
+            {
+              "name": "unitMask",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9953112
+            }
+          ],
+          "metadataMethodIndex": 4288,
+          "metadataDefinitionFileOffset": 4017700,
+          "metadataToken": "0x60010c1",
+          "nativePointerFileOffset": 67612688,
+          "nextModuleMethodRva": "0x567db0"
+        },
+        {
+          "name": "GetGlobalGoldGainPercentPoints",
+          "rva": "0x566fe0",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4291,
+          "metadataDefinitionFileOffset": 4017808,
+          "metadataToken": "0x60010c4",
+          "nativePointerFileOffset": 67612712,
+          "nextModuleMethodRva": "0x566ff0"
+        },
+        {
+          "name": "IsGoldGainKey",
+          "rva": "0x5688c0",
+          "flags": 145,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "key",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9953712
+            }
+          ],
+          "metadataMethodIndex": 4318,
+          "metadataDefinitionFileOffset": 4018780,
+          "metadataToken": "0x60010df",
+          "nativePointerFileOffset": 67612928,
+          "nextModuleMethodRva": "0x568910"
+        }
+      ]
+    },
+    {
+      "name": "<>c__DisplayClass52_0",
+      "metadataTypeIndex": 454,
+      "metadataDefinitionFileOffset": 13848612,
+      "methods": [
+        {
+          "name": "<RefreshBattleGoldReuseRoutine>b__0",
+          "rva": "0x5bd4a0",
+          "flags": 131,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4571,
+          "metadataDefinitionFileOffset": 4027888,
+          "metadataToken": "0x60011dc",
+          "nativePointerFileOffset": 67614952,
+          "nextModuleMethodRva": "0x5bd540"
+        }
+      ]
+    },
+    {
+      "name": "EnemyDropManager",
+      "metadataTypeIndex": 459,
+      "metadataDefinitionFileOffset": 13849052,
+      "methods": [
+        {
+          "name": "ShowBattleGoldGain",
+          "rva": "0x59b540",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 4,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9955656
+            },
+            {
+              "name": "sfxWorldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 9955668
+            },
+            {
+              "name": "playCoinSfx",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9955680
+            },
+            {
+              "name": "useAbsoluteSessionTotal",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9955692
+            }
+          ],
+          "metadataMethodIndex": 4545,
+          "metadataDefinitionFileOffset": 4026952,
+          "metadataToken": "0x60011c2",
+          "nativePointerFileOffset": 67614744,
+          "nextModuleMethodRva": "0x59b8b0"
+        },
+        {
+          "name": "CoalesceBattleGoldPendingVisuals",
+          "rva": "0x59a550",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "playCoinSfx",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9955704
+            }
+          ],
+          "metadataMethodIndex": 4546,
+          "metadataDefinitionFileOffset": 4026988,
+          "metadataToken": "0x60011c3",
+          "nativePointerFileOffset": 67614752,
+          "nextModuleMethodRva": "0x59a6a0"
+        },
+        {
+          "name": "HasPendingBattleGoldGainVisual",
+          "rva": "0x59abb0",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4547,
+          "metadataDefinitionFileOffset": 4027024,
+          "metadataToken": "0x60011c4",
+          "nativePointerFileOffset": 67614760,
+          "nextModuleMethodRva": "0x59ac70"
+        },
+        {
+          "name": "EstimateBattleGoldGainVisualRemainingSeconds",
+          "rva": "0x59aa80",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4548,
+          "metadataDefinitionFileOffset": 4027060,
+          "metadataToken": "0x60011c5",
+          "nativePointerFileOffset": 67614768,
+          "nextModuleMethodRva": "0x59abb0"
+        },
+        {
+          "name": "ShouldAccumulateBattleGoldNow",
+          "rva": "0x59b480",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4553,
+          "metadataDefinitionFileOffset": 4027240,
+          "metadataToken": "0x60011ca",
+          "nativePointerFileOffset": 67614808,
+          "nextModuleMethodRva": "0x59b540"
+        },
+        {
+          "name": "OnWaveStartedResetBattleGold",
+          "rva": "0x59adf0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "_",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9955860
+            }
+          ],
+          "metadataMethodIndex": 4554,
+          "metadataDefinitionFileOffset": 4027276,
+          "metadataToken": "0x60011cb",
+          "nativePointerFileOffset": 67614816,
+          "nextModuleMethodRva": "0x59ae90"
+        },
+        {
+          "name": "ResetBattleGoldAccumState",
+          "rva": "0x59b1a0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "keepReuseUi",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9955872
+            }
+          ],
+          "metadataMethodIndex": 4555,
+          "metadataDefinitionFileOffset": 4027312,
+          "metadataToken": "0x60011cc",
+          "nativePointerFileOffset": 67614824,
+          "nextModuleMethodRva": "0x59b250"
+        },
+        {
+          "name": "TryDrainBattleGoldGainVisual",
+          "rva": "0x59bed0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4556,
+          "metadataDefinitionFileOffset": 4027348,
+          "metadataToken": "0x60011cd",
+          "nativePointerFileOffset": 67614832,
+          "nextModuleMethodRva": "0x59c080"
+        },
+        {
+          "name": "RefreshBattleGoldReuseRoutine",
+          "rva": "0x59af00",
+          "flags": 129,
+          "returnTypeIndex": 29281,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "displayTotal",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9955884
+            },
+            {
+              "name": "playSfx",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9955896
+            }
+          ],
+          "metadataMethodIndex": 4557,
+          "metadataDefinitionFileOffset": 4027384,
+          "metadataToken": "0x60011ce",
+          "nativePointerFileOffset": 67614840,
+          "nextModuleMethodRva": "0x59af90"
+        },
+        {
+          "name": "ReleaseBattleGoldReuseUi",
+          "rva": "0x59af90",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4558,
+          "metadataDefinitionFileOffset": 4027420,
+          "metadataToken": "0x60011cf",
+          "nativePointerFileOffset": 67614848,
+          "nextModuleMethodRva": "0x59b050"
+        }
+      ]
+    },
+    {
+      "name": "MonsterBase",
+      "metadataTypeIndex": 465,
+      "metadataDefinitionFileOffset": 13849580,
+      "methods": [
+        {
+          "name": "get_GoldDrop",
+          "rva": "0x5a02b0",
+          "flags": 2182,
+          "returnTypeIndex": 30160,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4599,
+          "metadataDefinitionFileOffset": 4028896,
+          "metadataToken": "0x60011f8",
+          "nativePointerFileOffset": 67615176,
+          "nextModuleMethodRva": "0x5a02c0"
+        }
+      ]
+    },
+    {
+      "name": "SimpleEnemy",
+      "metadataTypeIndex": 495,
+      "metadataDefinitionFileOffset": 13852220,
+      "methods": [
+        {
+          "name": "GetCoinDropPos",
+          "rva": "0x5790e0",
+          "flags": 129,
+          "returnTypeIndex": 39055,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 4798,
+          "metadataDefinitionFileOffset": 4036060,
+          "metadataToken": "0x60012bf",
+          "nativePointerFileOffset": 67616768,
+          "nextModuleMethodRva": "0x579380"
+        },
+        {
+          "name": "GrantGoldRewards",
+          "rva": "0x57c4c0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 5031,
+          "metadataDefinitionFileOffset": 4044448,
+          "metadataToken": "0x60013a8",
+          "nativePointerFileOffset": 67618632,
+          "nextModuleMethodRva": "0x57cb80"
+        },
+        {
+          "name": "ApplyGoldGainBuffToReward",
+          "rva": "0x56d8e0",
+          "flags": 129,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "baseGold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9959916
+            }
+          ],
+          "metadataMethodIndex": 5039,
+          "metadataDefinitionFileOffset": 4044736,
+          "metadataToken": "0x60013b0",
+          "nativePointerFileOffset": 67618696,
+          "nextModuleMethodRva": "0x56db90"
+        },
+        {
+          "name": "GetGoldRewardPreview",
+          "rva": "0x57a480",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 5044,
+          "metadataDefinitionFileOffset": 4044916,
+          "metadataToken": "0x60013b5",
+          "nativePointerFileOffset": 67618736,
+          "nextModuleMethodRva": "0x57a740"
+        }
+      ]
+    },
+    {
+      "name": "SummonTreasureDamageRuntime",
+      "metadataTypeIndex": 524,
+      "metadataDefinitionFileOffset": 13854772,
+      "methods": [
+        {
+          "name": "ComputeCriticalDamage",
+          "rva": "0x5d0b50",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "damage",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9965388
+            },
+            {
+              "name": "criticalMultiplier",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9965400
+            },
+            {
+              "name": "executeBonusPoints",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9965412
+            }
+          ],
+          "metadataMethodIndex": 5556,
+          "metadataDefinitionFileOffset": 4063348,
+          "metadataToken": "0x60015b5",
+          "nativePointerFileOffset": 67622832,
+          "nextModuleMethodRva": "0x5d0b90"
+        }
+      ]
+    },
+    {
+      "name": "TowerFeatureManager",
+      "metadataTypeIndex": 532,
+      "metadataDefinitionFileOffset": 13855476,
+      "methods": [
+        {
+          "name": "GetGoldMinePerMinute",
+          "rva": "0x5d9a00",
+          "flags": 134,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "towerId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9966468
+            },
+            {
+              "name": "floor",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9966480
+            }
+          ],
+          "metadataMethodIndex": 5658,
+          "metadataDefinitionFileOffset": 4067020,
+          "metadataToken": "0x600161b",
+          "nativePointerFileOffset": 67623648,
+          "nextModuleMethodRva": "0x5d9aa0"
+        },
+        {
+          "name": "GetGoldMinePerMinute",
+          "rva": "0x5d9970",
+          "flags": 134,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "row",
+              "typeIndex": 37440,
+              "metadataDefinitionFileOffset": 9966492
+            }
+          ],
+          "metadataMethodIndex": 5659,
+          "metadataDefinitionFileOffset": 4067056,
+          "metadataToken": "0x600161c",
+          "nativePointerFileOffset": 67623656,
+          "nextModuleMethodRva": "0x5d9a00"
+        }
+      ]
+    },
+    {
+      "name": "TowerFloorCell",
+      "metadataTypeIndex": 538,
+      "metadataDefinitionFileOffset": 13856004,
+      "methods": [
+        {
+          "name": "GoldNumber",
+          "rva": "0x5de4b0",
+          "flags": 145,
+          "returnTypeIndex": 36121,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "text",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9966720
+            }
+          ],
+          "metadataMethodIndex": 5674,
+          "metadataDefinitionFileOffset": 4067596,
+          "metadataToken": "0x600162b",
+          "nativePointerFileOffset": 67623776,
+          "nextModuleMethodRva": "0x5de500"
+        },
+        {
+          "name": "AlignGoldCoinWithRewardText",
+          "rva": "0x5daf90",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 5682,
+          "metadataDefinitionFileOffset": 4067884,
+          "metadataToken": "0x6001633",
+          "nativePointerFileOffset": 67623840,
+          "nextModuleMethodRva": "0x5db390"
+        }
+      ]
+    },
+    {
+      "name": "WeaponElementDamageBatch",
+      "metadataTypeIndex": 579,
+      "metadataDefinitionFileOffset": 13859612,
+      "methods": [
+        {
+          "name": "IsExpectedCommit",
+          "rva": "0x60ee30",
+          "flags": 147,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "target",
+              "typeIndex": 29201,
+              "metadataDefinitionFileOffset": 9971040
+            }
+          ],
+          "metadataMethodIndex": 6104,
+          "metadataDefinitionFileOffset": 4083076,
+          "metadataToken": "0x60017d9",
+          "nativePointerFileOffset": 67627216,
+          "nextModuleMethodRva": "0x60eef0"
+        },
+        {
+          "name": "NotifyCommit",
+          "rva": "0x60efb0",
+          "flags": 147,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "target",
+              "typeIndex": 29201,
+              "metadataDefinitionFileOffset": 9971136
+            }
+          ],
+          "metadataMethodIndex": 6112,
+          "metadataDefinitionFileOffset": 4083364,
+          "metadataToken": "0x60017e1",
+          "nativePointerFileOffset": 67627280,
+          "nextModuleMethodRva": "0x60f150"
+        },
+        {
+          "name": "Commit",
+          "rva": "0x60e650",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "hit",
+              "typeIndex": 20374,
+              "metadataDefinitionFileOffset": 9971196
+            }
+          ],
+          "metadataMethodIndex": 6117,
+          "metadataDefinitionFileOffset": 4083544,
+          "metadataToken": "0x60017e6",
+          "nativePointerFileOffset": 67627320,
+          "nextModuleMethodRva": "0x60e840"
+        }
+      ]
+    },
+    {
+      "name": "CowStageData",
+      "metadataTypeIndex": 596,
+      "metadataDefinitionFileOffset": 13861108,
+      "methods": [
+        {
+          "name": "CommitRewardRun",
+          "rva": "0x5fbe50",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 6182,
+          "metadataDefinitionFileOffset": 4085884,
+          "metadataToken": "0x6001827",
+          "nativePointerFileOffset": 67627840,
+          "nextModuleMethodRva": "0x5fbeb0"
+        }
+      ]
+    },
+    {
+      "name": "HandbookData",
+      "metadataTypeIndex": 603,
+      "metadataDefinitionFileOffset": 13861724,
+      "methods": [
+        {
+          "name": "MigrateToGoldResearch",
+          "rva": "0x5fef60",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "data",
+              "typeIndex": 34612,
+              "metadataDefinitionFileOffset": 9972060
+            }
+          ],
+          "metadataMethodIndex": 6201,
+          "metadataDefinitionFileOffset": 4086568,
+          "metadataToken": "0x600183a",
+          "nativePointerFileOffset": 67627992,
+          "nextModuleMethodRva": "0x5ff7e0"
+        }
+      ]
+    },
+    {
+      "name": "SaveManager",
+      "metadataTypeIndex": 629,
+      "metadataDefinitionFileOffset": 13864012,
+      "methods": [
+        {
+          "name": "SaveCritical",
+          "rva": "0x61b3c0",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 6374,
+          "metadataDefinitionFileOffset": 4092796,
+          "metadataToken": "0x60018e7",
+          "nativePointerFileOffset": 67629376,
+          "nextModuleMethodRva": "0x61b3e0"
+        },
+        {
+          "name": "TryCommitHeroProgression",
+          "rva": "0x61c010",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "change",
+              "typeIndex": 9416,
+              "metadataDefinitionFileOffset": 9973560
+            }
+          ],
+          "metadataMethodIndex": 6376,
+          "metadataDefinitionFileOffset": 4092868,
+          "metadataToken": "0x60018e9",
+          "nativePointerFileOffset": 67629392,
+          "nextModuleMethodRva": "0x61c0e0"
+        },
+        {
+          "name": "CommitHeroProgression",
+          "rva": "0x6145a0",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "change",
+              "typeIndex": 9416,
+              "metadataDefinitionFileOffset": 9973572
+            },
+            {
+              "name": "refundMigration",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9973584
+            }
+          ],
+          "metadataMethodIndex": 6377,
+          "metadataDefinitionFileOffset": 4092904,
+          "metadataToken": "0x60018ea",
+          "nativePointerFileOffset": 67629400,
+          "nextModuleMethodRva": "0x614b60"
+        }
+      ]
+    },
+    {
+      "name": "<>c__DisplayClass38_0",
+      "metadataTypeIndex": 640,
+      "metadataDefinitionFileOffset": 13864980,
+      "methods": [
+        {
+          "name": "<Commit>b__0",
+          "rva": "0x628ab0",
+          "flags": 131,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 6487,
+          "metadataDefinitionFileOffset": 4096864,
+          "metadataToken": "0x6001958",
+          "nativePointerFileOffset": 67630280,
+          "nextModuleMethodRva": "0x629370"
+        }
+      ]
+    },
+    {
+      "name": "SqliteGameSaveStore",
+      "metadataTypeIndex": 641,
+      "metadataDefinitionFileOffset": 13865068,
+      "methods": [
+        {
+          "name": "Commit",
+          "rva": "0x61ed20",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "batch",
+              "typeIndex": 46834,
+              "metadataDefinitionFileOffset": 9974136
+            }
+          ],
+          "metadataMethodIndex": 6454,
+          "metadataDefinitionFileOffset": 4095676,
+          "metadataToken": "0x6001937",
+          "nativePointerFileOffset": 67630016,
+          "nextModuleMethodRva": "0x61f430"
+        }
+      ]
+    },
+    {
+      "name": "UIEventHandeler",
+      "metadataTypeIndex": 664,
+      "metadataDefinitionFileOffset": 13867092,
+      "methods": [
+        {
+          "name": "add_GoldChangedEvent",
+          "rva": "0x68eae0",
+          "flags": 2198,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "value",
+              "typeIndex": 5589,
+              "metadataDefinitionFileOffset": 9976248
+            }
+          ],
+          "metadataMethodIndex": 6652,
+          "metadataDefinitionFileOffset": 4102804,
+          "metadataToken": "0x60019fd",
+          "nativePointerFileOffset": 67631600,
+          "nextModuleMethodRva": "0x68ebc0"
+        },
+        {
+          "name": "remove_GoldChangedEvent",
+          "rva": "0x690760",
+          "flags": 2198,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "value",
+              "typeIndex": 5589,
+              "metadataDefinitionFileOffset": 9976260
+            }
+          ],
+          "metadataMethodIndex": 6653,
+          "metadataDefinitionFileOffset": 4102840,
+          "metadataToken": "0x60019fe",
+          "nativePointerFileOffset": 67631608,
+          "nextModuleMethodRva": "0x690840"
+        },
+        {
+          "name": "CallGoldChangedEvent",
+          "rva": "0x68d500",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9976272
+            }
+          ],
+          "metadataMethodIndex": 6654,
+          "metadataDefinitionFileOffset": 4102876,
+          "metadataToken": "0x60019ff",
+          "nativePointerFileOffset": 67631616,
+          "nextModuleMethodRva": "0x68d560"
+        }
+      ]
+    },
+    {
+      "name": "AutoGainManager",
+      "metadataTypeIndex": 700,
+      "metadataDefinitionFileOffset": 13870260,
+      "methods": [
+        {
+          "name": "NotifyGoldUI",
+          "rva": "0x675330",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 6973,
+          "metadataDefinitionFileOffset": 4114360,
+          "metadataToken": "0x6001b3e",
+          "nativePointerFileOffset": 67634168,
+          "nextModuleMethodRva": "0x6754b0"
+        }
+      ]
+    },
+    {
+      "name": "CowStageManager",
+      "metadataTypeIndex": 709,
+      "metadataDefinitionFileOffset": 13871052,
+      "methods": [
+        {
+          "name": "TryStageCowCombatGold",
+          "rva": "0x6969d0",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "enemy",
+              "typeIndex": 35229,
+              "metadataDefinitionFileOffset": 9980388
+            },
+            {
+              "name": "rawGold",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9980400
+            }
+          ],
+          "metadataMethodIndex": 7082,
+          "metadataDefinitionFileOffset": 4118284,
+          "metadataToken": "0x6001bab",
+          "nativePointerFileOffset": 67635040,
+          "nextModuleMethodRva": "0x696b50"
+        }
+      ]
+    },
+    {
+      "name": "DamageNumberManager",
+      "metadataTypeIndex": 719,
+      "metadataDefinitionFileOffset": 13871932,
+      "methods": [
+        {
+          "name": "ShouldReuseGoldGainNow",
+          "rva": "0x6a2830",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7110,
+          "metadataDefinitionFileOffset": 4119292,
+          "metadataToken": "0x6001bc7",
+          "nativePointerFileOffset": 67635264,
+          "nextModuleMethodRva": "0x6a28f0"
+        },
+        {
+          "name": "EstimateGoldGainVisualRemainingSeconds",
+          "rva": "0x6a0230",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7111,
+          "metadataDefinitionFileOffset": 4119328,
+          "metadataToken": "0x6001bc8",
+          "nativePointerFileOffset": 67635272,
+          "nextModuleMethodRva": "0x6a03c0"
+        },
+        {
+          "name": "EstimateGoldGainFloatTailLifetimeSeconds",
+          "rva": "0x6a0180",
+          "flags": 129,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7112,
+          "metadataDefinitionFileOffset": 4119364,
+          "metadataToken": "0x6001bc9",
+          "nativePointerFileOffset": 67635280,
+          "nextModuleMethodRva": "0x6a0230"
+        },
+        {
+          "name": "OnWaveStartedForGoldFloat",
+          "rva": "0x6a1de0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "waveIndex",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9980724
+            }
+          ],
+          "metadataMethodIndex": 7115,
+          "metadataDefinitionFileOffset": 4119472,
+          "metadataToken": "0x6001bcc",
+          "nativePointerFileOffset": 67635304,
+          "nextModuleMethodRva": "0x6a1f60"
+        },
+        {
+          "name": "HasPendingGoldGainVisual",
+          "rva": "0x6a13c0",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7128,
+          "metadataDefinitionFileOffset": 4119940,
+          "metadataToken": "0x6001bd9",
+          "nativePointerFileOffset": 67635408,
+          "nextModuleMethodRva": "0x6a14a0"
+        },
+        {
+          "name": "ForceRecycleGoldGainReuseInstance",
+          "rva": "0x6a09d0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7129,
+          "metadataDefinitionFileOffset": 4119976,
+          "metadataToken": "0x6001bda",
+          "nativePointerFileOffset": 67635416,
+          "nextModuleMethodRva": "0x6a0da0"
+        },
+        {
+          "name": "ShowGoldGain",
+          "rva": "0x6a31a0",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "delta",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9981012
+            },
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 9981024
+            },
+            {
+              "name": "playCoinCollectSfx",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9981036
+            }
+          ],
+          "metadataMethodIndex": 7133,
+          "metadataDefinitionFileOffset": 4120120,
+          "metadataToken": "0x6001bde",
+          "nativePointerFileOffset": 67635448,
+          "nextModuleMethodRva": "0x6a3800"
+        },
+        {
+          "name": "SpawnOrReuseGoldGainFloat",
+          "rva": "0x6a4210",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "displayTotal",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9981048
+            },
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 9981060
+            },
+            {
+              "name": "playCoinCollectSfx",
+              "typeIndex": 23761,
+              "metadataDefinitionFileOffset": 9981072
+            }
+          ],
+          "metadataMethodIndex": 7134,
+          "metadataDefinitionFileOffset": 4120156,
+          "metadataToken": "0x6001bdf",
+          "nativePointerFileOffset": 67635456,
+          "nextModuleMethodRva": "0x6a4a90"
+        },
+        {
+          "name": "TryDrainGoldGainVisual",
+          "rva": "0x6a4ec0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 7135,
+          "metadataDefinitionFileOffset": 4120192,
+          "metadataToken": "0x6001be0",
+          "nativePointerFileOffset": 67635464,
+          "nextModuleMethodRva": "0x6a50a0"
+        }
+      ]
+    },
+    {
+      "name": "FomulaManager",
+      "metadataTypeIndex": 752,
+      "metadataDefinitionFileOffset": 13874836,
+      "methods": [
+        {
+          "name": "GetCastleUpgradeGoldCost",
+          "rva": "0x6ba270",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "castleLevel",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9986352
+            }
+          ],
+          "metadataMethodIndex": 7487,
+          "metadataDefinitionFileOffset": 4132864,
+          "metadataToken": "0x6001d40",
+          "nativePointerFileOffset": 67638280,
+          "nextModuleMethodRva": "0x6ba410"
+        },
+        {
+          "name": "GetGoldDrop",
+          "rva": "0x6ba690",
+          "flags": 134,
+          "returnTypeIndex": 30160,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "stageId",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9986628
+            },
+            {
+              "name": "baseGold",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9986640
+            },
+            {
+              "name": "increaseGold",
+              "typeIndex": 35271,
+              "metadataDefinitionFileOffset": 9986652
+            }
+          ],
+          "metadataMethodIndex": 7501,
+          "metadataDefinitionFileOffset": 4133368,
+          "metadataToken": "0x6001d4e",
+          "nativePointerFileOffset": 67638392,
+          "nextModuleMethodRva": "0x6ba830"
+        },
+        {
+          "name": "GetHumanMineGoldExtraAfter10",
+          "rva": "0x6ba8f0",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "humanGoldOrMineBase",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9986808
+            },
+            {
+              "name": "humanLevel",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9986820
+            }
+          ],
+          "metadataMethodIndex": 7508,
+          "metadataDefinitionFileOffset": 4133620,
+          "metadataToken": "0x6001d55",
+          "nativePointerFileOffset": 67638448,
+          "nextModuleMethodRva": "0x6ba960"
+        },
+        {
+          "name": "GetMonsterMineGoldExtraAfter10",
+          "rva": "0x6bb620",
+          "flags": 134,
+          "returnTypeIndex": 35251,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "monsterGoldOrMineBase",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 9986832
+            },
+            {
+              "name": "monsterLevel",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9986844
+            }
+          ],
+          "metadataMethodIndex": 7509,
+          "metadataDefinitionFileOffset": 4133656,
+          "metadataToken": "0x6001d56",
+          "nativePointerFileOffset": 67638456,
+          "nextModuleMethodRva": "0x6bb690"
+        }
+      ]
+    },
+    {
+      "name": "HandbookManager",
+      "metadataTypeIndex": 767,
+      "metadataDefinitionFileOffset": 13876156,
+      "methods": [
+        {
+          "name": "CalculateGoldResearchCost",
+          "rva": "0x6c5290",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "attr",
+              "typeIndex": 28628,
+              "metadataDefinitionFileOffset": 9988776
+            },
+            {
+              "name": "level",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9988788
+            }
+          ],
+          "metadataMethodIndex": 7636,
+          "metadataDefinitionFileOffset": 4138228,
+          "metadataToken": "0x6001dd5",
+          "nativePointerFileOffset": 67639472,
+          "nextModuleMethodRva": "0x6c53e0"
+        }
+      ]
+    },
+    {
+      "name": "OfflineIncomeManager",
+      "metadataTypeIndex": 816,
+      "metadataDefinitionFileOffset": 13880468,
+      "methods": [
+        {
+          "name": "GetTowerGoldPerMinute",
+          "rva": "0x6ef300",
+          "flags": 145,
+          "returnTypeIndex": 30160,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 8058,
+          "metadataDefinitionFileOffset": 4153420,
+          "metadataToken": "0x6001f7b",
+          "nativePointerFileOffset": 67642848,
+          "nextModuleMethodRva": "0x6ef3a0"
+        },
+        {
+          "name": "ApplyGoldInboundPassive",
+          "rva": "0x6eea70",
+          "flags": 145,
+          "returnTypeIndex": 30200,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9993552
+            },
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 9993564
+            },
+            {
+              "name": "source",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9993576
+            }
+          ],
+          "metadataMethodIndex": 8060,
+          "metadataDefinitionFileOffset": 4153492,
+          "metadataToken": "0x6001f7d",
+          "nativePointerFileOffset": 67642864,
+          "nextModuleMethodRva": "0x6eeac0"
+        }
+      ]
+    },
+    {
+      "name": "OfflineIncomeResult",
+      "metadataTypeIndex": 817,
+      "metadataDefinitionFileOffset": 13880556,
+      "methods": [
+        {
+          "name": "get_Gold",
+          "rva": "0x4e4420",
+          "flags": 2182,
+          "returnTypeIndex": 30200,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 8070,
+          "metadataDefinitionFileOffset": 4153852,
+          "metadataToken": "0x6001f87",
+          "nativePointerFileOffset": 67642944,
+          "nextModuleMethodRva": "0x4e4430"
+        }
+      ]
+    },
+    {
+      "name": "TowerAutoGoldRunner",
+      "metadataTypeIndex": 847,
+      "metadataDefinitionFileOffset": 13883196,
+      "methods": [
+        {
+          "name": "GetCurrentGoldMinePerMinute",
+          "rva": "0x719e00",
+          "flags": 134,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "refreshFirst",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9997428
+            }
+          ],
+          "metadataMethodIndex": 8340,
+          "metadataDefinitionFileOffset": 4163572,
+          "metadataToken": "0x6002095",
+          "nativePointerFileOffset": 67645104,
+          "nextModuleMethodRva": "0x719e30"
+        },
+        {
+          "name": "GetProjectedGoldMinePerMinuteAfterClear",
+          "rva": "0x719f30",
+          "flags": 134,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "towerId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9997440
+            },
+            {
+              "name": "floor",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9997452
+            }
+          ],
+          "metadataMethodIndex": 8341,
+          "metadataDefinitionFileOffset": 4163608,
+          "metadataToken": "0x6002096",
+          "nativePointerFileOffset": 67645112,
+          "nextModuleMethodRva": "0x71a130"
+        }
+      ]
+    },
+    {
+      "name": "ShortTermTaskRewardGranter",
+      "metadataTypeIndex": 891,
+      "metadataDefinitionFileOffset": 13887068,
+      "methods": [
+        {
+          "name": "FormatGold",
+          "rva": "0x739930",
+          "flags": 145,
+          "returnTypeIndex": 36121,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "count",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10002000
+            }
+          ],
+          "metadataMethodIndex": 8812,
+          "metadataDefinitionFileOffset": 4180564,
+          "metadataToken": "0x600226d",
+          "nativePointerFileOffset": 67648880,
+          "nextModuleMethodRva": "0x739a70"
+        }
+      ]
+    },
+    {
+      "name": "BackpackManager",
+      "metadataTypeIndex": 895,
+      "metadataDefinitionFileOffset": 13887420,
+      "methods": [
+        {
+          "name": "AddGold",
+          "rva": "0x728790",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10002792
+            }
+          ],
+          "metadataMethodIndex": 8855,
+          "metadataDefinitionFileOffset": 4182112,
+          "metadataToken": "0x6002298",
+          "nativePointerFileOffset": 67649224,
+          "nextModuleMethodRva": "0x728880"
+        },
+        {
+          "name": "AddPreparedGold",
+          "rva": "0x7295e0",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10002804
+            }
+          ],
+          "metadataMethodIndex": 8856,
+          "metadataDefinitionFileOffset": 4182148,
+          "metadataToken": "0x6002299",
+          "nativePointerFileOffset": 67649232,
+          "nextModuleMethodRva": "0x729670"
+        },
+        {
+          "name": "PrepareSaleGoldBatch",
+          "rva": "0x72af80",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "rewards",
+              "typeIndex": 12765,
+              "metadataDefinitionFileOffset": 10002924
+            }
+          ],
+          "metadataMethodIndex": 8861,
+          "metadataDefinitionFileOffset": 4182328,
+          "metadataToken": "0x600229e",
+          "nativePointerFileOffset": 67649272,
+          "nextModuleMethodRva": "0x72b210"
+        },
+        {
+          "name": "AddPreparedSaleGoldBatch",
+          "rva": "0x729670",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10002936
+            }
+          ],
+          "metadataMethodIndex": 8862,
+          "metadataDefinitionFileOffset": 4182364,
+          "metadataToken": "0x600229f",
+          "nativePointerFileOffset": 67649280,
+          "nextModuleMethodRva": "0x7296e0"
+        }
+      ]
+    },
+    {
+      "name": "ForgeResourceCostLabel",
+      "metadataTypeIndex": 923,
+      "metadataDefinitionFileOffset": 13889884,
+      "methods": [
+        {
+          "name": "OnGoldChanged",
+          "rva": "0x74fc50",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "owned",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10004928
+            }
+          ],
+          "metadataMethodIndex": 9100,
+          "metadataDefinitionFileOffset": 4190932,
+          "metadataToken": "0x600238d",
+          "nativePointerFileOffset": 67651184,
+          "nextModuleMethodRva": "0x74fcf0"
+        }
+      ]
+    },
+    {
+      "name": "CastleGainVisualUtil",
+      "metadataTypeIndex": 993,
+      "metadataDefinitionFileOffset": 13896044,
+      "methods": [
+        {
+          "name": "ShouldDeferPanelGoldGainFloat",
+          "rva": "0x7c1710",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9700,
+          "metadataDefinitionFileOffset": 4212532,
+          "metadataToken": "0x60025e5",
+          "nativePointerFileOffset": 67655984,
+          "nextModuleMethodRva": "0x7c17d0"
+        },
+        {
+          "name": "ShowGoldGainFromCoinDrop",
+          "rva": "0x7c19a0",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "goldDelta",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10010364
+            },
+            {
+              "name": "floatWorldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10010376
+            }
+          ],
+          "metadataMethodIndex": 9701,
+          "metadataDefinitionFileOffset": 4212568,
+          "metadataToken": "0x60025e6",
+          "nativePointerFileOffset": 67655992,
+          "nextModuleMethodRva": "0x7c1ad0"
+        }
+      ]
+    },
+    {
+      "name": "CoinAttractManager",
+      "metadataTypeIndex": 997,
+      "metadataDefinitionFileOffset": 13896396,
+      "methods": [
+        {
+          "name": "NotifyGoldGainVisualPoppedSfx",
+          "rva": "0x7c38b0",
+          "flags": 147,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10010544
+            }
+          ],
+          "metadataMethodIndex": 9707,
+          "metadataDefinitionFileOffset": 4212784,
+          "metadataToken": "0x60025ec",
+          "nativePointerFileOffset": 67656040,
+          "nextModuleMethodRva": "0x7c3aa0"
+        },
+        {
+          "name": "NotifyCoinAbsorbStarted",
+          "rva": "0x7c3630",
+          "flags": 147,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "coin",
+              "typeIndex": 24518,
+              "metadataDefinitionFileOffset": 10010556
+            }
+          ],
+          "metadataMethodIndex": 9708,
+          "metadataDefinitionFileOffset": 4212820,
+          "metadataToken": "0x60025ed",
+          "nativePointerFileOffset": 67656048,
+          "nextModuleMethodRva": "0x7c38b0"
+        },
+        {
+          "name": "BeginAbsorbAllCoinSfxBurst",
+          "rva": "0x4458b0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9709,
+          "metadataDefinitionFileOffset": 4212856,
+          "metadataToken": "0x60025ee",
+          "nativePointerFileOffset": 67656056,
+          "nextModuleMethodRva": "0x448600"
+        },
+        {
+          "name": "MaybeExtendAbsorbAllBurstFromGoldVisual",
+          "rva": "0x7c33d0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10010568
+            }
+          ],
+          "metadataMethodIndex": 9710,
+          "metadataDefinitionFileOffset": 4212892,
+          "metadataToken": "0x60025ef",
+          "nativePointerFileOffset": 67656064,
+          "nextModuleMethodRva": "0x7c3630"
+        },
+        {
+          "name": "CoAbsorbAllCoinSfxBurst",
+          "rva": "0x7c2730",
+          "flags": 129,
+          "returnTypeIndex": 29281,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9711,
+          "metadataDefinitionFileOffset": 4212928,
+          "metadataToken": "0x60025f0",
+          "nativePointerFileOffset": 67656072,
+          "nextModuleMethodRva": "0x7c27a0"
+        },
+        {
+          "name": "TryPlayCoinCollectSfx",
+          "rva": "0x7c4d60",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10010580
+            }
+          ],
+          "metadataMethodIndex": 9712,
+          "metadataDefinitionFileOffset": 4212964,
+          "metadataToken": "0x60025f1",
+          "nativePointerFileOffset": 67656080,
+          "nextModuleMethodRva": "0x7c4e90"
+        },
+        {
+          "name": "TryPlayCoinCollectSfxAttached",
+          "rva": "0x7c4bd0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "coinTransform",
+              "typeIndex": 37487,
+              "metadataDefinitionFileOffset": 10010592
+            }
+          ],
+          "metadataMethodIndex": 9713,
+          "metadataDefinitionFileOffset": 4213000,
+          "metadataToken": "0x60025f2",
+          "nativePointerFileOffset": 67656088,
+          "nextModuleMethodRva": "0x7c4d60"
+        },
+        {
+          "name": "PlayCoinCollectSfxNow",
+          "rva": "0x7c3b80",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "worldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10010604
+            }
+          ],
+          "metadataMethodIndex": 9714,
+          "metadataDefinitionFileOffset": 4213036,
+          "metadataToken": "0x60025f3",
+          "nativePointerFileOffset": 67656096,
+          "nextModuleMethodRva": "0x7c3cd0"
+        },
+        {
+          "name": "CanSpawnCoinDrop",
+          "rva": "0x7c2620",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "extra",
+              "typeIndex": 30185,
+              "metadataDefinitionFileOffset": 10010628
+            },
+            {
+              "name": "pruneInvalid",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 10010640
+            }
+          ],
+          "metadataMethodIndex": 9716,
+          "metadataDefinitionFileOffset": 4213108,
+          "metadataToken": "0x60025f5",
+          "nativePointerFileOffset": 67656112,
+          "nextModuleMethodRva": "0x7c2730"
+        },
+        {
+          "name": "GetActiveCoinCount",
+          "rva": "0x7c2c80",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "pruneInvalid",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 10010652
+            }
+          ],
+          "metadataMethodIndex": 9718,
+          "metadataDefinitionFileOffset": 4213180,
+          "metadataToken": "0x60025f7",
+          "nativePointerFileOffset": 67656128,
+          "nextModuleMethodRva": "0x7c2e50"
+        },
+        {
+          "name": "TickBouncingCoins",
+          "rva": "0x7c4060",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9727,
+          "metadataDefinitionFileOffset": 4213504,
+          "metadataToken": "0x6002600",
+          "nativePointerFileOffset": 67656200,
+          "nextModuleMethodRva": "0x7c4480"
+        },
+        {
+          "name": "TickFlyingCoins",
+          "rva": "0x7c4480",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9728,
+          "metadataDefinitionFileOffset": 4213540,
+          "metadataToken": "0x6002601",
+          "nativePointerFileOffset": 67656208,
+          "nextModuleMethodRva": "0x7c4850"
+        },
+        {
+          "name": "GetCastleGoldPoint",
+          "rva": "0x7c2fb0",
+          "flags": 145,
+          "returnTypeIndex": 37487,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9736,
+          "metadataDefinitionFileOffset": 4213828,
+          "metadataToken": "0x6002609",
+          "nativePointerFileOffset": 67656272,
+          "nextModuleMethodRva": "0x7c30c0"
+        },
+        {
+          "name": "TryGetCastleGoldFloatWorldPos",
+          "rva": "0x7c4b00",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "worldPos",
+              "typeIndex": 20275,
+              "metadataDefinitionFileOffset": 10010820
+            }
+          ],
+          "metadataMethodIndex": 9738,
+          "metadataDefinitionFileOffset": 4213900,
+          "metadataToken": "0x600260b",
+          "nativePointerFileOffset": 67656288,
+          "nextModuleMethodRva": "0x7c4bd0"
+        }
+      ]
+    },
+    {
+      "name": "CoinDropAmountDigits",
+      "metadataTypeIndex": 1004,
+      "metadataDefinitionFileOffset": 13897012,
+      "methods": [
+        {
+          "name": "IsGoldItem",
+          "rva": "0x7c6530",
+          "flags": 145,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10011564
+            }
+          ],
+          "metadataMethodIndex": 9829,
+          "metadataDefinitionFileOffset": 4217176,
+          "metadataToken": "0x6002666",
+          "nativePointerFileOffset": 67657016,
+          "nextModuleMethodRva": "0x7c6590"
+        }
+      ]
+    },
+    {
+      "name": "CoinGrantUtil",
+      "metadataTypeIndex": 1005,
+      "metadataDefinitionFileOffset": 13897100,
+      "methods": [
+        {
+          "name": "get_PendingCoinGoldDebug",
+          "rva": "0x7ca200",
+          "flags": 2198,
+          "returnTypeIndex": 30200,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9831,
+          "metadataDefinitionFileOffset": 4217248,
+          "metadataToken": "0x6002668",
+          "nativePointerFileOffset": 67657032,
+          "nextModuleMethodRva": "0x7ca240"
+        },
+        {
+          "name": "AddGoldFromCoinDrop",
+          "rva": "0x7c9bd0",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10011576
+            },
+            {
+              "name": "floatWorldPos",
+              "typeIndex": 39055,
+              "metadataDefinitionFileOffset": 10011588
+            }
+          ],
+          "metadataMethodIndex": 9832,
+          "metadataDefinitionFileOffset": 4217284,
+          "metadataToken": "0x6002669",
+          "nativePointerFileOffset": 67657040,
+          "nextModuleMethodRva": "0x7c9d60"
+        },
+        {
+          "name": "TryFlushPendingCoinGoldIfReady",
+          "rva": "0x7ca150",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9833,
+          "metadataDefinitionFileOffset": 4217320,
+          "metadataToken": "0x600266a",
+          "nativePointerFileOffset": 67657048,
+          "nextModuleMethodRva": "0x7ca200"
+        },
+        {
+          "name": "ForceFlushPendingCoinGold",
+          "rva": "0x7ca080",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9834,
+          "metadataDefinitionFileOffset": 4217356,
+          "metadataToken": "0x600266b",
+          "nativePointerFileOffset": 67657056,
+          "nextModuleMethodRva": "0x7ca0d0"
+        },
+        {
+          "name": "FlushPendingCoinGoldInternal",
+          "rva": "0x7c9e00",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9835,
+          "metadataDefinitionFileOffset": 4217392,
+          "metadataToken": "0x600266c",
+          "nativePointerFileOffset": 67657064,
+          "nextModuleMethodRva": "0x7ca080"
+        },
+        {
+          "name": "SuppressNextPanelGoldFloat",
+          "rva": "0x7ca110",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9836,
+          "metadataDefinitionFileOffset": 4217428,
+          "metadataToken": "0x600266d",
+          "nativePointerFileOffset": 67657072,
+          "nextModuleMethodRva": "0x7ca150"
+        },
+        {
+          "name": "ConsumeSuppressPanelGoldFloat",
+          "rva": "0x7c9db0",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 9837,
+          "metadataDefinitionFileOffset": 4217464,
+          "metadataToken": "0x600266e",
+          "nativePointerFileOffset": 67657080,
+          "nextModuleMethodRva": "0x7c9e00"
+        }
+      ]
+    },
+    {
+      "name": "<>c__DisplayClass121_0",
+      "metadataTypeIndex": 1027,
+      "metadataDefinitionFileOffset": 13899036,
+      "methods": [
+        {
+          "name": "<LoadPortrait>g__Commit|3",
+          "rva": "0x7f3be0",
+          "flags": 131,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "sprite",
+              "typeIndex": 35674,
+              "metadataDefinitionFileOffset": 10015188
+            },
+            {
+              "name": "handle",
+              "typeIndex": 23068,
+              "metadataDefinitionFileOffset": 10015200
+            }
+          ],
+          "metadataMethodIndex": 10186,
+          "metadataDefinitionFileOffset": 4230028,
+          "metadataToken": "0x60027cb",
+          "nativePointerFileOffset": 67659872,
+          "nextModuleMethodRva": "0x7f3e50"
+        }
+      ]
+    },
+    {
+      "name": "<>c__DisplayClass20_0",
+      "metadataTypeIndex": 1032,
+      "metadataDefinitionFileOffset": 13899476,
+      "methods": [
+        {
+          "name": "<LoadGoldIcon>b__0",
+          "rva": "0x7f5070",
+          "flags": 131,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "op",
+              "typeIndex": 6232,
+              "metadataDefinitionFileOffset": 10015668
+            }
+          ],
+          "metadataMethodIndex": 10210,
+          "metadataDefinitionFileOffset": 4230892,
+          "metadataToken": "0x60027e3",
+          "nativePointerFileOffset": 67660064,
+          "nextModuleMethodRva": "0x7f5150"
+        }
+      ]
+    },
+    {
+      "name": "HandbookWeakAttrItemUI",
+      "metadataTypeIndex": 1034,
+      "metadataDefinitionFileOffset": 13899652,
+      "methods": [
+        {
+          "name": "LoadGoldIcon",
+          "rva": "0x7de350",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 10201,
+          "metadataDefinitionFileOffset": 4230568,
+          "metadataToken": "0x60027da",
+          "nativePointerFileOffset": 67659992,
+          "nextModuleMethodRva": "0x7de680"
+        }
+      ]
+    },
+    {
+      "name": "ShopManager",
+      "metadataTypeIndex": 1049,
+      "metadataDefinitionFileOffset": 13900972,
+      "methods": [
+        {
+          "name": "CapGoldExchangeReturn",
+          "rva": "0x7e2310",
+          "flags": 129,
+          "returnTypeIndex": 30200,
+          "parameterCount": 3,
+          "parameters": [
+            {
+              "name": "goldRow",
+              "typeIndex": 35157,
+              "metadataDefinitionFileOffset": 10016220
+            },
+            {
+              "name": "goldAfterBonuses",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10016232
+            },
+            {
+              "name": "data",
+              "typeIndex": 35160,
+              "metadataDefinitionFileOffset": 10016244
+            }
+          ],
+          "metadataMethodIndex": 10281,
+          "metadataDefinitionFileOffset": 4233448,
+          "metadataToken": "0x600282a",
+          "nativePointerFileOffset": 67660632,
+          "nextModuleMethodRva": "0x7e2630"
+        },
+        {
+          "name": "CalculateCappedGoldExchange",
+          "rva": "0x7e1d90",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 4,
+          "parameters": [
+            {
+              "name": "goldAfterBonuses",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10016256
+            },
+            {
+              "name": "spentDiamonds",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10016268
+            },
+            {
+              "name": "reverseGoldPrice",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10016280
+            },
+            {
+              "name": "reverseDiamondCount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10016292
+            }
+          ],
+          "metadataMethodIndex": 10282,
+          "metadataDefinitionFileOffset": 4233484,
+          "metadataToken": "0x600282b",
+          "nativePointerFileOffset": 67660640,
+          "nextModuleMethodRva": "0x7e2040"
+        }
+      ]
+    },
+    {
+      "name": "TreasurePresetTabBinder",
+      "metadataTypeIndex": 1108,
+      "metadataDefinitionFileOffset": 13906164,
+      "methods": [
+        {
+          "name": "CommitRename",
+          "rva": "0x81f3b0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 10823,
+          "metadataDefinitionFileOffset": 4252960,
+          "metadataToken": "0x6002a48",
+          "nativePointerFileOffset": 67664968,
+          "nextModuleMethodRva": "0x81f5c0"
+        }
+      ]
+    },
+    {
+      "name": "SpritePathTowerGoldCartWalker",
+      "metadataTypeIndex": 1126,
+      "metadataDefinitionFileOffset": 13907748,
+      "methods": [
+        {
+          "name": "ResolveGoldItemId",
+          "rva": "0x831540",
+          "flags": 129,
+          "returnTypeIndex": 36121,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 10951,
+          "metadataDefinitionFileOffset": 4257568,
+          "metadataToken": "0x6002ac8",
+          "nativePointerFileOffset": 67665992,
+          "nextModuleMethodRva": "0x831680"
+        }
+      ]
+    },
+    {
+      "name": "WorldTreeStatBonusManager",
+      "metadataTypeIndex": 1136,
+      "metadataDefinitionFileOffset": 13908628,
+      "methods": [
+        {
+          "name": "ApplyGoldIncomeBonus",
+          "rva": "0x839e40",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10023312
+            }
+          ],
+          "metadataMethodIndex": 11029,
+          "metadataDefinitionFileOffset": 4260376,
+          "metadataToken": "0x6002b16",
+          "nativePointerFileOffset": 67666616,
+          "nextModuleMethodRva": "0x83a150"
+        },
+        {
+          "name": "ApplyGoldIncomeBonus",
+          "rva": "0x839e20",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10023324
+            }
+          ],
+          "metadataMethodIndex": 11030,
+          "metadataDefinitionFileOffset": 4260412,
+          "metadataToken": "0x6002b17",
+          "nativePointerFileOffset": 67666624,
+          "nextModuleMethodRva": "0x839e40"
+        }
+      ]
+    },
+    {
+      "name": "GoldCoinBandGoldRuntime",
+      "metadataTypeIndex": 1396,
+      "metadataDefinitionFileOffset": 13931508,
+      "methods": [
+        {
+          "name": "get_PassiveKillGoldPercentPoints",
+          "rva": "0x8de350",
+          "flags": 2198,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 12862,
+          "metadataDefinitionFileOffset": 4326364,
+          "metadataToken": "0x600323f",
+          "nativePointerFileOffset": 67681280,
+          "nextModuleMethodRva": "0x8de3a0"
+        },
+        {
+          "name": "SetPassiveKillGoldPercentPoints",
+          "rva": "0x8de080",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "percentPoints",
+              "typeIndex": 35251,
+              "metadataDefinitionFileOffset": 10049976
+            }
+          ],
+          "metadataMethodIndex": 12863,
+          "metadataDefinitionFileOffset": 4326400,
+          "metadataToken": "0x6003240",
+          "nativePointerFileOffset": 67681288,
+          "nextModuleMethodRva": "0x8de110"
+        },
+        {
+          "name": "ClearPassiveKillGoldPercentPoints",
+          "rva": "0x8dd6a0",
+          "flags": 150,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 12864,
+          "metadataDefinitionFileOffset": 4326436,
+          "metadataToken": "0x6003241",
+          "nativePointerFileOffset": 67681296,
+          "nextModuleMethodRva": "0x8dd700"
+        },
+        {
+          "name": "ApplyKillGoldModifiers",
+          "rva": "0x8dd120",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10050084
+            },
+            {
+              "name": "enemyTr",
+              "typeIndex": 37487,
+              "metadataDefinitionFileOffset": 10050096
+            }
+          ],
+          "metadataMethodIndex": 12871,
+          "metadataDefinitionFileOffset": 4326688,
+          "metadataToken": "0x6003248",
+          "nativePointerFileOffset": 67681352,
+          "nextModuleMethodRva": "0x8dd5a0"
+        }
+      ]
+    },
+    {
+      "name": "SkillGroup_100802",
+      "metadataTypeIndex": 1401,
+      "metadataDefinitionFileOffset": 13931948,
+      "methods": [
+        {
+          "name": "ResolveKillGoldPercentPoints",
+          "rva": "0x8dfe50",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "cfg",
+              "typeIndex": 35358,
+              "metadataDefinitionFileOffset": 10050504
+            }
+          ],
+          "metadataMethodIndex": 12910,
+          "metadataDefinitionFileOffset": 4328092,
+          "metadataToken": "0x600326f",
+          "nativePointerFileOffset": 67681664,
+          "nextModuleMethodRva": "0x8dff50"
+        }
+      ]
+    },
+    {
+      "name": "SupportTowerPassive4006_Toad",
+      "metadataTypeIndex": 1429,
+      "metadataDefinitionFileOffset": 13934412,
+      "methods": [
+        {
+          "name": "GetGoldYieldPercentPoints",
+          "rva": "0x9095d0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 13111,
+          "metadataDefinitionFileOffset": 4335328,
+          "metadataToken": "0x6003338",
+          "nativePointerFileOffset": 67683272,
+          "nextModuleMethodRva": "0x909630"
+        },
+        {
+          "name": "IsGoldItemId",
+          "rva": "0x909630",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10053720
+            }
+          ],
+          "metadataMethodIndex": 13112,
+          "metadataDefinitionFileOffset": 4335364,
+          "metadataToken": "0x6003339",
+          "nativePointerFileOffset": 67683280,
+          "nextModuleMethodRva": "0x9096a0"
+        },
+        {
+          "name": "ApplyInboundGold",
+          "rva": "0x909390",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "baseAmount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10053732
+            },
+            {
+              "name": "source",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10053744
+            }
+          ],
+          "metadataMethodIndex": 13113,
+          "metadataDefinitionFileOffset": 4335400,
+          "metadataToken": "0x600333a",
+          "nativePointerFileOffset": 67683288,
+          "nextModuleMethodRva": "0x909480"
+        },
+        {
+          "name": "ApplyInboundGold",
+          "rva": "0x909480",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "baseAmount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10053756
+            },
+            {
+              "name": "source",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10053768
+            }
+          ],
+          "metadataMethodIndex": 13114,
+          "metadataDefinitionFileOffset": 4335436,
+          "metadataToken": "0x600333b",
+          "nativePointerFileOffset": 67683296,
+          "nextModuleMethodRva": "0x9095d0"
+        },
+        {
+          "name": "ApplyGoldYield",
+          "rva": "0x909110",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "baseAmount",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10053780
+            }
+          ],
+          "metadataMethodIndex": 13115,
+          "metadataDefinitionFileOffset": 4335472,
+          "metadataToken": "0x600333c",
+          "nativePointerFileOffset": 67683304,
+          "nextModuleMethodRva": "0x909220"
+        },
+        {
+          "name": "ApplyGoldYield",
+          "rva": "0x909220",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "baseAmount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10053792
+            }
+          ],
+          "metadataMethodIndex": 13116,
+          "metadataDefinitionFileOffset": 4335508,
+          "metadataToken": "0x600333d",
+          "nativePointerFileOffset": 67683312,
+          "nextModuleMethodRva": "0x909390"
+        }
+      ]
+    },
+    {
+      "name": "SupportTowerStarPassiveRuntime",
+      "metadataTypeIndex": 1444,
+      "metadataDefinitionFileOffset": 13935732,
+      "methods": [
+        {
+          "name": "TryDuplicateKillGold",
+          "rva": "0x911a10",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "amount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10054476
+            }
+          ],
+          "metadataMethodIndex": 13172,
+          "metadataDefinitionFileOffset": 4337524,
+          "metadataToken": "0x6003375",
+          "nativePointerFileOffset": 67683760,
+          "nextModuleMethodRva": "0x911a70"
+        }
+      ]
+    },
+    {
+      "name": "PassiveSkillDispatcher",
+      "metadataTypeIndex": 1460,
+      "metadataDefinitionFileOffset": 13937140,
+      "methods": [
+        {
+          "name": "IsPoisonResonanceCriticalWindowActive",
+          "rva": "0x8fe490",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 13328,
+          "metadataDefinitionFileOffset": 4343140,
+          "metadataToken": "0x6003411",
+          "nativePointerFileOffset": 67685008,
+          "nextModuleMethodRva": "0x8fe4d0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillPoisonCrystalCore30000066",
+      "metadataTypeIndex": 1628,
+      "metadataDefinitionFileOffset": 13951924,
+      "methods": [
+        {
+          "name": "IsCriticalWindowActive",
+          "rva": "0x94ee90",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14158,
+          "metadataDefinitionFileOffset": 4373020,
+          "metadataToken": "0x600374f",
+          "nativePointerFileOffset": 67691648,
+          "nextModuleMethodRva": "0x94f040"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillGoldRush30000050",
+      "metadataTypeIndex": 1642,
+      "metadataDefinitionFileOffset": 13953156,
+      "methods": [
+        {
+          "name": "GetAllGoldPercentPoints",
+          "rva": "0x97eeb0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14208,
+          "metadataDefinitionFileOffset": 4374820,
+          "metadataToken": "0x6003781",
+          "nativePointerFileOffset": 67692048,
+          "nextModuleMethodRva": "0x97eed0"
+        },
+        {
+          "name": "GetMineralGoldExtraPercentPoints",
+          "rva": "0x97eed0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14209,
+          "metadataDefinitionFileOffset": 4374856,
+          "metadataToken": "0x6003782",
+          "nativePointerFileOffset": 67692056,
+          "nextModuleMethodRva": "0x97ef90"
+        },
+        {
+          "name": "GetAllGoldMul",
+          "rva": "0x97ee10",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14210,
+          "metadataDefinitionFileOffset": 4374892,
+          "metadataToken": "0x6003783",
+          "nativePointerFileOffset": 67692064,
+          "nextModuleMethodRva": "0x97eeb0"
+        },
+        {
+          "name": "GetMineralGoldMul",
+          "rva": "0x97ef90",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14211,
+          "metadataDefinitionFileOffset": 4374928,
+          "metadataToken": "0x6003784",
+          "nativePointerFileOffset": 67692072,
+          "nextModuleMethodRva": "0x97f0d0"
+        },
+        {
+          "name": "ApplyMineralGoldInt",
+          "rva": "0x97ec40",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "delta",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10066260
+            }
+          ],
+          "metadataMethodIndex": 14212,
+          "metadataDefinitionFileOffset": 4374964,
+          "metadataToken": "0x6003785",
+          "nativePointerFileOffset": 67692080,
+          "nextModuleMethodRva": "0x97ee10"
+        },
+        {
+          "name": "ApplyAllGoldInt",
+          "rva": "0x97eb20",
+          "flags": 150,
+          "returnTypeIndex": 30160,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "delta",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10066272
+            }
+          ],
+          "metadataMethodIndex": 14213,
+          "metadataDefinitionFileOffset": 4375000,
+          "metadataToken": "0x6003786",
+          "nativePointerFileOffset": 67692088,
+          "nextModuleMethodRva": "0x97ebb0"
+        },
+        {
+          "name": "ApplyAllGoldLong",
+          "rva": "0x97ebb0",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "delta",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10066284
+            }
+          ],
+          "metadataMethodIndex": 14214,
+          "metadataDefinitionFileOffset": 4375036,
+          "metadataToken": "0x6003787",
+          "nativePointerFileOffset": 67692096,
+          "nextModuleMethodRva": "0x97ec40"
+        },
+        {
+          "name": "IsGoldItemId",
+          "rva": "0x97f130",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10066296
+            }
+          ],
+          "metadataMethodIndex": 14215,
+          "metadataDefinitionFileOffset": 4375072,
+          "metadataToken": "0x6003788",
+          "nativePointerFileOffset": 67692104,
+          "nextModuleMethodRva": "0x97f2a0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillDogHeadGold30000055",
+      "metadataTypeIndex": 1660,
+      "metadataDefinitionFileOffset": 13954740,
+      "methods": [
+        {
+          "name": "GetBattleGoldBonusPercentPoints",
+          "rva": "0x97c2f0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14323,
+          "metadataDefinitionFileOffset": 4378960,
+          "metadataToken": "0x60037f4",
+          "nativePointerFileOffset": 67692968,
+          "nextModuleMethodRva": "0x97c310"
+        },
+        {
+          "name": "ApplyBattleGoldBonusMul",
+          "rva": "0x97c1f0",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10066836
+            }
+          ],
+          "metadataMethodIndex": 14324,
+          "metadataDefinitionFileOffset": 4378996,
+          "metadataToken": "0x60037f5",
+          "nativePointerFileOffset": 67692976,
+          "nextModuleMethodRva": "0x97c2f0"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillGreedyGift30000002",
+      "metadataTypeIndex": 1669,
+      "metadataDefinitionFileOffset": 13955532,
+      "methods": [
+        {
+          "name": "GetGoldPackRatioFromMonsterGoldPermille",
+          "rva": "0x97f2a0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14361,
+          "metadataDefinitionFileOffset": 4380328,
+          "metadataToken": "0x600381a",
+          "nativePointerFileOffset": 67693272,
+          "nextModuleMethodRva": "0x97f390"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillPiercingThunderChain40000033",
+      "metadataTypeIndex": 1670,
+      "metadataDefinitionFileOffset": 13955620,
+      "methods": [
+        {
+          "name": "RegisterSummonCritical",
+          "rva": "0x980f80",
+          "flags": 150,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "summon",
+              "typeIndex": 24805,
+              "metadataDefinitionFileOffset": 10067112
+            },
+            {
+              "name": "threshold",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10067124
+            }
+          ],
+          "metadataMethodIndex": 14370,
+          "metadataDefinitionFileOffset": 4380652,
+          "metadataToken": "0x6003823",
+          "nativePointerFileOffset": 67693344,
+          "nextModuleMethodRva": "0x981110"
+        }
+      ]
+    },
+    {
+      "name": "TreasureSkillBountyHunter30000010",
+      "metadataTypeIndex": 1671,
+      "metadataDefinitionFileOffset": 13955708,
+      "methods": [
+        {
+          "name": "GetKillGoldBonusPercentPoints",
+          "rva": "0x977fb0",
+          "flags": 150,
+          "returnTypeIndex": 35251,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 14379,
+          "metadataDefinitionFileOffset": 4380976,
+          "metadataToken": "0x600382c",
+          "nativePointerFileOffset": 67693416,
+          "nextModuleMethodRva": "0x978070"
+        },
+        {
+          "name": "ApplyEliteKillGoldBonusMul",
+          "rva": "0x9775d0",
+          "flags": 150,
+          "returnTypeIndex": 30200,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "goldReward",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10067268
+            },
+            {
+              "name": "enemy",
+              "typeIndex": 35229,
+              "metadataDefinitionFileOffset": 10067280
+            }
+          ],
+          "metadataMethodIndex": 14383,
+          "metadataDefinitionFileOffset": 4381120,
+          "metadataToken": "0x6003830",
+          "nativePointerFileOffset": 67693448,
+          "nextModuleMethodRva": "0x9777b0"
+        }
+      ]
+    },
+    {
+      "name": "InstancedSpriteSingle",
+      "metadataTypeIndex": 1806,
+      "metadataDefinitionFileOffset": 13967588,
+      "methods": [
+        {
+          "name": "CommitGpuDrawState",
+          "rva": "0x9dfb90",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 15536,
+          "metadataDefinitionFileOffset": 4422628,
+          "metadataToken": "0x6003cb1",
+          "nativePointerFileOffset": 67702672,
+          "nextModuleMethodRva": "0x9dfd50"
+        }
+      ]
+    },
+    {
+      "name": "FguiBlacksmithPopupHost",
+      "metadataTypeIndex": 1853,
+      "metadataDefinitionFileOffset": 13971724,
+      "methods": [
+        {
+          "name": "CommitPendingEquipment",
+          "rva": "0xa381e0",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 16008,
+          "metadataDefinitionFileOffset": 4439620,
+          "metadataToken": "0x6003e89",
+          "nativePointerFileOffset": 67706448,
+          "nextModuleMethodRva": "0xa38610"
+        }
+      ]
+    },
+    {
+      "name": "BossVictoryPanel",
+      "metadataTypeIndex": 1871,
+      "metadataDefinitionFileOffset": 13973308,
+      "methods": [
+        {
+          "name": "ShowSellGoldTip",
+          "rva": "0xa48cd0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "totalGold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10089000
+            }
+          ],
+          "metadataMethodIndex": 16145,
+          "metadataDefinitionFileOffset": 4444552,
+          "metadataToken": "0x6003f12",
+          "nativePointerFileOffset": 67707544,
+          "nextModuleMethodRva": "0xa48de0"
+        },
+        {
+          "name": "NotifyGoldChanged",
+          "rva": "0xa428a0",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 16209,
+          "metadataDefinitionFileOffset": 4446856,
+          "metadataToken": "0x6003f52",
+          "nativePointerFileOffset": 67708056,
+          "nextModuleMethodRva": "0xa42a00"
+        }
+      ]
+    },
+    {
+      "name": "PataVictoryPanel",
+      "metadataTypeIndex": 1872,
+      "metadataDefinitionFileOffset": 13973396,
+      "methods": [
+        {
+          "name": "FormatGoldMineRate",
+          "rva": "0xa5f0e0",
+          "flags": 145,
+          "returnTypeIndex": 36121,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "value",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10089960
+            }
+          ],
+          "metadataMethodIndex": 16250,
+          "metadataDefinitionFileOffset": 4448332,
+          "metadataToken": "0x6003f7b",
+          "nativePointerFileOffset": 67708384,
+          "nextModuleMethodRva": "0xa5f1b0"
+        },
+        {
+          "name": "GrantGoldReward",
+          "rva": "0xa5f1b0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 16255,
+          "metadataDefinitionFileOffset": 4448512,
+          "metadataToken": "0x6003f80",
+          "nativePointerFileOffset": 67708424,
+          "nextModuleMethodRva": "0xa5f440"
+        }
+      ]
+    },
+    {
+      "name": "CastleAttrSummaryPanel",
+      "metadataTypeIndex": 1883,
+      "metadataDefinitionFileOffset": 13974364,
+      "methods": [
+        {
+          "name": "CompareCriticalLines",
+          "rva": "0xa50a80",
+          "flags": 145,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "a",
+              "typeIndex": 41887,
+              "metadataDefinitionFileOffset": 10091040
+            },
+            {
+              "name": "b",
+              "typeIndex": 41887,
+              "metadataDefinitionFileOffset": 10091052
+            }
+          ],
+          "metadataMethodIndex": 16340,
+          "metadataDefinitionFileOffset": 4451572,
+          "metadataToken": "0x6003fd5",
+          "nativePointerFileOffset": 67709104,
+          "nextModuleMethodRva": "0xa50b60"
+        }
+      ]
+    },
+    {
+      "name": "HumanHousePanel",
+      "metadataTypeIndex": 1987,
+      "metadataDefinitionFileOffset": 13983516,
+      "methods": [
+        {
+          "name": "EnsureGoldIconsLoaded",
+          "rva": "0xab7170",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 17268,
+          "metadataDefinitionFileOffset": 4484980,
+          "metadataToken": "0x6004375",
+          "nativePointerFileOffset": 67716528,
+          "nextModuleMethodRva": "0xab7400"
+        },
+        {
+          "name": "OnGoldIconHandleCompleted",
+          "rva": "0xab9430",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "handle",
+              "typeIndex": 6232,
+              "metadataDefinitionFileOffset": 10100844
+            }
+          ],
+          "metadataMethodIndex": 17269,
+          "metadataDefinitionFileOffset": 4485016,
+          "metadataToken": "0x6004376",
+          "nativePointerFileOffset": 67716536,
+          "nextModuleMethodRva": "0xab9550"
+        },
+        {
+          "name": "ApplyGoldIconToPanel",
+          "rva": "0xab4c50",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "goldSprite",
+              "typeIndex": 35674,
+              "metadataDefinitionFileOffset": 10100856
+            }
+          ],
+          "metadataMethodIndex": 17270,
+          "metadataDefinitionFileOffset": 4485052,
+          "metadataToken": "0x6004377",
+          "nativePointerFileOffset": 67716544,
+          "nextModuleMethodRva": "0xab4e50"
+        },
+        {
+          "name": "ApplyGoldIconToWorkerSlots",
+          "rva": "0xab4e50",
+          "flags": 145,
+          "returnTypeIndex": 39291,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "slots",
+              "typeIndex": 22040,
+              "metadataDefinitionFileOffset": 10100868
+            },
+            {
+              "name": "goldSprite",
+              "typeIndex": 35674,
+              "metadataDefinitionFileOffset": 10100880
+            }
+          ],
+          "metadataMethodIndex": 17271,
+          "metadataDefinitionFileOffset": 4485088,
+          "metadataToken": "0x6004378",
+          "nativePointerFileOffset": 67716552,
+          "nextModuleMethodRva": "0xab4f40"
+        }
+      ]
+    },
+    {
+      "name": "WorkerButtonSlot",
+      "metadataTypeIndex": 1989,
+      "metadataDefinitionFileOffset": 13983692,
+      "methods": [
+        {
+          "name": "ApplyGoldIconOverride",
+          "rva": "0xad0260",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "sprite",
+              "typeIndex": 35674,
+              "metadataDefinitionFileOffset": 10101504
+            }
+          ],
+          "metadataMethodIndex": 17313,
+          "metadataDefinitionFileOffset": 4486600,
+          "metadataToken": "0x60043a2",
+          "nativePointerFileOffset": 67716888,
+          "nextModuleMethodRva": "0xad02d0"
+        }
+      ]
+    },
+    {
+      "name": "PlayablePanel",
+      "metadataTypeIndex": 2208,
+      "metadataDefinitionFileOffset": 14002964,
+      "methods": [
+        {
+          "name": "EnsureGoldTMP",
+          "rva": "0xb63ed0",
+          "flags": 129,
+          "returnTypeIndex": 36549,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 18930,
+          "metadataDefinitionFileOffset": 4544812,
+          "metadataToken": "0x60049f3",
+          "nativePointerFileOffset": 67729824,
+          "nextModuleMethodRva": "0xb63f70"
+        },
+        {
+          "name": "EnsureBattleGoldTMP",
+          "rva": "0xb63770",
+          "flags": 129,
+          "returnTypeIndex": 36549,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 18934,
+          "metadataDefinitionFileOffset": 4544956,
+          "metadataToken": "0x60049f7",
+          "nativePointerFileOffset": 67729856,
+          "nextModuleMethodRva": "0xb63810"
+        },
+        {
+          "name": "OnGoldChanged",
+          "rva": "0xb6ee80",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "gold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10116384
+            }
+          ],
+          "metadataMethodIndex": 18939,
+          "metadataDefinitionFileOffset": 4545136,
+          "metadataToken": "0x60049fc",
+          "nativePointerFileOffset": 67729896,
+          "nextModuleMethodRva": "0xb6f060"
+        }
+      ]
+    },
+    {
+      "name": "TalentPresetTabBinder",
+      "metadataTypeIndex": 2273,
+      "metadataDefinitionFileOffset": 14008684,
+      "methods": [
+        {
+          "name": "CommitRenameIfNeeded",
+          "rva": "0xbdd4a0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 19827,
+          "metadataDefinitionFileOffset": 4577104,
+          "metadataToken": "0x6004d74",
+          "nativePointerFileOffset": 67737000,
+          "nextModuleMethodRva": "0xbdd5f0"
+        }
+      ]
+    },
+    {
+      "name": "EditableQuantityLabel",
+      "metadataTypeIndex": 2285,
+      "metadataDefinitionFileOffset": 14009740,
+      "methods": [
+        {
+          "name": "CommitEditing",
+          "rva": "0xbcb630",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 19937,
+          "metadataDefinitionFileOffset": 4581064,
+          "metadataToken": "0x6004de2",
+          "nativePointerFileOffset": 67737880,
+          "nextModuleMethodRva": "0xbcb660"
+        }
+      ]
+    },
+    {
+      "name": "TimeSpeedController",
+      "metadataTypeIndex": 2327,
+      "metadataDefinitionFileOffset": 14013436,
+      "methods": [
+        {
+          "name": "AddGold10000",
+          "rva": "0xbe1330",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 20251,
+          "metadataDefinitionFileOffset": 4592368,
+          "metadataToken": "0x6004f1c",
+          "nativePointerFileOffset": 67740392,
+          "nextModuleMethodRva": "0xbe1550"
+        },
+        {
+          "name": "AddGold100B",
+          "rva": "0xbe1550",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 20252,
+          "metadataDefinitionFileOffset": 4592404,
+          "metadataToken": "0x6004f1d",
+          "nativePointerFileOffset": 67740400,
+          "nextModuleMethodRva": "0xbe1760"
+        }
+      ]
+    },
+    {
+      "name": "TurretSelectPanel",
+      "metadataTypeIndex": 2347,
+      "metadataDefinitionFileOffset": 14015196,
+      "methods": [
+        {
+          "name": "CalcLevelUpGoldCost",
+          "rva": "0xc0ccd0",
+          "flags": 129,
+          "returnTypeIndex": 30160,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "row",
+              "typeIndex": 24401,
+              "metadataDefinitionFileOffset": 10130868
+            },
+            {
+              "name": "currentLevel",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 10130880
+            }
+          ],
+          "metadataMethodIndex": 20532,
+          "metadataDefinitionFileOffset": 4602484,
+          "metadataToken": "0x6005035",
+          "nativePointerFileOffset": 67742640,
+          "nextModuleMethodRva": "0xc0d330"
+        }
+      ]
+    },
+    {
+      "name": "WarehousePanel",
+      "metadataTypeIndex": 2407,
+      "metadataDefinitionFileOffset": 14020476,
+      "methods": [
+        {
+          "name": "CommitEquipTransfer",
+          "rva": "0xc27c40",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "equipUid",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10134324
+            }
+          ],
+          "metadataMethodIndex": 20910,
+          "metadataDefinitionFileOffset": 4616092,
+          "metadataToken": "0x60051af",
+          "nativePointerFileOffset": 67745664,
+          "nextModuleMethodRva": "0xc27fe0"
+        },
+        {
+          "name": "ShowSellGoldTip",
+          "rva": "0xc3b740",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "totalGold",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10135860
+            }
+          ],
+          "metadataMethodIndex": 21022,
+          "metadataDefinitionFileOffset": 4620124,
+          "metadataToken": "0x600521f",
+          "nativePointerFileOffset": 67746560,
+          "nextModuleMethodRva": "0xc3b850"
+        },
+        {
+          "name": "NotifyGoldChanged",
+          "rva": "0xc30130",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 21025,
+          "metadataDefinitionFileOffset": 4620232,
+          "metadataToken": "0x6005222",
+          "nativePointerFileOffset": 67746584,
+          "nextModuleMethodRva": "0xc30290"
+        }
+      ]
+    }
+  ]
+}
