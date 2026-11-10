@@ -6,7 +6,8 @@
   "scripts": {
     "start": "node server.mjs",
     "replay": "node replay.mjs",
-    "discover": "node discover.mjs --discover"
+    "discover": "node discover.mjs --discover",
+    "test": "node --test"
   },
   "engines": {
     "node": ">=22"
