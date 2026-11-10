@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {createManifest,writeJsonAtomic} from './recording.mjs';
-import {openJournal} from './journal.mjs';
+import {openJournal,compareJournalBytes} from './journal.mjs';
 import {startMeter} from './server.mjs';
 import {identityAgent} from './target-guard.mjs';
 
@@ -142,11 +142,15 @@ export class CaptureLifecycle {
       if(this.viewer)await this.cleanupStep('Viewer close',()=>this.viewer.close());
       if(this.raw)await this.cleanupStep('Raw journal close',()=>this.raw.close());
       if(this.storage)await this.cleanupStep('Cleanup reserve release',()=>this.storage.releaseReserve());
+      if(this.observationStarted&&this.errors.length===0&&this.pending.length===0){
+        try{this.journalConsistency=compareJournalBytes(rawFile,journalFile);if(!this.journalConsistency.byteIdentical)this.requestStop('incomplete','Raw/viewer journal byte mismatch; original evidence retained');}
+        catch(error){this.requestStop('incomplete','Final journal verification failed: '+error.message);}
+      }
       if(this.lease&&this.cleanupConfirmed)await this.cleanupStep('Observer lease release',()=>this.lease.release());
       if(!this.outcome)this.requestStop('fatal','Collector ended without an outcome');
       const complete=this.observationStarted&&this.cleanupConfirmed&&this.errors.length===0&&this.pending.length===0&&['completed','stopped_by_user'].includes(this.outcome.status);
       if(!complete&&['completed','stopped_by_user'].includes(this.outcome.status))this.requestStop('incomplete','Capture did not finish with confirmed cleanup and delivery');
-      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed,...(this.storage?{storage:this.storage.snapshot()}:{} )};
+      const final={status:this.outcome.status,complete,error:this.errors.length?this.errors.join('; '):null,stopReason:this.outcome.reason,firstStopRequest:this.firstStopRequest,stoppedAt:new Date().toISOString(),capturedEvents:this.raw?.meter.identity.lastSequence??0,undeliveredEvents:this.pending.length,cleanupConfirmed:this.cleanupConfirmed,...(this.storage?{storage:this.storage.snapshot()}:{} ),...(this.journalConsistency?{journalConsistency:this.journalConsistency}:{})};
       try{this.manifest?.update(final);writeJsonAtomic(path.join(o.dataDir,'live-status.json'),{sessionId:o.sessionId,sessionFile:rawFile,...final});}
       catch(error){this.noteCleanup('Final manifest write',error);final.status='incomplete';final.complete=false;final.error=error.message;try{this.manifest?.update(final);}catch{}}
       // Never relinquish the cooperative lease while native cleanup is uncertain.

@@ -12,7 +12,7 @@ function signal(){const handlers=new Set();return {connect:fn=>handlers.add(fn),
 const hit={kind:'damage',id:'hit',t:0,amount:100,actual:true};
 function setup(t,settings={}){
  const dataDir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-lifecycle-'));t.after(()=>fs.rmSync(dataDir,{recursive:true,force:true}));
- const calls={attach:0,start:0,stop:0,unload:0,detach:0,close:0,release:0,deliver:0};let instance,viewer;
+ const calls={attach:0,start:0,stop:0,unload:0,detach:0,close:0,release:0,deliver:0};let instance,viewer;const deliveries=new Set();
  const agent={message:signal(),load:async()=>{},unload:async()=>{calls.unload++;if(settings.unloadFailure)throw Error('unload failure');},exports:{
   start:async()=>{calls.start++;if(settings.startFailure)throw Error('startup failure');if(settings.startTimeout)return new Promise(()=>{});if(settings.onStart)return settings.onStart({instance,agent,session});agent.message.emit({type:'send',payload:{type:'events',events:[hit]}});return {attached:35};},
   stop:async()=>{calls.stop++;if(settings.stopFailure)throw Error('stop failure');agent.message.emit({type:'send',payload:{type:'events',events:[{kind:'capability',id:'end',t:10,metric:'capture',available:false}]}});return true;}
@@ -27,7 +27,7 @@ function setup(t,settings={}){
   verifyAttached:async()=>{if(settings.attachedMismatch)throw Error('attached module mismatch');return {};},
   attach:async()=>{calls.attach++;if(settings.attachFailure)throw Error('attachment failure');if(settings.attachDelay)await new Promise(r=>setTimeout(r,settings.attachDelay));return session;},
   startViewer:options=>{const writer=openJournal(options.journal,{sessionId:options.sessionId});viewer={writer,ready:Promise.resolve(),url:'fake',close:async()=>{calls.close++;writer.close();}};return viewer;},
-  deliver:async(_,batch)=>{calls.deliver++;if(settings.authFailure&&!batch.length)throw Error('authentication failure');if(settings.deliveryFailure&&batch.length)throw Error('receiver unavailable');viewer.writer.append(batch);if(settings.ackLoss&&!settings.ackLost&&batch.length){settings.ackLost=true;throw Error('ack lost after durable commit');}},
+  deliver:async(_,batch,{deliveryId}={})=>{calls.deliver++;if(settings.authFailure&&!batch.length)throw Error('authentication failure');if(settings.deliveryFailure&&batch.length)throw Error('receiver unavailable');if(deliveryId&&deliveries.has(deliveryId))return;viewer.writer.append(settings.mutateTransport?batch.map(e=>({...e,ownerBasis:'corrupted description'})):batch);if(deliveryId)deliveries.add(deliveryId);if(settings.ackLoss&&!settings.ackLost&&batch.length){settings.ackLost=true;throw Error('ack lost after durable commit');}},
   ...(settings.monitorFailure?{monitor:async()=>{throw Error('game restarted');}}:{}),
   ...(settings.rawFailure?{openRaw:(file,opts)=>{const writer=openJournal(file,opts);return {...writer,append:()=>{throw Error('raw disk failure');}};}}:{})
  };
@@ -68,6 +68,11 @@ test('backlog overflow autonomously stops and preserves replayable raw events',a
 test('lost HTTP acknowledgement retries without adding damage or changing replay',async t=>{
  const {instance}=setup(t,{ackLoss:true});const result=await instance.run();assert.equal(result.complete,true);
  const raw=await replay(result.rawFile),journal=await replay(result.journalFile);assert.equal(journal.snapshot.totalDamage,100);assert.deepEqual(raw.snapshot,journal.snapshot);
+});
+
+test('descriptive-field corruption cannot be declared complete even when numeric accounting matches',async t=>{
+ const {instance}=setup(t,{mutateTransport:true}),r=await instance.run();assert.equal(r.complete,false);assert.equal(r.status,'incomplete');assert.equal(r.cleanupConfirmed,true);assert.equal(r.journalConsistency.byteIdentical,false);assert.match(r.error,/byte mismatch/);
+ assert.equal((await replay(r.rawFile)).snapshot.totalDamage,(await replay(r.journalFile)).snapshot.totalDamage);
 });
 
 test('repeated agent delivery retains the original capture sequence',async t=>{

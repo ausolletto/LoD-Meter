@@ -2,6 +2,14 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import {Meter,validateEvent} from './engine.mjs';
 
+export function compareJournalBytes(raw,journal) {
+  const fingerprint=file=>{const fd=fs.openSync(file,'r'),buffer=Buffer.alloc(1024*1024),hash=crypto.createHash('sha256');let bytes=0,n;
+    try{while((n=fs.readSync(fd,buffer,0,buffer.length,null))>0){bytes+=n;hash.update(buffer.subarray(0,n));}}finally{fs.closeSync(fd);}
+    return {bytes,sha256:hash.digest('hex')};};
+  const a=fingerprint(raw),b=fingerprint(journal);
+  return {byteIdentical:a.bytes===b.bytes&&a.sha256===b.sha256,rawBytes:a.bytes,journalBytes:b.bytes,rawSha256:a.sha256,journalSha256:b.sha256};
+}
+
 export function writeAll(io, fd, bytes) {
   let at = 0;
   while (at < bytes.length) {
