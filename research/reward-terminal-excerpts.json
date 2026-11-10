@@ -1,0 +1,752 @@
+{
+  "sourceCommit": "bc353ab5900b3c27728287ebe995c67195df009c",
+  "sourceFile": "research/native-functions.json",
+  "sourceSha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "scope": "selected static caller excerpts, not terminal bodies or live telemetry",
+  "fieldEvidence": [
+    {
+      "class": "HeroStatSystem",
+      "offset": 284,
+      "name": "onKillGoldPctPoints",
+      "type": "System.Single"
+    }
+  ],
+  "excerpts": [
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "methodRva": "0x540560",
+      "range": [
+        "0x540560",
+        "0x54057f"
+      ],
+      "instructions": [
+        {
+          "rva": "0x540560",
+          "asm": "mov rax, rsp"
+        },
+        {
+          "rva": "0x540563",
+          "asm": "movss dword ptr [rax + 0x20], xmm3"
+        },
+        {
+          "rva": "0x540568",
+          "asm": "mov qword ptr [rax + 0x18], r8"
+        },
+        {
+          "rva": "0x54056c",
+          "asm": "mov qword ptr [rax + 0x10], rdx"
+        },
+        {
+          "rva": "0x540570",
+          "asm": "mov qword ptr [rax + 8], rcx"
+        },
+        {
+          "rva": "0x540574",
+          "asm": "push rbx"
+        },
+        {
+          "rva": "0x540575",
+          "asm": "push rsi"
+        },
+        {
+          "rva": "0x540576",
+          "asm": "push rdi"
+        },
+        {
+          "rva": "0x540577",
+          "asm": "push r12"
+        },
+        {
+          "rva": "0x540579",
+          "asm": "push r13"
+        },
+        {
+          "rva": "0x54057b",
+          "asm": "push r14"
+        },
+        {
+          "rva": "0x54057d",
+          "asm": "push r15"
+        },
+        {
+          "rva": "0x54057f",
+          "asm": "sub rsp, 0x3e0"
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "methodRva": "0x540560",
+      "range": [
+        "0x541b86",
+        "0x541c77"
+      ],
+      "instructions": [
+        {
+          "rva": "0x541b86",
+          "asm": "mov rax, qword ptr [rsp + 0x420]"
+        },
+        {
+          "rva": "0x541b8e",
+          "asm": "movss xmm0, dword ptr [rax + 0x11c]"
+        },
+        {
+          "rva": "0x541b96",
+          "asm": "comiss xmm0, xmm12"
+        },
+        {
+          "rva": "0x541b9a",
+          "asm": "jbe 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541ba0",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2c2b1]"
+        },
+        {
+          "rva": "0x541ba7",
+          "asm": "call 0x7fff95e85130",
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x541bac",
+          "asm": "mov byte ptr [rsp + 0x90], r12b"
+        },
+        {
+          "rva": "0x541bb4",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x541bb7",
+          "asm": "je 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541bbd",
+          "asm": "test rdi, rdi"
+        },
+        {
+          "rva": "0x541bc0",
+          "asm": "je 0x7fff94b52a32",
+          "target": "0x542a32"
+        },
+        {
+          "rva": "0x541bc6",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x541bc8",
+          "asm": "mov rcx, rdi"
+        },
+        {
+          "rva": "0x541bcb",
+          "asm": "call 0x7fff94b8a480",
+          "target": "0x57a480"
+        },
+        {
+          "rva": "0x541bd0",
+          "asm": "mov rbx, rax"
+        },
+        {
+          "rva": "0x541bd3",
+          "asm": "mov byte ptr [rsp + 0x90], r12b"
+        },
+        {
+          "rva": "0x541bdb",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x541bde",
+          "asm": "jle 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541be4",
+          "asm": "mov rcx, qword ptr [rsp + 0x420]"
+        },
+        {
+          "rva": "0x541bec",
+          "asm": "movss xmm6, dword ptr [rcx + 0x11c]"
+        },
+        {
+          "rva": "0x541bf4",
+          "asm": "mov rcx, qword ptr [rip + 0x3be8e6d]"
+        },
+        {
+          "rva": "0x541bfb",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0"
+        },
+        {
+          "rva": "0x541c02",
+          "asm": "jne 0x7fff94b51c09",
+          "target": "0x541c09"
+        },
+        {
+          "rva": "0x541c04",
+          "asm": "call 0x7fff949899f0",
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541c09",
+          "asm": "cvtps2pd xmm0, xmm6"
+        },
+        {
+          "rva": "0x541c0c",
+          "asm": "divsd xmm0, qword ptr [rip + 0x2ed529c]"
+        },
+        {
+          "rva": "0x541c14",
+          "asm": "xorps xmm1, xmm1"
+        },
+        {
+          "rva": "0x541c17",
+          "asm": "cvtsi2sd xmm1, rbx"
+        },
+        {
+          "rva": "0x541c1c",
+          "asm": "mulsd xmm0, xmm1"
+        },
+        {
+          "rva": "0x541c20",
+          "asm": "call 0x7fff94a206f0",
+          "target": "0x4106f0"
+        },
+        {
+          "rva": "0x541c25",
+          "asm": "movaps xmm6, xmm0"
+        },
+        {
+          "rva": "0x541c28",
+          "asm": "mov byte ptr [rsp + 0x90], r12b"
+        },
+        {
+          "rva": "0x541c30",
+          "asm": "cvttsd2si rax, xmm0"
+        },
+        {
+          "rva": "0x541c35",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x541c38",
+          "asm": "jle 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541c3a",
+          "asm": "mov rcx, qword ptr [rip + 0x3bbabdf]"
+        },
+        {
+          "rva": "0x541c41",
+          "asm": "mov byte ptr [rsp + 0x90], r12b"
+        },
+        {
+          "rva": "0x541c49",
+          "asm": "cmp dword ptr [rcx + 0xe4], 0"
+        },
+        {
+          "rva": "0x541c50",
+          "asm": "jne 0x7fff94b51c5f",
+          "target": "0x541c5f"
+        },
+        {
+          "rva": "0x541c52",
+          "asm": "call 0x7fff949899f0",
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x541c57",
+          "asm": "mov byte ptr [rsp + 0x90], r12b"
+        },
+        {
+          "rva": "0x541c5f",
+          "asm": "cvttsd2si rax, xmm6"
+        },
+        {
+          "rva": "0x541c64",
+          "asm": "cmp rax, 0x7fffffff"
+        },
+        {
+          "rva": "0x541c6a",
+          "asm": "jge 0x7fff94b51d6f",
+          "target": "0x541d6f"
+        },
+        {
+          "rva": "0x541c70",
+          "asm": "cvttsd2si rbx, xmm6"
+        },
+        {
+          "rva": "0x541c75",
+          "asm": "test ebx, ebx"
+        },
+        {
+          "rva": "0x541c77",
+          "asm": "jg 0x7fff94b51d74",
+          "target": "0x541d74"
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "methodRva": "0x540560",
+      "range": [
+        "0x541d6f",
+        "0x541dbd"
+      ],
+      "instructions": [
+        {
+          "rva": "0x541d6f",
+          "asm": "mov ebx, 0x7fffffff"
+        },
+        {
+          "rva": "0x541d74",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x541d77",
+          "asm": "mov edx, ebx"
+        },
+        {
+          "rva": "0x541d79",
+          "asm": "mov rcx, rdi"
+        },
+        {
+          "rva": "0x541d7c",
+          "asm": "call 0x7fff94ca69d0",
+          "target": "0x6969d0"
+        },
+        {
+          "rva": "0x541d81",
+          "asm": "test al, al"
+        },
+        {
+          "rva": "0x541d83",
+          "asm": "jne 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        },
+        {
+          "rva": "0x541d89",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2c0c8]"
+        },
+        {
+          "rva": "0x541d90",
+          "asm": "call 0x7fff95e85130",
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x541d95",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x541d98",
+          "asm": "je 0x7fff94b52a2d",
+          "target": "0x542a2d"
+        },
+        {
+          "rva": "0x541d9e",
+          "asm": "mov qword ptr [rsp + 0x28], r15"
+        },
+        {
+          "rva": "0x541da3",
+          "asm": "mov byte ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x541da8",
+          "asm": "xor r9d, r9d"
+        },
+        {
+          "rva": "0x541dab",
+          "asm": "mov r8d, ebx"
+        },
+        {
+          "rva": "0x541dae",
+          "asm": "mov rdx, qword ptr [rip + 0x3c07b0b]",
+          "constant": {
+            "rva": "0x41498c0",
+            "text": "1"
+          }
+        },
+        {
+          "rva": "0x541db5",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x541db8",
+          "asm": "call 0x7fff94d397e0",
+          "target": "0x7297e0"
+        },
+        {
+          "rva": "0x541dbd",
+          "asm": "jmp 0x7fff94b51c7d",
+          "target": "0x541c7d"
+        }
+      ]
+    },
+    {
+      "class": "HeroStatSystem",
+      "method": "ApplyNormalAttackDamageFromProjectile",
+      "methodRva": "0x540560",
+      "range": [
+        "0x54248d",
+        "0x54254b"
+      ],
+      "instructions": [
+        {
+          "rva": "0x54248d",
+          "asm": "cvttsd2si edx, xmm0"
+        },
+        {
+          "rva": "0x542491",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x542494",
+          "asm": "mov rcx, qword ptr [rsp + 0x170]"
+        },
+        {
+          "rva": "0x54249c",
+          "asm": "call 0x7fff94ca69d0",
+          "target": "0x6969d0"
+        },
+        {
+          "rva": "0x5424a1",
+          "asm": "test al, al"
+        },
+        {
+          "rva": "0x5424a3",
+          "asm": "jne 0x7fff94b526b0",
+          "target": "0x5426b0"
+        },
+        {
+          "rva": "0x5424a9",
+          "asm": "mov rbx, qword ptr [rip + 0x3bba370]"
+        },
+        {
+          "rva": "0x5424b0",
+          "asm": "cmp dword ptr [rbx + 0xe4], 0"
+        },
+        {
+          "rva": "0x5424b7",
+          "asm": "jne 0x7fff94b524c8",
+          "target": "0x5424c8"
+        },
+        {
+          "rva": "0x5424b9",
+          "asm": "mov rcx, rbx"
+        },
+        {
+          "rva": "0x5424bc",
+          "asm": "call 0x7fff949899f0",
+          "target": "0x3799f0"
+        },
+        {
+          "rva": "0x5424c1",
+          "asm": "mov rbx, qword ptr [rip + 0x3bba358]"
+        },
+        {
+          "rva": "0x5424c8",
+          "asm": "mov rbx, qword ptr [rbx + 0xb8]"
+        },
+        {
+          "rva": "0x5424cf",
+          "asm": "mov rbx, qword ptr [rbx + 0x40]"
+        },
+        {
+          "rva": "0x5424d3",
+          "asm": "test rbx, rbx"
+        },
+        {
+          "rva": "0x5424d6",
+          "asm": "je 0x7fff94b524e2",
+          "target": "0x5424e2"
+        },
+        {
+          "rva": "0x5424d8",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x5424da",
+          "asm": "mov rcx, rbx"
+        },
+        {
+          "rva": "0x5424dd",
+          "asm": "call 0x7fff975a0210",
+          "target": "0x2f90210"
+        },
+        {
+          "rva": "0x5424e2",
+          "asm": "mov qword ptr [rsp + 0x98], rbx"
+        },
+        {
+          "rva": "0x5424ea",
+          "asm": "mov qword ptr [rsp + 0xf0], r15"
+        },
+        {
+          "rva": "0x5424f2",
+          "asm": "lea rax, [rsp + 0x98]"
+        },
+        {
+          "rva": "0x5424fa",
+          "asm": "mov qword ptr [rsp + 0xf8], rax"
+        },
+        {
+          "rva": "0x542502",
+          "asm": "mov rcx, qword ptr [rip + 0x3c2b94f]"
+        },
+        {
+          "rva": "0x542509",
+          "asm": "call 0x7fff95e85130",
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x54250e",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x542511",
+          "asm": "je 0x7fff94b52a4d",
+          "target": "0x542a4d"
+        },
+        {
+          "rva": "0x542517",
+          "asm": "mov qword ptr [rsp + 0x28], r15"
+        },
+        {
+          "rva": "0x54251c",
+          "asm": "mov byte ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x542521",
+          "asm": "xor r9d, r9d"
+        },
+        {
+          "rva": "0x542524",
+          "asm": "mov r8d, esi"
+        },
+        {
+          "rva": "0x542527",
+          "asm": "mov rdx, qword ptr [rip + 0x3c07392]",
+          "constant": {
+            "rva": "0x41498c0",
+            "text": "1"
+          }
+        },
+        {
+          "rva": "0x54252e",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x542531",
+          "asm": "call 0x7fff94d397e0",
+          "target": "0x7297e0"
+        },
+        {
+          "rva": "0x542536",
+          "asm": "nop"
+        },
+        {
+          "rva": "0x542537",
+          "asm": "mov rcx, qword ptr [rsp + 0x98]"
+        },
+        {
+          "rva": "0x54253f",
+          "asm": "test rcx, rcx"
+        },
+        {
+          "rva": "0x542542",
+          "asm": "je 0x7fff94b5254c",
+          "target": "0x54254c"
+        },
+        {
+          "rva": "0x542544",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x542546",
+          "asm": "call 0x7fff975a05f0",
+          "target": "0x2f905f0"
+        },
+        {
+          "rva": "0x54254b",
+          "asm": "nop"
+        }
+      ]
+    },
+    {
+      "class": "WaveSpawner",
+      "method": "OnVictoryDiamondArrived",
+      "methodRva": "0x5f1160",
+      "range": [
+        "0x5f1160",
+        "0x5f116d"
+      ],
+      "instructions": [
+        {
+          "rva": "0x5f1160",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x5f1163",
+          "asm": "mov edx, 1"
+        },
+        {
+          "rva": "0x5f1168",
+          "asm": "jmp 0x7fff94bfee80",
+          "target": "0x5eee80"
+        },
+        {
+          "rva": "0x5f116d",
+          "asm": "int3"
+        }
+      ]
+    },
+    {
+      "class": "WaveSpawner",
+      "method": "GrantVictoryDiamondNow",
+      "methodRva": "0x5eee80",
+      "range": [
+        "0x5eeee2",
+        "0x5eef09"
+      ],
+      "instructions": [
+        {
+          "rva": "0x5eeee2",
+          "asm": "mov rdx, qword ptr [rip + 0x3b674a7]",
+          "constant": {
+            "rva": "0x4156390",
+            "text": "2"
+          }
+        },
+        {
+          "rva": "0x5eeee9",
+          "asm": "xor r9d, r9d"
+        },
+        {
+          "rva": "0x5eeeec",
+          "asm": "mov qword ptr [rsp + 0x28], 0"
+        },
+        {
+          "rva": "0x5eeef5",
+          "asm": "mov r8d, ebx"
+        },
+        {
+          "rva": "0x5eeef8",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x5eeefb",
+          "asm": "mov byte ptr [rsp + 0x20], 0"
+        },
+        {
+          "rva": "0x5eef00",
+          "asm": "call 0x7fff94d397e0",
+          "target": "0x7297e0"
+        },
+        {
+          "rva": "0x5eef05",
+          "asm": "mov ebx, eax"
+        },
+        {
+          "rva": "0x5eef07",
+          "asm": "test eax, eax"
+        },
+        {
+          "rva": "0x5eef09",
+          "asm": "jle 0x7fff94bfef6b",
+          "target": "0x5eef6b"
+        }
+      ]
+    },
+    {
+      "class": "WaveSpawner",
+      "method": "GrantVictoryDiamondNow",
+      "methodRva": "0x5eee80",
+      "range": [
+        "0x5eef27",
+        "0x5eef66"
+      ],
+      "instructions": [
+        {
+          "rva": "0x5eef27",
+          "asm": "mov rcx, qword ptr [rip + 0x3b76b02]"
+        },
+        {
+          "rva": "0x5eef2e",
+          "asm": "mov rdx, qword ptr [rcx + 0xb8]"
+        },
+        {
+          "rva": "0x5eef35",
+          "asm": "cmp byte ptr [rdx], 0"
+        },
+        {
+          "rva": "0x5eef38",
+          "asm": "je 0x7fff94bfef43",
+          "target": "0x5eef43"
+        },
+        {
+          "rva": "0x5eef3a",
+          "asm": "xor edx, edx"
+        },
+        {
+          "rva": "0x5eef3c",
+          "asm": "mov ecx, ebx"
+        },
+        {
+          "rva": "0x5eef3e",
+          "asm": "call 0x7fff94ddaa10",
+          "target": "0x7caa10"
+        },
+        {
+          "rva": "0x5eef43",
+          "asm": "mov rcx, qword ptr [rip + 0x3b7ef0e]"
+        },
+        {
+          "rva": "0x5eef4a",
+          "asm": "call 0x7fff95e85130",
+          "target": "0x1875130"
+        },
+        {
+          "rva": "0x5eef4f",
+          "asm": "test rax, rax"
+        },
+        {
+          "rva": "0x5eef52",
+          "asm": "je 0x7fff94bfef71",
+          "target": "0x5eef71"
+        },
+        {
+          "rva": "0x5eef54",
+          "asm": "mov rdx, qword ptr [rip + 0x3b67435]",
+          "constant": {
+            "rva": "0x4156390",
+            "text": "2"
+          }
+        },
+        {
+          "rva": "0x5eef5b",
+          "asm": "xor r8d, r8d"
+        },
+        {
+          "rva": "0x5eef5e",
+          "asm": "mov rcx, rax"
+        },
+        {
+          "rva": "0x5eef61",
+          "asm": "add rsp, 0x30"
+        },
+        {
+          "rva": "0x5eef65",
+          "asm": "pop rbx"
+        },
+        {
+          "rva": "0x5eef66",
+          "asm": "jmp 0x7fff94d39e60",
+          "target": "0x729e60"
+        }
+      ]
+    }
+  ]
+}

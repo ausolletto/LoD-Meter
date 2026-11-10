@@ -1,0 +1,111 @@
+{
+  "researchCommit": "bc353ab5900b3c27728287ebe995c67195df009c",
+  "buildHashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "sources": [
+    {
+      "file": "research/native-catalog.json",
+      "sha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4"
+    },
+    {
+      "file": "research/native-functions.json",
+      "sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+    },
+    {
+      "file": "research/followup-disassembly.json",
+      "sha256": "6fcf2b66c587866acfb8500c67eeee6f89b7b802b14469166bbe43d45252ab23"
+    },
+    {
+      "file": "research/inspect-native.mjs",
+      "sha256": "ca0bddb2aa3babae5bd2bf4bfa7c8956899d46a2c59ac0f39adb4912f47a9e6f"
+    },
+    {
+      "file": "research/inspect-followup.mjs",
+      "sha256": "b208d9706c9b4ea9ae7909247a1022e469e98e13ebada1777d175068c2049fe2"
+    }
+  ],
+  "schemaVersion": 1,
+  "nativeRewardCaptureEnabled": false,
+  "scope": "archived metadata and selected disassemblies; absence is scoped to these inputs",
+  "targets": [
+    {
+      "rva": "0x7297e0",
+      "metadataMatches": [],
+      "bodyAvailable": false,
+      "callers": [
+        {
+          "class": "HeroStatSystem",
+          "method": "ApplyNormalAttackDamageFromProjectile",
+          "methodRva": "0x540560",
+          "at": "0x541db8",
+          "operation": "call"
+        },
+        {
+          "class": "HeroStatSystem",
+          "method": "ApplyNormalAttackDamageFromProjectile",
+          "methodRva": "0x540560",
+          "at": "0x542531",
+          "operation": "call"
+        },
+        {
+          "class": "WaveSpawner",
+          "method": "GrantVictoryDiamondNow",
+          "methodRva": "0x5eee80",
+          "at": "0x5eef00",
+          "operation": "call"
+        }
+      ],
+      "canEnableIncome": false
+    },
+    {
+      "rva": "0x729e60",
+      "metadataMatches": [],
+      "bodyAvailable": false,
+      "callers": [
+        {
+          "class": "WaveSpawner",
+          "method": "GrantVictoryDiamondNow",
+          "methodRva": "0x5eee80",
+          "at": "0x5eef66",
+          "operation": "jmp"
+        }
+      ],
+      "canEnableIncome": false
+    },
+    {
+      "rva": "0x57c4c0",
+      "metadataMatches": [
+        {
+          "class": "SimpleEnemy",
+          "namespace": "",
+          "rva": "0x57c4c0",
+          "name": "GrantGoldRewards",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "bodyAvailable": false,
+      "callers": [],
+      "canEnableIncome": false
+    },
+    {
+      "rva": "0x57c100",
+      "metadataMatches": [
+        {
+          "class": "SimpleEnemy",
+          "namespace": "",
+          "rva": "0x57c100",
+          "name": "GrantExpRewards",
+          "parameters": [],
+          "returns": "System.Void"
+        }
+      ],
+      "bodyAvailable": false,
+      "callers": [],
+      "canEnableIncome": false
+    }
+  ],
+  "note": "Neither a method name, a register width, a positive return test nor a visual callback proves actual committed income."
+}

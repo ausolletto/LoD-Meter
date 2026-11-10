@@ -1,3 +1,4 @@
+import {validateReward,farmingSnapshot} from './farming.mjs';
 import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
 import {damageReports,procReports,controlReports} from './reporting.mjs';
 
@@ -23,6 +24,8 @@ export function validateEvent(e) {
  if(e.kind==='death'&&!e.enemyLifeId)throw Error('Death needs enemy lifetime id');
  if(e.kind==='recovery'&&!['hp','mp'].includes(e.resource))throw Error('Unknown recovery resource');
  if(e.kind==='reward'&&!['gold','diamonds','exp'].includes(e.resource))throw Error('Unknown reward resource');
+ validateReward(e);
+ if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)&&typeof e.available!=='boolean')throw Error('Reward capability needs boolean availability');
  if(e.kind==='loss'&&(!Number.isSafeInteger(e.count)||e.count<0))throw Error('Invalid loss count');
  if(e.kind==='pause'&&typeof e.paused!=='boolean')throw Error('Pause needs boolean paused');
  if(e.kind==='encounter'&&(!e.encounterId||!['start','end'].includes(e.phase)))throw Error('Invalid encounter');
@@ -36,11 +39,15 @@ export function validateEvent(e) {
 }
 
 export class Meter extends OriginalMeter {
- constructor(){super();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
+ constructor(){super();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
  ingest(e){
   validateEvent(e);
   const extra=['pause','encounter','vitals','control','defense'].includes(e.kind);
   if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))return false;
+  if(e.kind==='reward'){
+   if(e.sessionId&&this.farmingSessionId&&e.sessionId!==this.farmingSessionId)throw Error('Reward session changed; start a new recording');
+   if(e.awardId&&this.rewardAwardIds.has(JSON.stringify([e.resource,e.awardId])))return false;
+  }
   if(extra){
    if(['pause','encounter','vitals'].includes(e.kind)){
     if(this.controlTime!==undefined&&e.t<this.controlTime)throw Error('Control events must be ordered');
@@ -62,7 +69,17 @@ export class Meter extends OriginalMeter {
    return true;
   }
   const accepted=super.ingest(e);if(!accepted)return false;
-  if(e.kind==='reward')this.rewardObserved.add(e.resource);if(e.kind==='recovery')this.recoveryObserved.add(e.resource);
+  if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)){
+   const resource=e.metric.slice(7);
+   if(e.available&&!this.rewardCoverageSince.has(resource))this.rewardCoverageSince.set(resource,this.rewardObserved.has(resource)?this.first:e.t);
+   if(!e.available&&(this.rewardAvailability.get(resource)===true||!this.rewardAvailability.has(resource)&&this.rewardObserved.has(resource)))this.rewardCoverageGaps.add(resource);
+   this.rewardAvailability.set(resource,e.available);
+  }
+  if(e.kind==='reward'){
+   this.rewardObserved.add(e.resource);if(e.sessionId)this.farmingSessionId=e.sessionId;
+   if(e.awardId)this.rewardAwardIds.add(JSON.stringify([e.resource,e.awardId]));
+   this.farmingEvents.push({resource:e.resource,amount:e.amount,t:e.t,source:e.sourceVerified===true?e.rewardSource:'unknown',encounterId:e.encounterId||this.currentEncounter||null});
+  }if(e.kind==='recovery')this.recoveryObserved.add(e.resource);
   if(e.kind==='damage'&&e.poisonReconciliation){const r=e.poisonReconciliation;let row=this.poisonReconciliationRows.get(r.cause);if(!row){row={cause:r.cause,damage:0,hits:0,partitionDifference:0};this.poisonReconciliationRows.set(r.cause,row);}row.damage+=r.amount;row.hits++;row.partitionDifference+=r.partitionDifference;}
   if(e.kind==='damage'){for(const part of damageParts(e)){
    const fields={ownerId:part.ownerId||'unattributed',source:e.skillId||e.source||'unknown',element:e.element||'unknown',encounterId:e.encounterId||this.currentEncounter||'unspecified'};
@@ -94,6 +111,7 @@ export class Meter extends OriginalMeter {
   if(castleFirst?.hp>0&&castleLast.t>castleFirst.t){const pausedWithin=intervals.reduce((n,[a,b])=>n+Math.max(0,Math.min(b,castleLast.t)-Math.max(a,castleFirst.t)),0);s.rift.survivalDuration=castleLast.t-castleFirst.t-pausedWithin;s.rift.survivalBasis=castleLast.hp===0?'observed Castle death':'observed alive through latest Castle sample; lower bound';}
   s.rift.bossTimeToKillSeconds=bossFirst&&bossLast.t>bossFirst.t&&bossFirst.hp>bossLast.hp?bossLast.hp/((bossFirst.hp-bossLast.hp)/(bossLast.t-bossFirst.t)):null;
   s.rift.bossTimeToKillBasis=s.rift.bossTimeToKillSeconds===null?null:'linear observed HP depletion; assumes same boss and unchanged damage/healing';
+  s.farming=farmingSnapshot(this,until,intervals);
   s.quality={droppedEvents:this.lost,complete:this.lost===0,critKnownHits:s.units.reduce((n,u)=>n+u.critKnownHits,0),predictionReady:false};
   return s;
  }
