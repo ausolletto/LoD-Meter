@@ -68,7 +68,7 @@ export function verifyTarget(target,gameRoot,{prior=null,attached=null,checkObse
       if(!observer.command)throw Error('Cannot inspect a potential observer process');
       if(/\bfrida(?:-trace|-cli)?(?:\.exe)?\b|(?:capture|observe|observer|diagnostic)[^\r\n]*\.(?:mjs|js|py)(?:["\s]|$)/i.test(observer.command))throw Error('Conflicting observer process '+observer.pid+'; stop it manually before capture');
     }
-    if(checkInstrumentation&&target.modules.some(m=>/frida.*(?:agent|gadget)/i.test(m.name)))throw Error('Existing instrumentation module detected');
+    if(target.modules.some(m=>/MonoDataCollector/i.test(m.name))||checkInstrumentation&&target.modules.some(m=>/frida.*(?:agent|gadget)/i.test(m.name)))throw Error('Existing instrumentation module detected; restart the game without external observers before capture');
   }
   return target;
 }

@@ -13,6 +13,7 @@ test('known or uninspectable conflicting observers fail closed',()=>{
  assert.doesNotThrow(()=>verifyTarget({...t,observers:[{pid:999,command:'node unrelated-server.mjs'}]},root));
  assert.doesNotThrow(()=>verifyTarget({...t,observers:[{pid:999,parentPid:process.pid,name:'frida-helper-64.exe',command:'frida-helper-64.exe'}]},root));
  assert.throws(()=>verifyTarget({...t,observers:[{pid:999,parentPid:0,name:'frida-helper-64.exe',command:'frida-helper-64.exe'}]},root),/observer/);
+ for(const checkInstrumentation of [true,false])assert.throws(()=>verifyTarget({...t,modules:[...t.modules,{name:'MonoDataCollector64.dll'}]},root,{checkInstrumentation}),/instrumentation/);
 });
 test('module/file build hashes are mandatory and changes fail closed',t=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lod-build-'));t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));const hashes={};for(const name of ['GameAssembly.dll','global-metadata.dat']){fs.writeFileSync(path.join(dir,name),name);hashes[name]=crypto.createHash('sha256').update(name).digest('hex');}

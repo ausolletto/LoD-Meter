@@ -21,7 +21,7 @@ namespace LoDMeter {
    goldTelemetryGrid=Grid(new []{"Source / hero","Observed exact Gold","Coverage","Gold/min","Gold/hour"});
    AddTab(diagnosticsViews,"Gold rewards",goldTelemetryGrid);
    runtimeEvidence=Box();var raw=new Panel {Dock=DockStyle.Fill};var export=Button("Export JSON");export.Dock=DockStyle.Top;
-   export.Click+=(s,e)=>{using(var dialog=new SaveFileDialog {Filter="JSON diagnostics|*.json",FileName="lod-diagnostics.json",OverwritePrompt=true})if(dialog.ShowDialog(this)==DialogResult.OK){try{File.WriteAllText(dialog.FileName,runtimeEvidence.Text);}catch(Exception ex){MessageBox.Show(this,ex.Message,"Could not export diagnostics");}}};
+   export.Click+=(s,e)=>{using(var dialog=new SaveFileDialog {Filter="JSON diagnostics|*.json",FileName="lod-diagnostics.json",InitialDirectory=dataRoot,OverwritePrompt=true})if(dialog.ShowDialog(this)==DialogResult.OK){try{File.WriteAllText(dialog.FileName,runtimeEvidence.Text);}catch(Exception ex){MessageBox.Show(this,ex.Message,"Could not export diagnostics");}}};
    raw.Controls.Add(runtimeEvidence);raw.Controls.Add(export);AddTab(diagnosticsViews,"Raw / export",raw);
    foreach(var grid in new []{diagnosticsGrid,critTelemetryGrid,goldTelemetryGrid}){grid.DefaultCellStyle.WrapMode=DataGridViewTriState.True;grid.AutoSizeRowsMode=DataGridViewAutoSizeRowsMode.AllCells;grid.DefaultCellStyle.Font=new Font("Segoe UI",9);}
    AddTab(tabs,"Diagnostics",diagnosticsViews);
