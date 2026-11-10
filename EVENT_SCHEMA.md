@@ -100,3 +100,6 @@ events with a capture ID when absent. Existing records are never rewritten.
 Resource capabilities are `reward_gold`, `reward_diamonds`, `reward_exp`.
 Native reward capture remains disabled pending the exact validation checklist in
 [docs/FARMING_CAPTURE_VALIDATION.md](docs/FARMING_CAPTURE_VALIDATION.md).
+# Exact rewards and Rift profit
+
+Native `reward.amount` additionally accepts canonical nonnegative Int64 decimal strings with `actual:true`, an event `id` and `awardId`. Exact aggregate strings are exposed alongside safe legacy numeric fields; unsafe numeric totals are `null`. See [Rift Profit accounting and event contracts](docs/RIFT_PROFIT.md) for `diamond_transaction`, `rift_mission`, and `rift_coverage`, their evidence gates, duplicate handling and settlement rules. Production reward/spending/mission hooks remain disabled.

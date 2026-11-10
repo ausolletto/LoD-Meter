@@ -1,0 +1,772 @@
+
+## WaveSpawner.OnOtherverseBossDead 0x5f0fc0
+0x5f0fc0 push rbx
+0x5f0fc2 sub rsp, 0x20
+0x5f0fc6 cmp byte ptr [rip + 0x3d7060d], 0 ; {"rva":"0x43615da"}
+0x5f0fcd mov rbx, rcx
+0x5f0fd0 jne 0x5f0fe5 => 0x5f0fe5
+0x5f0fd2 lea rcx, [rip + 0x3b0b91f] ; {"rva":"0x40fc8f8","f32":1.0916510631485152e-19,"i32":536928545}
+0x5f0fd9 call 0x3796b0 => 0x3796b0
+0x5f0fde mov byte ptr [rip + 0x3d705f5], 1 ; {"rva":"0x43615da"}
+0x5f0fe5 cmp byte ptr [rbx + 0x44], 0
+0x5f0fe9 je 0x5f1083 => 0x5f1083
+0x5f0fef cmp byte ptr [rbx + 0x239], 0
+0x5f0ff6 jne 0x5f1083 => 0x5f1083
+0x5f0ffc mov byte ptr [rbx + 0x239], 1
+0x5f1003 mov rcx, qword ptr [rip + 0x3b0b8ee] ; {"rva":"0x40fc8f8","f32":1.0916510631485152e-19,"i32":536928545}
+0x5f100a cmp dword ptr [rcx + 0xe4], 0
+0x5f1011 jne 0x5f1018 => 0x5f1018
+0x5f1013 call 0x3799f0 => 0x3799f0
+0x5f1018 cmp byte ptr [rip + 0x3d70090], 0 ; {"rva":"0x43610af"}
+0x5f101f jne 0x5f1034 => 0x5f1034
+0x5f1021 lea rcx, [rip + 0x3b0b8d0] ; {"rva":"0x40fc8f8","f32":1.0916510631485152e-19,"i32":536928545}
+0x5f1028 call 0x3796b0 => 0x3796b0
+0x5f102d mov byte ptr [rip + 0x3d7007b], 1 ; {"rva":"0x43610af"}
+0x5f1034 mov rcx, qword ptr [rip + 0x3b0b8bd] ; {"rva":"0x40fc8f8","f32":1.0916510631485152e-19,"i32":536928545}
+0x5f103b cmp dword ptr [rcx + 0xe4], 0
+0x5f1042 jne 0x5f1049 => 0x5f1049
+0x5f1044 call 0x3799f0 => 0x3799f0
+0x5f1049 mov rax, qword ptr [rip + 0x3b0b8a8] ; {"rva":"0x40fc8f8","f32":1.0916510631485152e-19,"i32":536928545}
+0x5f1050 mov rcx, qword ptr [rax + 0xb8]
+0x5f1057 mov rcx, qword ptr [rcx]
+0x5f105a test rcx, rcx
+0x5f105d je 0x5f1066 => 0x5f1066
+0x5f105f xor edx, edx
+0x5f1061 call 0x6d8c70 => 0x6d8c70
+0x5f1066 xor eax, eax
+0x5f1068 mov byte ptr [rbx + 0x1f0], 0
+0x5f106f mov qword ptr [rbx + 0x1e8], rax
+0x5f1076 mov dword ptr [rbx + 0x1e0], eax
+0x5f107c mov byte ptr [rbx + 0x1e4], 1
+0x5f1083 add rsp, 0x20
+0x5f1087 pop rbx
+0x5f1088 ret
+0x5f1089 int3
+
+## WaveSpawner.TryStartOtherverseDungeon 0x5f9700
+0x5f9700 mov qword ptr [rsp + 0x20], rbx
+0x5f9705 push rsi
+0x5f9706 push rdi
+0x5f9707 push r14
+0x5f9709 sub rsp, 0x30
+0x5f970d cmp byte ptr [rip + 0x3d67ecd], 0 ; {"rva":"0x43615e1"}
+0x5f9714 mov rbx, r8
+0x5f9717 mov rsi, rdx
+0x5f971a mov rdi, rcx
+0x5f971d jne 0x5f9802 => 0x5f9802
+0x5f9723 lea rcx, [rip + 0x3b7472e] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f972a call 0x3796b0 => 0x3796b0
+0x5f972f lea rcx, [rip + 0x3b751a2] ; {"rva":"0x416e8d8","f32":-2.0812675952911377,"i32":-1073400963}
+0x5f9736 call 0x3796b0 => 0x3796b0
+0x5f973b lea rcx, [rip + 0x3b50506] ; {"rva":"0x4149c48","f32":1.090457596620966e-19,"i32":536919311}
+0x5f9742 call 0x3796b0 => 0x3796b0
+0x5f9747 lea rcx, [rip + 0x3b1272a] ; {"rva":"0x410be78","f32":-2.037884473800659,"i32":-1073582925}
+0x5f974e call 0x3796b0 => 0x3796b0
+0x5f9753 lea rcx, [rip + 0x3b6996e] ; {"rva":"0x41630c8","f32":1.0879266824404952e-19,"i32":536899729}
+0x5f975a call 0x3796b0 => 0x3796b0
+0x5f975f lea rcx, [rip + 0x3b3fbc2] ; {"rva":"0x4139328","f32":1.0925932735650013e-19,"i32":536935835}
+0x5f9766 call 0x3796b0 => 0x3796b0
+0x5f976b lea rcx, [rip + 0x3b613d6] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f9772 call 0x3796b0 => 0x3796b0
+0x5f9777 lea rcx, [rip + 0x3b0f4a2] ; {"rva":"0x4108c20","f32":1.0943773987487017e-19,"i32":536949639}
+0x5f977e call 0x3796b0 => 0x3796b0
+0x5f9783 lea rcx, [rip + 0x3b2c746] ; {"rva":"0x4125ed0","f32":-1.0887365439589729e-19,"i32":-1610577653}
+0x5f978a call 0x3796b0 => 0x3796b0
+0x5f978f lea rcx, [rip + 0x3b6b6ea] ; {"rva":"0x4164e80","f32":-1.0904503587906062e-19,"i32":-1610564393}
+0x5f9796 call 0x3796b0 => 0x3796b0
+0x5f979b lea rcx, [rip + 0x3b5cbee] ; {"rva":"0x4156390","f32":-1.0847329897942162e-19,"i32":-1610608629}
+0x5f97a2 call 0x3796b0 => 0x3796b0
+0x5f97a7 lea rcx, [rip + 0x3b313da] ; {"rva":"0x412ab88","f32":-1.090170926839928e-19,"i32":-1610566555}
+0x5f97ae call 0x3796b0 => 0x3796b0
+0x5f97b3 lea rcx, [rip + 0x3b589f6] ; {"rva":"0x41521b0","f32":-1.087536615082888e-19,"i32":-1610586937}
+0x5f97ba call 0x3796b0 => 0x3796b0
+0x5f97bf lea rcx, [rip + 0x3b2c8ca] ; {"rva":"0x4126090","f32":-1.0887370609468557e-19,"i32":-1610577649}
+0x5f97c6 call 0x3796b0 => 0x3796b0
+0x5f97cb lea rcx, [rip + 0x3b5ce16] ; {"rva":"0x41565e8","f32":-1.090380565426422e-19,"i32":-1610564933}
+0x5f97d2 call 0x3796b0 => 0x3796b0
+0x5f97d7 lea rcx, [rip + 0x3b2c7d2] ; {"rva":"0x4125fb0","f32":-1.0887368024529143e-19,"i32":-1610577651}
+0x5f97de call 0x3796b0 => 0x3796b0
+0x5f97e3 lea rcx, [rip + 0x3b2c606] ; {"rva":"0x4125df0","f32":-1.0887362854650314e-19,"i32":-1610577655}
+0x5f97ea call 0x3796b0 => 0x3796b0
+0x5f97ef lea rcx, [rip + 0x3aeec3a] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f97f6 call 0x3796b0 => 0x3796b0
+0x5f97fb mov byte ptr [rip + 0x3d67ddf], 1 ; {"rva":"0x43615e1"}
+0x5f9802 mov rax, qword ptr [rip + 0x3aeec27] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9809 xor r14d, r14d
+0x5f980c mov qword ptr [rbx], rax
+0x5f980f mov rcx, rbx
+0x5f9812 mov rdx, qword ptr [rip + 0x3aeec17] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9819 mov dword ptr [rsp + 0x58], r14d
+0x5f981e call 0x3789e0 => 0x3789e0
+0x5f9823 test rsi, rsi
+0x5f9826 je 0x5f9d20 => 0x5f9d20
+0x5f982c mov qword ptr [rsp + 0x50], rbp
+0x5f9831 mov eax, dword ptr [rsi + 0x80]
+0x5f9837 test eax, eax
+0x5f9839 mov ebp, r14d
+0x5f983c cmovns ebp, eax
+0x5f983f test ebp, ebp
+0x5f9841 jle 0x5f9949 => 0x5f9949
+0x5f9847 mov rcx, qword ptr [rip + 0x3b7460a] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f984e call 0x1875130 => 0x1875130
+0x5f9853 test rax, rax
+0x5f9856 je 0x5f98f3 => 0x5f98f3
+0x5f985c mov rcx, qword ptr [rip + 0x3b745f5] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f9863 call 0x1875130 => 0x1875130
+0x5f9868 test rax, rax
+0x5f986b je 0x5f9d62 => 0x5f9d62
+0x5f9871 mov rdx, qword ptr [rip + 0x3b5cb18] ; {"rva":"0x4156390","f32":-1.0847329897942162e-19,"i32":-1610608629}
+0x5f9878 xor r9d, r9d
+0x5f987b mov r8d, ebp
+0x5f987e mov rcx, rax
+0x5f9881 call 0x72a020 => BackpackManager.Has
+0x5f9886 test al, al
+0x5f9888 jne 0x5f9949 => 0x5f9949
+0x5f988e mov rcx, qword ptr [rip + 0x3d81ae3] ; {"rva":"0x437b378"}
+0x5f9895 lea rdx, [rsp + 0x60]
+0x5f989a mov dword ptr [rsp + 0x60], ebp
+0x5f989e call 0x3789c0 => 0x3789c0
+0x5f98a3 mov rcx, qword ptr [rip + 0x3b6b5d6] ; {"rva":"0x4164e80","f32":-1.0904503587906062e-19,"i32":-1610564393}
+0x5f98aa xor r8d, r8d
+0x5f98ad mov rdx, rax
+0x5f98b0 call 0x22318d0 => 0x22318d0
+0x5f98b5 mov rdx, rax
+0x5f98b8 mov qword ptr [rbx], rax
+0x5f98bb mov rcx, rbx
+0x5f98be call 0x3789e0 => 0x3789e0
+0x5f98c3 mov rcx, qword ptr [rip + 0x3d81aae] ; {"rva":"0x437b378"}
+0x5f98ca lea rdx, [rsp + 0x20]
+0x5f98cf mov rbx, qword ptr [rsi + 0x10]
+0x5f98d3 mov dword ptr [rsp + 0x20], ebp
+0x5f98d7 call 0x3789c0 => 0x3789c0
+0x5f98dc mov rcx, qword ptr [rip + 0x3b2c5ed] ; {"rva":"0x4125ed0","f32":-1.0887365439589729e-19,"i32":-1610577653}
+0x5f98e3 xor r9d, r9d
+0x5f98e6 mov r8, rax
+0x5f98e9 mov rdx, rbx
+0x5f98ec call 0x2231b80 => 0x2231b80
+0x5f98f1 jmp 0x5f991f => 0x5f991f
+0x5f98f3 mov rax, qword ptr [rip + 0x3b5ccee] ; {"rva":"0x41565e8","f32":-1.090380565426422e-19,"i32":-1610564933}
+0x5f98fa mov rcx, rbx
+0x5f98fd mov qword ptr [rbx], rax
+0x5f9900 mov rdx, qword ptr [rip + 0x3b5cce1] ; {"rva":"0x41565e8","f32":-1.090380565426422e-19,"i32":-1610564933}
+0x5f9907 call 0x3789e0 => 0x3789e0
+0x5f990c mov rdx, qword ptr [rsi + 0x10]
+0x5f9910 xor r8d, r8d
+0x5f9913 mov rcx, qword ptr [rip + 0x3b2c4d6] ; {"rva":"0x4125df0","f32":-1.0887362854650314e-19,"i32":-1610577655}
+0x5f991a call 0x222e820 => 0x222e820
+0x5f991f mov r8, qword ptr [rip + 0x3b5888a] ; {"rva":"0x41521b0","f32":-1.087536615082888e-19,"i32":-1610586937}
+0x5f9926 xor r9d, r9d
+0x5f9929 mov rdx, rax
+0x5f992c mov rcx, rdi
+0x5f992f call 0x5fa460 => WaveSpawner.WarnOtherverseReplay
+0x5f9934 xor al, al
+0x5f9936 mov rbp, qword ptr [rsp + 0x50]
+0x5f993b mov rbx, qword ptr [rsp + 0x68]
+0x5f9940 add rsp, 0x30
+0x5f9944 pop r14
+0x5f9946 pop rdi
+0x5f9947 pop rsi
+0x5f9948 ret
+0x5f9949 xor r8d, r8d
+0x5f994c xor edx, edx
+0x5f994e mov rcx, rdi
+0x5f9951 call 0x5f1960 => WaveSpawner.PrepareTowerOrOtherverseEntry
+0x5f9956 xor edx, edx
+0x5f9958 mov rcx, rdi
+0x5f995b call 0x5e9630 => WaveSpawner.CaptureSavedMainlineStage
+0x5f9960 mov dword ptr [rdi + 0x138], eax
+0x5f9966 lea rdx, [rsp + 0x58]
+0x5f996b mov dword ptr [rdi + 0x158], eax
+0x5f9971 mov ebx, 1
+0x5f9976 mov rcx, qword ptr [rsi + 0x10]
+0x5f997a xor r8d, r8d
+0x5f997d mov dword ptr [rsp + 0x58], ebx
+0x5f9981 call 0x23e03e0 => 0x23e03e0
+0x5f9986 mov eax, dword ptr [rsp + 0x58]
+0x5f998a cmp eax, ebx
+0x5f998c cmovl eax, ebx
+0x5f998f mov dword ptr [rdi + 0x40], eax
+0x5f9992 mov rcx, qword ptr [rip + 0x3b611af] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f9999 cmp dword ptr [rcx + 0xe4], r14d
+0x5f99a0 jne 0x5f99a7 => 0x5f99a7
+0x5f99a2 call 0x3799f0 => 0x3799f0
+0x5f99a7 cmp byte ptr [rip + 0x3d675f6], r14b ; {"rva":"0x4360fa4"}
+0x5f99ae jne 0x5f99c2 => 0x5f99c2
+0x5f99b0 lea rcx, [rip + 0x3b61191] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f99b7 call 0x3796b0 => 0x3796b0
+0x5f99bc mov byte ptr [rip + 0x3d675e2], bl ; {"rva":"0x4360fa4"}
+0x5f99c2 mov rcx, qword ptr [rip + 0x3b6117f] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f99c9 cmp dword ptr [rcx + 0xe4], r14d
+0x5f99d0 jne 0x5f99d7 => 0x5f99d7
+0x5f99d2 call 0x3799f0 => 0x3799f0
+0x5f99d7 mov rax, qword ptr [rip + 0x3b6116a] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f99de mov rcx, qword ptr [rax + 0xb8]
+0x5f99e5 mov rbx, qword ptr [rcx]
+0x5f99e8 mov rcx, qword ptr [rip + 0x3b3f939] ; {"rva":"0x4139328","f32":1.0925932735650013e-19,"i32":536935835}
+0x5f99ef cmp dword ptr [rcx + 0xe4], r14d
+0x5f99f6 jne 0x5f99fd => 0x5f99fd
+0x5f99f8 call 0x3799f0 => 0x3799f0
+0x5f99fd xor r8d, r8d
+0x5f9a00 xor edx, edx
+0x5f9a02 mov rcx, rbx
+0x5f9a05 call 0x3010bf0 => 0x3010bf0
+0x5f9a0a test al, al
+0x5f9a0c je 0x5f9a44 => 0x5f9a44
+0x5f9a0e mov rcx, qword ptr [rip + 0x3b61133] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f9a15 cmp dword ptr [rcx + 0xe4], r14d
+0x5f9a1c jne 0x5f9a23 => 0x5f9a23
+0x5f9a1e call 0x3799f0 => 0x3799f0
+0x5f9a23 xor ecx, ecx
+0x5f9a25 call 0x4d84d0 => 0x4d84d0
+0x5f9a2a test rax, rax
+0x5f9a2d je 0x5f9d62 => 0x5f9d62
+0x5f9a33 mov rdx, qword ptr [rsi + 0x18]
+0x5f9a37 xor r8d, r8d
+0x5f9a3a mov rcx, rax
+0x5f9a3d call 0x616400 => 0x616400
+0x5f9a42 jmp 0x5f9a47 => 0x5f9a47
+0x5f9a44 mov eax, r14d
+0x5f9a47 xor r8d, r8d
+0x5f9a4a mov edx, eax
+0x5f9a4c mov rcx, rsi
+0x5f9a4f call 0x6f1280 => OtherverseManager.GetPowerStage
+0x5f9a54 mov dword ptr [rdi + 0x1f4], eax
+0x5f9a5a xor r8d, r8d
+0x5f9a5d mov rdx, qword ptr [rsi + 0x48]
+0x5f9a61 mov rcx, rdi
+0x5f9a64 call 0x5f1220 => WaveSpawner.ParseGroupString
+0x5f9a69 lea rcx, [rdi + 0x1a0]
+0x5f9a70 mov qword ptr [rdi + 0x1a0], rax
+0x5f9a77 mov rdx, rax
+0x5f9a7a call 0x3789e0 => 0x3789e0
+0x5f9a7f mov rcx, qword ptr [rip + 0x3b69642] ; {"rva":"0x41630c8","f32":1.0879266824404952e-19,"i32":536899729}
+0x5f9a86 call 0x379910 => 0x379910
+0x5f9a8b mov rdx, qword ptr [rip + 0x3b123e6] ; {"rva":"0x410be78","f32":-2.037884473800659,"i32":-1073582925}
+0x5f9a92 mov rcx, rax
+0x5f9a95 mov rbx, rax
+0x5f9a98 call 0x13ecbd0 => 0x13ecbd0
+0x5f9a9d lea rcx, [rdi + 0x1a8]
+0x5f9aa4 mov qword ptr [rdi + 0x1a8], rbx
+0x5f9aab mov rdx, rbx
+0x5f9aae call 0x3789e0 => 0x3789e0
+0x5f9ab3 mov eax, dword ptr [rsi + 0x40]
+0x5f9ab6 mov dword ptr [rdi + 0x224], eax
+0x5f9abc movd xmm0, dword ptr [rsi + 0x3c]
+0x5f9ac1 cvtdq2ps xmm0, xmm0
+0x5f9ac4 movss dword ptr [rdi + 0x228], xmm0
+0x5f9acc mov rax, qword ptr [rsi + 0x78]
+0x5f9ad0 mov rdx, qword ptr [rip + 0x3aee959] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9ad7 test rax, rax
+0x5f9ada cmovne rdx, rax
+0x5f9ade lea rcx, [rdi + 0x230]
+0x5f9ae5 mov qword ptr [rdi + 0x230], rdx
+0x5f9aec call 0x3789e0 => 0x3789e0
+0x5f9af1 mov word ptr [rdi + 0x238], r14w
+0x5f9af9 mov byte ptr [rdi + 0x23a], r14b
+0x5f9b00 mov byte ptr [rdi + 0x24c], r14b
+0x5f9b07 mov dword ptr [rdi + 0x250], r14d
+0x5f9b0e mov dword ptr [rdi + 0x254], 0x3f800000
+0x5f9b18 mov qword ptr [rdi + 0x258], 0x3f800000
+0x5f9b23 cmp dword ptr [rsi + 0x38], r14d
+0x5f9b27 jle 0x5f9b33 => 0x5f9b33
+0x5f9b29 movd xmm0, dword ptr [rsi + 0x38]
+0x5f9b2e cvtdq2ps xmm0, xmm0
+0x5f9b31 jmp 0x5f9b3b => 0x5f9b3b
+0x5f9b33 movss xmm0, dword ptr [rip + 0x2e1d211] ; {"rva":"0x3416d4c","f32":-1,"i32":-1082130432}
+0x5f9b3b xor edx, edx
+0x5f9b3d movss dword ptr [rdi + 0x3c], xmm0
+0x5f9b42 mov rcx, rsi
+0x5f9b45 call 0xc3fb70 => OtherverseDungeonConfigRow.get_Name
+0x5f9b4a lea rcx, [rdi + 0x100]
+0x5f9b51 mov qword ptr [rdi + 0x100], rax
+0x5f9b58 mov rdx, rax
+0x5f9b5b call 0x3789e0 => 0x3789e0
+0x5f9b60 mov rax, qword ptr [rsi + 0x10]
+0x5f9b64 mov rdx, qword ptr [rip + 0x3aee8c5] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9b6b test rax, rax
+0x5f9b6e cmovne rdx, rax
+0x5f9b72 lea rcx, [rdi + 0x140]
+0x5f9b79 mov qword ptr [rdi + 0x140], rdx
+0x5f9b80 call 0x3789e0 => 0x3789e0
+0x5f9b85 mov rax, qword ptr [rsi + 0x18]
+0x5f9b89 mov rdx, qword ptr [rip + 0x3aee8a0] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9b90 test rax, rax
+0x5f9b93 cmovne rdx, rax
+0x5f9b97 lea rcx, [rdi + 0x148]
+0x5f9b9e mov qword ptr [rdi + 0x148], rdx
+0x5f9ba5 call 0x3789e0 => 0x3789e0
+0x5f9baa mov ecx, dword ptr [rsi + 0x60]
+0x5f9bad test ecx, ecx
+0x5f9baf mov eax, r14d
+0x5f9bb2 cmovns eax, ecx
+0x5f9bb5 mov dword ptr [rdi + 0x150], eax
+0x5f9bbb mov ecx, dword ptr [rsi + 0x64]
+0x5f9bbe test ecx, ecx
+0x5f9bc0 mov eax, r14d
+0x5f9bc3 cmovns eax, ecx
+0x5f9bc6 mov dword ptr [rdi + 0x154], eax
+0x5f9bcc mov eax, dword ptr [rsi + 0x88]
+0x5f9bd2 mov dword ptr [rdi + 0x108], eax
+0x5f9bd8 mov ecx, dword ptr [rsi + 0x84]
+0x5f9bde test ecx, ecx
+0x5f9be0 mov dword ptr [rdi + 0x110], ebp
+0x5f9be6 mov byte ptr [rdi + 0x114], r14b
+0x5f9bed mov eax, r14d
+0x5f9bf0 cmovns eax, ecx
+0x5f9bf3 lea rcx, [rdi + 0xf0]
+0x5f9bfa mov dword ptr [rdi + 0x10c], eax
+0x5f9c00 mov rax, qword ptr [rip + 0x3aee829] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9c07 mov qword ptr [rdi + 0xf0], rax
+0x5f9c0e mov rdx, qword ptr [rip + 0x3aee81b] ; {"rva":"0x40e8430","f32":-1.0842023017324751e-19,"i32":-1610612735}
+0x5f9c15 call 0x3789e0 => 0x3789e0
+0x5f9c1a mov dword ptr [rdi + 0xf8], r14d
+0x5f9c21 mov rax, qword ptr [rip + 0x3b0eff8] ; {"rva":"0x4108c20","f32":1.0943773987487017e-19,"i32":536949639}
+0x5f9c28 cmp dword ptr [rax + 0xe4], r14d
+0x5f9c2f jne 0x5f9c40 => 0x5f9c40
+0x5f9c31 mov rcx, rax
+0x5f9c34 call 0x3799f0 => 0x3799f0
+0x5f9c39 mov rax, qword ptr [rip + 0x3b0efe0] ; {"rva":"0x4108c20","f32":1.0943773987487017e-19,"i32":536949639}
+0x5f9c40 mov rax, qword ptr [rax + 0xb8]
+0x5f9c47 xor ecx, ecx
+0x5f9c49 mov byte ptr [rax + 8], r14b
+0x5f9c4d call 0x923af0 => 0x923af0
+0x5f9c52 mov rcx, qword ptr [rip + 0x3b4ffef] ; {"rva":"0x4149c48","f32":1.090457596620966e-19,"i32":536919311}
+0x5f9c59 cmp dword ptr [rcx + 0xe4], r14d
+0x5f9c60 jne 0x5f9c67 => 0x5f9c67
+0x5f9c62 call 0x3799f0 => 0x3799f0
+0x5f9c67 xor ecx, ecx
+0x5f9c69 call 0x88d2e0 => 0x88d2e0
+0x5f9c6e mov word ptr [rdi + 0x19c], r14w
+0x5f9c76 mov dword ptr [rdi + 0x198], r14d
+0x5f9c7d mov dword ptr [rdi + 0x1e0], r14d
+0x5f9c84 mov byte ptr [rdi + 0x1e4], r14b
+0x5f9c8b mov rcx, qword ptr [rip + 0x3b74c46] ; {"rva":"0x416e8d8","f32":-2.0812675952911377,"i32":-1073400963}
+0x5f9c92 call 0x1875130 => 0x1875130
+0x5f9c97 test rax, rax
+0x5f9c9a je 0x5f9cbb => 0x5f9cbb
+0x5f9c9c mov rcx, qword ptr [rip + 0x3b74c35] ; {"rva":"0x416e8d8","f32":-2.0812675952911377,"i32":-1073400963}
+0x5f9ca3 call 0x1875130 => 0x1875130
+0x5f9ca8 test rax, rax
+0x5f9cab je 0x5f9d62 => 0x5f9d62
+0x5f9cb1 xor edx, edx
+0x5f9cb3 mov rcx, rax
+0x5f9cb6 call 0x6a7f70 => EnemyWaveSpawnerManager.ResetOnceFlags
+0x5f9cbb xor edx, edx
+0x5f9cbd mov rcx, rdi
+0x5f9cc0 call 0x5eb790 => WaveSpawner.ForceStartImmediately
+0x5f9cc5 mov rax, qword ptr [rip + 0x3b0ef54] ; {"rva":"0x4108c20","f32":1.0943773987487017e-19,"i32":536949639}
+0x5f9ccc cmp dword ptr [rax + 0xe4], r14d
+0x5f9cd3 jne 0x5f9ce4 => 0x5f9ce4
+0x5f9cd5 mov rcx, rax
+0x5f9cd8 call 0x3799f0 => 0x3799f0
+0x5f9cdd mov rax, qword ptr [rip + 0x3b0ef3c] ; {"rva":"0x4108c20","f32":1.0943773987487017e-19,"i32":536949639}
+0x5f9ce4 mov rax, qword ptr [rax + 0xb8]
+0x5f9ceb cmp byte ptr [rax + 8], r14b
+0x5f9cef jne 0x5f9d19 => 0x5f9d19
+0x5f9cf1 mov rdx, qword ptr [rsi + 0x10]
+0x5f9cf5 xor r8d, r8d
+0x5f9cf8 mov rcx, qword ptr [rip + 0x3b2c391] ; {"rva":"0x4126090","f32":-1.0887370609468557e-19,"i32":-1610577649}
+0x5f9cff call 0x222e820 => 0x222e820
+0x5f9d04 mov r8, qword ptr [rip + 0x3b584a5] ; {"rva":"0x41521b0","f32":-1.087536615082888e-19,"i32":-1610586937}
+0x5f9d0b xor r9d, r9d
+0x5f9d0e mov rdx, rax
+0x5f9d11 mov rcx, rdi
+0x5f9d14 call 0x5fa460 => WaveSpawner.WarnOtherverseReplay
+0x5f9d19 mov al, 1
+0x5f9d1b jmp 0x5f9936 => 0x5f9936
+0x5f9d20 mov r8, qword ptr [rip + 0x3b58489] ; {"rva":"0x41521b0","f32":-1.087536615082888e-19,"i32":-1610586937}
+0x5f9d27 xor r9d, r9d
+0x5f9d2a mov rdx, qword ptr [rip + 0x3b2c27f] ; {"rva":"0x4125fb0","f32":-1.0887368024529143e-19,"i32":-1610577651}
+0x5f9d31 mov rcx, rdi
+0x5f9d34 call 0x5fa460 => WaveSpawner.WarnOtherverseReplay
+0x5f9d39 mov rax, qword ptr [rip + 0x3b30e48] ; {"rva":"0x412ab88","f32":-1.090170926839928e-19,"i32":-1610566555}
+0x5f9d40 mov rcx, rbx
+0x5f9d43 mov qword ptr [rbx], rax
+0x5f9d46 mov rdx, qword ptr [rip + 0x3b30e3b] ; {"rva":"0x412ab88","f32":-1.090170926839928e-19,"i32":-1610566555}
+0x5f9d4d call 0x3789e0 => 0x3789e0
+0x5f9d52 mov rbx, qword ptr [rsp + 0x68]
+0x5f9d57 xor al, al
+0x5f9d59 add rsp, 0x30
+0x5f9d5d pop r14
+0x5f9d5f pop rdi
+0x5f9d60 pop rsi
+0x5f9d61 ret
+0x5f9d62 call 0x379960 => 0x379960
+0x5f9d67 int3
+
+## WaveSpawner.TrySettleOtherverseVictoryTicket 0x5f7e30
+0x5f7e30 mov qword ptr [rsp + 0x18], rbx
+0x5f7e35 push rdi
+0x5f7e36 sub rsp, 0x20
+0x5f7e3a cmp byte ptr [rip + 0x3d697a1], 0 ; {"rva":"0x43615e2"}
+0x5f7e41 mov ebx, edx
+0x5f7e43 mov rdi, rcx
+0x5f7e46 jne 0x5f7e97 => 0x5f7e97
+0x5f7e48 lea rcx, [rip + 0x3b76009] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f7e4f call 0x3796b0 => 0x3796b0
+0x5f7e54 lea rcx, [rip + 0x3b62ced] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f7e5b call 0x3796b0 => 0x3796b0
+0x5f7e60 lea rcx, [rip + 0x3b5e529] ; {"rva":"0x4156390","f32":-1.0847329897942162e-19,"i32":-1610608629}
+0x5f7e67 call 0x3796b0 => 0x3796b0
+0x5f7e6c lea rcx, [rip + 0x3b4e3a5] ; {"rva":"0x4146218","f32":-1.0895965533020866e-19,"i32":-1610570999}
+0x5f7e73 call 0x3796b0 => 0x3796b0
+0x5f7e78 lea rcx, [rip + 0x3b4e471] ; {"rva":"0x41462f0","f32":-1.089596811796028e-19,"i32":-1610570997}
+0x5f7e7f call 0x3796b0 => 0x3796b0
+0x5f7e84 lea rcx, [rip + 0x3b5a16d] ; {"rva":"0x4151ff8","f32":-1.0875360980950053e-19,"i32":-1610586941}
+0x5f7e8b call 0x3796b0 => 0x3796b0
+0x5f7e90 mov byte ptr [rip + 0x3d6974b], 1 ; {"rva":"0x43615e2"}
+0x5f7e97 cmp ebx, dword ptr [rdi + 0x15c]
+0x5f7e9d jne 0x5f7fc2 => 0x5f7fc2
+0x5f7ea3 cmp byte ptr [rdi + 0x44], 0
+0x5f7ea7 je 0x5f7fc2 => 0x5f7fc2
+0x5f7ead cmp byte ptr [rdi + 0x46], 0
+0x5f7eb1 jne 0x5f7fc2 => 0x5f7fc2
+0x5f7eb7 cmp byte ptr [rdi + 0x45], 0
+0x5f7ebb jne 0x5f7fc2 => 0x5f7fc2
+0x5f7ec1 cmp byte ptr [rdi + 0x239], 0
+0x5f7ec8 je 0x5f7fc2 => 0x5f7fc2
+0x5f7ece cmp byte ptr [rdi + 0x19d], 0
+0x5f7ed5 jne 0x5f7fc2 => 0x5f7fc2
+0x5f7edb cmp byte ptr [rdi + 0x114], 0
+0x5f7ee2 jne 0x5f7f62 => 0x5f7f62
+0x5f7ee4 cmp dword ptr [rdi + 0x110], 0
+0x5f7eeb mov byte ptr [rdi + 0x114], 1
+0x5f7ef2 jle 0x5f7f37 => 0x5f7f37
+0x5f7ef4 mov rcx, qword ptr [rip + 0x3b75f5d] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f7efb call 0x1875130 => 0x1875130
+0x5f7f00 test rax, rax
+0x5f7f03 je 0x5f7f6f => 0x5f7f6f
+0x5f7f05 mov rcx, qword ptr [rip + 0x3b75f4c] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f7f0c call 0x1875130 => 0x1875130
+0x5f7f11 test rax, rax
+0x5f7f14 je 0x5f802d => 0x5f802d
+0x5f7f1a movsxd r8, dword ptr [rdi + 0x110]
+0x5f7f21 xor r9d, r9d
+0x5f7f24 mov rdx, qword ptr [rip + 0x3b5e465] ; {"rva":"0x4156390","f32":-1.0847329897942162e-19,"i32":-1610608629}
+0x5f7f2b mov rcx, rax
+0x5f7f2e call 0x72bd40 => BackpackManager.TryConsume
+0x5f7f33 test al, al
+0x5f7f35 je 0x5f7f6f => 0x5f7f6f
+0x5f7f37 mov rcx, qword ptr [rip + 0x3b62c0a] ; {"rva":"0x415ab48","f32":1.0931513619845332e-19,"i32":536940153}
+0x5f7f3e cmp dword ptr [rcx + 0xe4], 0
+0x5f7f45 jne 0x5f7f4c => 0x5f7f4c
+0x5f7f47 call 0x3799f0 => 0x3799f0
+0x5f7f4c xor ecx, ecx
+0x5f7f4e call 0x4d84d0 => 0x4d84d0
+0x5f7f53 test rax, rax
+0x5f7f56 je 0x5f7f62 => 0x5f7f62
+0x5f7f58 xor edx, edx
+0x5f7f5a mov rcx, rax
+0x5f7f5d call 0x61a970 => SaveManager.RequestSaveDeferred
+0x5f7f62 mov al, 1
+0x5f7f64 mov rbx, qword ptr [rsp + 0x40]
+0x5f7f69 add rsp, 0x20
+0x5f7f6d pop rdi
+0x5f7f6e ret
+0x5f7f6f mov eax, dword ptr [rdi + 0x110]
+0x5f7f75 lea rdx, [rsp + 0x30]
+0x5f7f7a mov byte ptr [rdi + 0x114], 0
+0x5f7f81 mov rcx, qword ptr [rip + 0x3d833f0] ; {"rva":"0x437b378"}
+0x5f7f88 mov dword ptr [rsp + 0x30], eax
+0x5f7f8c call 0x3789c0 => 0x3789c0
+0x5f7f91 mov rcx, qword ptr [rip + 0x3b75ec0] ; {"rva":"0x416de58","f32":-2.0812618732452393,"i32":-1073400987}
+0x5f7f98 mov rbx, rax
+0x5f7f9b call 0x1875130 => 0x1875130
+0x5f7fa0 mov rcx, qword ptr [rip + 0x3d833b1] ; {"rva":"0x437b358"}
+0x5f7fa7 lea rdx, [rsp + 0x38]
+0x5f7fac test rax, rax
+0x5f7faf setne byte ptr [rsp + 0x38]
+0x5f7fb4 call 0x3789c0 => 0x3789c0
+0x5f7fb9 mov rcx, qword ptr [rip + 0x3b4e258] ; {"rva":"0x4146218","f32":-1.0895965533020866e-19,"i32":-1610570999}
+0x5f7fc0 jmp 0x5f7ffd => 0x5f7ffd
+0x5f7fc2 mov rcx, qword ptr [rip + 0x3d833af] ; {"rva":"0x437b378"}
+0x5f7fc9 lea rdx, [rsp + 0x30]
+0x5f7fce mov dword ptr [rsp + 0x30], ebx
+0x5f7fd2 call 0x3789c0 => 0x3789c0
+0x5f7fd7 movzx ecx, byte ptr [rdi + 0x239]
+0x5f7fde lea rdx, [rsp + 0x38]
+0x5f7fe3 mov byte ptr [rsp + 0x38], cl
+0x5f7fe7 mov rbx, rax
+0x5f7fea mov rcx, qword ptr [rip + 0x3d83367] ; {"rva":"0x437b358"}
+0x5f7ff1 call 0x3789c0 => 0x3789c0
+0x5f7ff6 mov rcx, qword ptr [rip + 0x3b4e2f3] ; {"rva":"0x41462f0","f32":-1.089596811796028e-19,"i32":-1610570997}
+0x5f7ffd xor r9d, r9d
+0x5f8000 mov r8, rax
+0x5f8003 mov rdx, rbx
+0x5f8006 call 0x2231b80 => 0x2231b80
+0x5f800b mov r8, qword ptr [rip + 0x3b59fe6] ; {"rva":"0x4151ff8","f32":-1.0875360980950053e-19,"i32":-1610586941}
+0x5f8012 xor r9d, r9d
+0x5f8015 mov rdx, rax
+0x5f8018 mov rcx, rdi
+0x5f801b call 0x5fa460 => WaveSpawner.WarnOtherverseReplay
+0x5f8020 mov rbx, qword ptr [rsp + 0x40]
+0x5f8025 xor al, al
+0x5f8027 add rsp, 0x20
+0x5f802b pop rdi
+0x5f802c ret
+0x5f802d call 0x379960 => 0x379960
+0x5f8032 int3
+
+## WaveSpawner.QueueOtherverseReplayAfterDefeat 0x5f1da0
+0x5f1da0 mov qword ptr [rsp + 0x20], rbx
+0x5f1da5 push rsi
+0x5f1da6 sub rsp, 0x20
+0x5f1daa mov rsi, rdx
+0x5f1dad mov rbx, rcx
+0x5f1db0 mov rcx, rsi
+0x5f1db3 xor edx, edx
+0x5f1db5 call 0x2232e90 => 0x2232e90
+0x5f1dba test al, al
+0x5f1dbc jne 0x5f1f0c => 0x5f1f0c
+0x5f1dc2 xor edx, edx
+0x5f1dc4 mov qword ptr [rsp + 0x38], rdi
+0x5f1dc9 mov rcx, rbx
+0x5f1dcc call 0x5e9630 => WaveSpawner.CaptureSavedMainlineStage
+0x5f1dd1 cmp byte ptr [rbx + 0x134], 0
+0x5f1dd8 mov edi, eax
+0x5f1dda jne 0x5f1f07 => 0x5f1f07
+0x5f1de0 cmp byte ptr [rip + 0x3d6f865], 0 ; {"rva":"0x436164c"}
+0x5f1de7 jne 0x5f1dfc => 0x5f1dfc
+0x5f1de9 lea rcx, [rip + 0x3b01e38] ; {"rva":"0x40f3c28","f32":1.0914933818442472e-19,"i32":536927325}
+0x5f1df0 call 0x3796b0 => 0x3796b0
+0x5f1df5 mov byte ptr [rip + 0x3d6f850], 1 ; {"rva":"0x436164c"}
+0x5f1dfc mov rax, qword ptr [rip + 0x3b01e25] ; {"rva":"0x40f3c28","f32":1.0914933818442472e-19,"i32":536927325}
+0x5f1e03 mov rdx, qword ptr [rax + 0xb8]
+0x5f1e0a cmp byte ptr [rdx + 0x28], 0
+0x5f1e0e jne 0x5f1f07 => 0x5f1f07
+0x5f1e14 mov eax, 1
+0x5f1e19 cmp edi, eax
+0x5f1e1b cmovl edi, eax
+0x5f1e1e xor edx, edx
+0x5f1e20 mov ecx, edi
+0x5f1e22 call 0x71e150 => 0x71e150
+0x5f1e27 test al, al
+0x5f1e29 je 0x5f1f07 => 0x5f1f07
+0x5f1e2f mov qword ptr [rsp + 0x30], rbp
+0x5f1e34 mov qword ptr [rsp + 0x40], r14
+0x5f1e39 cmp qword ptr [rbx + 0x120], 0
+0x5f1e41 je 0x5f1e55 => 0x5f1e55
+0x5f1e43 mov rdx, qword ptr [rbx + 0x120]
+0x5f1e4a xor r8d, r8d
+0x5f1e4d mov rcx, rbx
+0x5f1e50 call 0x2ffd100 => 0x2ffd100
+0x5f1e55 cmp byte ptr [rip + 0x3d6f78c], 0 ; {"rva":"0x43615e8"}
+0x5f1e5c mov eax, dword ptr [rbx + 0x158]
+0x5f1e62 mov ebp, dword ptr [rbx + 0x15c]
+0x5f1e68 mov r14d, dword ptr [rbx + 0x130]
+0x5f1e6f mov dword ptr [rbx + 0x118], eax
+0x5f1e75 mov byte ptr [rbx + 0x117], 1
+0x5f1e7c jne 0x5f1e91 => 0x5f1e91
+0x5f1e7e lea rcx, [rip + 0x3b3f02b] ; {"rva":"0x4130eb0","f32":1.09663896224221e-19,"i32":536967137}
+0x5f1e85 call 0x3796b0 => 0x3796b0
+0x5f1e8a mov byte ptr [rip + 0x3d6f757], 1 ; {"rva":"0x43615e8"}
+0x5f1e91 mov rcx, qword ptr [rip + 0x3b3f018] ; {"rva":"0x4130eb0","f32":1.09663896224221e-19,"i32":536967137}
+0x5f1e98 call 0x379910 => 0x379910
+0x5f1e9d xor r8d, r8d
+0x5f1ea0 xor edx, edx
+0x5f1ea2 mov rcx, rax
+0x5f1ea5 mov rdi, rax
+0x5f1ea8 call 0x45e5b0 => <CoDelayRefreshNextFrame>d__22..ctor
+0x5f1ead test rdi, rdi
+0x5f1eb0 je 0x5f1f17 => 0x5f1f17
+0x5f1eb2 lea rcx, [rdi + 0x30]
+0x5f1eb6 mov qword ptr [rdi + 0x30], rbx
+0x5f1eba mov rdx, rbx
+0x5f1ebd call 0x3789e0 => 0x3789e0
+0x5f1ec2 lea rcx, [rdi + 0x20]
+0x5f1ec6 mov qword ptr [rdi + 0x20], rsi
+0x5f1eca mov rdx, rsi
+0x5f1ecd call 0x3789e0 => 0x3789e0
+0x5f1ed2 xor r8d, r8d
+0x5f1ed5 mov dword ptr [rdi + 0x28], ebp
+0x5f1ed8 mov rdx, rdi
+0x5f1edb mov dword ptr [rdi + 0x38], r14d
+0x5f1edf mov rcx, rbx
+0x5f1ee2 call 0x2ffc7b0 => 0x2ffc7b0
+0x5f1ee7 lea rcx, [rbx + 0x120]
+0x5f1eee mov qword ptr [rbx + 0x120], rax
+0x5f1ef5 mov rdx, rax
+0x5f1ef8 call 0x3789e0 => 0x3789e0
+0x5f1efd mov rbp, qword ptr [rsp + 0x30]
+0x5f1f02 mov r14, qword ptr [rsp + 0x40]
+0x5f1f07 mov rdi, qword ptr [rsp + 0x38]
+0x5f1f0c mov rbx, qword ptr [rsp + 0x48]
+0x5f1f11 add rsp, 0x20
+0x5f1f15 pop rsi
+0x5f1f16 ret
+0x5f1f17 call 0x379960 => 0x379960
+0x5f1f1c int3
+
+## BackpackManager.TryConsume 0x72bd40
+0x72bd40 push rbp
+0x72bd42 push rdi
+0x72bd43 push r14
+0x72bd45 sub rsp, 0x30
+0x72bd49 cmp byte ptr [rip + 0x3c36289], 0 ; {"rva":"0x4361fd9"}
+0x72bd50 mov rbp, r8
+0x72bd53 mov rdi, rdx
+0x72bd56 mov r14, rcx
+0x72bd59 jne 0x72bd9e => 0x72bd9e
+0x72bd5b lea rcx, [rip + 0x3a35146] ; {"rva":"0x4160ea8","f32":1.0908303448844977e-19,"i32":536922195}
+0x72bd62 call 0x3796b0 => 0x3796b0
+0x72bd67 lea rcx, [rip + 0x3a49d5a] ; {"rva":"0x4175ac8","f32":-2.082324266433716,"i32":-1073396531}
+0x72bd6e call 0x3796b0 => 0x3796b0
+0x72bd73 lea rcx, [rip + 0x3a4a28e] ; {"rva":"0x4176008","f32":-2.082327127456665,"i32":-1073396519}
+0x72bd7a call 0x3796b0 => 0x3796b0
+0x72bd7f lea rcx, [rip + 0x39f51c2] ; {"rva":"0x4120f48","f32":1.0898080013461704e-19,"i32":536914285}
+0x72bd86 call 0x3796b0 => 0x3796b0
+0x72bd8b lea rcx, [rip + 0x39def5e] ; {"rva":"0x410acf0","f32":-1.0879010915402943e-19,"i32":-1610584117}
+0x72bd92 call 0x3796b0 => 0x3796b0
+0x72bd97 mov byte ptr [rip + 0x3c3623b], 1 ; {"rva":"0x4361fd9"}
+0x72bd9e mov qword ptr [rsp + 0x50], rbx
+0x72bda3 xor edx, edx
+0x72bda5 mov rcx, rdi
+0x72bda8 mov qword ptr [rsp + 0x68], r15
+0x72bdad call 0x2232e90 => 0x2232e90
+0x72bdb2 test al, al
+0x72bdb4 jne 0x72bfe3 => 0x72bfe3
+0x72bdba test rbp, rbp
+0x72bdbd jle 0x72bfdf => 0x72bfdf
+0x72bdc3 xor edx, edx
+0x72bdc5 mov rcx, r14
+0x72bdc8 call 0x72c660 => BackpackManager.get_Map
+0x72bdcd mov rbx, rax
+0x72bdd0 test rax, rax
+0x72bdd3 je 0x72bfe3 => 0x72bfe3
+0x72bdd9 xor r8d, r8d
+0x72bddc mov rdx, rdi
+0x72bddf mov rcx, r14
+0x72bde2 call 0x729e60 => BackpackManager.GetCount
+0x72bde7 xor r8d, r8d
+0x72bdea mov rdx, rdi
+0x72bded mov rcx, r14
+0x72bdf0 mov r15, rax
+0x72bdf3 call 0x729ef0 => BackpackManager.GetSpendableCount
+0x72bdf8 cmp rax, rbp
+0x72bdfb jl 0x72bfe3 => 0x72bfe3
+0x72be01 mov qword ptr [rsp + 0x60], rsi
+0x72be06 mov rsi, r15
+0x72be09 mov rdx, rdi
+0x72be0c sub rsi, rbp
+0x72be0f mov rcx, rbx
+0x72be12 test rsi, rsi
+0x72be15 jle 0x72be28 => 0x72be28
+0x72be17 mov r9, qword ptr [rip + 0x3a4a1ea] ; {"rva":"0x4176008","f32":-2.082327127456665,"i32":-1073396519}
+0x72be1e mov r8, rsi
+0x72be21 call 0x1d63090 => 0x1d63090
+0x72be26 jmp 0x72be34 => 0x72be34
+0x72be28 mov r8, qword ptr [rip + 0x3a49c99] ; {"rva":"0x4175ac8","f32":-2.082324266433716,"i32":-1073396531}
+0x72be2f call 0x1d1d8b0 => 0x1d1d8b0
+0x72be34 cmp byte ptr [r14 + 0x18], 0
+0x72be39 je 0x72bfb7 => 0x72bfb7
+0x72be3f mov rcx, qword ptr [rip + 0x39f5102] ; {"rva":"0x4120f48","f32":1.0898080013461704e-19,"i32":536914285}
+0x72be46 mov edx, 4
+0x72be4b call 0x378a60 => 0x378a60
+0x72be50 mov rbx, rax
+0x72be53 test rax, rax
+0x72be56 je 0x72c02d => 0x72c02d
+0x72be5c test rdi, rdi
+0x72be5f je 0x72be79 => 0x72be79
+0x72be61 mov rdx, qword ptr [rax]
+0x72be64 mov rcx, rdi
+0x72be67 mov rdx, qword ptr [rdx + 0x40]
+0x72be6b call 0x378a00 => 0x378a00
+0x72be70 test rax, rax
+0x72be73 je 0x72bfe7 => 0x72bfe7
+0x72be79 cmp dword ptr [rbx + 0x18], 0
+0x72be7d jbe 0x72c027 => 0x72c027
+0x72be83 lea rcx, [rbx + 0x20]
+0x72be87 mov qword ptr [rbx + 0x20], rdi
+0x72be8b mov rdx, rdi
+0x72be8e call 0x3789e0 => 0x3789e0
+0x72be93 mov rcx, qword ptr [rip + 0x3c4f4fe] ; {"rva":"0x437b398"}
+0x72be9a lea rdx, [rsp + 0x58]
+0x72be9f mov qword ptr [rsp + 0x58], rbp
+0x72bea4 call 0x3789c0 => 0x3789c0
+0x72bea9 mov rbp, rax
+0x72beac test rax, rax
+0x72beaf je 0x72bec9 => 0x72bec9
+0x72beb1 mov rdx, qword ptr [rbx]
+0x72beb4 mov rcx, rax
+0x72beb7 mov rdx, qword ptr [rdx + 0x40]
+0x72bebb call 0x378a00 => 0x378a00
+0x72bec0 test rax, rax
+0x72bec3 je 0x72bff7 => 0x72bff7
+0x72bec9 cmp dword ptr [rbx + 0x18], 1
+0x72becd jbe 0x72c027 => 0x72c027
+0x72bed3 lea rcx, [rbx + 0x28]
+0x72bed7 mov qword ptr [rbx + 0x28], rbp
+0x72bedb mov rdx, rbp
+0x72bede call 0x3789e0 => 0x3789e0
+0x72bee3 mov rcx, qword ptr [rip + 0x3c4f4ae] ; {"rva":"0x437b398"}
+0x72beea lea rdx, [rsp + 0x20]
+0x72beef mov qword ptr [rsp + 0x20], r15
+0x72bef4 call 0x3789c0 => 0x3789c0
+0x72bef9 mov rbp, rax
+0x72befc test rax, rax
+0x72beff je 0x72bf19 => 0x72bf19
+0x72bf01 mov rdx, qword ptr [rbx]
+0x72bf04 mov rcx, rax
+0x72bf07 mov rdx, qword ptr [rdx + 0x40]
+0x72bf0b call 0x378a00 => 0x378a00
+0x72bf10 test rax, rax
+0x72bf13 je 0x72c007 => 0x72c007
+0x72bf19 cmp dword ptr [rbx + 0x18], 2
+0x72bf1d jbe 0x72c027 => 0x72c027
+0x72bf23 lea rcx, [rbx + 0x30]
+0x72bf27 mov qword ptr [rbx + 0x30], rbp
+0x72bf2b mov rdx, rbp
+0x72bf2e call 0x3789e0 => 0x3789e0
+0x72bf33 mov rcx, qword ptr [rip + 0x3c4f45e] ; {"rva":"0x437b398"}
+0x72bf3a lea rdx, [rsp + 0x28]
+0x72bf3f mov qword ptr [rsp + 0x28], rsi
+0x72bf44 call 0x3789c0 => 0x3789c0
+0x72bf49 mov rsi, rax
+0x72bf4c test rax, rax
+0x72bf4f je 0x72bf69 => 0x72bf69
+0x72bf51 mov rdx, qword ptr [rbx]
+0x72bf54 mov rcx, rax
+0x72bf57 mov rdx, qword ptr [rdx + 0x40]
+0x72bf5b call 0x378a00 => 0x378a00
+0x72bf60 test rax, rax
+0x72bf63 je 0x72c017 => 0x72c017
+0x72bf69 cmp dword ptr [rbx + 0x18], 3
+0x72bf6d jbe 0x72c027 => 0x72c027
+0x72bf73 lea rcx, [rbx + 0x38]
+0x72bf77 mov qword ptr [rbx + 0x38], rsi
+0x72bf7b mov rdx, rsi
+0x72bf7e call 0x3789e0 => 0x3789e0
+0x72bf83 mov rcx, qword ptr [rip + 0x39ded66] ; {"rva":"0x410acf0","f32":-1.0879010915402943e-19,"i32":-1610584117}
+0x72bf8a xor r8d, r8d
+0x72bf8d mov rdx, rbx
+0x72bf90 call 0x22315f0 => 0x22315f0
+0x72bf95 mov rcx, qword ptr [rip + 0x3a34f0c] ; {"rva":"0x4160ea8","f32":1.0908303448844977e-19,"i32":536922195}
+0x72bf9c mov rbx, rax
+0x72bf9f cmp dword ptr [rcx + 0xe4], 0
+0x72bfa6 jne 0x72bfad => 0x72bfad
+0x72bfa8 call 0x3799f0 => 0x3799f0
+0x72bfad xor edx, edx
+0x72bfaf mov rcx, rbx
+0x72bfb2 call 0x2f859d0 => 0x2f859d0
+0x72bfb7 xor r8d, r8d
+0x72bfba mov rdx, rdi
+0x72bfbd mov rcx, r14
+0x72bfc0 call 0x72a1a0 => BackpackManager.MarkDirtyAndMaybeSave
+0x72bfc5 mov rsi, qword ptr [rsp + 0x60]
+0x72bfca mov al, 1
+0x72bfcc mov r15, qword ptr [rsp + 0x68]
+0x72bfd1 mov rbx, qword ptr [rsp + 0x50]
+0x72bfd6 add rsp, 0x30
+0x72bfda pop r14
+0x72bfdc pop rdi
+0x72bfdd pop rbp
+0x72bfde ret
+0x72bfdf mov al, 1
+0x72bfe1 jmp 0x72bfcc => 0x72bfcc
+0x72bfe3 xor al, al
+0x72bfe5 jmp 0x72bfcc => 0x72bfcc
+0x72bfe7 call 0x3792d0 => 0x3792d0
+0x72bfec mov rcx, rax
+0x72bfef xor edx, edx
+0x72bff1 call 0x379920 => 0x379920
+0x72bff6 int3

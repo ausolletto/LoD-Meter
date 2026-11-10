@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 1,
+  "status": "Confirmed",
+  "scope": "Scoped symbol identity from metadata token to Assembly-CSharp module method pointer; no runtime behavior inferred.",
+  "binaryPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/GameAssembly.dll",
+  "metadataPath": "E:/SteamLibrary/steamapps/common/Legend of Defenders/Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat",
+  "binarySha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadataSha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "metadataVersion": 31,
+  "layout": {
+    "typeDefinitionSize": 88,
+    "methodDefinitionSize": 36,
+    "methodTokenOffset": 24
+  },
+  "module": {
+    "rva": "0x35710d0",
+    "methodCount": 23096,
+    "pointerArrayRva": "0x4074a10"
+  },
+  "classes": [
+    {
+      "name": "WaveSpawner",
+      "metadataTypeIndex": 577,
+      "metadataDefinitionFileOffset": 13859436,
+      "methods": [
+        {
+          "name": "OnOtherverseBossDead",
+          "rva": "0x5f0fc0",
+          "flags": 134,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "position",
+              "typeIndex": 39069,
+              "metadataDefinitionFileOffset": 9967884
+            }
+          ],
+          "metadataMethodIndex": 5843,
+          "metadataDefinitionFileOffset": 4073680,
+          "metadataToken": "0x60016d4",
+          "nativePointerFileOffset": 67625128,
+          "nextModuleMethodRva": "0x5f1090"
+        },
+        {
+          "name": "TryStartOtherverseDungeon",
+          "rva": "0x5f9700",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "row",
+              "typeIndex": 32656,
+              "metadataDefinitionFileOffset": 9968028
+            },
+            {
+              "name": "failureReason",
+              "typeIndex": 20157,
+              "metadataDefinitionFileOffset": 9968040
+            }
+          ],
+          "metadataMethodIndex": 5856,
+          "metadataDefinitionFileOffset": 4074148,
+          "metadataToken": "0x60016e1",
+          "nativePointerFileOffset": 67625232,
+          "nextModuleMethodRva": "0x5f9d70"
+        },
+        {
+          "name": "TrySettleOtherverseVictoryTicket",
+          "rva": "0x5f7e30",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "runId",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9968052
+            }
+          ],
+          "metadataMethodIndex": 5857,
+          "metadataDefinitionFileOffset": 4074184,
+          "metadataToken": "0x60016e2",
+          "nativePointerFileOffset": 67625240,
+          "nextModuleMethodRva": "0x5f8040"
+        },
+        {
+          "name": "OnBossVictory",
+          "rva": "0x5f0280",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 7,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968064
+            },
+            {
+              "name": "count",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9968076
+            },
+            {
+              "name": "dungeonName",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968088
+            },
+            {
+              "name": "rewardInstances",
+              "typeIndex": 14257,
+              "metadataDefinitionFileOffset": 9968100
+            },
+            {
+              "name": "autoReceiveEnabled",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9968112
+            },
+            {
+              "name": "afterRewardClosed",
+              "typeIndex": 22520,
+              "metadataDefinitionFileOffset": 9968124
+            },
+            {
+              "name": "absorbFieldDrops",
+              "typeIndex": 23785,
+              "metadataDefinitionFileOffset": 9968136
+            }
+          ],
+          "metadataMethodIndex": 5858,
+          "metadataDefinitionFileOffset": 4074220,
+          "metadataToken": "0x60016e3",
+          "nativePointerFileOffset": 67625248,
+          "nextModuleMethodRva": "0x5f0390"
+        },
+        {
+          "name": "ShowBossVictoryPanel",
+          "rva": "0x5f3f60",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 5,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968148
+            },
+            {
+              "name": "count",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9968160
+            },
+            {
+              "name": "dungeonName",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968172
+            },
+            {
+              "name": "rewardInstances",
+              "typeIndex": 14257,
+              "metadataDefinitionFileOffset": 9968184
+            },
+            {
+              "name": "afterRewardClosed",
+              "typeIndex": 22520,
+              "metadataDefinitionFileOffset": 9968196
+            }
+          ],
+          "metadataMethodIndex": 5859,
+          "metadataDefinitionFileOffset": 4074256,
+          "metadataToken": "0x60016e4",
+          "nativePointerFileOffset": 67625256,
+          "nextModuleMethodRva": "0x5f4340"
+        },
+        {
+          "name": "TryStartOtherverseReplay",
+          "rva": "0x5f9d70",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "dungeonId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968280
+            }
+          ],
+          "metadataMethodIndex": 5863,
+          "metadataDefinitionFileOffset": 4074400,
+          "metadataToken": "0x60016e8",
+          "nativePointerFileOffset": 67625288,
+          "nextModuleMethodRva": "0x5f9f90"
+        },
+        {
+          "name": "QueueOtherverseReplayAfterDefeat",
+          "rva": "0x5f1da0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "dungeonId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9968316
+            }
+          ],
+          "metadataMethodIndex": 5866,
+          "metadataDefinitionFileOffset": 4074508,
+          "metadataToken": "0x60016eb",
+          "nativePointerFileOffset": 67625312,
+          "nextModuleMethodRva": "0x5f1f20"
+        },
+        {
+          "name": "OtherverseVictoryRewardsPending",
+          "rva": "0x5f1190",
+          "flags": 129,
+          "returnTypeIndex": 23761,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 5881,
+          "metadataDefinitionFileOffset": 4075048,
+          "metadataToken": "0x60016fa",
+          "nativePointerFileOffset": 67625432,
+          "nextModuleMethodRva": "0x5f1220"
+        }
+      ]
+    },
+    {
+      "name": "OtherverseManager",
+      "metadataTypeIndex": 821,
+      "metadataDefinitionFileOffset": 13880908,
+      "methods": [
+        {
+          "name": "TryGetBossRuntimeStats",
+          "rva": "0x6f19f0",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 4,
+          "parameters": [
+            {
+              "name": "monsterId",
+              "typeIndex": 30160,
+              "metadataDefinitionFileOffset": 9993828
+            },
+            {
+              "name": "currentDungeonId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 9993840
+            },
+            {
+              "name": "stats",
+              "typeIndex": 19967,
+              "metadataDefinitionFileOffset": 9993852
+            },
+            {
+              "name": "attributeResist",
+              "typeIndex": 20107,
+              "metadataDefinitionFileOffset": 9993864
+            }
+          ],
+          "metadataMethodIndex": 8081,
+          "metadataDefinitionFileOffset": 4154248,
+          "metadataToken": "0x6001f92",
+          "nativePointerFileOffset": 67643032,
+          "nextModuleMethodRva": "0x6f1e40"
+        },
+        {
+          "name": "GetBossList",
+          "rva": "0x6f10c0",
+          "flags": 134,
+          "returnTypeIndex": 14529,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 8087,
+          "metadataDefinitionFileOffset": 4154464,
+          "metadataToken": "0x6001f98",
+          "nativePointerFileOffset": 67643080,
+          "nextModuleMethodRva": "0x6f11f0"
+        }
+      ]
+    },
+    {
+      "name": "BackpackManager",
+      "metadataTypeIndex": 895,
+      "metadataDefinitionFileOffset": 13887420,
+      "methods": [
+        {
+          "name": "get_Map",
+          "rva": "0x72c660",
+          "flags": 2177,
+          "returnTypeIndex": 7572,
+          "parameterCount": 0,
+          "parameters": [],
+          "metadataMethodIndex": 8831,
+          "metadataDefinitionFileOffset": 4181248,
+          "metadataToken": "0x6002280",
+          "nativePointerFileOffset": 67649032,
+          "nextModuleMethodRva": "0x72c7a0"
+        },
+        {
+          "name": "GetCount",
+          "rva": "0x729e60",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10002264
+            }
+          ],
+          "metadataMethodIndex": 8832,
+          "metadataDefinitionFileOffset": 4181284,
+          "metadataToken": "0x6002281",
+          "nativePointerFileOffset": 67649040,
+          "nextModuleMethodRva": "0x729ef0"
+        },
+        {
+          "name": "GetSpendableCount",
+          "rva": "0x729ef0",
+          "flags": 134,
+          "returnTypeIndex": 30200,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10002276
+            }
+          ],
+          "metadataMethodIndex": 8833,
+          "metadataDefinitionFileOffset": 4181320,
+          "metadataToken": "0x6002282",
+          "nativePointerFileOffset": 67649048,
+          "nextModuleMethodRva": "0x72a020"
+        },
+        {
+          "name": "Has",
+          "rva": "0x72a020",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10002372
+            },
+            {
+              "name": "needCount",
+              "typeIndex": 30185,
+              "metadataDefinitionFileOffset": 10002384
+            }
+          ],
+          "metadataMethodIndex": 8837,
+          "metadataDefinitionFileOffset": 4181464,
+          "metadataToken": "0x6002286",
+          "nativePointerFileOffset": 67649080,
+          "nextModuleMethodRva": "0x72a050"
+        },
+        {
+          "name": "TryConsume",
+          "rva": "0x72bd40",
+          "flags": 134,
+          "returnTypeIndex": 23761,
+          "parameterCount": 2,
+          "parameters": [
+            {
+              "name": "itemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10002972
+            },
+            {
+              "name": "costCount",
+              "typeIndex": 30200,
+              "metadataDefinitionFileOffset": 10002984
+            }
+          ],
+          "metadataMethodIndex": 8864,
+          "metadataDefinitionFileOffset": 4182436,
+          "metadataToken": "0x60022a1",
+          "nativePointerFileOffset": 67649296,
+          "nextModuleMethodRva": "0x72c040"
+        },
+        {
+          "name": "MarkDirtyAndMaybeSave",
+          "rva": "0x72a1a0",
+          "flags": 129,
+          "returnTypeIndex": 39291,
+          "parameterCount": 1,
+          "parameters": [
+            {
+              "name": "changedItemId",
+              "typeIndex": 36121,
+              "metadataDefinitionFileOffset": 10003020
+            }
+          ],
+          "metadataMethodIndex": 8866,
+          "metadataDefinitionFileOffset": 4182508,
+          "metadataToken": "0x60022a3",
+          "nativePointerFileOffset": 67649312,
+          "nextModuleMethodRva": "0x72a300"
+        }
+      ]
+    }
+  ]
+}

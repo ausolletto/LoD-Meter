@@ -11,6 +11,7 @@ namespace LoDMeter {
   TreeView farmingSources;
   Label farmingSummary;
   ComboBox farmingProjection;
+  TabControl farmingViews;
   void AddFarmingReport(TabControl tabs) {
    var layout=new TableLayoutPanel {Dock=DockStyle.Fill,ColumnCount=1,RowCount=4,AutoScroll=true,AutoScrollMinSize=new Size(0,370)};
    layout.RowStyles.Add(new RowStyle(SizeType.Absolute,58));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,145));layout.RowStyles.Add(new RowStyle(SizeType.Absolute,40));layout.RowStyles.Add(new RowStyle(SizeType.Percent,100));
@@ -19,7 +20,7 @@ namespace LoDMeter {
    foreach(DataGridViewColumn column in farmingGrid.Columns)column.MinimumWidth=68;
    var controls=new FlowLayoutPanel {Dock=DockStyle.Fill,Padding=new Padding(4)};controls.Controls.Add(new Label {Text="Hourly projection from",AutoSize=true,Padding=new Padding(0,5,0,0)});
    farmingProjection=ReportChoice(new []{"Session","Last 1 minute","Last 5 minutes"});farmingProjection.Width=145;farmingProjection.SelectedIndex=2;farmingProjection.SelectedIndexChanged+=(s,e)=>RenderFarming();controls.Controls.Add(farmingProjection);
-   farmingSources=ReportTree();layout.Controls.Add(farmingSummary,0,0);layout.Controls.Add(farmingGrid,0,1);layout.Controls.Add(controls,0,2);layout.Controls.Add(farmingSources,0,3);AddTab(tabs,"Farming",layout);RenderFarming();
+   farmingSources=ReportTree();layout.Controls.Add(farmingSummary,0,0);layout.Controls.Add(farmingGrid,0,1);layout.Controls.Add(controls,0,2);layout.Controls.Add(farmingSources,0,3);farmingViews=new TabControl {Dock=DockStyle.Fill};AddTab(farmingViews,"Resources",layout);AddTab(farmingViews,"Rift Profit",CreateRiftProfitPanel());AddTab(tabs,"Farming",farmingViews);RenderFarming();
   }
   static string FarmingSourceName(string value) {switch(value){case "combat":return "Combat";case "rift_boss":return "Rift boss farming";case "treasure_realm":return "Treasure Realm";case "other":return "Other verified source";default:return "Unknown source";}}
   void RenderFarming() {
@@ -31,13 +32,13 @@ namespace LoDMeter {
     var title=resource=="gold"?"Gold":resource=="diamonds"?"Diamonds":"EXP";var available=Yes(Get(row,"available"));any|=available;
     var windows=Dict(Get(row,"windows"));var minute=Dict(Get(windows,"60"));var five=Dict(Get(windows,"300"));
     var projection=farmingProjection.SelectedIndex==0?Get(row,"perHour"):Get(farmingProjection.SelectedIndex==1?minute:five,"perHour");
-    farmingGrid.Rows.Add(title,available?F(Get(row,"total")):"Unavailable",available?Precise(Get(row,"perMinute")):"—",available?Precise(Get(minute,"perMinute")):"—",available?Precise(Get(five,"perMinute")):"—",available?Precise(projection):"—");
+    farmingGrid.Rows.Add(title,available?(Get(row,"total")==null?Str(Get(row,"totalExact")):F(Get(row,"total"))):"Unavailable",available?Precise(Get(row,"perMinute")):"—",available?Precise(Get(minute,"perMinute")):"—",available?Precise(Get(five,"perMinute")):"—",available?Precise(projection):"—");
     var parent=ReportHeading(title+(available?" · observed awarded income":" · unavailable"),resource);
     if(available)foreach(var source in Rows(Get(row,"sources")))parent.Nodes.Add(FarmingSourceName(Str(Get(source,"source")))+": "+F(Get(source,"total"))+" total · "+Precise(Get(source,"perMinute"))+"/min");
     else parent.Nodes.Add("No verified award stream. Inventory and spending are not income.");
     farmingSources.Nodes.Add(parent);parent.Expand();
    }
-   farmingSources.EndUpdate();
+   farmingSources.EndUpdate();RenderRiftProfit();
    farmingSummary.Text=!any?"Reward capture unavailable. Native award hooks remain disabled pending local validation.":(Yes(Get(farming,"paused"))?"Paused · active-time windows frozen. ":"")+(Yes(Get(farming,"complete"))?"Observed awarded income · ":"Incomplete capture · hourly projections unavailable · ")+"Rates use observed time; only explicit pauses are excluded. Sources need evidence.";
   }
   void CheckFarmingReport(Dictionary<string,object> report) {
@@ -49,7 +50,7 @@ namespace LoDMeter {
     if(Num(Get(gold,"perMinute"))!=60||Num(Get(gold,"perHour"))!=3600)throw new InvalidOperationException("Farming rates or projections failed.");
     if(farmingGrid.Rows.Count!=3||Convert.ToString(farmingGrid.Rows[0].Cells[1].Value)!="60"||Convert.ToString(farmingGrid.Rows[1].Cells[1].Value)!="Unavailable")throw new InvalidOperationException("Farming replay binding or unavailable resources failed.");
     compactToggle.Checked=true;RenderFarming();if(farmingGrid.Rows.Count!=3)throw new InvalidOperationException("Compact farming report failed.");compactToggle.Checked=false;
-    report["farmingSyntheticReplay"]=true;report["farmingUnavailableResources"]=true;report["farmingCompactMode"]=true;
+    CheckRiftProfitReport(report);report["farmingSyntheticReplay"]=true;report["farmingUnavailableResources"]=true;report["farmingCompactMode"]=true;
    } finally {state=original;RenderFarming();if(File.Exists(file))File.Delete(file);}
   }
  }
