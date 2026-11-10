@@ -2,7 +2,7 @@
 import {canonical} from './event-identity.mjs';
 import {int64,add,sum,rate} from './money.mjs';
 export const telemetryKinds=['crit_observation','gold_attribution','gold_modifier','telemetry_coverage'];
-export const hitRoutes=['normal','bonus','dot','summon','skill'];
+export const hitRoutes=['normal','bonus','dot','summon','skill','proc','unknown'];
 export const goldSources=['kill','basic_attack','mining','demon_tower','other','unknown'];
 const text=v=>typeof v==='string'&&v.trim().length>0&&v.length<=512;
 const evidence=e=>e.verified===true&&text(e.basis);

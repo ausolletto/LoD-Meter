@@ -44,3 +44,5 @@ No new native hook, attachment, production reward activation, game/save modifica
 ## Open offline files at launch
 
 `"LoD Meter.exe" --save "PATH_TO_LATEST_SAVE.sqlite" --replay "PATH_TO_RECORDING.ndjson"` imports the read-only save and opens the replay after constructing the normal desktop window. Optional `--data-dir` chooses the private data folder. These options never invoke capture. Missing/invalid inputs fail visibly; no fallback to an older save occurs. A unique private `offline-startup-*.json` receipt in Data records the loaded identities and UI summary.
+
+See [Combat coverage and kill ownership](COMBAT_COVERAGE.md) for physical-hit denominators, per-route gaps, unresolved deaths and the disabled offline terminal-correlation prototype.

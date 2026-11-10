@@ -36,7 +36,7 @@ $assets = @(
  'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
  'capture-lifecycle.mjs','storage-guard.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs','money.mjs','rift-profit.mjs',
- 'telemetry.mjs','diagnostics.mjs','combat-analysis.mjs','save-import.mjs','combat-reference-catalog.json',
+ 'telemetry.mjs','diagnostics.mjs','combat-analysis.mjs','combat-coverage.mjs','save-import.mjs','combat-reference-catalog.json',
  'server.mjs','server-live.mjs','viewer-server.mjs','index.html','session.mjs','replay.mjs','recording.mjs',
  'simulator.mjs','combat-mechanics.mjs','castle-mechanics.mjs','mechanics.mjs','mechanics-database.json','predict.mjs','prepare-model.mjs','desktop-check.mjs',
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
@@ -48,7 +48,7 @@ foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs',
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase52') -Force | Out-Null
 foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','ledger.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\phase52\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\phase52') }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase52\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase52.ps1')
-Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE52_GOLD_RESEARCH.md'),(Join-Path $projectRoot 'docs\COMBAT_ANALYSIS.md') -Destination $destination
+Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE52_GOLD_RESEARCH.md'),(Join-Path $projectRoot 'docs\COMBAT_ANALYSIS.md'),(Join-Path $projectRoot 'docs\COMBAT_COVERAGE.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase5\observation-bridge.mjs') -Destination (Join-Path $app.FullName 'research\phase5')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') -Destination (Join-Path $destination 'RESEARCH_TEST.md')
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
