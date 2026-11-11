@@ -1,0 +1,444 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "steam_app_id": 4740930,
+  "steam_build_id": "26540892",
+  "extracted_utc": "2026-11-10T23:38:58.496736+00:00",
+  "critical_hashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "app_info": "PressStart\nLegend of Defenders",
+  "files": [
+    {
+      "logical_path": "installed/baselib.dll",
+      "sha256": "ffefb2a5127ce1279c7df8a989d0ea6d3db615a1e92f3e49150d1ef908b45f5f",
+      "bytes": 227000,
+      "modified_utc": "2026-11-02T22:08:18.754216+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/D3D12/D3D12Core.dll",
+      "sha256": "31f364f2b3aa1753e7ba9ff912d0721c8f424be5fa14503efddafbb30c635d3b",
+      "bytes": 5908408,
+      "modified_utc": "2026-11-02T22:08:18.208524+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/dstorage.dll",
+      "sha256": "cae65787f61514bec6f012f44546e68b19e39d8854a9ab52af813370d44b272a",
+      "bytes": 206904,
+      "modified_utc": "2026-11-02T22:08:18.754216+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/dstoragecore.dll",
+      "sha256": "cf85b19a92a8276f8baca0db9bbcd60735bad50768deb303d310e84d5f4fdd11",
+      "bytes": 1482784,
+      "modified_utc": "2026-11-02T22:08:18.209525+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/GameAssembly.dll",
+      "sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+      "bytes": 74597376,
+      "modified_utc": "2026-11-09T14:19:17.726072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders.exe",
+      "sha256": "8600df825a70227f671b1cd4cf19987723c6d10a88074b3063d98ccca3a97b9d",
+      "bytes": 672256,
+      "modified_utc": "2026-11-02T22:08:18.209525+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/app.info",
+      "sha256": "07465f72fb7a4c55349c44056799f330ff4afab7d699af636265a64789f2142a",
+      "bytes": 30,
+      "modified_utc": "2026-11-02T22:08:20.082261+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/boot.config",
+      "sha256": "73abe9d2db7fe9c1cd83ca53aa799078d0606022c37cb1936faf0519dc71050b",
+      "bytes": 173,
+      "modified_utc": "2026-11-09T14:19:19.073564+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/data.unity3d",
+      "sha256": "cb5df6ed09cfaad8665cb8f5992be3711335dfbb6a78d821aa656b69b4884365",
+      "bytes": 240340115,
+      "modified_utc": "2026-11-09T14:19:17.727072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+      "bytes": 16963076,
+      "modified_utc": "2026-11-09T14:19:17.728071+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Resources/Coffee.SoftMaskForUGUI.R.dll-resources.dat",
+      "sha256": "b18f7dbe957def1b2814e59a62a06831a7760d25b73abf97afc772b2a8814bdb",
+      "bytes": 17,
+      "modified_utc": "2026-11-02T22:08:21.647396+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Resources/mscorlib.dll-resources.dat",
+      "sha256": "c5baa176a5b72cd545266340e42102d393a5e43d38c95796bc828918bb95277f",
+      "bytes": 337563,
+      "modified_utc": "2026-11-02T22:08:18.211525+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Resources/Newtonsoft.Json.dll-resources.dat",
+      "sha256": "531de49e73ddea25554c9f656f54da2a665946f3fec57048e0cfe3b9e49b03f8",
+      "bytes": 900,
+      "modified_utc": "2026-11-02T22:08:20.390447+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Resources/System.Data.dll-resources.dat",
+      "sha256": "98a7950ec6de3242c2e190dfa630188dfa32511a125542b94baa952d1c757d49",
+      "bytes": 93718,
+      "modified_utc": "2026-11-02T22:08:21.654398+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Resources/System.Drawing.dll-resources.dat",
+      "sha256": "7c33aa707bc3fdc83991b81a97d6fc622b140762a767300f08f616c2c0a91255",
+      "bytes": 25453,
+      "modified_utc": "2026-11-02T22:08:22.273542+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Plugins/ARM64/gilzoide-sqlite-net.dll",
+      "sha256": "97d34848e9504fbb62ca4fda75354e4fc08eadf6c323cea955ce265f08169e08",
+      "bytes": 1942528,
+      "modified_utc": "2026-11-02T22:08:18.212525+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Plugins/Steamworks.NET.txt",
+      "sha256": "5b5a793269f5d263f27660300b97f0e4bcc1b56dd4d30d6926268fdd8ae81214",
+      "bytes": 239,
+      "modified_utc": "2026-11-02T22:08:21.643396+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Plugins/x86_64/gilzoide-sqlite-net.dll",
+      "sha256": "e7e370938925dff66d9a4d50bfac6d18cc9505bd2f3f127a232b410491b46e3e",
+      "bytes": 2091520,
+      "modified_utc": "2026-11-02T22:08:18.213526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Plugins/x86_64/lib_burst_generated.dll",
+      "sha256": "6dd580ac80e5ed966ea6e6a6bfe0a9de2fc9be27ea52401914c73f5086490c2e",
+      "bytes": 83968,
+      "modified_utc": "2026-11-09T14:19:19.073564+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Plugins/x86_64/steam_api64.dll",
+      "sha256": "a44e5537939ae4eebc69000589aa9b2437a667813a1657cc779198bae9b815a9",
+      "bytes": 298856,
+      "modified_utc": "2026-11-02T22:08:18.213526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/Resources/unity default resources",
+      "sha256": "f5e29909672ea6bf47805d6fbaf716751090886f7cb39515f5d4b4eaa02ca6a9",
+      "bytes": 5858500,
+      "modified_utc": "2026-11-02T22:08:18.214526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/RuntimeInitializeOnLoads.json",
+      "sha256": "e0aa3f2a3577a5037d17d924b51479bc546f935c8d60e1efa3412cc44a9ff5c6",
+      "bytes": 17905,
+      "modified_utc": "2026-11-07T02:40:02.352590+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/ScriptingAssemblies.json",
+      "sha256": "7a96adc4d0f435a7e1f3a29ff55c69b7962677a0439f20eb75c7910dd84dfa0e",
+      "bytes": 4490,
+      "modified_utc": "2026-11-02T22:08:22.994140+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/AddressablesLink/link.xml",
+      "sha256": "e0e5c00bea3c649c306b7c2f74a1014ffc984265b7342af22ac768b17fead9d8",
+      "bytes": 30879,
+      "modified_utc": "2026-11-09T14:19:19.073564+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/catalog.bin",
+      "sha256": "36f4c6c272f742f90d9c713d189fe9b1df0742dd8bb444afd397c6b271fbf57c",
+      "bytes": 568868,
+      "modified_utc": "2026-11-09T14:19:17.729072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/catalog.hash",
+      "sha256": "66dd68491844a8332b7ff2a5b233de7ab37ad726117242c4ea7dda4bc78a2fc3",
+      "bytes": 32,
+      "modified_utc": "2026-11-09T14:19:19.199763+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/settings.json",
+      "sha256": "e8cb3845b863982bee6748e880968e50bc49926a6136edf43a59e885d1b06fd9",
+      "bytes": 864,
+      "modified_utc": "2026-11-07T02:40:01.782194+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/a19fff78c78930a61b9bbfce680d8547_monoscripts_c746ca80343fecaaeecae0d1c5f042ae.bundle",
+      "sha256": "aa4044c2462c7f1a1e96a7ae818f37b2d8b4c87a0332400f83603640f591d562",
+      "bytes": 16050,
+      "modified_utc": "2026-11-09T14:19:18.841529+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/a19fff78c78930a61b9bbfce680d8547_unitybuiltinassets_737b9199c685060309e462805f96c36c.bundle",
+      "sha256": "f5405fd9dae26a2f639b1bb34e0d849e8db43f59818115085c4b1d6d07d23d05",
+      "bytes": 66410,
+      "modified_utc": "2026-11-02T22:08:22.383568+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/achievementicons_assets_all_1d8cd2145c65019a6d362c1c07bef1b1.bundle",
+      "sha256": "f58e194d81917953dfa2d64a5fe99e1f0578c82a9969f5f57e37e415ef1109da",
+      "bytes": 13055333,
+      "modified_utc": "2026-11-02T22:08:18.216526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/baowu_assets_all_ca77e7bad7f45a007fb4f8541e174ec4.bundle",
+      "sha256": "1b57b705aa78aec1436c35d88471bfd1adf95b0ba18e4bd88b5793ea2bdbdecd",
+      "bytes": 621805,
+      "modified_utc": "2026-11-02T22:08:18.217526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/bossicons_assets_all_16239f87baf70cd5907f826922bdb1ce.bundle",
+      "sha256": "a636d83b29590caa1d83fd1a2fd74d6fd550e9c70e69ea3aef9e411b886f0848",
+      "bytes": 277720,
+      "modified_utc": "2026-11-02T22:08:18.217526+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/castletrainingicons_assets_all_af8146f974db0c57d50e1b197a1cabb0.bundle",
+      "sha256": "8e2ae3df3c39c5cd0611cf700d7a518f38ad251cc0e8ae99a2d77f36da0abb5b",
+      "bytes": 720680,
+      "modified_utc": "2026-11-02T22:08:18.218527+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all_278512acbf46f235e662f64650be4a84.bundle",
+      "sha256": "47d9137acb073326c400dae68a75da319e30f0ce0e0df634f14b456c7b4e9d4c",
+      "bytes": 155052384,
+      "modified_utc": "2026-11-09T14:19:17.730072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/element_assets_all_69ac205be02e4cf069fb51015d9e4c63.bundle",
+      "sha256": "98d0ecc780f9d9a00a410bcadbd95c41809f8db4d72666860221f5c0bd76c31d",
+      "bytes": 25994,
+      "modified_utc": "2026-11-02T22:08:22.382567+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/fguipackages_assets_all_a9c01bb292fa600b56b0a1eb65ffff98.bundle",
+      "sha256": "36640a276f9cb8d583174e26865dd54c746169014a3649265e9699f647e701f9",
+      "bytes": 805763,
+      "modified_utc": "2026-11-02T22:08:18.219527+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/herofragmenticons_assets_all_0dcfeddfb2845094355e20b51ae42a0f.bundle",
+      "sha256": "ae45251dd591ef0ad71e07a6c8065e6f4b91dd216685ed08cef32794e0ebac4c",
+      "bytes": 330910,
+      "modified_utc": "2026-11-02T22:08:18.219527+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/heroportraiticons_assets_all_cbe24282a4c73f602ffb5fb593824083.bundle",
+      "sha256": "febfd2c40958f9d797a8c74be4c3f8b03874bf81bfe2bdc14217647cc67e3b3d",
+      "bytes": 273012,
+      "modified_utc": "2026-11-02T22:08:18.220527+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/herostarupfragmenticons_assets_all_324fed81ed63a992141690cdfa8eaceb.bundle",
+      "sha256": "b9e99c662c7b90692c35c573402f97b3b21cb543ecdbec82f93d02b0650f0f7a",
+      "bytes": 112048,
+      "modified_utc": "2026-11-02T22:08:22.438580+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/icons_assets_all_f43c0c291dc300e03609d724053423f0.bundle",
+      "sha256": "d05c79fbf0a2d6134bf01e10b5cc423568521a805009eb92a8db412572a5fcea",
+      "bytes": 12484,
+      "modified_utc": "2026-11-02T22:08:23.301822+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/item_assets_all_eda3b6e340743b6c741ce4bdded6e58a.bundle",
+      "sha256": "85dca438b33c509d7d046752cd9f6fc1f219e48019dda090679de10bdfca6401",
+      "bytes": 172719,
+      "modified_utc": "2026-11-02T22:08:22.384568+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/itemicon_assets_all_b1a174954b0b77d78a2598e9593618c9.bundle",
+      "sha256": "b80247b3d96fff1ab60b546b792bb66d254fa12bf3643e55be2a779dc5094a8e",
+      "bytes": 411673,
+      "modified_utc": "2026-11-03T12:36:10.978400+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/mainskillicons_assets_all_2c84e0dc663ea2a3223013ac6f5efcc9.bundle",
+      "sha256": "6a59bccdfafb8c74e9634d97dc0682f6074fdc6d64ac6a0a1acf979c6f306e8e",
+      "bytes": 156092,
+      "modified_utc": "2026-11-02T22:08:23.367219+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/monstericons_assets_all_0e23f8a31ea2c4f054f3abe8950d4baf.bundle",
+      "sha256": "c7197456044fb1090d71c6f009f19168c3fcbe9ad17c06d3eac021bf9138ffa3",
+      "bytes": 192111,
+      "modified_utc": "2026-11-02T22:08:23.674045+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/skillicons_assets_all_bb1115c919e151519d88a5a0a17bc00e.bundle",
+      "sha256": "b84702b9421fa972cb8b51d0264f08b4f68b4a89f00b9dcdfcc6978532c36972",
+      "bytes": 2334880,
+      "modified_utc": "2026-11-02T22:08:18.221528+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/talenticons_assets_all_9f10407075904022e81f5210377c212e.bundle",
+      "sha256": "5d29dd45caf8002f25aa28440c7782d414989b05aad51879dd25267533466091",
+      "bytes": 13612,
+      "modified_utc": "2026-11-02T22:08:23.367219+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/talentpanelatlas_assets_all_7efd6f2d194d55f753e1f25e0208d16f.bundle",
+      "sha256": "b87d70fada0411307b47f2dc661e9c66ebf73896d49c05fb73c9f6292002fc35",
+      "bytes": 2531983,
+      "modified_utc": "2026-11-02T22:08:18.221528+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/test2_assets_all_35386c5a1900156e5c323f74191807a8.bundle",
+      "sha256": "f77ebef744d44213fa72f6a40fa3f05dfad76f1124d4a1586a1f6e27b392c9f8",
+      "bytes": 130893,
+      "modified_utc": "2026-11-02T22:08:21.321324+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/turretvisuals_assets_all_12e2e68bee38ab5ccd30071795f17927.bundle",
+      "sha256": "33d04dc78ff1b6aedc2414acc4e2fea29748877c30ce10aa70cd1e7b9bc599bd",
+      "bytes": 1236313,
+      "modified_utc": "2026-11-08T10:22:35.879743+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/uipanelatlases_assets_all_ad57aeb74ca345d798c9216201869933.bundle",
+      "sha256": "d7ad66670af645eff7404fa1be244f72d099ca7eabc7a25e687f8756fed1e9fa",
+      "bytes": 43350328,
+      "modified_utc": "2026-11-07T02:40:00.789294+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/CastleWikiHost.exe",
+      "sha256": "50d0fd782862a44f3e37796138a230c2963ae6e3b1da9ae805493fec4d12e83a",
+      "bytes": 13312,
+      "modified_utc": "2026-11-09T14:19:19.759192+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/Content/index.html",
+      "sha256": "10774055bc2f17140d62b54a08cfd865658d161d444b83bbc56a81fb33273a55",
+      "bytes": 22850699,
+      "modified_utc": "2026-11-09T14:19:17.730072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/LICENSE.txt",
+      "sha256": "0af8f1b807512aae39c2ac1aa4d0cae65cabecb6fd554b8439a5162a0d6eca55",
+      "bytes": 1487,
+      "modified_utc": "2026-11-09T14:19:20.007725+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/Microsoft.Web.WebView2.Core.dll",
+      "sha256": "642c61c8058209cc33bb79eac3fd112eafb7c1fc65145ab5e359cdc89236a08c",
+      "bytes": 631392,
+      "modified_utc": "2026-11-09T14:19:17.731072+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/Microsoft.Web.WebView2.WinForms.dll",
+      "sha256": "f27dcef62182f02049c47a2560ac800a3eb6b9fae2ce95fc074c596251b960db",
+      "bytes": 39016,
+      "modified_utc": "2026-11-09T14:19:19.942249+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/NOTICE.txt",
+      "sha256": "106423785c5b7eba0a8e61d1837f2132e9c828e20ad530f565d981c1df60dd90",
+      "bytes": 3894,
+      "modified_utc": "2026-11-09T14:19:20.008725+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/WebView2Loader.dll",
+      "sha256": "a8a6cd8d6df1f913671bcd96b6298b6f53fd066a84ae891e4d865bc1b8e8e9e4",
+      "bytes": 166000,
+      "modified_utc": "2026-11-09T14:19:20.382801+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/TutorialCheckpoints/╙ó╨█╔╧╒≤_000.es3",
+      "sha256": "ccbeb233ab7e5ce36ea4d4471138d6d5854ee11c9cb6fe1652af15fae1af1310",
+      "bytes": 5001,
+      "modified_utc": "2026-11-02T22:08:22.748650+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/UnityCrashHandler64.exe",
+      "sha256": "b6cf4fa84f899afacf734c692e21dc4a8787fc0990a64d6a15ca0a142d9db272",
+      "bytes": 1530040,
+      "modified_utc": "2026-11-02T22:08:18.223528+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    },
+    {
+      "logical_path": "installed/UnityPlayer.dll",
+      "sha256": "0109d98644313b369afcad0cdc6ede37ef367ce8cb768437f55f14ccc3f66c7f",
+      "bytes": 33593016,
+      "modified_utc": "2026-11-02T22:08:18.223528+00:00",
+      "acquired_utc": "2026-11-10T23:38:58.496736+00:00"
+    }
+  ],
+  "excluded": [
+    "User-created lineup screenshots"
+  ],
+  "access": "Direct local disk reads; no game launch, injection, or modification",
+  "version_identifiers": {
+    "il2cpp_metadata_version": 31,
+    "unity_product_version": "6000.0.48f1 (170d2541580d)",
+    "unity_file_version": "6000.0.48.1510693",
+    "version_resource_source": "Read-only Windows VersionInfo from the hash-matched installed executable and UnityPlayer.dll; GameAssembly has no version resource"
+  }
+}

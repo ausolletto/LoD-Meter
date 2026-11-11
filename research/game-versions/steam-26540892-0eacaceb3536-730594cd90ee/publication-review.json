@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "reviewed_utc": "2026-11-11T00:05:20.197759+00:00",
+  "files_reviewed": 34,
+  "forbidden_content_matches": [],
+  "sqlite_only_intended_binary": true,
+  "private_account_uid_scan": true,
+  "game_prose_exclusion": "Config descriptions, tips, full localization/wiki text and instruction listings omitted; original scoped research retained.",
+  "line_endings": "LF for published text",
+  "sqlite_ignore_exception": "Only the sanitized knowledgebase.sqlite is explicitly allowed"
+}

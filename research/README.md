@@ -1,0 +1,37 @@
+# Current game research knowledgebase
+
+Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Research revision 1.3.
+
+**Future Codex tasks must read `research/CURRENT_BUILD.json` before applying any game-specific finding.** Follow `KNOWLEDGEBASE_GUIDE.md` for queries and refresh instructions.
+
+This is a read-only research package. It adds no application code, launches no game process, attaches no observer, and changes no game or save files.
+
+| Content | Rows |
+|---|---:|
+| config_tables | 54 |
+| config_rows | 14968 |
+| units | 71 |
+| unit_progression | 1814 |
+| skill_levels | 996 |
+| equipment | 97 |
+| equipment_affixes | 835 |
+| equipment_legality | 5798 |
+| orange_effects | 98 |
+| talents | 596 |
+| treasures | 47 |
+| enemies | 101 |
+| buffs | 138 |
+| summons | 13 |
+| mechanics | 155 |
+| mechanic_revisions | 164 |
+| native_methods | 639 |
+
+The local acquisition preserves 7,023 source occurrences as 1,401 unique original files. The full local database also indexes 234 research documents. The publication keeps the factual configuration, original scoped findings, source hashes and exact evidence locators; raw game content and private source documents remain in the local archive.
+
+- [Build and comparison report](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/BUILD_COMPARISON.md)
+- [Mechanics summary](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/MECHANICS_SUMMARY.md)
+- [Unresolved mechanics and data gaps](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/OPEN_QUESTIONS.md)
+- [Validation results](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/validation-tests.json)
+- [Publication contents](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/PUBLICATION_POLICY.md)
+
+Preset 2 and Preset 8 were audited against a fresh stable DB+WAL copy. Exact formations, gear UIDs, rolls, save hashes and findings are private local deliverables. They are deliberately absent from this GitHub package. The reusable audit script is included.
