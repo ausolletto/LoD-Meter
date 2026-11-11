@@ -90,6 +90,8 @@ These four scopes are different; a universal “team aura” abstraction would i
 
 ## Buffs, elements, and status state
 
+The focused [status-effects supplement](STATUS_EFFECTS.md) inventories all 138 configured buff rows while keeping duplicate `10320103` definitions separate. Its [rule catalogue](STATUS_RULES.json) preserves raw parameters, three runtime-generated Hen Gen buffs and bounded native lifecycle findings; the [interaction ledger](STATUS_INTERACTIONS.json) separates conditional, conflicting and unresolved relationships with unit skills and orange effects.
+
 The table includes 138 buff rows, but runtime-synthesized buffs and duplicate numeric IDs must be treated separately. In particular, two distinct rows use buff ID `10320103`; numeric ID alone cannot choose the active definition. Configured cap and runtime effective cap can differ because native code adds dynamic bonuses and table-baseline adjustments. [C: `buffs`; N: `status.cap.100003`, `.100006`, `.100007`, `.100008`; [guide](../KNOWLEDGEBASE_GUIDE.md)].
 
 The inspected tick bases use **different HP states**: Burn `100003` starts from `max(1, target.maxHP) × 0.002`; Poison `100007`, without talent `148`, starts from `min(missingHP, 0.5 × maxHP) × 0.005`; Rend `100008` starts from `max(0, target.currentHP) × 0.002`. Source bonuses, stack counts and other talent branches follow those bases. [N: `status.burn-base`, `status.poison-base`, `status.rend-base`, `SYN-016`].
