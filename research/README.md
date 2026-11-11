@@ -21,6 +21,9 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Machine-readable attack-event rules](mechanics-atlas/ATTACK_EVENT_RULES.json)
 - [Equipment effects, activation and eligibility](mechanics-atlas/EQUIPMENT_SYSTEM.md)
 - [Machine-readable equipment rules](mechanics-atlas/EQUIPMENT_RULES.json)
+- [Orange effect compatibility and evidence boundaries](mechanics-atlas/ORANGE_SKILL_COMPATIBILITY.md)
+- [All 98 orange effects and legal pools](mechanics-atlas/ORANGE_SKILL_RULES.json)
+- [Targeted orange effect, hero-skill and buff relationships](mechanics-atlas/ORANGE_SYNERGY_MATRIX.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 
