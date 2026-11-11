@@ -1,0 +1,151 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "SQLite integrity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Foreign keys",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Database SHA-256",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Stable mechanics IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Historical revisions retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No assumptions promoted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Native byte identities",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Native references resolved",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Current config table coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Nonblank unit IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All source-level missing references explicitly recorded",
+      "passed": true,
+      "details": {
+        "known_source_gaps": [
+          [
+            2011,
+            201101
+          ],
+          [
+            2011,
+            201102
+          ]
+        ]
+      }
+    },
+    {
+      "name": "No missing skills for enabled units",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Conflicting buff variants retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Disabled orange effect cataloged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Disabled effect not inferred legal",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All legal combinations derived from exact pools",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Explicit unit conversions",
+      "passed": true,
+      "details": {
+        "checked": 934,
+        "mismatches": 0
+      }
+    },
+    {
+      "name": "350 per-mille is 0.35 ratio",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "FTS search works",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Evidence source hashes",
+      "passed": true,
+      "details": {
+        "checked_unique_files": 64,
+        "bad_hashes": []
+      }
+    },
+    {
+      "name": "Exact JSON source locators",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No private document bodies",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No save source files",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Database privacy and credential scan",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "No private equipment UIDs",
+      "passed": true,
+      "details": {
+        "matches": 0
+      }
+    }
+  ],
+  "check_count": 25,
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54"
+}

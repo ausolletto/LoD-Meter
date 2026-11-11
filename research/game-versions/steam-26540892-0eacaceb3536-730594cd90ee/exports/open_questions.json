@@ -1,0 +1,870 @@
+[
+  {
+    "question_id": 24543736711742521,
+    "mechanic_id": 43957829239305723,
+    "question": "Verify 0/1/2 copies, support contribution and producer request versus actual surviving count.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 386447916298811111
+  },
+  {
+    "question_id": 33179166545500240,
+    "mechanic_id": 974362468132986135,
+    "question": "Isolate each effect and combination at 9/10/full-cap Rend; record stacks, tick count, forced crit and attack-context IDs.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 1152013478178744914
+  },
+  {
+    "question_id": 36988357209588587,
+    "mechanic_id": 160058485149396479,
+    "question": "Request 100 recovery at 10 below maximum; meter must record 10. At full resource it must record zero actual recovery.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 260016490380627523
+  },
+  {
+    "question_id": 87952933714500187,
+    "mechanic_id": 678130291432237124,
+    "question": "With other units and gear unchanged, preview Solar for5s, bench10s, then redeploy same slot10s. Pair HeroId2013 lifecycle objects and contributor keys, verify symmetric deltas and exact restored pools. Keep distinct Solar-named instances separate.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1081947755812504833
+  },
+  {
+    "question_id": 110022851917673824,
+    "mechanic_id": 156003964446222972,
+    "question": "Keep lineup and gear unchanged and observe combat through Init and OnDisable of each summon ID. Pair object+Init generation, compare all12 pool fields across callbacks, and inspect nested contributor events. Extend with component/caller inspection before a universal exclusion rule.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 248651915321447930
+  },
+  {
+    "question_id": 112106563656472999,
+    "mechanic_id": 614583044558618354,
+    "question": "Record credit events, maximum MP, actual passive level and both getter values at threshold boundaries.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 42880281984904056
+  },
+  {
+    "question_id": 112134130311808198,
+    "mechanic_id": 684276612352726788,
+    "question": "Assumption: all source descriptions can be used interchangeably for this gear set.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 293281247226345359
+  },
+  {
+    "question_id": 123861773698882729,
+    "mechanic_id": 242471438776648372,
+    "question": "With dynamicBonus=0 and packaged table max, expect 15 stacks; repeat after a known cap bonus. Observe actual buff stacks and call arguments.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 45510799114494611
+  },
+  {
+    "question_id": 128465357763247506,
+    "mechanic_id": 926144243203015940,
+    "question": "Place two Bards in different rows and swap passive levels/order; observe source identity and recipient +0x618 field.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1146357687810216814
+  },
+  {
+    "question_id": 131176382672594390,
+    "mechanic_id": 1026088413738070438,
+    "question": "Track attack state and restore object identities; distinguish flat and percentage recovery at non-full resources.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 808484889705233575
+  },
+  {
+    "question_id": 132095785830489546,
+    "mechanic_id": 1147326884507343551,
+    "question": "Deploy two units with distinct known flat/percent contributions; compare manager contributors, Total, EquipmentTotal; bench each in turn.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 191108177882153507
+  },
+  {
+    "question_id": 132570025821962343,
+    "mechanic_id": 12058318066847137,
+    "question": "Archived Purifying Light affix localization describes buff removal, while current linked text describes Rend conditions.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 1108464310752553160
+  },
+  {
+    "question_id": 133328316174355516,
+    "mechanic_id": 639932409344376331,
+    "question": "Verify cap helper and actual attacks separately; test active, passive-triggered and Captain skills for the disabling rule.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 8973402951096607
+  },
+  {
+    "question_id": 134834163500366424,
+    "mechanic_id": 65454099730819139,
+    "question": "Record contributor keys before/after each hero, tower, captain, summon spawn/despawn and equipment swap. Require exact deltas rather than panel text.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 11074552356338072
+  },
+  {
+    "question_id": 137783358378542530,
+    "mechanic_id": 925367135775329706,
+    "question": "Use one occurrence ID for each successful terminal invocation/write, scoped by recording session, thread and sequence. No native durable transaction ID has been established. Drop lifetimes and wrapper identities are not equivalent to terminal transaction IDs.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 61889359990673127
+  },
+  {
+    "question_id": 146414044220946810,
+    "mechanic_id": 491682523175376175,
+    "question": "0x7297e0 is BackpackManager.Add; it forwards to AddInternal 0x728880. 0x729e60 is BackpackManager.GetCount, not a mutation.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 693221950473979511
+  },
+  {
+    "question_id": 147824749818023998,
+    "mechanic_id": 1094551230646486759,
+    "question": "Inspect setup HP/ATK with passive only, gear only, both and duplicate passive owners; swap gear before versus after spawning.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 596118706281242366
+  },
+  {
+    "question_id": 156949167140625407,
+    "mechanic_id": 249935053849886343,
+    "question": "Track buff removal and control time before/after Molten Core against each actual buff ID; compare with Freeze-dependent allies.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 195315275290681140
+  },
+  {
+    "question_id": 158082749513531454,
+    "mechanic_id": 749400488130458891,
+    "question": "Equip Archangel with one unused item carrying a nonzero HP% affix, leaving other deployed units unchanged. Wait10s, bench10s, redeploy same slot10s. Check raw bonus, instance key and EquipmentTotal; distinguish other temporary contributors. If affix still produces zero, inspect resolver inputs before claiming exclusion.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 382843073464991713
+  },
+  {
+    "question_id": 166175822055326617,
+    "mechanic_id": 797106450334329212,
+    "question": "A second independent 20% branch remains possible; time-dependent state is not ruled out.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 178013699498679231
+  },
+  {
+    "question_id": 173344575665366886,
+    "mechanic_id": 382701014971295631,
+    "question": "Record effective attack element and outgoing/incoming stages for each unit type during the five-second configured conversion window.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 633380827459197055
+  },
+  {
+    "question_id": 180427317263203087,
+    "mechanic_id": 386700454693915101,
+    "question": "Spellwarden packaged/loaded EffectParam20000 differs from archived exports200000.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 546426873132218750
+  },
+  {
+    "question_id": 183310998020519093,
+    "mechanic_id": 186138117599059655,
+    "question": "Put one copy on producer and then a different eligible field carrier; compare getters, including hero/turret slot representations.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 374423392063327997
+  },
+  {
+    "question_id": 200349327194214549,
+    "mechanic_id": 224215542637517442,
+    "question": "Spawn two identical summon types from different heroes; compare SourceHero, explicit damage owner, StatOwnerHeroId and lethal/reward credit.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 1008520805690075758
+  },
+  {
+    "question_id": 211282292431004500,
+    "mechanic_id": 1049582093475933118,
+    "question": "Test base summon count, +1 item, two +1 items, advanced summon item and natural resummon; log spawn/despawn/lifetime and peak simultaneous count by owner.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 837897892360816720
+  },
+  {
+    "question_id": 212758051668870233,
+    "mechanic_id": 240204314993398292,
+    "question": "Compare Aura marginal effect before and after Hen Gen crit ramp saturation, with and without Radiant Combat.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 89244749202646078
+  },
+  {
+    "question_id": 218086639390961478,
+    "mechanic_id": 404580023963364635,
+    "question": "Hold owner gear fixed and compare one versus multiple summons with complete spawn/disable and deferred contributor coverage. Any matching registration or added HSS/resolver invalidates the zero-self-contribution profile.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 410495049715478355
+  },
+  {
+    "question_id": 218924644846178636,
+    "mechanic_id": 395134309490755672,
+    "question": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 522452010552761352
+  },
+  {
+    "question_id": 236833485801865586,
+    "mechanic_id": 64530816386116317,
+    "question": "For each source log parent attack-context ID, fired/resolved/direct/copy flags, proc eligibility, success, queued child events and resulting damage. Test two proc items together and detect loops across delayed callbacks.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 782990615502131014
+  },
+  {
+    "question_id": 283948651214617787,
+    "mechanic_id": 941786286906026619,
+    "question": "Mark same enemy with one then two carriers; compare stored ratio and identical eligible Lightning hits.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 603783083778375301
+  },
+  {
+    "question_id": 295664277439405731,
+    "mechanic_id": 679511213116460104,
+    "question": "Run node --test tests/mechanics.test.mjs and node research/read-loaded-config.mjs; compare composite(table,GroupId,Id), not row ID alone.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 925153043268997688
+  },
+  {
+    "question_id": 296666681424362713,
+    "mechanic_id": 844972448570062437,
+    "question": "SimpleEnemy.GrantGoldRewards immediate branch clamps requested reward to signed Int32 max before Backpack.Add. Terminal accepted return is the capture candidate, not computed preview.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 467120265192828504
+  },
+  {
+    "question_id": 324748657813198482,
+    "mechanic_id": 164943943647913592,
+    "question": "False prepared.normal is not proof that the enclosing debug normal context is false.; Only recorded fields are validated; full formula bytes and scope constructor behavior remain uncaptured.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1116205313281399138
+  },
+  {
+    "question_id": 325300693687123113,
+    "mechanic_id": 897190236275083312,
+    "question": "Place summons inside/outside overlapping flag radii and compare helper output.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 73197388918548971
+  },
+  {
+    "question_id": 329396230211055220,
+    "mechanic_id": 351579795585835947,
+    "question": "Count Streamlight calls and actual timer deltas per original attack and each delayed Rapid Fire shot.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 518786977802506648
+  },
+  {
+    "question_id": 332626717478464564,
+    "mechanic_id": 465692309878206752,
+    "question": "Different windows cannot be treated as an exact decomposition of the same historical damage total.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 457489731351674259
+  },
+  {
+    "question_id": 351399707420887104,
+    "mechanic_id": 42467154321545973,
+    "question": "1,528 near-double failures occur in 44/276 enemy lifetimes. None of the 44 has an uncapped baseline match; 9,806 uncapped baseline matches remain elsewhere.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 385185933404900666
+  },
+  {
+    "question_id": 363332355295677214,
+    "mechanic_id": 47322119905855723,
+    "question": "Compare identical resistance debuffs on a dungeon boss and a normal enemy. Log resolved resistance after all reductions.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 889149652609504692
+  },
+  {
+    "question_id": 385842236784027624,
+    "mechanic_id": 1020229635176870080,
+    "question": "Run node --test tests/combat-mechanics.test.mjs; compare held-out finalDamage for every retained supported-element snapshot. Keep unsupported physical and ice conditions explicit.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 585194084974380249
+  },
+  {
+    "question_id": 387177902689477276,
+    "mechanic_id": 1085830492609576014,
+    "question": "Config text alone does not prove PrepareHit implements this row or that it was equipped.; Do not assign GroupId 20000502 or owner 6002 to events by magnitude.; Bodies for PrepareWeaponDirectHit 0x8ffc60 / WeaponSkillFireIceRuntime.PrepareHit 0x98e2c0 are not in reviewed bounded disassembly.; HitEffects first-field value and selected config ID were not recorded.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 965784502616313315
+  },
+  {
+    "question_id": 397577874890649984,
+    "mechanic_id": 555508262487969373,
+    "question": "Measure calculated duration and running timer separately; combine with a known flat subtraction.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 420642228839109964
+  },
+  {
+    "question_id": 429878543906398616,
+    "mechanic_id": 109634892136744799,
+    "question": "Compare controlled full/half/low target HP with fixed stacks and known talents; log stack source, not only total damage.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 931023252338256111
+  },
+  {
+    "question_id": 447186762787296859,
+    "mechanic_id": 47518067752696933,
+    "question": "On an originally Ice hero compare mana waiver before/during Hen Gen conversion; log effective and runtime base element.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 941225943684452607
+  },
+  {
+    "question_id": 471095483771041355,
+    "mechanic_id": 160731880463624419,
+    "question": "Test 1/2/3 holders and each recipient class; log shared charge counter and timers.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 1113851506810929770
+  },
+  {
+    "question_id": 474344178958441026,
+    "mechanic_id": 792777114842334395,
+    "question": "Vary defense and resistance independently with nonzero independent points, checking ordinary and independent components separately.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1035324479713593686
+  },
+  {
+    "question_id": 484351107554148088,
+    "mechanic_id": 13500731759192544,
+    "question": "The binary32 sum of grouped contributions must exactly equal the native raw-damage denominator.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 1017044766532180260
+  },
+  {
+    "question_id": 487942609846956317,
+    "mechanic_id": 930621761456938849,
+    "question": "At fixed 0.5/1/1.5 uncapped crit ratio, inspect timer deltas for every eligible attack; separate ready-state clipping.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 575869199613663159
+  },
+  {
+    "question_id": 518445485800613384,
+    "mechanic_id": 288394486603298619,
+    "question": "Run the component probe during unchanged combat. Require own SummonUnit and positive source-hero HSS/resolver results, then compare typed child/parent queries after initialization and before disable. Repeat for a newly introduced summon ID.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 784097126370638244
+  },
+  {
+    "question_id": 549812493438673593,
+    "mechanic_id": 972725791454678109,
+    "question": "Pair paid/waived casts with the same configured cost; inspect MP delta and passive accumulator separately.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1072421585843147148
+  },
+  {
+    "question_id": 550754827953876298,
+    "mechanic_id": 1032185123541230342,
+    "question": "Swap support-carried copies, spawn before/after swap, and inspect summon HP plus damage input pools.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 369698501493418701
+  },
+  {
+    "question_id": 552778172666824752,
+    "mechanic_id": 658476801981531183,
+    "question": "This is a descriptive ratio, not an adopted 1.2 correction.; All four apparent successes are censored and cannot validate the omitted stage.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 339391853436419414
+  },
+  {
+    "question_id": 560185407788873646,
+    "mechanic_id": 141076651707691923,
+    "question": "Compare critical basic hit, basic AoE, critical ultimate, poison tick, summon crit, copied hit, immune hit and bonus hit. Capture guard result, context identity, latch before/after and actual HP delta.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 109917746233986564
+  },
+  {
+    "question_id": 565881278961326756,
+    "mechanic_id": 1131633481544913487,
+    "question": "2x2 test: Aura absent/present and Radiant absent/present at low/high Hen Gen ramp, preserving equipment baseline stats.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 315856698943891776
+  },
+  {
+    "question_id": 566115475149001370,
+    "mechanic_id": null,
+    "question": "Unit 2011 references missing skill group 201101",
+    "reason": "The installed configuration references this skill group but supplies no SkillConfig/OtherSkillConfig rows. Preserve the reference; do not invent skill behavior.",
+    "evidence_id": 922077113661668532
+  },
+  {
+    "question_id": 568358362843174820,
+    "mechanic_id": 818235381231075050,
+    "question": "Positive-only terminal acceptance excludes negative requests statically, but purchases/refunds/save-load/initialization source exclusions and cross-path duplication require controlled live scenarios before publication.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 1022609126225363528
+  },
+  {
+    "question_id": 570366439470552564,
+    "mechanic_id": 770761375749531649,
+    "question": "Apply alone and paired with other control statuses; record expiration, reapplication, movement/attack suppression and first-hit effects against normal/elite/boss targets.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 814718401666843922
+  },
+  {
+    "question_id": 591885266491431552,
+    "mechanic_id": 566813831909995975,
+    "question": "Apply alone and paired with other control statuses; record expiration, reapplication, movement/attack suppression and first-hit effects against normal/elite/boss targets.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 437733810756771726
+  },
+  {
+    "question_id": 611321712422558004,
+    "mechanic_id": 775363276751080847,
+    "question": "Any proposed skill/gear synergy, duplicate stacking, carrier eligibility or cooldown formula inferred only from these descriptions.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 714297968506957890
+  },
+  {
+    "question_id": 659215004188042573,
+    "mechanic_id": 186137576902504427,
+    "question": "Compare identical inputs with neither, each alone, then both buffs; record intermediate dispatcher damage and terminal HP loss.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1025680253000108462
+  },
+  {
+    "question_id": 665523128687217958,
+    "mechanic_id": 97645655023470349,
+    "question": "No pair does not imply loss events or missing HP capture.; Startup installation window is inferred for the first 22 unpaired events, not proven for every event.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 207271679697259049
+  },
+  {
+    "question_id": 669260246463187627,
+    "mechanic_id": 1137125361710927920,
+    "question": "Extracted OtherSkillConfig row 78, GroupId 30000003 has EffectType 千分比 / EffectParam 500; preserve raw units.; TreasureConfig Id 3 points to SkillId 30000003; the group ID is not the treasure row ID.; No mark identity, equip membership, config-resolver return or branch result in this capture.; RVA 0x94ee00 body/conversion is absent from the reviewed bounded extraction.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 782827757906648612
+  },
+  {
+    "question_id": 700677253562781465,
+    "mechanic_id": 16125892070409291,
+    "question": "No terminal requested amount or immediate HP-write snapshot was recorded; exact stage still unknown.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 970869754574589827
+  },
+  {
+    "question_id": 703114193765032702,
+    "mechanic_id": null,
+    "question": "Unit 2011 references missing skill group 201102",
+    "reason": "The installed configuration references this skill group but supplies no SkillConfig/OtherSkillConfig rows. Preserve the reference; do not invent skill behavior.",
+    "evidence_id": 922077113661668532
+  },
+  {
+    "question_id": 704871640819695253,
+    "mechanic_id": 661782198660116518,
+    "question": "Capture return addresses, containing runtime method names and synchronous scopes for each spawn. Verify E8 targets against the hashed DLL and all pool fields before/after. Retain incomplete startup boundary calls separately from complete chains.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 439252223546108665
+  },
+  {
+    "question_id": 710844691384258382,
+    "mechanic_id": 388953303485635568,
+    "question": "A universal 2x correction is incompatible with the retained 9,806 uncapped matches and native conditional branches.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 562123835003778021
+  },
+  {
+    "question_id": 717653488515858617,
+    "mechanic_id": 994912086905844025,
+    "question": "For each Captain, capture native timer before/after one eligible normal attack with Radiant Combat and known uncapped crit.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 371047382146979062
+  },
+  {
+    "question_id": 719705157193839795,
+    "mechanic_id": 913806427366756994,
+    "question": "CoinDrop.GrantAndRecycle accumulates pending coin Gold and calls TryFlushPendingCoinGoldIfReady. FlushPendingCoinGoldInternal clears pending accumulator, applies transformation 0xc8cc20 and AllowedGain then writes Gold dictionary directly, bypassing Backpack.Add.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 452455585218174567
+  },
+  {
+    "question_id": 722190148611643220,
+    "mechanic_id": 1118477384966632071,
+    "question": "Compare spawn/despawn timestamps for each summon ID with 0/1/2 copies.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1003919701883569589
+  },
+  {
+    "question_id": 722909097572587921,
+    "mechanic_id": 920657820552689173,
+    "question": "Separate attempts, successful casts and lockout timestamps under fast attacks.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 437824039338785783
+  },
+  {
+    "question_id": 728053787979150580,
+    "mechanic_id": 762215604614680417,
+    "question": "Compare baseline/positive speed/negative speed with and without Triple Hammer; inspect calculated interval and measured fired events.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 371498426068652526
+  },
+  {
+    "question_id": 743325715290465833,
+    "mechanic_id": 19955430846051176,
+    "question": "Nearest hooked scope and independent compute return RVAs are not Commit immediate callers.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 867119860656141152
+  },
+  {
+    "question_id": 747088321115401888,
+    "mechanic_id": 3608222973165313,
+    "question": "A/B control-preserving Ice team versus consumer effects; log target buffs at each callback and total frozen duration.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 93257658622776191
+  },
+  {
+    "question_id": 752925168874937919,
+    "mechanic_id": 535075653457291267,
+    "question": "Compare equal requested ordinary and true hits on a boss with known elemental/final resistance; capture requested value, resolved value, true allocation and actual HP loss.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 377401035516969359
+  },
+  {
+    "question_id": 761255104339150276,
+    "mechanic_id": 373041659858077073,
+    "question": "Shock-only, Strike-only and combined controls; log request/result, target immunity and observed buff lifetime.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 343327638090749507
+  },
+  {
+    "question_id": 772890589828268545,
+    "mechanic_id": 453078198403929182,
+    "question": "Apply alone and paired with other control statuses; record expiration, reapplication, movement/attack suppression and first-hit effects against normal/elite/boss targets.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 1101891801395269794
+  },
+  {
+    "question_id": 773130363368874341,
+    "mechanic_id": 693388801066488551,
+    "question": "Capture producer call count, requested count, successful spawns and remaining population per summon ID.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 833187359370861080
+  },
+  {
+    "question_id": 775786961551647102,
+    "mechanic_id": 277811595357611576,
+    "question": "Finish or leave current combat. In Treasures, replace Gilded Coin Pouch (ID2, currently fifth slot) with Flame Gem (ID31). Leave the other four treasures unchanged. Wait5seconds outside combat with Flame Gem equipped. Start a fresh ordinary battle of the same type used before; let it run60seconds. Keep lineup, unit gear and talents unchanged. Note whether Fire Elementals appeared and whether there were multiple; exact count is not required to match1 because global summon count bonuses remain active. Leave or finish combat, restore Gilded Coin Pouch in the same treasure slot, and wait5seconds. Report completion and any missing spawn or unexpected UI restriction.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 364301560726487054
+  },
+  {
+    "question_id": 787040054040886596,
+    "mechanic_id": 999521438048795081,
+    "question": "Cast Time Bard with all five Captain types and ordinary hero controls; observe timers without conflating passive CD scaling.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 679923218562751018
+  },
+  {
+    "question_id": 793303567048613905,
+    "mechanic_id": 1083390553485833806,
+    "question": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 649916776799209942
+  },
+  {
+    "question_id": 801764256251924533,
+    "mechanic_id": 347728784487826266,
+    "question": "For a chosen skill, vary one pool at a time and hold pre-helper attackPower constant.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 210551276962967272
+  },
+  {
+    "question_id": 802954290767144529,
+    "mechanic_id": 544520269125943183,
+    "question": "Raw linked skill and affix descriptions disagree on Meteor triggering event.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 795310307425257238
+  },
+  {
+    "question_id": 805062057135962586,
+    "mechanic_id": 863876057888415004,
+    "question": "With Castle MP depleted and passive regen separately logged, compare one projectile, one AoE with 1/3 targets, bonus shots, misses and immune hits. Count restore pieces and source attack contexts.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 786851203681445075
+  },
+  {
+    "question_id": 805854057369149516,
+    "mechanic_id": 646111651016242365,
+    "question": "Log cycle start, dispatch frame, fired projectile and HP-loss time at fixed speed, speed changes mid-cycle, target loss, pause and low FPS. Compare schedule to observed events rather than aggregate DPS.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 407603705091699298
+  },
+  {
+    "question_id": 819240597184250727,
+    "mechanic_id": 183651132561322740,
+    "question": "On a living boss record resource award calls with reason/source, HP delta, status source, elapsed time and victory=false. Compare photosynthesis on/off and one/two towers; do not count inventory deltas mixed with spending. Stop before a kill and reconcile actual item2 awards.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 834264253186183182
+  },
+  {
+    "question_id": 825724080824340446,
+    "mechanic_id": 860477070967493645,
+    "question": "Archived affix localization for Summon Frenzy/Advanced Summoning appears swapped by effect category.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 865276390602428671
+  },
+  {
+    "question_id": 846553127873578874,
+    "mechanic_id": 506850090796972939,
+    "question": "With dynamicBonus=0 and packaged table max, expect 10 stacks; repeat after a known cap bonus. Observe actual buff stacks and call arguments.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 17758061200776222
+  },
+  {
+    "question_id": 855297179163611470,
+    "mechanic_id": 318742916223758775,
+    "question": "Use pairwise trigger matrix with attack-context IDs and true terminal HP-loss attribution; preserve negative/zero outcomes.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 868004984173560797
+  },
+  {
+    "question_id": 861808548215014637,
+    "mechanic_id": 303436663821274263,
+    "question": "Do not assume these stages always multiply or always execute.; Whole-hit entry HP and immediate pre-write HP differ when child hits intervene.; Missing helper bodies and per-hit branch decisions preclude full terminal replay.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 655676025925680531
+  },
+  {
+    "question_id": 871477967441086906,
+    "mechanic_id": 422786681892801947,
+    "question": "Apply equal stacks from different attack-power heroes, change stats after application, tick/detonate below/above base cap with/without groups20000505/20000515; record stack contributions and remaining stacks.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 287457139075761172
+  },
+  {
+    "question_id": 873952757521981999,
+    "mechanic_id": 278531098930508948,
+    "question": "Trace extra-shot callback, attack identity and recursion guard; test each other effect separately.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 520893527637954581
+  },
+  {
+    "question_id": 879857353582607998,
+    "mechanic_id": 138394813632895761,
+    "question": "GetCount and CallExpChangedEvent are balance/total reads or notifications, not accepted award amounts.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 759612779946196487
+  },
+  {
+    "question_id": 880191433594859496,
+    "mechanic_id": 364316603464484475,
+    "question": "Move an Aura carrier between rows, compare target runtime attack/uncapped crit, add a second copy, and test a Captain slot.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 577744555653028216
+  },
+  {
+    "question_id": 882209420786540893,
+    "mechanic_id": 112691693739962793,
+    "question": "Log unit slot type, buff application/expiry and both effective-element getters; include Captains as negative controls.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 722489819391921953
+  },
+  {
+    "question_id": 889963413458267839,
+    "mechanic_id": 848797607022378638,
+    "question": "Compare positive-base and zero-base summons; record initialization, HP decay, death and recycle separately.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 682707866141786183
+  },
+  {
+    "question_id": 891028329406781256,
+    "mechanic_id": 887585186500181462,
+    "question": "Trace group20000422 attack resolution on a boss at health fractions around1%,2.5%,10%; record actual helper call and parameter row.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 548163034492773271
+  },
+  {
+    "question_id": 901168521868200794,
+    "mechanic_id": 718004445186055441,
+    "question": "The cohort was selected by observed residuals and must never be used as predictive eligibility.; No live enemy identity or type is inferred from damage or HP magnitude.; Cannot establish that any of the 44 targets met the flying branch.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 103296288885287873
+  },
+  {
+    "question_id": 922809839279601424,
+    "mechanic_id": 402568094854832301,
+    "question": "Use flat + percent crit-heal equipment and a damaged Castle. One AoE normal attack critting multiple enemies should use one context latch; compare with two distinct attack contexts.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1119468140647517747
+  },
+  {
+    "question_id": 923112922128370590,
+    "mechanic_id": 378300341431876406,
+    "question": "AddStackableItem(String itemId, Int64 addCount) -> Int64 at 0x729710 clamps via WarehouseData.AllowedGain, writes dictionary via 0x1d63090, returns accepted Int64, or zero on rejection.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 864769892348087364
+  },
+  {
+    "question_id": 931410893251245828,
+    "mechanic_id": 348299867958309314,
+    "question": "All 12,103 pairs reproduce 9,958 matches and 2,145 failures. All 1,865 unpaired damage rows remain separate; all original payloads resolve to pinned source lines.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 452527789135335949
+  },
+  {
+    "question_id": 939228917995899929,
+    "mechanic_id": 350626891787561868,
+    "question": "Run tests/castle-hr01-live.test.mjs; then observe rare1 enhanced enemy and rare2 enemy plus destroyed/invalid component cases, logging parent component validity and flag. Compare selected category against native return.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1052318539941763923
+  },
+  {
+    "question_id": 944503542233955461,
+    "mechanic_id": 488739872712863598,
+    "question": "A known source does not certify an exact amount after components exceed total HP loss.; No hero or mechanic credit was changed in this investigation.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 818896416005126635
+  },
+  {
+    "question_id": 945723145501090436,
+    "mechanic_id": 1005782005157556280,
+    "question": "Log stack count/source before and after detonation with 0/1 Lingering Dream copies; compare normal and boss targets.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 211200397511132470
+  },
+  {
+    "question_id": 948960577327426419,
+    "mechanic_id": 136683920410319523,
+    "question": "Observe TreasureManager.Equip(slotIndex,treasureId) and TryGetEquippedSlot31; equip UI Flame Gem out of combat, keep it equipped for inspection and capture exact tooltip. Only then retry battle with all gate values logged.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 5694554254562084
+  },
+  {
+    "question_id": 949065652830981012,
+    "mechanic_id": 1137066077900516044,
+    "question": "Capture every intermediate for one noncritical basic hit, one crit and one ultimate against a fixed target: flat attack, attack pool, skill coefficient, damage/element pools, independent/final pool, crit, defense/resist/penetration, incoming modifiers and actual HP delta.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 679769549867313460
+  },
+  {
+    "question_id": 950145601169339604,
+    "mechanic_id": 32827060385919477,
+    "question": "Compare initialized movement factor and travel time separately from attack interval.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 420794132148939737
+  },
+  {
+    "question_id": 967520863121773768,
+    "mechanic_id": 383438171480257780,
+    "question": "No pending-batch Gold commits observed during the 30-second diagnostic. Batch acceptance, provenance, timing and transform semantics remain unvalidated at runtime.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 400328293611494240
+  },
+  {
+    "question_id": 973529443144777645,
+    "mechanic_id": 520339806660224854,
+    "question": "Late crit, caps, context and additional target stages remain unresolved.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 415259930955965146
+  },
+  {
+    "question_id": 982800596353935417,
+    "mechanic_id": 782385984887744740,
+    "question": "Combat scope constructor at 0xce8bd0 is not bounded in the reviewed extraction; its full merge/restoration behavior is unverified.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 527178425392314551
+  },
+  {
+    "question_id": 991092511457705368,
+    "mechanic_id": 913261873886050283,
+    "question": "Measure actual summon count/lifetime/flag coverage and HP-loss attribution for multiple summon types; hold hero levels constant.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 649148542033568242
+  },
+  {
+    "question_id": 1000172937399206464,
+    "mechanic_id": 276442160341210709,
+    "question": "Log attacker MonsterType/isBoss, damageKind and chosen special pool for melee elite, ranged elite, melee boss, ranged boss and environmental damage.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 498659943224515821
+  },
+  {
+    "question_id": 1009126626737420385,
+    "mechanic_id": 1080834997571204397,
+    "question": "GrantExpRewards directly writes CastleData.castleExp at offset 0x18 using AllowedGain return. The following notification passes the new total, then requests deferred save. This is castle EXP, not hero EXP.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 281967702074073829
+  },
+  {
+    "question_id": 1020985890207043376,
+    "mechanic_id": 300184691535933554,
+    "question": "With dynamicBonus=0 and packaged table max, expect 10 stacks; repeat after a known cap bonus. Observe actual buff stacks and call arguments.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 273219084548062935
+  },
+  {
+    "question_id": 1022573099375455943,
+    "mechanic_id": 365159730300659415,
+    "question": "With other deployed gear unchanged, equip an unused HP50+46 item on Archangel, wait10s, bench10s, redeploy same slot10s. Match instance keys and all12 raw fields against immediate pool changes; account separately for key-2200452.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1148221477621567884
+  },
+  {
+    "question_id": 1037468433988561104,
+    "mechanic_id": 898430235202467811,
+    "question": "AddInternal gates stackable grants through DemoDiamondLimit.AllowedGain 0x67bbe0 before AddStackableItem. That gate uses WarehouseData.AllowedGain 0x629720 and has a demo-mode conditional limit of 100000; do not count wrapper input.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 902280199435629506
+  },
+  {
+    "question_id": 1051943718211077161,
+    "mechanic_id": 583593034915552620,
+    "question": "Approximation aggregates vulnerability rounding; it is a diagnostic, not exact replay.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 220020927102745658
+  },
+  {
+    "question_id": 1056009165995867003,
+    "mechanic_id": 248746060269161512,
+    "question": "Cross wave boundaries and replace selected versus unselected sources; log selected instance ID and accumulator.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 73369028682715164
+  },
+  {
+    "question_id": 1077370991211154106,
+    "mechanic_id": 446282998675396719,
+    "question": "Dropping or scaling a component to fit selects a reconciliation policy not supplied by the native events.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 505793239904924131
+  },
+  {
+    "question_id": 1082074632185982512,
+    "mechanic_id": 251846375874747763,
+    "question": "With dynamicBonus=0 and packaged table max, expect 15 stacks; repeat after a known cap bonus. Observe actual buff stacks and call arguments.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1050821064501729018
+  },
+  {
+    "question_id": 1087387900363935538,
+    "mechanic_id": 809164297634770694,
+    "question": "On the hashed build, equip31 in slotIndex4 with fixed other gear, start a fresh battle, record equipment checks, battle guards, opening request and7003 object+generation across post-init/post-controller-init/pre-disable. Use ID2 baseline to test the equipment gate.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 1074762714077422025
+  },
+  {
+    "question_id": 1097558869842126341,
+    "mechanic_id": 588959440101185609,
+    "question": "ApplyIncomingDamagePipeline is a separate method; do not add it again after ResolveIncomingDamageAmount.; Flying training bonus and Falcon Eye are separate callsites, neither inferred from a residual.; Actual flying percentage and type at each hit were not captured.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 363556718545170977
+  },
+  {
+    "question_id": 1105581404754681584,
+    "mechanic_id": 425147067396149877,
+    "question": "Use Archangel as a negative control in the Radiant Combat trial.",
+    "reason": "Unknown or contradictory",
+    "evidence_id": 70583433345113983
+  },
+  {
+    "question_id": 1112794108195246194,
+    "mechanic_id": 357692287404413345,
+    "question": "Combine high ordinary CDR with one known Radiant or Time Bard subtraction; inspect duration and remaining-time fields separately.",
+    "reason": "Scope limitation; established rule retained",
+    "evidence_id": 783436851088072389
+  },
+  {
+    "question_id": 1128129476878972276,
+    "mechanic_id": 120028095159462202,
+    "question": "For one ultimate log base CD, each reduction source, extra-duration callee result, shared-CD result, mana spend and actual successful cast times. Do not schedule solely from wiki CD.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 53671448899327339
+  },
+  {
+    "question_id": 1149179698448097144,
+    "mechanic_id": 931877601137589817,
+    "question": "Gold uses item string 1; victory Diamonds use item string 2. Numeric-looking IDs are strings, not enum integers.",
+    "reason": "Supported but incomplete",
+    "evidence_id": 329189462507303675
+  }
+]

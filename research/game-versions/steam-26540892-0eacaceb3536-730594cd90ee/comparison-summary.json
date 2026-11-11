@@ -1,0 +1,46 @@
+{
+  "current_build": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "comparisons": [
+    {
+      "source": "workspace/research/config-tables.json",
+      "source_sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "different_fields": 0
+    },
+    {
+      "source": "wiki.heroes",
+      "different_shared_fields": 70
+    },
+    {
+      "source": "wiki.skills",
+      "different_shared_fields": 169
+    },
+    {
+      "source": "wiki.otherSkills",
+      "different_shared_fields": 45
+    },
+    {
+      "source": "wiki.monsters",
+      "different_shared_fields": 29
+    },
+    {
+      "source": "armory.equip",
+      "different_shared_fields": 13
+    },
+    {
+      "source": "armory.attrs",
+      "different_shared_fields": 202
+    },
+    {
+      "source": "armory.skillData",
+      "different_shared_fields": 458
+    }
+  ],
+  "current_native_image_matches_latest_research": true,
+  "method_signature_comparison": "Latest researched assembly and metadata are byte-identical. Older archived image/metadata differ; no complete matched old signature set was located, so individual changed signatures/formulas are unknown.",
+  "blank_config_rows": [
+    {
+      "table": "CharactorConfig",
+      "row": 71
+    }
+  ]
+}
