@@ -34,6 +34,9 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Skill casting, cooldown and shared Mana evidence](mechanics-atlas/SKILL_CASTING.md)
 - [Bounded casting and Mana rules with worked examples](mechanics-atlas/SKILL_CASTING_RULES.json)
 - [Targeted cooldown and Mana interactions](mechanics-atlas/COOLDOWN_MANA_INTERACTIONS.json)
+- [Enemy classification, rewards and mode boundaries](mechanics-atlas/ENEMY_CLASSIFICATION_REWARDS.md)
+- [All 101 enemies, mode rows and bounded reward rules](mechanics-atlas/ENEMY_REWARD_RULES.json)
+- [Targeted enemy and reward interactions](mechanics-atlas/ENEMY_REWARD_INTERACTIONS.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 

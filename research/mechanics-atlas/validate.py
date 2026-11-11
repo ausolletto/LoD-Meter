@@ -6,6 +6,7 @@ import hashlib
 import json
 import sqlite3
 import math
+import struct
 from collections import Counter
 from pathlib import Path
 
@@ -26,6 +27,9 @@ STATUS = json.loads((Path(__file__).parent / "STATUS_RULES.json").read_text(enco
 STATUS_INTERACTIONS = json.loads((Path(__file__).parent / "STATUS_INTERACTIONS.json").read_text(encoding="utf-8"))
 CASTING = json.loads((Path(__file__).parent / "SKILL_CASTING_RULES.json").read_text(encoding="utf-8"))
 CASTING_INTERACTIONS = json.loads((Path(__file__).parent / "COOLDOWN_MANA_INTERACTIONS.json").read_text(encoding="utf-8"))
+ENEMY_REWARDS = json.loads((Path(__file__).parent / "ENEMY_REWARD_RULES.json").read_text(encoding="utf-8"))
+ENEMY_INTERACTIONS = json.loads((Path(__file__).parent / "ENEMY_REWARD_INTERACTIONS.json").read_text(encoding="utf-8"))
+WAVE_EVIDENCE = json.loads((Path(__file__).parent / "ENEMY_WAVE_EVIDENCE.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -690,6 +694,123 @@ def check_casting_research(db: sqlite3.Connection) -> tuple[int,int,int,Counter]
     return len(skill_rows),len(slugs),len(incomplete),classifications
 
 
+def check_enemy_reward_research(db: sqlite3.Connection) -> tuple[int,int,int,Counter]:
+    """Validate the public enemy catalogue and bounded archived reward evidence."""
+    for document in (ENEMY_REWARDS,ENEMY_INTERACTIONS):
+        assert document["build_id"]==BUILD["build_id"]
+        assert document["database_sha256"]==BUILD["database_sha256"]
+    assert ENEMY_REWARDS["installed_game_rechecked_in_cloud"] is False
+    assert ENEMY_REWARDS["assembly_sha256"]==WAVE_EVIDENCE["assembly_sha256"]==BUILD["critical_hashes"]["GameAssembly.dll"]
+    assert ENEMY_REWARDS["metadata_sha256"]==WAVE_EVIDENCE["metadata_sha256"]==BUILD["critical_hashes"]["Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat"]
+    catalogue=ENEMY_REWARDS["enemy_catalog"]
+    assert len(catalogue)==len({e["id"] for e in catalogue})==101
+    actual={r[0]:(r[1],json.loads(r[2])) for r in db.execute("SELECT numeric_id,row_key,raw_json FROM config_rows WHERE table_name='MonsterConfig'")}
+    assert set(actual)=={e["id"] for e in catalogue}
+    for enemy in catalogue:
+        key,raw=actual[enemy["id"]]
+        assert enemy==dict(id=raw["Id"],name=raw["MonsterName"],monster_type_raw=raw["MonsterType"],
+                           configured_rarity=raw["MonsterRare"],configured_boss_flag=raw["isBoss"],
+                           configured_tower_flag=raw["isTower"],base_gold=raw["BaseGold"],
+                           increase_gold=raw["IncreaseGold"],base_exp=raw["BaseExp"],
+                           increase_exp=raw["IncreaseExp"],config_row_key=key)
+    cov=ENEMY_REWARDS["configured_coverage"]
+    assert cov["enemy_rows"]==101
+    for name in ("monster_type_raw","configured_rarity","configured_boss_flag","configured_tower_flag"):
+        assert cov[name]==dict(sorted(Counter(str(e[name]) for e in catalogue).items()))
+    assert cov["rarity_boss_pairs"]=={f"{a}/{b}":sum(e["configured_rarity"]==a and e["configured_boss_flag"]==b for e in catalogue)
+                                         for a,b in ((1,0),(1,1),(3,1))}
+    assert cov["base_gold_zero"]==sum(e["base_gold"]==0 for e in catalogue)
+    assert cov["base_exp_zero"]==sum(e["base_exp"]==0 for e in catalogue)
+    for table,key,fields in (("OtherverseDungeonConfig","otherverse",("Boss","PowRate","BossAttri","ShowReward","DropGroupId")),
+                             ("CowStageConfig","cowstage",("HPRate","AttackRate","MonsterDrop"))):
+        actual_rows={r[0]:(r[1],json.loads(r[2])) for r in db.execute("SELECT numeric_id,row_key,raw_json FROM config_rows WHERE table_name=?",(table,))}
+        stored=ENEMY_REWARDS["mode_catalog"][key]
+        assert len(stored)==len(actual_rows)==cov[key+"_rows"]==15
+        for row in stored:
+            source_key,raw=actual_rows[row["id"]]
+            assert row["config_row_key"]==source_key
+            assert list(row.values())[1:-1]==[raw[f] for f in fields]
+    assert cov["mainline_rows"]==db.execute("SELECT count(*) FROM config_rows WHERE table_name='MainLevelConfig'").fetchone()[0]==985
+    for site in ENEMY_REWARDS["archived_wave_native_sites"]:
+        archived=resolve_json_pointer(ROOT/"research/mechanics-atlas/ENEMY_WAVE_EVIDENCE.json",site["pointer"])
+        assert (site["method"],site["method_rva"],site["rva"],site["bytes"])==(archived["method"],archived["method_rva"],archived["rva"],archived["bytes"])
+    assert len(ENEMY_REWARDS["archived_wave_native_sites"])>=20
+    gold_methods=ENEMY_REWARDS["archived_gold_bonus_methods"]
+    assert {r["pointer"] for r in gold_methods}=={"/183","/310","/372"}
+    for site in gold_methods:
+        assert sha256(ROOT/"research/native-functions.json")==site["source_sha256"]
+        method=resolve_json_pointer(ROOT/"research/native-functions.json",site["pointer"])
+        assert (site["method"],site["rva"])==(method["class"]+"."+method["name"],method["rva"])
+        assert set(site["sites"]) <= {instruction["rva"] for instruction in method["instructions"]}
+        assert db.execute("SELECT source_pointer,checked_instruction_count,mismatched_instruction_count FROM native_methods "
+                          "WHERE qualified_name=? AND rva=?",(site["method"],site["rva"])).fetchone()==(
+                              site["pointer"],len(method["instructions"]),0)
+    rules=ENEMY_REWARDS["existing_mechanic_boundaries"]
+    assert len(rules)==len({r["mechanic_slug"] for r in rules})==17
+    for rule in rules:
+        record=db.execute("SELECT confidence,rule,formula,conditions_json,limitations_json FROM mechanics WHERE slug=?",(rule["mechanic_slug"],)).fetchone()
+        assert record is not None
+        assert (rule["confidence"],rule["rule"],rule["formula"],rule["conditions"],rule["limitations"])==(
+            record[0],record[1],record[2],json.loads(record[3] or "[]"),json.loads(record[4] or "[]"))
+        ref=rule["evidence"]
+        source=db.execute("SELECT m.confidence,m.evidence_id,e.source_pointer,s.sha256,s.logical_name FROM mechanics m "
+                          "JOIN evidence e ON e.evidence_id=m.evidence_id JOIN source_files s USING(source_file_id) WHERE m.slug=?",(rule["mechanic_slug"],)).fetchone()
+        assert source[:4]==(ref["confidence"],ref["evidence_id"],ref["source_pointer"],ref["source_sha256"])
+        assert ref["source_file"]==source[4].removeprefix("workspace/")
+        assert ref["published_source_available"]==(ROOT/ref["source_file"]).is_file()
+        if ref["published_source_available"]:check_mechanic_reference(db,ref)
+        else:assert ref["source_file"]=="research/reward-terminal-20261110/findings.json"
+    f32=lambda value:struct.unpack("<f",struct.pack("<f",value))[0]
+    def drop(enemy,stage,kind):
+        rate=.26 if kind=="gold" else .25
+        return max(0,math.floor(f32(enemy["base_"+kind]+rate*(max(1,stage)-1)*enemy["increase_"+kind])))
+    assert ENEMY_REWARDS["base_reward_formulas"]["successful_config_branch_only"] is True
+    for example in ENEMY_REWARDS["worked_examples"]:
+        if example["id"]=="ENEMY-EX-04":
+            rate=lambda p:max(0,p)/(100+max(0,p))
+            assert math.isclose(example["post_mitigation"],example["raw_damage"]*(1-rate(example["general_points"]))*(1-rate(example["elite_points"])))
+            assert example["ranged_points"]!=example["elite_points"]
+            continue
+        enemy=next(e for e in catalogue if e["id"]==example["enemy_id"])
+        assert (example["base_gold"],example["base_exp"])==(drop(enemy,example["stage_power"],"gold"),drop(enemy,example["stage_power"],"exp"))
+        assert example["scope"]
+    assert len(ENEMY_REWARDS["worked_examples"])==4
+    assert len(ENEMY_REWARDS["unresolved_questions"])>=8
+    for candidate in ENEMY_REWARDS["configuration_candidates"]:
+        if candidate["kind"]=="unit_skill":
+            skill_rows=sorted((json.loads(r[0]) for r in db.execute("SELECT raw_json FROM config_rows WHERE table_name='SkillConfig' AND json_extract(raw_json,'$.GroupId')=?",(candidate["group_id"],))),key=lambda r:r["SkillLevel"])
+            assert [int(r["Id"]) for r in skill_rows]==candidate["config_row_ids"]
+            if candidate["group_id"] in (100801,100901):
+                assert [r["OtherEffectParam"] for r in skill_rows]==["3000","5000","6000"]
+                assert [r["OtherEffectParam2"] for r in skill_rows]==["500","1000","1500"]
+                assert all((r["OtherEffectType"],r["OtherEffectType2"])==("毫秒","千分比") for r in skill_rows)
+        elif candidate["kind"]=="buff":
+            for i in range(candidate["buff_id_range"][0],candidate["buff_id_range"][1]+1):
+                buff=db.execute("SELECT raw_json FROM buffs WHERE buff_id=?",(i,)).fetchone()
+                assert buff
+                raw=json.loads(buff[0])
+                assert (raw["Effect1_Attr"],raw["BaseDuration"],int(raw["Effect1_Value"]))==("GoldGain",15,75*(i-40001000))
+        else:
+            assert candidate["kind"]=="orange_effect_catalog"
+            assert candidate["count"]==len(ORANGE["effects"])==98
+            assert set(candidate["on_kill_effect_ids"]) <= {e["effect_id"] for e in ORANGE["effects"]}
+        assert candidate["runtime_reward_link"]=="unknown"
+    classes=Counter()
+    relations=ENEMY_INTERACTIONS["relationships"]
+    assert len(relations)==len({r["id"] for r in relations})==14
+    for relation in relations:
+        assert relation["activation_conditions"] and relation["limitations"] and relation["statement"]
+        assert relation["left"] and relation["right"]
+        for ref in relation["evidence"]:
+            matching=next(r["evidence"] for r in rules if r["mechanic_slug"]==ref["mechanic_slug"])
+            assert ref==matching
+        if relation["id"]=="ENEMY-REL-14":
+            assert set(relation["archived_native_method_pointers"])=={m["pointer"] for m in gold_methods}
+        if relation["classification"]=="unknown":assert relation["limitations"]
+        classes[relation["classification"]]+=1
+    return len(catalogue),len(rules),len(relations),classes
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -713,6 +834,7 @@ def main() -> None:
     unit_count, link_count, unit_native_count, unit_classes, unit_orange_classes = check_unit_research(db)
     status_count, runtime_status_count, status_rule_count, status_classes = check_status_research(db)
     casting_rows, casting_native, casting_incomplete, casting_classes = check_casting_research(db)
+    enemy_count, enemy_boundaries, enemy_relations, enemy_classes = check_enemy_reward_research(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
@@ -721,6 +843,7 @@ def main() -> None:
     print(f"Validated {unit_count} units, {link_count} links, 633 linked skill-level rows, {unit_native_count} bounded skill routes, {dict(unit_classes)} unit relations and {dict(unit_orange_classes)} unit-orange relations; installed game bytes were not checked in Cloud.")
     print(f"Validated {status_count} configured buff rows, {runtime_status_count} distinct runtime-generated IDs, {status_rule_count} bounded findings and {sum(status_classes.values())} targeted status relations: {dict(status_classes)}; installed game bytes were not checked in Cloud.")
     print(f"Validated {casting_rows} linked skill rows, {casting_native} bounded casting/cooldown/Mana findings, {casting_incomplete} unresolved boundaries and {sum(casting_classes.values())} targeted relations: {dict(casting_classes)}; installed game bytes were not checked in Cloud.")
+    print(f"Validated {enemy_count} configured enemies, {enemy_boundaries} published enemy/reward boundaries and {enemy_relations} targeted relationships: {dict(enemy_classes)}; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
