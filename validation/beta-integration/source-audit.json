@@ -1,0 +1,772 @@
+{
+  "base": "a1cd55c69ee198a49caf2646bf928eac2bc22fed",
+  "inventory": [
+    {
+      "path": ".github/CODEOWNERS",
+      "bytes": 354,
+      "category": "workflow-policy"
+    },
+    {
+      "path": ".github/workflows/approved-release.yml",
+      "bytes": 4906,
+      "category": "workflow-policy"
+    },
+    {
+      "path": ".github/workflows/beta-integration.yml",
+      "bytes": 2145,
+      "category": "workflow-policy"
+    },
+    {
+      "path": ".github/workflows/updater-windows.yml",
+      "bytes": 1443,
+      "category": "workflow-policy"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 1260,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/CombatReports.cs",
+      "bytes": 22801,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/DiagnosticsReports.cs",
+      "bytes": 5752,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/FarmingReports.cs",
+      "bytes": 6037,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/LoDMeter.cs",
+      "bytes": 18863,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/OfflineStartup.cs",
+      "bytes": 4461,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/PORTABLE_README.txt",
+      "bytes": 2424,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/PortableRuntime.cs",
+      "bytes": 23891,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/RiftProfitReports.cs",
+      "bytes": 4670,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/UpdateControls.cs",
+      "bytes": 8036,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/Distribution.cs",
+      "bytes": 9599,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/Helper.cs",
+      "bytes": 5683,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/Launcher.cs",
+      "bytes": 1919,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/ReleaseTrust.cs",
+      "bytes": 298,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/UpdateCore.cs",
+      "bytes": 11528,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/VerifySignedPackage.cs",
+      "bytes": 841,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/Updater/WindowsTests.cs",
+      "bytes": 15550,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "Desktop/build-desktop.ps1",
+      "bytes": 12308,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "EVENT_SCHEMA.md",
+      "bytes": 9917,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "README.md",
+      "bytes": 11442,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "capture-lifecycle.mjs",
+      "bytes": 15097,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "capture.mjs",
+      "bytes": 3927,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "combat-analysis.mjs",
+      "bytes": 7547,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "combat-coverage.mjs",
+      "bytes": 7113,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "combat-reference-catalog.json",
+      "bytes": 198062,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "desktop-check.mjs",
+      "bytes": 783,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "desktop-lifecycle-fixture.mjs",
+      "bytes": 1402,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "diagnostics.mjs",
+      "bytes": 3126,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "docs/BETA_RELEASE_READINESS.md",
+      "bytes": 9330,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/CAPTURE_LIFECYCLE.md",
+      "bytes": 13621,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/COMBAT_ANALYSIS.md",
+      "bytes": 8325,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/COMBAT_COVERAGE.md",
+      "bytes": 11263,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/FIRST_BETA_OWNER_RUNBOOK.md",
+      "bytes": 7384,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/LOD_STATS_PARITY_PLAN.md",
+      "bytes": 11771,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE51_FAILED_CAPTURE_022B99EB.md",
+      "bytes": 605,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE51_RESEARCH_TEST.md",
+      "bytes": 12403,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE51_STORAGE_RESTART.md",
+      "bytes": 1017,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE51_UTF8_VALIDATION.md",
+      "bytes": 632,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE52_GOLD_RESEARCH.md",
+      "bytes": 11135,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/PHASE5_TELEMETRY.md",
+      "bytes": 10827,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/RIFT_PROFIT.md",
+      "bytes": 12807,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/UPDATER.md",
+      "bytes": 13406,
+      "category": "documentation"
+    },
+    {
+      "path": "docs/UPDATER_BASELINE.md",
+      "bytes": 5194,
+      "category": "documentation"
+    },
+    {
+      "path": "engine-base.mjs",
+      "bytes": 5955,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "event-identity.mjs",
+      "bytes": 2685,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "farming.mjs",
+      "bytes": 4656,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "incoming-contract.mjs",
+      "bytes": 1144,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "journal.mjs",
+      "bytes": 6184,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "mark-interrupted.mjs",
+      "bytes": 1267,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "meter.mjs",
+      "bytes": 18646,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "money.mjs",
+      "bytes": 1711,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 18049,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "package.json",
+      "bytes": 673,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "recording.mjs",
+      "bytes": 4290,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "recover.mjs",
+      "bytes": 2601,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "releases/approved.json",
+      "bytes": 36,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "releases/baseline.json",
+      "bytes": 528,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "replay.mjs",
+      "bytes": 469,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "research/combat-coverage/native-evidence.json",
+      "bytes": 13574,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/combat-coverage/terminal-correlation.mjs",
+      "bytes": 2801,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase5/extract-symbols.mjs",
+      "bytes": 4453,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase5/native-evidence.json",
+      "bytes": 76174,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase5/observation-bridge.mjs",
+      "bytes": 4271,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase5/symbols.json",
+      "bytes": 118839,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/adapter.mjs",
+      "bytes": 5301,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/agent.js",
+      "bytes": 9970,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/analyze.mjs",
+      "bytes": 5531,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/bundle.mjs",
+      "bytes": 4300,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/native-contract.json",
+      "bytes": 180367,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/observe.mjs",
+      "bytes": 13041,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase51/run-research.ps1",
+      "bytes": 2417,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/adapter.mjs",
+      "bytes": 2157,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/agent.js",
+      "bytes": 8754,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/build-contract.mjs",
+      "bytes": 4776,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/ledger.mjs",
+      "bytes": 7608,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/native-contract.json",
+      "bytes": 276150,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/observe.mjs",
+      "bytes": 680,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/phase52/run-research.ps1",
+      "bytes": 2602,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/additional-diagnostics-tests.txt",
+      "bytes": 5010,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/build-findings.mjs",
+      "bytes": 4307,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/decode-offline.mjs",
+      "bytes": 5906,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/diagnostics-tests.txt",
+      "bytes": 6983,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/native-findings.json",
+      "bytes": 6736,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/native-offline.json",
+      "bytes": 174091,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/native-offline.txt",
+      "bytes": 32126,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/node-tests.txt",
+      "bytes": 26526,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/preservation-check.json",
+      "bytes": 198,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/replay-native.mjs",
+      "bytes": 2603,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/replay-results.json",
+      "bytes": 909,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/resolve-symbols.mjs",
+      "bytes": 6092,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/targeted-symbols.json",
+      "bytes": 12754,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/validation-summary.json",
+      "bytes": 868,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "research/rift-profit/windows-build-info.json",
+      "bytes": 322,
+      "category": "research-evidence-unshipped"
+    },
+    {
+      "path": "rift-profit.mjs",
+      "bytes": 11590,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "runtime-config.mjs",
+      "bytes": 1361,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "samples/combat-analysis-synthetic.ndjson",
+      "bytes": 1310,
+      "category": "replay-fixture"
+    },
+    {
+      "path": "samples/phase5-synthetic.ndjson",
+      "bytes": 1611,
+      "category": "replay-fixture"
+    },
+    {
+      "path": "samples/reward-120s-accepted.ndjson",
+      "bytes": 1094652,
+      "category": "replay-fixture"
+    },
+    {
+      "path": "samples/reward-60s-accepted.ndjson",
+      "bytes": 500300,
+      "category": "replay-fixture"
+    },
+    {
+      "path": "samples/rift-profit-synthetic.ndjson",
+      "bytes": 1706,
+      "category": "replay-fixture"
+    },
+    {
+      "path": "save-import.mjs",
+      "bytes": 5295,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/assert-release-approved.mjs",
+      "bytes": 1486,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/audit-beta-release.mjs",
+      "bytes": 5485,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/compare-historical.mjs",
+      "bytes": 2507,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/make-updater-test-kit.ps1",
+      "bytes": 2631,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/new-update-key.ps1",
+      "bytes": 1215,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/package-update.ps1",
+      "bytes": 4612,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/provision-signing-secret.ps1",
+      "bytes": 1538,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/test-update-signing.ps1",
+      "bytes": 2046,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/test-updater.ps1",
+      "bytes": 1666,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "scripts/validate-transport-replay.mjs",
+      "bytes": 2579,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "server.mjs",
+      "bytes": 5893,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "session.mjs",
+      "bytes": 1148,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "storage-guard.mjs",
+      "bytes": 5903,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "target-guard.mjs",
+      "bytes": 9525,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "telemetry.mjs",
+      "bytes": 11254,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/capture-lifecycle.test.mjs",
+      "bytes": 12034,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/combat-analysis.test.mjs",
+      "bytes": 8196,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/combat-coverage.test.mjs",
+      "bytes": 8320,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/integration-reliability.test.mjs",
+      "bytes": 3441,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/journal-recovery.test.mjs",
+      "bytes": 12467,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/native-reward-replay.test.mjs",
+      "bytes": 1306,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase5-bridge.test.mjs",
+      "bytes": 3802,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase5-telemetry.test.mjs",
+      "bytes": 12383,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase51-agent.test.mjs",
+      "bytes": 9598,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase51-host.test.mjs",
+      "bytes": 9857,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase51-restoration.test.mjs",
+      "bytes": 4087,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase52-gold.test.mjs",
+      "bytes": 8597,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase52-host-fixture.mjs",
+      "bytes": 2350,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase52-native-fixture.mjs",
+      "bytes": 3912,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase52-native.test.mjs",
+      "bytes": 5148,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/phase52-recovery.test.mjs",
+      "bytes": 2424,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/rift-profit.test.mjs",
+      "bytes": 9598,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/server.test.mjs",
+      "bytes": 4265,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/storage-restart.test.mjs",
+      "bytes": 12402,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/target-guard.test.mjs",
+      "bytes": 3973,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "tests/update-release-policy.test.mjs",
+      "bytes": 1539,
+      "category": "application-tests-build"
+    },
+    {
+      "path": "validation/beta-integration/provenance-sanitization.json",
+      "bytes": 3061,
+      "category": "validation-evidence-unshipped"
+    },
+    {
+      "path": "validation/updater/results.json",
+      "bytes": 1738,
+      "category": "validation-evidence-unshipped"
+    }
+  ],
+  "ancestry": [
+    {
+      "commit": "4212d33fc203a1c8289d73a6eeb8408206e74b95",
+      "retained": true
+    },
+    {
+      "commit": "a21ece28e7d891544bfdb412b733600830f71884",
+      "retained": true
+    },
+    {
+      "commit": "b275364db4b1850ca6707cb3e6e87a458002826f",
+      "retained": true
+    },
+    {
+      "commit": "d158f0d10b8688e27bedcebee0d5ff631514dbc2",
+      "retained": true
+    },
+    {
+      "commit": "b2e6a44dfc45151a0d84ac0fddbf0b29daf30664",
+      "retained": true
+    },
+    {
+      "commit": "cf15ea78dce1f7549f51f252422746a2d90e471e",
+      "retained": true
+    },
+    {
+      "commit": "33c7843ab0a280cbf59375b75b2a60cc034ad74e",
+      "retained": true
+    },
+    {
+      "commit": "d950b8e27359efc705bcae9fbe180de3fa7e5fcb",
+      "retained": true
+    },
+    {
+      "commit": "4f79177593b0d0d335569fb2fe455b3db3c60fd6",
+      "retained": true
+    },
+    {
+      "commit": "419b27619b1a584ff9ce0e091b0a245efde78437",
+      "retained": true
+    },
+    {
+      "commit": "f700ccea02099dfea801423acbe2c52475b68be4",
+      "retained": true
+    }
+  ],
+  "nativeSafetyUnchanged": true,
+  "findings": [],
+  "localAuditCommit": "bacca82f816c8ba62a8d861a3909abdcce5fe588",
+  "auditedPublishedSourceCommit": "7ba155596d7a55fdf8d3cc89bdf95428f576d07e",
+  "auditedSourceTree": "50b521e191dd2574d13fb19d5172cf75d8e7fd15",
+  "note": "Complete path/classification review; replay-fixture/private runtime digests are intentionally not republished. Published source tree is byte-equivalent to the local audit tree; final commits add privacy-safe validation/documentation only."
+}
