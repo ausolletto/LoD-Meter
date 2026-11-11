@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "sourcePR": 5,
+  "sourceCommit": "990ece04f7ff12c6fd82413825f751030734e582",
+  "wholeLegacyFilesMerged": false,
+  "originalTests": [
+    {
+      "name": "mixed and malformed batches leave state, connection and journal unchanged",
+      "decision": "retained-newer-transactional-journal"
+    },
+    {
+      "name": "authentication, browser writes and batch limits",
+      "decision": "retained-authenticated-writes-and-browser-limits"
+    },
+    {
+      "name": "ordering across and within batches, equal times and old duplicates",
+      "decision": "sequence-identities-retained-global-timestamp-policy-intentionally-different"
+    },
+    {
+      "name": "partial journal failure rolls back bytes, leaves memory unchanged and fails closed",
+      "decision": "retained-fail-incomplete-durable-journal"
+    },
+    {
+      "name": "open, fsync and rollback failures never publish staged state",
+      "decision": "retained-fsync-and-rollback-tests"
+    },
+    {
+      "name": "incomplete journal tail is preserved and ingestion stops",
+      "decision": "retained-incomplete-tail-handling"
+    },
+    {
+      "name": "concurrent requests commit against latest state",
+      "decision": "retained-single-writer-concurrency"
+    },
+    {
+      "name": "accounting, death dedup, proc batches, recovery and rolling window",
+      "decision": "retained-accounting-with-newer-precision-and-evidence-model"
+    },
+    {
+      "name": "sample replay deterministic across engine aliases and CLI; saved reports parse",
+      "decision": "retained-replay-alias-and-Windows-CLI-checks"
+    },
+    {
+      "name": "explicit legacy replay ordering preserves historical arrival-order accounting",
+      "decision": "retained-legacy-arrival-order-replay"
+    },
+    {
+      "name": "game discovery: explicit path, invalid override, Steam libraries and legacy fallback",
+      "decision": "not-retained-manual-game-folder-supported"
+    },
+    {
+      "name": "environment token accepted without logging or persisting it",
+      "decision": "not-retained-isolated-owned-token-no-environment-reuse"
+    },
+    {
+      "name": "malformed retries are validated before deduplication",
+      "decision": "ported-new-HTTP-validation-before-dedup"
+    },
+    {
+      "name": "journal replay remains deterministic after retries with dynamic telemetry keys",
+      "decision": "ported-own-property-dynamic-key-accounting"
+    },
+    {
+      "name": "historical server-live entry point shares the transactional service",
+      "decision": "retained-server-export-alias"
+    },
+    {
+      "name": "existing service rejects missing, blank and mismatched credentials without takeover",
+      "decision": "shared-service-reuse-unsupported-no-takeover-retained"
+    },
+    {
+      "name": "unrelated listener, redirects and probe failures cannot trigger service replacement",
+      "decision": "shared-probe-path-not-used-owned-bind-fails-safely"
+    },
+    {
+      "name": "application data paths and copy-only history migration preserve originals",
+      "decision": "ported-external-history-managed-layout-no-implicit-migration"
+    }
+  ],
+  "additionalEvidence": [
+    "tests/integration-reliability.test.mjs",
+    "tests/server.test.mjs",
+    "tests/journal-recovery.test.mjs",
+    "tests/capture-lifecycle.test.mjs",
+    "tests/runtime-config.test.mjs",
+    "Desktop/PortableRuntime.cs package self-test"
+  ],
+  "requiredReleasePathKnownMissing": false,
+  "limitations": "Unsupported legacy proposals and live economic/crit evidence gaps are documented; no claim all original tests ran unchanged."
+}

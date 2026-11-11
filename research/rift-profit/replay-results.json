@@ -1,0 +1,30 @@
+[
+  {
+    "label": "60s",
+    "originalTraceSha256": "42d00d22f45e8897cba5155cdb0c68220e2aa18c770f4ce1bc7886255ba6e7fc",
+    "normalizedSha256": "f8506c649b260cc1f253ec9ed27fe56dc78cf166a51e60b6ae0a5b4337d56490",
+    "acceptedEvents": 1549,
+    "exactTotals": {
+      "gold": "157283059888",
+      "diamonds": "63",
+      "exp": "28228408"
+    },
+    "directEqualsReplay": true,
+    "riftProfitAvailable": false,
+    "productionHooksEnabled": false
+  },
+  {
+    "label": "120s",
+    "originalTraceSha256": "edbb9fa730767fec9e7437e7b2e8dcf9be11fd25531e49f0620386f9c38f0c41",
+    "normalizedSha256": "52852dd71e27c7a4c4740ddf0bcb862defbae2a5b0b6a308601d43dfe5bc57c7",
+    "acceptedEvents": 3376,
+    "exactTotals": {
+      "gold": "297082199440",
+      "diamonds": "105",
+      "exp": "60150012"
+    },
+    "directEqualsReplay": true,
+    "riftProfitAvailable": false,
+    "productionHooksEnabled": false
+  }
+]

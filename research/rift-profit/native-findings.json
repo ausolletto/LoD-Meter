@@ -1,0 +1,239 @@
+{
+  "status": "static evidence only; no game attachment",
+  "build": {
+    "GameAssembly": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "metadata": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "productionHooksEnabled": false,
+  "diamondItemLiteral": {
+    "rva": "0x4156390",
+    "token": "0xa000100b",
+    "index": 2053,
+    "text": "2"
+  },
+  "methods": [
+    {
+      "class": "WaveSpawner",
+      "name": "OnOtherverseBossDead",
+      "rva": "0x5f0fc0",
+      "instructions": 42
+    },
+    {
+      "class": "WaveSpawner",
+      "name": "TryStartOtherverseDungeon",
+      "rva": "0x5f9700",
+      "instructions": 349
+    },
+    {
+      "class": "WaveSpawner",
+      "name": "TrySettleOtherverseVictoryTicket",
+      "rva": "0x5f7e30",
+      "instructions": 111
+    },
+    {
+      "class": "WaveSpawner",
+      "name": "QueueOtherverseReplayAfterDefeat",
+      "rva": "0x5f1da0",
+      "instructions": 88
+    },
+    {
+      "class": "BackpackManager",
+      "name": "TryConsume",
+      "rva": "0x72bd40",
+      "instructions": 172
+    }
+  ],
+  "fields": [
+    {
+      "offset": 68,
+      "name": "_isOtherverseRun",
+      "type": "System.Boolean"
+    },
+    {
+      "offset": 69,
+      "name": "_useTowerOverride",
+      "type": "System.Boolean"
+    },
+    {
+      "offset": 70,
+      "name": "_isTowerRun",
+      "type": "System.Boolean"
+    },
+    {
+      "offset": 272,
+      "name": "_otherverseVictoryTicketCost",
+      "type": "System.Int32"
+    },
+    {
+      "offset": 276,
+      "name": "_otherverseVictoryTicketSettled",
+      "type": "System.Boolean"
+    },
+    {
+      "offset": 348,
+      "name": "_runId",
+      "type": "System.Int32"
+    },
+    {
+      "offset": 413,
+      "name": "_castleDead",
+      "type": "System.Boolean"
+    },
+    {
+      "offset": 569,
+      "name": "_otherverseBossDead",
+      "type": "System.Boolean"
+    }
+  ],
+  "consume": {
+    "rva": "0x72bd40",
+    "parameters": [
+      "String itemId",
+      "Int64 costCount"
+    ],
+    "returns": "Boolean (metadata type 23761 matches catalog Boolean signatures)",
+    "writeSites": [
+      "0x72be21",
+      "0x72be2f"
+    ],
+    "positiveSuccess": "0x72bfca",
+    "nonpositiveNoOpSuccess": "0x72bfdf",
+    "failure": "0x72bfe3",
+    "semantics": "Positive costs are compared against spendable count, subtracted from the Int64 total, written or key removed, then true returned. Nonpositive costs also return true but do not spend. Require positive cost, resource 2, observed mutation and normal true return; Boolean true alone is insufficient."
+  },
+  "settlement": {
+    "costField": "_otherverseVictoryTicketCost +0x110",
+    "settledField": "_otherverseVictoryTicketSettled +0x114",
+    "deductionCall": "0x5f7f2e",
+    "deductionReturn": "0x5f7f33",
+    "guards": [
+      "matching runId",
+      "Otherverse run",
+      "not Tower / Tower override",
+      "boss dead",
+      "Castle not dead"
+    ],
+    "retry": "Settled flag is set before TryConsume and reset on failure; previously settled returns true without another charge.",
+    "entry": "TryStartOtherverseDungeon calls BackpackManager.Has at 0x5f9881 and initializes pending cost/settled state at 0x5f9be0/0x5f9be6. No direct TryConsume call appears in this decoded entry function.",
+    "limitations": "This settlement path rejects a dead Castle. Absence of charges on every failed/abandoned path is not proven. Actual cost, ordering versus rewards, retries and complete caller coverage require approved gameplay observation."
+  },
+  "config": {
+    "source": "research/config-tables.json",
+    "sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+    "rows": [
+      {
+        "dungeonId": "1",
+        "groupId": "1",
+        "configuredName": "红龙",
+        "bossId": "9012",
+        "configuredTickets": 0
+      },
+      {
+        "dungeonId": "2",
+        "groupId": "2",
+        "configuredName": "仙女龙",
+        "bossId": "9013",
+        "configuredTickets": 2
+      },
+      {
+        "dungeonId": "4",
+        "groupId": "4",
+        "configuredName": "哥布林皇帝",
+        "bossId": "9015",
+        "configuredTickets": 8
+      },
+      {
+        "dungeonId": "5",
+        "groupId": "5",
+        "configuredName": "王中王亚瑟",
+        "bossId": "9016",
+        "configuredTickets": 16
+      },
+      {
+        "dungeonId": "3",
+        "groupId": "3",
+        "configuredName": "幽灵龙",
+        "bossId": "9014",
+        "configuredTickets": 24
+      },
+      {
+        "dungeonId": "7",
+        "groupId": "7",
+        "configuredName": "独眼巨人",
+        "bossId": "9018",
+        "configuredTickets": 32
+      },
+      {
+        "dungeonId": "6",
+        "groupId": "6",
+        "configuredName": "堕天使迦尔",
+        "bossId": "9017",
+        "configuredTickets": 40
+      },
+      {
+        "dungeonId": "8",
+        "groupId": "6",
+        "configuredName": "堕天使迦尔",
+        "bossId": "9017",
+        "configuredTickets": 40
+      },
+      {
+        "dungeonId": "9",
+        "groupId": "6",
+        "configuredName": "堕天使迦尔",
+        "bossId": "9017",
+        "configuredTickets": 40
+      },
+      {
+        "dungeonId": "10",
+        "groupId": "8",
+        "configuredName": "海盗王杰克",
+        "bossId": "9021",
+        "configuredTickets": 64
+      },
+      {
+        "dungeonId": "11",
+        "groupId": "8",
+        "configuredName": "海盗王杰克",
+        "bossId": "9022",
+        "configuredTickets": 64
+      },
+      {
+        "dungeonId": "12",
+        "groupId": "8",
+        "configuredName": "海盗王杰克",
+        "bossId": "9023",
+        "configuredTickets": 64
+      },
+      {
+        "dungeonId": "13",
+        "groupId": "9",
+        "configuredName": "祖魔彼得",
+        "bossId": "9024",
+        "configuredTickets": 80
+      },
+      {
+        "dungeonId": "14",
+        "groupId": "9",
+        "configuredName": "祖魔彼得",
+        "bossId": "9025",
+        "configuredTickets": 80
+      },
+      {
+        "dungeonId": "15",
+        "groupId": "9",
+        "configuredName": "祖魔彼得",
+        "bossId": "9026",
+        "configuredTickets": 80
+      }
+    ],
+    "warning": "Extracted configuration is not a transaction or live mapping to user-facing Rift names. Never subtract these values automatically."
+  },
+  "unresolved": [
+    "Actual runtime Diamond deductions and amounts",
+    "Failed/abandoned exit paths and all alternative spend sinks",
+    "Runtime mapping of user Rift names to observed dungeon/boss IDs",
+    "Stable native transaction identity and retries across restarts",
+    "Mission start/end, reward-drain settlement and mode/formation coverage"
+  ]
+}

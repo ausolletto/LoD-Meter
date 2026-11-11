@@ -1,2 +1,55 @@
-import fs from 'node:fs';import {captureOptions} from './runtime-config.mjs';import {createManifest} from './recording.mjs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';import frida from 'frida';const root=path.dirname(fileURLToPath(import.meta.url));const catalog=JSON.parse(fs.readFileSync(path.join(root,'runtime-catalog.json'),'utf8'));const {dataDir,gameRoot,port,isolated}=captureOptions(root);fs.mkdirSync(dataDir,{recursive:true});for(const [file,expected]of Object.entries(catalog.hashes)){const actual=crypto.createHash('sha256').update(fs.readFileSync(path.join(gameRoot,file))).digest('hex');if(actual!==expected)throw Error('Game build changed: run discovery again before capture. '+file);}const configFile=path.join(dataDir,'capture-config.json');let serverHandle=null;let config=!isolated&&fs.existsSync(configFile)?JSON.parse(fs.readFileSync(configFile,'utf8')):null;let online=false;if(config){try{online=(await fetch(config.url+'/api/state',{signal:AbortSignal.timeout(1500)})).ok;}catch{}}if(!online){const {startMeter}=await import('./server.mjs');serverHandle=startMeter({port,journal:path.join(dataDir,'events.ndjson')});await new Promise((resolve,reject)=>{serverHandle.server.once('listening',resolve);serverHandle.server.once('error',reject);});config={url:'http://127.0.0.1:'+port,token:serverHandle.token};fs.writeFileSync(configFile,JSON.stringify(config));}const auth=await fetch(config.url+'/api/events',{method:'POST',headers:{Authorization:'Bearer '+config.token,'Content-Type':'application/json'},body:'[]'});if(!auth.ok)throw Error('Viewer token mismatch. Restart the local viewer and capture together.');let session=null;let script=null;let pending=[],busy=false,captured=0,stopping=false;const sessionFile=path.join(dataDir,'capture-'+new Date().toISOString().replace(/[:.]/g,'-')+'.ndjson');const manifest=createManifest(sessionFile,{buildHashes:catalog.hashes,agentFiles:[path.join(root,'live-agent.js'),path.join(root,'attribution-hooks.js'),path.join(root,'recovery-hooks.js'),path.join(root,'defense-agent.js')]});async function pump(){if(busy||!pending.length)return;busy=true;try{while(pending.length){const batch=pending.slice(0,500);const res=await fetch(config.url+'/api/events',{method:'POST',headers:{Authorization:'Bearer '+config.token,'Content-Type':'application/json'},body:JSON.stringify(batch),signal:AbortSignal.timeout(5000)});if(!res.ok)throw Error(await res.text());pending.splice(0,batch.length);}}catch(e){console.error('Viewer delivery delayed; raw events retained:',e.message);}finally{busy=false;}}let timer,stopTimer,captureError=null;try{session=await frida.attach('Legend of Defenders.exe');script=await session.createScript(fs.readFileSync(path.join(root,'defense-agent.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'attribution-hooks.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'recovery-hooks.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'live-agent.js'),'utf8'));script.message.connect(message=>{if(message.type==='error'){console.error('Agent error:',message.stack||message.description);return;}if(message.type!=='send'||message.payload.type!=='events')return;// Tag only newly captured reward records; never rewrite historical files.
-const batch=message.payload.events.map(e=>e.kind==='reward'?{...e,sessionId:e.sessionId||path.basename(sessionFile)}:e);fs.appendFileSync(sessionFile,batch.map(e=>JSON.stringify(e)).join('\n')+'\n');pending.push(...batch);captured+=batch.length;if(pending.length>100000&&!stopping){stopping=true;console.error('Stopping capture: viewer backlog exceeded 100,000 events. Raw log retained.');script.exports.stop().catch(console.error);}});await script.load();const status=await script.exports.start();fs.writeFileSync(path.join(dataDir,'live-status.json'),JSON.stringify({startedAt:new Date().toISOString(),sessionFile,...status},null,2));manifest.update({hooks:status});console.log(status);console.log('Viewer: '+config.url);console.log('Raw capture: '+sessionFile);console.log('Leave the game running. Press Ctrl+C to detach.');timer=setInterval(pump,250);await new Promise(resolve=>{process.once('SIGINT',resolve);process.once('SIGTERM',resolve);session.detached.connect(resolve);stopTimer=setInterval(()=>{if(fs.existsSync(path.join(dataDir,'capture-stop.request')))resolve();},300);});await script.exports.stop().catch(()=>{});const drainDeadline=Date.now()+10000;while(busy&&Date.now()<drainDeadline)await new Promise(resolve=>setTimeout(resolve,50));await pump();console.log('Captured events: '+captured);}catch(e){captureError=e.message;throw e;}finally{try{manifest.update({status:captureError?'error':'stopped',error:captureError,stoppedAt:new Date().toISOString(),capturedEvents:captured,undeliveredEvents:pending.length});}finally{if(timer)clearInterval(timer);if(stopTimer)clearInterval(stopTimer);if(script)await script.unload().catch(()=>{});if(session)await session.detach().catch(()=>{});if(serverHandle)serverHandle.server.close();}}
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {captureOptions} from './runtime-config.mjs';
+import {CaptureLifecycle} from './capture-lifecycle.mjs';
+import {StorageGuard,storagePolicy,configureProcessTemp} from './storage-guard.mjs';
+import {deliverEvents} from './server.mjs';
+import {verifyBuild,verifyTarget,checkFilesUnchanged,inspectWindowsTarget,acquireObserverLease,assertPriorCleanup,captureHistoryRoot} from './target-guard.mjs';
+
+export async function main(){
+  const root=path.dirname(fileURLToPath(import.meta.url)),options=captureOptions(root);
+  const catalog=JSON.parse(fs.readFileSync(path.join(root,'runtime-catalog.json'),'utf8'));
+  const agentFiles=['defense-agent.js','attribution-hooks.js','recovery-hooks.js','live-agent.js'].map(name=>path.join(root,name));
+  // Native binding is never imported by offline tests, replay or recovery.
+  const tempDir=path.resolve(process.env.LOD_TEMP_DIR||path.join(options.dataDir,'temp-'+options.sessionId));
+  const policy=storagePolicy({minFreeMiB:process.env.LOD_MIN_FREE_MIB,maxSessionMiB:process.env.LOD_MAX_SESSION_MIB,maxTempMiB:process.env.LOD_MAX_TEMP_MIB});
+  const storage=new StorageGuard({...options,tempDir,policy});storage.preflight();configureProcessTemp(tempDir);
+  let frida;
+  const lifecycle=new CaptureLifecycle({...options,storage,hashes:catalog.hashes,agentFiles,agentSource:agentFiles.map(file=>fs.readFileSync(file,'utf8')).join('\n')},{
+    initialize:async()=>{frida=(await import('frida')).default;},
+    cancellable:()=>frida?new frida.Cancellable():undefined,
+    acquireLease:()=>acquireObserverLease(),
+    preflight:async()=>{
+      const {observers,...target}=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{parentPid:options.parentPid});
+      assertPriorCleanup(target,captureHistoryRoot(options.dataDir));
+      return {target,files:verifyBuild(path.dirname(target.path),catalog.hashes)};
+    },
+    attach:(pid,cancel)=>frida.attach(pid,{},cancel),
+    verifyAttached:async(verified,attached)=>{
+      const current=verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached,checkInstrumentation:false,parentPid:options.parentPid});
+      // Hash the paths actually reported by the attached module, not just a
+      // selected folder. Metadata is bound to this verified executable root.
+      const assembly=attached.modules.find(m=>m.name.toLowerCase()==='gameassembly.dll');
+      const files=verifyBuild(path.dirname(assembly.path),catalog.hashes);
+      return {pid:current.pid,startedAt:current.startedAt,files,basis:'attached PID/module paths + matching on-disk SHA-256; not a memory-image hash'};
+    },
+    monitor:async(verified,probe)=>{
+      checkFilesUnchanged(verified.files);
+      const attached=await probe.exports.identity();
+      verifyTarget(await inspectWindowsTarget(options.parentPid),options.gameRoot,{prior:verified.target,attached,checkInstrumentation:false,parentPid:options.parentPid});
+    },
+    deliver:deliverEvents,
+    log:message=>console.log(message)
+  });
+  const stop=()=>lifecycle.requestStop(),fail=error=>lifecycle.requestStop('fatal','Collector error: '+(error?.stack??error));
+  process.on('SIGINT',stop);process.on('SIGTERM',stop);process.on('uncaughtException',fail);process.on('unhandledRejection',fail);
+  try{return await lifecycle.run();}
+  finally{process.off('SIGINT',stop);process.off('SIGTERM',stop);process.off('uncaughtException',fail);process.off('unhandledRejection',fail);}
+}
+if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
+  try{
+    const result=await main();process.exitCode=result.complete?0:1;
+    process.stdout.write(JSON.stringify(result)+'\n',()=>{if(!result.cleanupConfirmed)process.exit(1);});
+  }catch(error){console.error('Capture failed: '+error.message);process.exitCode=1;}
+}

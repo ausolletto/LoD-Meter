@@ -1,0 +1,39 @@
+name: Windows updater validation
+on:
+  pull_request:
+  push:
+    branches: [feature/approved-windows-updater]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - shell: pwsh
+        run: ./scripts/test-updater.ps1 -OutputDirectory dist/updater-tests
+      - shell: pwsh
+        run: ./Desktop/build-desktop.ps1 -OutputDirectory dist/updater-preview -NoArchive -Production
+      - name: Exercise two real bundled versions and rollback in an isolated sandbox
+        shell: pwsh
+        run: ./scripts/test-updater.ps1 -OutputDirectory dist/updater-real-tests -ApplicationDirectory dist/updater-preview
+      - name: Exercise production signing and manifest verification with an ephemeral test key
+        shell: pwsh
+        run: ./scripts/test-update-signing.ps1 -OutputDirectory dist/signing-test
+      - name: Assemble offline Windows test kit
+        shell: pwsh
+        run: ./scripts/make-updater-test-kit.ps1 -TestDirectory dist/updater-real-tests
+      - uses: actions/upload-artifact@v4
+        with:
+          name: LoD-Meter-Updater-Windows-Test-Kit
+          path: dist/LoD-Meter-Updater-Windows-Test-Kit.zip
+          if-no-files-found: error

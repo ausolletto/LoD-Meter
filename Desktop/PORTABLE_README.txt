@@ -1,4 +1,4 @@
-LoD Meter 0.6.1 - portable Windows x64 app
+LoD Meter - portable Windows x64 app
 
 1. Extract the entire ZIP into a writable folder. Keep app/ and runtime/ beside the EXE.
 2. Double-click LoD Meter.exe. No terminal, npm, or separately installed Node is needed.
@@ -36,3 +36,6 @@ The desktop shortcut can carry this argument when updating versions.
 The full held-back poison portion is separate from the small native share gap.
 Unknown ownership is not inferred from the last attacker or damage size.
 Historical recordings without proof keep their original classification.
+
+Managed updates: use the Updates tab after the one-time reviewed G: setup.
+See UPDATER.md. Preview builds have no production update trust key.

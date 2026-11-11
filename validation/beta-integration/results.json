@@ -1,0 +1,116 @@
+{
+  "schema": 1,
+  "date": "2026-11-11",
+  "status": "ready-for-owner-integration-review-not-release-approved",
+  "candidateVersion": "0.7.0-beta.1",
+  "mainAtIntegrationStart": "a1cd55c69ee198a49caf2646bf928eac2bc22fed",
+  "integratedDevelopmentHead": "f700ccea02099dfea801423acbe2c52475b68be4",
+  "publishedSourceMerge": "7ba155596d7a55fdf8d3cc89bdf95428f576d07e",
+  "sourceTree": "50b521e191dd2574d13fb19d5172cf75d8e7fd15",
+  "node": [
+    {
+      "version": "22.21.0",
+      "application": {
+        "pass": 327,
+        "fail": 0
+      },
+      "diagnostics": {
+        "pass": 31,
+        "fail": 0
+      },
+      "additionalInertDiagnostics": {
+        "pass": 23,
+        "fail": 0
+      }
+    },
+    {
+      "version": "24.22.1",
+      "application": {
+        "pass": 327,
+        "fail": 0
+      },
+      "diagnostics": {
+        "pass": 31,
+        "fail": 0
+      },
+      "additionalInertDiagnostics": {
+        "pass": 23,
+        "fail": 0
+      }
+    }
+  ],
+  "windows": [
+    {
+      "node": "22.21.0",
+      "standaloneProductionSelfTestPassed": true,
+      "externalHistoryOutsideVersions": true,
+      "updaterTests": {
+        "passed": 30,
+        "failed": 0,
+        "gameAttached": false,
+        "testData": "synthetic; ephemeral signing key generated in memory"
+      },
+      "productionAudit": {
+        "files": 852,
+        "findings": [],
+        "researchHostsPresent": false
+      }
+    },
+    {
+      "node": "24.22.1",
+      "standaloneProductionSelfTestPassed": true,
+      "externalHistoryOutsideVersions": true,
+      "updaterTests": {
+        "passed": 30,
+        "failed": 0,
+        "gameAttached": false,
+        "testData": "synthetic; ephemeral signing key generated in memory"
+      },
+      "productionAudit": {
+        "files": 852,
+        "findings": [],
+        "researchHostsPresent": false
+      }
+    }
+  ],
+  "signing": {
+    "productionScriptRoundTripPassed": true,
+    "key": "ephemeral test key only; never a real publisher key",
+    "allSignedFilesVerified": true,
+    "releasePublished": false
+  },
+  "historicalReplay": {
+    "closedRecordings": 2,
+    "events": 2600347,
+    "installedBaselineEqual": true,
+    "fileReplayEqual": true,
+    "originalBytesVerifiedUnchanged": true,
+    "privateCaptureIdentifiersAndDigestsWithheld": true
+  },
+  "safety": {
+    "gameAttached": false,
+    "researchActivated": false,
+    "installedApplicationModified": false,
+    "recordingsOrSavesModified": false,
+    "realPublisherKeyGenerated": false,
+    "mainMerged": false,
+    "otherPRsOrBranchesOverwritten": false,
+    "originalEvidenceHistoryRetained": true
+  },
+  "dataBoundary": {
+    "managedVersionDirectory": "G:/LoD-Meter/Managed/versions",
+    "externalDataDirectory": "G:/LoD-Meter/Recordings/Current",
+    "externalDirectoryObserved": true,
+    "activeSave": "Original game-managed location; never opened or moved in this run",
+    "accountConfigurationContentsInspected": false,
+    "volumeFileSystem": "NTFS",
+    "observation": "Read-only directory/volume metadata only; no account/save/recording contents enumerated"
+  },
+  "remainingOwnerGates": [
+    "Review and merge the integration with retained ancestry",
+    "Commission and review public trust/signing environment separately",
+    "Approve exact version/channel/main-source identity in release allowlist",
+    "Owner-dispatch approved publication, then first managed G installation and real authenticated release acceptance",
+    "Accept documented native-economic/crit coverage limits; no research shortcut"
+  ]
+}
