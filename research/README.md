@@ -4,6 +4,16 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 
 **Future Codex tasks must read `research/CURRENT_BUILD.json` before applying any game-specific finding.** Follow `KNOWLEDGEBASE_GUIDE.md` for queries and refresh instructions.
 
+## Research entry points
+
+- [Current verified build and database identity](CURRENT_BUILD.json)
+- [Read-only knowledgebase guide and confidence levels](KNOWLEDGEBASE_GUIDE.md)
+- [Versioned SQLite knowledgebase](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite)
+- [Mechanics Atlas](mechanics-atlas/ATLAS.md)
+- [Cross-system evidence ledger](mechanics-atlas/INTERACTIONS.json)
+
+Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
+
 This is a read-only research package. It adds no application code, launches no game process, attaches no observer, and changes no game or save files.
 
 | Content | Rows |
