@@ -29,9 +29,11 @@ This is a read-only research package. It adds no application code, launches no g
 The local acquisition preserves 7,023 source occurrences as 1,401 unique original files. The full local database also indexes 234 research documents. The publication keeps the factual configuration, original scoped findings, source hashes and exact evidence locators; raw game content and private source documents remain in the local archive.
 
 - [Build and comparison report](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/BUILD_COMPARISON.md)
+- [Mechanics atlas: foundational systems and cross-system paths](mechanics-atlas/ATLAS.md)
 - [Mechanics summary](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/MECHANICS_SUMMARY.md)
 - [Unresolved mechanics and data gaps](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/OPEN_QUESTIONS.md)
 - [Validation results](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/validation-tests.json)
 - [Publication contents](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/PUBLICATION_POLICY.md)
 
 Preset 2 and Preset 8 were audited against a fresh stable DB+WAL copy. Exact formations, gear UIDs, rolls, save hashes and findings are private local deliverables. They are deliberately absent from this GitHub package. The reusable audit script is included.
+
