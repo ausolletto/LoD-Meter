@@ -77,6 +77,8 @@ The focused [equipment system supplement](EQUIPMENT_SYSTEM.md) traces the saved-
 
 The [orange skill compatibility supplement](ORANGE_SKILL_COMPATIBILITY.md) catalogs all 98 configured effects and separates bounded native behavior from descriptions. [Effect records](ORANGE_SKILL_RULES.json) preserve legal pools and raw parameters; the [targeted relationship matrix](ORANGE_SYNERGY_MATRIX.json) records conditions, conflicts, redundancies and unresolved pairs without treating unexamined combinations as compatible.
 
+The focused [unit skill × orange execution deep dive](SKILL_ORANGE_DEEP_DIVE.md) joins archived fired callbacks and summon producers to five new guarded interaction conclusions. Its [method-level chains](SKILL_ORANGE_EXECUTION_CHAINS.json) and [finding summary](SKILL_ORANGE_FINDINGS.json) separate successful effects from callbacks and preserve older unknown records outside each newly resolved route.
+
 The [unit-skill supplement](UNIT_SKILLS.md) indexes all 71 configured units and their 374 skill links, with [linked level rows and bounded routes](UNIT_SKILL_RULES.json). Its [unit interaction ledger](UNIT_SYNERGIES.json) and [unit-to-orange ledger](UNIT_ORANGE_COMPATIBILITY.json) separate direct native selections, conditional compositions and unresolved candidates.
 
 Main rolls, substats and orange groups come from distinct legality pools. Enabled row and positive weight are required; `EntryWeight` indexes substat count. Numeric rarity 4 must be retained as stored. A legal alternative establishes **possible equipment**, never runtime ownership. [C: `equipment`, `equipment_affixes`, `equipment_legality`; N: `config.wiki-conflicts`; [guide](../KNOWLEDGEBASE_GUIDE.md)].

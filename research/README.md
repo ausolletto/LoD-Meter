@@ -37,6 +37,9 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Enemy classification, rewards and mode boundaries](mechanics-atlas/ENEMY_CLASSIFICATION_REWARDS.md)
 - [All 101 enemies, mode rows and bounded reward rules](mechanics-atlas/ENEMY_REWARD_RULES.json)
 - [Targeted enemy and reward interactions](mechanics-atlas/ENEMY_REWARD_INTERACTIONS.json)
+- [Unit skill and orange-effect execution deep dive](mechanics-atlas/SKILL_ORANGE_DEEP_DIVE.md)
+- [Archived execution chains and candidate boundaries](mechanics-atlas/SKILL_ORANGE_EXECUTION_CHAINS.json)
+- [New guarded skill-orange findings](mechanics-atlas/SKILL_ORANGE_FINDINGS.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 
