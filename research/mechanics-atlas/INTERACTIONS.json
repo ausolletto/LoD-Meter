@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "knowledgebase_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "purpose": "Cross-system deductions from already verified narrow findings. Each deduction remains bounded by its cited conditions; this is a versioned supplement, not a replacement database.",
+  "interactions": [
+    {
+      "id": "ATLAS-001",
+      "confidence": "derived-from-native-verified-findings",
+      "statement": "A qualifying mana-waived cast can advance the selected Hen Gen passive without reducing Castle MP; the credited configured cost is normalized by the Castle's current maximum MP at that event. Castle maximum-MP contributors can therefore change the passive's step timing even when the cast is free.",
+      "conditions": ["A wave is active and eligible Hen Gen 1018/passive 101802 is selected.", "SkillCaster.ConsumeMpAndStartCd reaches ShouldIgnoreSkillMpCost with a positive configured cost and Castle present.", "The waiver is activated by eligible Infinite Arcane 20000451 or Frost Blessing 20000443; the latter uses its own Ice eligibility rule."],
+      "limits": ["This does not prove a skill was cast whenever cooldown reaches zero.", "No claim that every other free-cast mechanism credits the passive.", "The maximum MP denominator can vary from one credit event to the next."],
+      "mechanic_slugs": ["SYN-031", "SYN-032", "SYN-033", "SYN-043", "castle.mana"],
+      "native_methods": ["SkillCaster.ConsumeMpAndStartCd", "PassiveSkillDispatcher.ShouldIgnoreSkillMpCost", "SkillGroup_101802.NotifyManaSpent", "SkillGroup_101802.GetLightningDamageBonusPercentPoints"],
+      "source_references": ["research/skills-synergies/HERO_SKILL_COMPATIBILITY.json#/findings/13", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/26", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/34", "MECHANICS_EVIDENCE.json#/findings/2"]
+    },
+    {
+      "id": "ATLAS-002",
+      "confidence": "derived-from-native-verified-findings",
+      "statement": "Summon bonuses are resolved through several distinct scopes and times: occupied friendly slots supply global equipment occurrences; count is read by participating producers; HP/attack bonuses are pooled at setup; positive-base lifetime and movement bonuses are read at initialization. A carrier need not be the summoner.",
+      "conditions": ["The relevant producer calls the shared count getter or SummonerStatResolver.SetupSummonUnit.", "Lifetime addition needs positive configured base lifetime; movement addition needs CombatSummonController.Init."],
+      "limits": ["A newly equipped item need not retroactively change an already initialized summon.", "No claim that every summon type uses every route.", "The slot iterator does not prove universal item legality or include benched units."],
+      "mechanic_slugs": ["SYN-037", "SYN-038", "SYN-039", "SYN-040", "SYN-041", "SYN-042", "castle.summon-spawn-callers-7008-7011-7013"],
+      "native_methods": ["SummonerStatResolver.SetupSummonUnit", "SummonUnit.Init", "CombatSummonController.Init"],
+      "source_references": ["research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/28", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/29", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/30", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/31", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/32"]
+    },
+    {
+      "id": "ATLAS-003",
+      "confidence": "derived-from-native-verified-findings",
+      "statement": "Friendly-slot proximity, selected three-slot row and global occupied-slot enumeration are different team scopes. Command Aura 20000441, Time Bard passive 100602 and summon equipment bonuses cannot be treated as one universal team-wide modifier.",
+      "conditions": ["Command Aura requires type-0 source and target and world-Y distance at most 0.6.", "Time Bard selects one eligible source and other occupied type-0 heroes in its three-slot row.", "Global summon equipment getter enumerates occupied hero/turret entries."],
+      "limits": ["These are only the three inspected mechanisms.", "Current occupied/deployed state, item legality and source selection still matter."],
+      "mechanic_slugs": ["SYN-002", "SYN-035", "SYN-037"],
+      "native_methods": ["HeroSlot.CollectSameRowHeroSlots", "SkillGroup_100602.SyncAllFromField"],
+      "source_references": ["research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/0", "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json#/findings/17", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/28"]
+    },
+    {
+      "id": "ATLAS-004",
+      "confidence": "derived-from-native-verified-findings",
+      "statement": "A normal attack's scheduling, fired-event dispatch, same-volley restoration and cooldown effects are distinct event boundaries. Rapid Fire's extra shot re-enters the fired dispatcher but its own recursion guard rejects a nested Rapid Fire proc; a same-volley attack shares restoration latch state; Radiant Combat subtracts remaining cooldown deterministically from crit-rate input rather than waiting for a critical-hit roll.",
+      "conditions": ["An eligible normal attack reaches the fired callback.", "Rapid Fire extra-shot and sameVolley branches actually run.", "Radiant Combat 20000465 holder has a SkillCaster and reducible cooldown."],
+      "limits": ["No claim that every callback activates every orange effect.", "No assertion that all projectiles are separate normal attacks.", "Flat resource restoration may follow a different frequency."],
+      "mechanic_slugs": ["cadence.attack-interval", "SYN-003", "SYN-021", "SYN-026", "SYN-030"],
+      "native_methods": ["BeginWeaponAttack", "TryProcStreamlight", "TryProcRapidFire"],
+      "source_references": ["research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/1", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/16", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/21", "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json#/findings/25"]
+    },
+    {
+      "id": "ATLAS-005",
+      "confidence": "observed-current-build-and-native-verified-path",
+      "statement": "A later 60-second archived observation captured two successful deferred Gold batch writes on the native FlushPendingCoinGoldInternal path, resolving the earlier 30-second absence of observed batch events. Immediate stackable Gold, deferred batch Gold, Castle EXP and Diamonds have distinct terminal mutation routes.",
+      "conditions": ["Applies to the two successful deferred commits in the archived 2026-11-10 controlled window.", "The observed batch scopes had one accepted AllowedGain return, one post-write marker and normal return."],
+      "limits": ["The pending balance at observation start and coin creation times were unknown.", "This does not establish all reward paths, rejected events, or long-term rates.", "Private account balances, occurrence IDs and raw trace are not published."],
+      "mechanic_slugs": ["gold.deferred", "gold.deferred-runtime", "gold.immediate", "exp.pool", "diamond.add-identity"],
+      "native_methods": ["CoinDrop.GrantAndRecycle", "FlushPendingCoinGoldInternal", "SimpleEnemy.GrantGoldRewards", "GrantExpRewards", "BackpackManager.Add"],
+      "source_references": ["local-archive/research/reward-controlled-60s-20261110/RESULT.md#Deferred-Gold-evidence; sha256=1c5dea86297019d9b59be739ef7ad17d38408968b6322a3bb6e9fc412225e9b5", "local-archive/research/reward-terminal-20261110/findings.json#/findings/5; sha256=d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb"]
+    }
+  ]
+}
+
