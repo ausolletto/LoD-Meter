@@ -50,6 +50,8 @@ Target selection order and line-of-sight rules across all attack and skill produ
 
 ## Skills, cooldowns, and Mana
 
+The [skill-casting supplement](SKILL_CASTING.md) separates configured level fields from cast guards, duration scaling, remaining-timer edits and shared Castle Mana accounting. Its [bounded rules and worked examples](SKILL_CASTING_RULES.json) and [targeted interaction ledger](COOLDOWN_MANA_INTERACTIONS.json) retain native pointers, evidence limits and unresolved scheduling paths.
+
 `SkillCaster.ConsumeMpAndStartCd` is the central inspected resource/cooldown boundary. Ordinary duration scaling is `base × max(0.2, 1 − reductionPoints/100)` for positive base duration; **flat** subtraction from an already running timer instead uses `max(0, remaining − secondsRemoved)`. Core Overload `20000461` on eligible defense towers has a separate `base × max(0, 1 − max(0, parsedPoints)/100)` route. Fixed cooldown guards can reject reductions, including Archangel ultimate `300501`. A timer reaching zero does not prove a cast; mana and busy state still gate execution. [N: `cooldown.helper`, `cooldown.core-overload`, `SYN-005`, `SYN-030`].
 
 Time Bard active `100601` converts its `OtherEffectParam` milliseconds to seconds and subtracts from eligible occupied type-0 hero timers; configured level 3 is 6 seconds. Passive `100602` selects one highest-level eligible Bard and assigns 10/15/20 cooldown-reduction points (levels 1/2/3) to the **other** occupied type-0 heroes in its three-slot row. Those points enter ordinary ultimate duration scaling, not flat remaining-time subtraction. The source itself, captains, towers and other rows are excluded. [N: `SYN-006`, `SYN-035`, `SYN-036`].

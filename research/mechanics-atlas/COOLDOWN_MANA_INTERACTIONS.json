@@ -1,0 +1,643 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "pairing_policy": "Targeted guarded relationships only; absent combinations and attempted casts remain unknown.",
+  "relationships": [
+    {
+      "id": "CAST-REL-01",
+      "left": {
+        "kind": "unit_skill",
+        "id": 100602
+      },
+      "right": {
+        "kind": "ordinary_ultimate_duration",
+        "id": "GetUltimateCooldownReducePercentPointsTotal"
+      },
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Selected Time Bard 100602 source and another occupied type-0 hero in the same three-slot row.",
+        "Recipient ordinary ultimate path consumes the cooldown reduction getter."
+      ],
+      "scope": "other row hero timer duration",
+      "stacking_or_ordering": "Configured 10/15/20 points add to other reduction points before one 20%-floor duration scaling.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-035",
+          "confidence": 1,
+          "evidence_id": 1146357687810216814,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/17"
+        },
+        {
+          "mechanic_slug": "SYN-036",
+          "confidence": 1,
+          "evidence_id": 420642228839109964,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/27"
+        },
+        {
+          "mechanic_slug": "cooldown.helper",
+          "confidence": 1,
+          "evidence_id": 916048750254579968,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No instant reduction of an already running timer or benefit to source Bard."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-02",
+      "left": {
+        "kind": "unit_skill",
+        "id": 100601
+      },
+      "right": {
+        "kind": "orange_effect",
+        "id": 20000465
+      },
+      "classification": "compatible_independent",
+      "activation_conditions": [
+        "Eligible type-0 recipient has a reducible timer; Time Bard active executes and Radiant holder later fires a qualifying normal attack."
+      ],
+      "scope": "same remaining timer",
+      "stacking_or_ordering": "Time Bard subtracts configured flat seconds; Radiant subtracts configured seconds times uncapped crit rate on a separate fired callback.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-006",
+          "confidence": 1,
+          "evidence_id": 679923218562751018,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No combined cast frequency is established."
+      ],
+      "prior_relation_id": "ORANGE-REL-04"
+    },
+    {
+      "id": "CAST-REL-03",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000465
+      },
+      "right": {
+        "kind": "unit_skill",
+        "id": 300501
+      },
+      "classification": "conflicting",
+      "activation_conditions": [
+        "Archangel final ultimate GroupId is 300501 and the inspected fixed-cooldown guard runs."
+      ],
+      "scope": "Archangel fixed ultimate timer",
+      "stacking_or_ordering": "The timer subtraction mutator returns at the fixed guard; zero time cannot be inferred.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "confidence_level": "archived_native_narrow",
+      "limitations": [
+        "Other external timer-writing paths are not universally excluded."
+      ],
+      "prior_relation_id": "ORANGE-REL-05"
+    },
+    {
+      "id": "CAST-REL-04",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000441
+      },
+      "right": {
+        "kind": "orange_effect",
+        "id": 20000465
+      },
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Aura source and Radiant recipient are eligible occupied type-0 heroes within 0.6 world-Y.",
+        "Radiant holder fires and has a reducible timer and positive uncapped normal crit rate."
+      ],
+      "scope": "Aura recipient crit getter to Radiant timer",
+      "stacking_or_ordering": "Each eligible Aura copy adds 75 crit-rate points; Radiant uses the uncapped getter once, not a crit roll.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-002",
+          "confidence": 1,
+          "evidence_id": 577744555653028216,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-007",
+          "confidence": 1,
+          "evidence_id": 89244749202646078,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/4"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No extra ordinary crit probability above its cap or guaranteed cast frequency."
+      ],
+      "prior_relation_id": "ORANGE-REL-01"
+    },
+    {
+      "id": "CAST-REL-05",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000461
+      },
+      "right": {
+        "kind": "ordinary_cooldown_helper",
+        "id": "ApplyCooldownReducePercentPoints"
+      },
+      "classification": "separate_route",
+      "activation_conditions": [
+        "Eligible defense tower carries Core Overload 20000461."
+      ],
+      "scope": "defense tower special cooldown",
+      "stacking_or_ordering": "Core Overload uses max(0,1-max(0,p)/100); do not substitute the ordinary 20% floor.",
+      "evidence": [
+        {
+          "mechanic_slug": "cooldown.core-overload",
+          "confidence": 1,
+          "evidence_id": 1034978588235180064,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/17"
+        },
+        {
+          "mechanic_slug": "cooldown.helper",
+          "confidence": 1,
+          "evidence_id": 916048750254579968,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "The exact composition when another reduction route also applies is not established."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-06",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000430
+      },
+      "right": {
+        "kind": "passive_ultimate_cast",
+        "id": "SkillCaster"
+      },
+      "classification": "conditional_activation",
+      "activation_conditions": [
+        "Equipped proc conditions pass; now is at or after nextAllowedTime; ultimate is not busy.",
+        "Passive ultimate cast succeeds."
+      ],
+      "scope": "holder auto-core internal lockout",
+      "stacking_or_ordering": "Only a successful cast advances the 0.5-second nextAllowedTime.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-025",
+          "confidence": 1,
+          "evidence_id": 437824039338785783,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/20"
+        }
+      ],
+      "confidence_level": "archived_native_narrow",
+      "limitations": [
+        "Configured proc chance and attack count do not establish successful auto-cast rate."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-07",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000428
+      },
+      "right": {
+        "kind": "orange_effect",
+        "id": 20000465
+      },
+      "classification": "unknown",
+      "activation_conditions": [
+        "Rapid Fire extra shot dispatches a nested normal-attack-fired callback."
+      ],
+      "scope": "nested fired callback to timer candidate",
+      "stacking_or_ordering": "The callback exists; Radiant eligibility and successful timer change in this nested route are not established.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-021",
+          "confidence": 1,
+          "evidence_id": 520893527637954581,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-022",
+          "confidence": 4,
+          "evidence_id": 518786977802506648,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/17"
+        }
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "limitations": [
+        "Do not count an extra shot as a confirmed extra Radiant proc."
+      ],
+      "prior_relation_id": "ORANGE-REL-22"
+    },
+    {
+      "id": "CAST-REL-08",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000430
+      },
+      "right": {
+        "kind": "orange_effect",
+        "id": 20000428
+      },
+      "classification": "unknown",
+      "activation_conditions": [
+        "Rapid Fire and Automaton Core holders share an attempted fired/proc context."
+      ],
+      "scope": "holder proc attempts",
+      "stacking_or_ordering": "Individual Core busy/lockout and Rapid Fire recursion guards are known; combined successful cast behavior is not.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-025",
+          "confidence": 1,
+          "evidence_id": 437824039338785783,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/20"
+        },
+        {
+          "mechanic_slug": "SYN-026",
+          "confidence": 1,
+          "evidence_id": 808484889705233575,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/21"
+        }
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "limitations": [
+        "No per-projectile auto-cast claim."
+      ],
+      "prior_relation_id": "ORANGE-REL-23"
+    },
+    {
+      "id": "CAST-REL-09",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000451
+      },
+      "right": {
+        "kind": "unit_skill",
+        "id": 101802
+      },
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Eligible Infinite Arcana waiver reaches ConsumeMpAndStartCd with positive configured cost and selected Hen Gen passive."
+      ],
+      "scope": "shared Castle Mana credit",
+      "stacking_or_ordering": "Configured cost credits passive accumulator despite no MP deduction.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No cooldown reset probability or recursive cast is proven."
+      ],
+      "prior_relation_id": "ORANGE-REL-21"
+    },
+    {
+      "id": "CAST-REL-10",
+      "left": {
+        "kind": "orange_effect",
+        "id": 20000443
+      },
+      "right": {
+        "kind": "unit_skill",
+        "id": 101802
+      },
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Eligible Frost Blessing Ice check and waiver branch pass with positive configured cost and selected Hen Gen passive."
+      ],
+      "scope": "shared Castle Mana credit",
+      "stacking_or_ordering": "Configured cost credits passive accumulator despite no MP deduction.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        },
+        {
+          "mechanic_slug": "SYN-043",
+          "confidence": 1,
+          "evidence_id": 941225943684452607,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/34"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "Ice fallback is helper-specific; no cast frequency is proven."
+      ],
+      "prior_relation_id": "ORANGE-REL-20"
+    },
+    {
+      "id": "CAST-REL-11",
+      "left": {
+        "kind": "castle_resource",
+        "id": "maxMP"
+      },
+      "right": {
+        "kind": "unit_skill",
+        "id": 101802
+      },
+      "classification": "derived_conditional",
+      "activation_conditions": [
+        "Credited amount fixed and positive; eligible Hen Gen passive selected; current maxMP positive."
+      ],
+      "scope": "shared Castle maxMP denominator",
+      "stacking_or_ordering": "Larger maxMP lowers creditedMana/currentMaxMP for the same credit amount.",
+      "evidence": [
+        {
+          "mechanic_slug": "castle.mana",
+          "confidence": 1,
+          "evidence_id": 382001357877121687,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No cast-rate or build comparison follows; maxMP may change other gates."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-12",
+      "left": {
+        "kind": "castle_resource",
+        "id": "maxMP"
+      },
+      "right": {
+        "kind": "passive_regen",
+        "id": "CastleBase.CalculateManaRegenPerSecond"
+      },
+      "classification": "derived_conditional",
+      "activation_conditions": [
+        "Maximum Mana percentage regeneration term is positive; other inputs fixed."
+      ],
+      "scope": "shared Castle passive MP/s",
+      "stacking_or_ordering": "Increasing maxMP raises the maxMP-derived addend, while the speed term remains separately additive.",
+      "evidence": [
+        {
+          "mechanic_slug": "castle.mana",
+          "confidence": 1,
+          "evidence_id": 382001357877121687,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "restore.passive-mana",
+          "confidence": 1,
+          "evidence_id": 171861461636982194,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/11"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "Actual update eligibility and resource cap remain separate."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-13",
+      "left": {
+        "kind": "same_volley_attack",
+        "id": "BeginWeaponAttack"
+      },
+      "right": {
+        "kind": "equipment_restore",
+        "id": "percentManaApplied"
+      },
+      "classification": "redundant_nonstacking",
+      "activation_conditions": [
+        "BeginWeaponAttack receives sameVolley=true and a prior AttackState with shared EquipmentRestoreState."
+      ],
+      "scope": "one attack volley restore state",
+      "stacking_or_ordering": "Percentage-Mana restoration is latched across the shared state; additional same-volley projectiles do not create independent percent restorations.",
+      "evidence": [
+        {
+          "mechanic_slug": "restore.shared-volley-state",
+          "confidence": 1,
+          "evidence_id": 122335418752583677,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/51"
+        },
+        {
+          "mechanic_slug": "SYN-026",
+          "confidence": 1,
+          "evidence_id": 808484889705233575,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/21"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "Flat restoration can have a different frequency; actual MP delta is cap-limited."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-14",
+      "left": {
+        "kind": "basic_attack_restoration",
+        "id": "equipment_pieces"
+      },
+      "right": {
+        "kind": "castle_resource",
+        "id": "maxMP"
+      },
+      "classification": "supported_incomplete",
+      "activation_conditions": [
+        "Normal-attack damage route collects eligible equipment recovery pieces and the conditional percentage term is enabled."
+      ],
+      "scope": "shared Castle restore request",
+      "stacking_or_ordering": "Requested piece MP = flat + maxMP*percentPoints/100; actual delta can be lower at cap.",
+      "evidence": [
+        {
+          "mechanic_slug": "restore.basic-mana",
+          "confidence": 4,
+          "evidence_id": 786851203681445075,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/9"
+        },
+        {
+          "mechanic_slug": "restore.actual-vs-requested",
+          "confidence": 1,
+          "evidence_id": 260016490380627523,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/10"
+        }
+      ],
+      "confidence_level": "supported_incomplete",
+      "limitations": [
+        "Complete invocation frequency for AoE and copied hits is not verified."
+      ],
+      "prior_relation_id": null
+    },
+    {
+      "id": "CAST-REL-15",
+      "left": {
+        "kind": "unit_skill",
+        "id": 100602
+      },
+      "right": {
+        "kind": "unit_skill",
+        "id": 100601
+      },
+      "classification": "compatible_independent",
+      "activation_conditions": [
+        "Selected Bard passive recipient and eligible Bard active recipient conditions pass."
+      ],
+      "scope": "ordinary duration versus remaining timer",
+      "stacking_or_ordering": "Passive points change duration; active subtracts time from remaining timer. These are separate operations.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-006",
+          "confidence": 1,
+          "evidence_id": 679923218562751018,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-035",
+          "confidence": 1,
+          "evidence_id": 1146357687810216814,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/17"
+        },
+        {
+          "mechanic_slug": "SYN-036",
+          "confidence": 1,
+          "evidence_id": 420642228839109964,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/27"
+        }
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "limitations": [
+        "No automatic self-cooldown loop; recipient eligibility differs."
+      ],
+      "prior_relation_id": null
+    }
+  ]
+}
