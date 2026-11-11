@@ -398,10 +398,11 @@
       "evidence_basis": "composed_verified_routes",
       "activation_conditions": [
         "Triple Hammer Frenzy blocks positive speed-point channels in the ordinary HeroUnit interval path.",
-        "Limit Break removes the 10 APS cap in the same inspected interval calculation."
+        "Limit Break removes the 10 APS cap in the same inspected interval calculation.",
+        "Both effects apply to the same eligible holder and the post-filter, pre-cap normal APS is at most 10."
       ],
       "scope": "same holder ordinary normal-attack interval",
-      "stacking_behavior": "Removing the cap does not restore blocked positive channels; it may still matter if other inputs reach the cap.",
+      "stacking_behavior": "Under the stated at-most-10 APS condition, lifting the 10 APS cap changes nothing and does not restore blocked positive speed channels. Above 10 pre-cap APS, Limit Break can still matter.",
       "evidence": [
         {
           "mechanic_slug": "SYN-023",
@@ -421,7 +422,8 @@
         }
       ],
       "limitations": [
-        "No universal animation or summon-timer rule follows."
+        "No universal animation or summon-timer rule follows.",
+        "The redundancy classification applies only at or below the normal cap, not to every possible base APS."
       ],
       "confidence_level": "composed_archived_native_routes",
       "unresolved_questions": [
