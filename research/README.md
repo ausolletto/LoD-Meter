@@ -15,6 +15,8 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Cross-system evidence ledger](mechanics-atlas/INTERACTIONS.json)
 - [Enemy and wave scaling, with scope and unresolved inputs](mechanics-atlas/ENEMY_WAVE_SCALING.md)
 - [Enemy and wave evidence ledger](mechanics-atlas/ENEMY_WAVE_EVIDENCE.json)
+- [Stat system routes and evidence boundaries](mechanics-atlas/STAT_SYSTEM.md)
+- [Machine-readable bounded stat rules](mechanics-atlas/STAT_RULES.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 
