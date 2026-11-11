@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "archived_native_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "installed_game_rechecked_in_cloud": false,
+  "verified_rules": [
+    {
+      "id": "STAT-001",
+      "scope": "HeroUnit.RecalcAttackCD_ByAtkSpeedBuff only",
+      "confidence": "archived_native_narrow",
+      "formula": "eligible_i = weaponBlocksSpeed && channel_i > 0 ? 0 : channel_i; points = float32 sum of eligible channels in listed order; attackCD = 1/min(normalAttackSpeedLimit,runtimeBaseAPS*max(0.05,1+points/100))",
+      "channels_in_native_order": [
+        {"name": "equipment", "offset": "0x5ec"},
+        {"name": "buff_receiver", "offset": "0x550"},
+        {"name": "field_burn", "offset": "0x5fc"},
+        {"name": "solar_300102", "offset": "0x600"},
+        {"name": "flash_101902", "offset": "0x604"},
+        {"name": "speed_band_100901", "offset": "0x608"},
+        {"name": "drum_beat_100702", "offset": "0x60c"},
+        {"name": "war_giant_time_dilation_attack_speed", "offset": "0x614"},
+        {"name": "treasure", "offset": "0x5f0"},
+        {"name": "talent", "offset": "0x5f4"},
+        {"name": "attribute", "offset": "0x5f8"}
+      ],
+      "conditions": [
+        "positive runtime base attacks per second",
+        "weapon-blocking predicate is evaluated before channel sum",
+        "speed limit is normally 10 attacks/s; skill group 20000504 can remove the cap"
+      ],
+      "unit_categories": "Only HeroUnit instances executing this method; category-wide eligibility is unresolved",
+      "game_ids": [100901, 100702, 101902, 300102, 20000504, 20000510],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/339", "method": "HeroUnit.RecalcAttackCD_ByAtkSpeedBuff", "rva": "0x514460", "sites": ["0x514784", "0x51478c", "0x5147ee", "0x5148a7", "0x5148d9", "0x5148dd", "0x514948", "0x514958"]},
+        {"source": "research/native-catalog.json", "class": "HeroUnit", "fields": ["_equipAtkSpeedPercentPoints", "_panelAppliedBuffAttackSpeedPercentPoints", "_treasureAtkSpeedPercentPoints", "_talentAtkSpeedPercentPoints", "_attributeAtkSpeedPercentPoints"]},
+        {"knowledgebase_slugs": ["cadence.attack-interval", "cadence.speed-limit"]}
+      ],
+      "limitations": ["The method does not prove which configured unit categories call it or that any particular source is active.", "Configured OriAtkSpd has not been equated to runtimeBaseAPS."]
+    },
+    {
+      "id": "STAT-002",
+      "scope": "HeroStatSystem.RefreshWeaponAttackSpeedContributionNow",
+      "confidence": "archived_native_narrow",
+      "formula": "equipmentSpeedChannel = max(0, enabledEquipSnapshotSpeedPoints) + PassiveSkillDispatcher.GetWeaponAttackSpeedPercentPoints(unit)",
+      "unit_categories": "Initialized HeroStatSystem with HeroUnit; exact holder/slot eligibility remains source-specific",
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/249", "method": "HeroStatSystem.RefreshWeaponAttackSpeedContributionNow", "rva": "0x552000", "sites": ["0x5520c7", "0x5520f0", "0x552113", "0x552121", "0x55212b"]},
+        {"source": "research/native-catalog.json", "class": "HeroEquipStatResolver", "field": "enableEquipSnapshot", "offset": 32}
+      ],
+      "limitations": ["The max(0) applies only to the snapshot component; the passive term is not shown clamped.", "A saved or merely legal item is not an enabled runtime snapshot."]
+    },
+    {
+      "id": "STAT-003",
+      "scope": "HeroStatSystem.SyncAttributeAttackSpeedToHeroUnit",
+      "confidence": "archived_native_narrow",
+      "formula": "attributeSpeedChannel = resolverPresent && enableAttribute ? HeroAttributeStatResolver.GetAtkSpeedPercentPoints() : 0",
+      "unit_categories": "Initialized HeroStatSystem with HeroUnit and optional attribute resolver",
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/247", "method": "HeroStatSystem.SyncAttributeAttackSpeedToHeroUnit", "rva": "0x552cb0", "sites": ["0x552d0f", "0x552d44", "0x552d4f", "0x552d66"]},
+        {"source": "research/native-catalog.json", "class": "HeroAttributeStatResolver", "field": "enableAttribute", "offset": 32}
+      ],
+      "limitations": ["The sync method does not prove when every runtime attribute change triggers refresh."]
+    },
+    {
+      "id": "STAT-004",
+      "scope": "HeroStatSystem.RebuildDebugNowCore initialized HeroUnit path",
+      "confidence": "archived_native_narrow",
+      "formula": "refresh weapon channel; sync treasure channel; sync talent channel; sync attribute channel",
+      "unit_categories": "Initialized HeroStatSystem path only",
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/244", "method": "HeroStatSystem.RebuildDebugNowCore", "rva": "0x5511a0", "sites": ["0x55141a", "0x551424", "0x55142e", "0x551438"]},
+        {"source": "research/native-functions.json", "pointer": "/245", "method": "HeroStatSystem.SyncTreasureAttackSpeedToHeroUnit", "rva": "0x5533f0", "sites": ["0x553516", "0x55352a"]},
+        {"source": "research/native-functions.json", "pointer": "/246", "method": "HeroStatSystem.SyncTalentAttackSpeedToHeroUnit", "rva": "0x5531f0", "sites": ["0x553276", "0x5533b4", "0x5533c7"]}
+      ],
+      "limitations": ["This debug rebuild path is not proof of every gameplay recalculation trigger.", "The extra talent term remains conditional on an unresolved native callee and unit-mask/element checks."]
+    }
+  ],
+  "deductions": [
+    {"id": "STAT-D1", "from": ["STAT-001", "STAT-003"], "claim": "Disabling the attribute resolver alone does not clear independently stored equipment, treasure or buff speed channels."},
+    {"id": "STAT-D2", "from": ["STAT-001", "cadence.speed-limit"], "claim": "Removing the APS cap with 20000504 does not restore positive point channels suppressed by the weapon-blocking predicate."}
+  ],
+  "configuration_examples": [
+    {"table": "EquipAttributeConfig", "affix_id": 787, "legal_equipment_ids": [20000105, 20000106], "raw_range": [50, 80], "raw_unit": "千分比", "converted_percent_points": [5, 8], "runtime_ownership_claimed": false},
+    {"table": "SummonerConfig", "summon_id": 7003, "conditional_level": 4, "base_hp": 50, "increase_hp": 5, "base_atk": 10, "increase_atk": 5, "calculated_pre_setup_hp": 65, "calculated_pre_setup_atk": 25, "knowledgebase_slug": "summon.growth"}
+  ]
+}

@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parents[2]
 BUILD = json.loads((ROOT / "research/CURRENT_BUILD.json").read_text(encoding="utf-8"))
 ATLAS = json.loads((Path(__file__).parent / "INTERACTIONS.json").read_text(encoding="utf-8"))
 DB = ROOT / "research" / BUILD["database_relative_to_research"]
+STATS = json.loads((Path(__file__).parent / "STAT_RULES.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -38,6 +39,65 @@ def check_pointer(reference: str, slug_set: set[str]) -> None:
     assert isinstance(data, dict) and data.get("id") in slug_set, reference
 
 
+def check_stat_rules(db: sqlite3.Connection, known: set[str]) -> int:
+    """Check published stat claims against the immutable index and archive."""
+    assert STATS["build_id"] == BUILD["build_id"]
+    assert STATS["database_sha256"] == BUILD["database_sha256"]
+    assert STATS["installed_game_rechecked_in_cloud"] is False
+    native_file = ROOT / "research/native-functions.json"
+    assert sha256(native_file) == STATS["archived_native_sha256"]
+    native = json.loads(native_file.read_text(encoding="utf-8"))
+    catalog = json.loads((ROOT / "research/native-catalog.json").read_text(encoding="utf-8"))
+    classes = {c["name"]: c for c in catalog["classes"]}
+    ids = set()
+    for rule in STATS["verified_rules"]:
+        assert rule["id"] not in ids
+        ids.add(rule["id"])
+        assert rule["confidence"] == "archived_native_narrow"
+        assert rule["unit_categories"] and rule["limitations"]
+        for evidence in rule["evidence"]:
+            if "knowledgebase_slugs" in evidence:
+                assert set(evidence["knowledgebase_slugs"]) <= known
+            elif "pointer" in evidence:
+                assert evidence["source"] == "research/native-functions.json"
+                method = native[int(evidence["pointer"].lstrip("/"))]
+                assert (method["class"] + "." + method["name"], method["rva"]) == (evidence["method"], evidence["rva"])
+                assert set(evidence["sites"]) <= {i["rva"] for i in method["instructions"]}
+                indexed = db.execute(
+                    "SELECT source_pointer,checked_instruction_count,mismatched_instruction_count "
+                    "FROM native_methods WHERE qualified_name=? AND rva=?",
+                    (evidence["method"], evidence["rva"]),
+                ).fetchone()
+                assert indexed == (evidence["pointer"], len(method["instructions"]), 0), evidence["method"]
+            else:
+                assert evidence["source"] == "research/native-catalog.json"
+                fields = {f["name"]: f["offset"] for f in classes[evidence["class"]]["fields"]}
+                if "field" in evidence:
+                    assert fields[evidence["field"]] == evidence["offset"]
+                else:
+                    assert set(evidence["fields"]) <= fields.keys()
+    for deduction in STATS["deductions"]:
+        assert deduction["id"] not in ids
+        assert set(deduction["from"]) <= ids | known
+        ids.add(deduction["id"])
+    affix, summon = STATS["configuration_examples"]
+    row = db.execute("SELECT unit_raw,min_raw,max_raw FROM equipment_affixes WHERE affix_id=?", (affix["affix_id"],)).fetchone()
+    assert row == (affix["raw_unit"], *affix["raw_range"])
+    legal = {r[0] for r in db.execute("SELECT equipment_id FROM equipment_legality WHERE affix_id=? AND kind='main'", (affix["affix_id"],))}
+    assert legal == set(affix["legal_equipment_ids"])
+    assert affix["converted_percent_points"] == [v / 10 for v in affix["raw_range"]]
+    raw = db.execute("SELECT raw_json FROM config_rows WHERE table_name='SummonerConfig' AND numeric_id=?", (summon["summon_id"],)).fetchone()
+    assert raw is not None
+    config = json.loads(raw[0])
+    assert [config[k] for k in ("baseHp", "IncreaseHp", "baseATK", "IncreaseATK")] == [
+        summon[k] for k in ("base_hp", "increase_hp", "base_atk", "increase_atk")
+    ]
+    assert summon["calculated_pre_setup_hp"] == summon["base_hp"] + summon["increase_hp"] * (summon["conditional_level"] - 1)
+    assert summon["calculated_pre_setup_atk"] == summon["base_atk"] + summon["increase_atk"] * (summon["conditional_level"] - 1)
+    assert summon["knowledgebase_slug"] in known
+    return len(STATS["verified_rules"])
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -54,7 +114,9 @@ def main() -> None:
         assert item["source_references"]
         for reference in item["source_references"]:
             check_pointer(reference, slugs)
+    stat_count = check_stat_rules(db, known)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
+    print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
