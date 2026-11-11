@@ -71,6 +71,8 @@ Hen Gen active `101801` accepts slot content types 0, 1 and 3, excluding captain
 
 ## Equipment and team scopes
 
+The focused [equipment system supplement](EQUIPMENT_SYSTEM.md) traces the saved-UID snapshot, bonus refresh and on-hit-candidate lifecycle, while separating configured weapon families from runtime equip permission. Its [machine-readable rules](EQUIPMENT_RULES.json) cite bounded archived native sites and explicit gaps. Read it alongside the stat and attack-event supplements.
+
 Main rolls, substats and orange groups come from distinct legality pools. Enabled row and positive weight are required; `EntryWeight` indexes substat count. Numeric rarity 4 must be retained as stored. A legal alternative establishes **possible equipment**, never runtime ownership. [C: `equipment`, `equipment_affixes`, `equipment_legality`; N: `config.wiki-conflicts`; [guide](../KNOWLEDGEBASE_GUIDE.md)].
 
 | Mechanism | Source/recipient scope | Aggregation | Evidence |

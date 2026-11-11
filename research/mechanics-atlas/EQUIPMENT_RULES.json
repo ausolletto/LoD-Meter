@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "archived_native_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "installed_game_rechecked_in_cloud": false,
+  "verified_rules": [
+    {
+      "id": "EQUIP-001",
+      "scope": "HeroEquipStatResolver.BuildEquipSnapshot inspected save-backed path",
+      "confidence": "archived_native_narrow",
+      "rule": "The method resolves an accessory UID labelled slot2 and a weapon UID labelled slot1 to equipment instances, then resolves each instance's mainAttrs and subAttrs into separate snapshot lists. It logs a UID labelled weapon slot0 but does not use that UID in an instance lookup in this method.",
+      "unit_categories": "Only instances owning HeroEquipStatResolver and reaching this path; no category-wide equip permission inferred",
+      "conditions": ["Save and equipped-UID data are available", "Each selected UID resolves to an equipment instance for its lists to be populated"],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/400", "method": "HeroEquipStatResolver.BuildEquipSnapshot", "rva": "0x530e30", "sites": ["0x5312dc", "0x5312fd", "0x53140c", "0x531485", "0x5314b2", "0x5314b7", "0x5314dc", "0x5317fc", "0x531827"]},
+        {"source": "research/native-catalog.json", "class": "EquipmentInstanceData", "fields": {"mainAttrs": 64, "subAttrs": 72}}
+      ],
+      "limitations": ["The method does not prove that every unit category can carry a weapon or accessory.", "A logged slot0 UID is not evidence that its stats enter this snapshot; other runtime paths may use it.", "A configured legal pool does not prove a saved instance exists or is active."]
+    },
+    {
+      "id": "EQUIP-002",
+      "scope": "HeroEquipStatResolver.RefreshSnapshotNow",
+      "confidence": "archived_native_narrow",
+      "rule": "The refresh invalidates element-damage source state; when enableEquipSnapshot is true it calls BuildEquipSnapshot, zeros the accumulated bonus, then consumes selected weapon main/sub and accessory main/sub resolved lists in that order under snapshot-presence gates.",
+      "unit_categories": "HeroEquipStatResolver instances with an enabled snapshot and resolved owner",
+      "conditions": ["enableEquipSnapshot is true for the snapshot build", "A valid snapshot and selected equipment flags are present for list accumulation"],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/370", "method": "HeroEquipStatResolver.RefreshSnapshotNow", "rva": "0x533f70", "sites": ["0x533fb8", "0x533fbd", "0x533fd1", "0x533fdc", "0x53400b", "0x534023", "0x53403e", "0x53405e"]},
+        {"source": "research/native-catalog.json", "class": "HeroEquipStatResolver", "fields": {"enableEquipSnapshot": 32, "snapshot": 40, "bonus": 64}}
+      ],
+      "limitations": ["The snapshot is not rebuilt when the resolver flag is false; this alone does not establish all disablement side effects.", "The list order does not imply identical formulas for different affix effects or orange groups."]
+    },
+    {
+      "id": "EQUIP-003",
+      "scope": "HeroEquipStatResolver.RebuildBonusFromSnapshot and GetBonus",
+      "confidence": "archived_native_narrow",
+      "rule": "RebuildBonusFromSnapshot clears the bonus and re-accumulates the four cached resolved lists without calling BuildEquipSnapshot. GetBonus, when enabled, calls RefreshSnapshotNow if the cached snapshot's active-weapon flag is false before copying the bonus result.",
+      "unit_categories": "HeroEquipStatResolver instances on these getter/rebuild routes",
+      "conditions": ["A cached snapshot exists for reuse", "The getter's enabled and snapshot-state guards pass"],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/371", "method": "HeroEquipStatResolver.RebuildBonusFromSnapshot", "rva": "0x533ec0", "sites": ["0x533ecf", "0x533ed4", "0x533efe", "0x533f16", "0x533f31", "0x533f51"]},
+        {"source": "research/native-functions.json", "pointer": "/377", "method": "HeroEquipStatResolver.GetBonus", "rva": "0x5321e0", "sites": ["0x5321ed", "0x532204", "0x532212", "0x532217"]}
+      ],
+      "limitations": ["A cached-list rebuild is not a fresh save read.", "The lazy getter condition does not identify every equip, unequip, deployment or notification trigger."]
+    },
+    {
+      "id": "EQUIP-004",
+      "scope": "HeroStatSystem.RebuildDebugNowCore equipment and on-hit-buff branch",
+      "confidence": "archived_native_narrow",
+      "rule": "On the requested refresh branch, an enabled equipment resolver refreshes its snapshot before team-bonus work. Later the path copies its EquipBonus into SyncOnHitBuffsFromEquipBonus; if that resolver is unavailable or disabled, it calls ClearOnHitBuffs instead. Weapon attack-speed sync follows separately.",
+      "unit_categories": "Initialized HeroStatSystem path; not a proof every deployed category uses this debug rebuild",
+      "conditions": ["RebuildDebugNowCore reaches its initialized path", "The forced refresh branch is requested for RefreshSnapshotNow"],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/244", "method": "HeroStatSystem.RebuildDebugNowCore", "rva": "0x5511a0", "sites": ["0x5512c0", "0x5512ca", "0x551366", "0x5513da", "0x5513e6", "0x55141a"]},
+        {"knowledgebase_slugs": ["castle.registration-lifecycle", "gear.recursion"]}
+      ],
+      "limitations": ["The debug rebuild is not a universal gameplay equip-change notification.", "TeamStatBonusManager and CastleStatBonusManager have distinct registration paths."]
+    },
+    {
+      "id": "EQUIP-005",
+      "scope": "HeroStatSystem.SyncOnHitBuffsFromEquipBonus",
+      "confidence": "archived_native_narrow",
+      "rule": "The sync clears current on-hit-buff candidates before reading the equipment bonus; list entries require a nonempty buff identifier and positive chance, and a positive single fallback is considered when the list is empty.",
+      "unit_categories": "HeroStatSystem holders reaching this sync path",
+      "conditions": ["A valid EquipBonus is supplied", "Each candidate meets the method's identifier and positive-chance checks"],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/312", "method": "HeroStatSystem.SyncOnHitBuffsFromEquipBonus", "rva": "0x552d90", "sites": ["0x552e15", "0x552e20", "0x552e86", "0x552e98", "0x552e9b", "0x552f33", "0x552f53", "0x552f65"]},
+        {"knowledgebase_slugs": ["restore.crit-event", "gear.recursion"]}
+      ],
+      "limitations": ["Candidate installation is not proof that a later hit lands, passes its trigger guards, or applies a buff.", "This path's replacement behavior does not establish a universal nonstacking rule for orange effects."]
+    }
+  ],
+  "deductions": [
+    {"id": "EQUIP-D1", "from": ["EQUIP-001", "EQUIP-002", "EQUIP-003"], "claim": "Configuration legality, UID-backed snapshot resolution, and currently accumulated runtime bonus are three distinct states; a legal or saved item cannot by itself establish an active contribution."},
+    {"id": "EQUIP-D2", "from": ["EQUIP-004", "EQUIP-005", "ATTACK-003", "gear.recursion"], "claim": "Refreshing equipment on-hit candidates and reaching a per-hit callback are separate boundaries; neither guarantees successful activation."}
+  ],
+  "configuration_summary": {
+    "equipment_categories": {"剑": 16, "弓": 17, "杖": 16, "锤": 15, "饰品": 33},
+    "unit_weapon_type_rows": [
+      {"unit_category": "英雄", "weapon_types": "剑", "rows": 8},
+      {"unit_category": "英雄", "weapon_types": "弓", "rows": 9},
+      {"unit_category": "英雄", "weapon_types": "杖", "rows": 8},
+      {"unit_category": "英雄", "weapon_types": "锤", "rows": 8},
+      {"unit_category": "防御塔", "weapon_types": "剑", "rows": 3},
+      {"unit_category": "防御塔", "weapon_types": "弓", "rows": 3},
+      {"unit_category": "防御塔", "weapon_types": "杖", "rows": 3},
+      {"unit_category": "防御塔", "weapon_types": "锤", "rows": 4},
+      {"unit_category": "队长", "weapon_types": "杖,锤,弓,剑", "rows": 5},
+      {"unit_category": "主动炮台", "weapon_types": "杖,锤,弓,剑", "rows": 4},
+      {"unit_category": "辅助塔", "weapon_types": "", "rows": 16}
+    ],
+    "weapon_type_field_is_runtime_permission": false,
+    "accessory_permission_established_for_all_categories": false
+  }
+}
