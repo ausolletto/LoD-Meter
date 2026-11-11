@@ -18,6 +18,9 @@ ATTACKS = json.loads((Path(__file__).parent / "ATTACK_EVENT_RULES.json").read_te
 EQUIPMENT = json.loads((Path(__file__).parent / "EQUIPMENT_RULES.json").read_text(encoding="utf-8"))
 ORANGE = json.loads((Path(__file__).parent / "ORANGE_SKILL_RULES.json").read_text(encoding="utf-8"))
 MATRIX = json.loads((Path(__file__).parent / "ORANGE_SYNERGY_MATRIX.json").read_text(encoding="utf-8"))
+UNIT = json.loads((Path(__file__).parent / "UNIT_SKILL_RULES.json").read_text(encoding="utf-8"))
+UNIT_SYNERGIES = json.loads((Path(__file__).parent / "UNIT_SYNERGIES.json").read_text(encoding="utf-8"))
+UNIT_ORANGE = json.loads((Path(__file__).parent / "UNIT_ORANGE_COMPATIBILITY.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -338,6 +341,149 @@ def check_orange_research(db: sqlite3.Connection) -> tuple[int, Counter]:
     return len(effects), classifications
 
 
+def check_unit_research(db: sqlite3.Connection) -> tuple[int, int, int, Counter, Counter]:
+    """Compare the unit catalogue and narrow relationships to immutable sources."""
+    for document in (UNIT, UNIT_SYNERGIES, UNIT_ORANGE):
+        assert document["build_id"] == BUILD["build_id"]
+        assert document["database_sha256"] == BUILD["database_sha256"]
+    assert UNIT["installed_game_rechecked_in_cloud"] is False
+    config = json.loads((ROOT / "research/config-tables.json").read_text(encoding="utf-8"))["tables"]
+    indexed_units = {r[0]: r for r in db.execute("SELECT unit_id,name,category,element,enabled,weapon_types,evidence_id FROM units")}
+    units = {u["unit_id"]: u for u in UNIT["units"]}
+    assert len(units) == len(UNIT["units"]) == len(indexed_units) == 71
+    all_links = set(db.execute("SELECT unit_id,skill_group_id,source_field FROM unit_skills"))
+    exported_links = set()
+    for unit_id, unit in units.items():
+        row = indexed_units[unit_id]
+        assert (unit["name"],unit["category"],unit["element"],unit["enabled"],unit["weapon_types"],unit["database_evidence_id"]) == (
+            row[1],row[2],row[3],bool(row[4]),row[5],row[6])
+        file_name,pointer = unit["config_pointer"].split("#",1)
+        assert file_name == "research/config-tables.json"
+        tokens = pointer.strip("/").split("/")
+        assert tokens[:2] == ["tables","CharactorConfig"]
+        raw = config["CharactorConfig"][int(tokens[2])]
+        assert int(raw["HeroId"]) == unit_id and raw["Name"] == unit["configured_name"]
+        for link in unit["skill_links"]:
+            key = (unit_id,link["skill_group_id"],link["source_field"])
+            assert key in all_links and key not in exported_links
+            exported_links.add(key)
+            exists = db.execute("SELECT 1 FROM skill_levels WHERE skill_table='SkillConfig' AND group_id=? LIMIT 1",
+                                (link["skill_group_id"],)).fetchone() is not None
+            assert link["definition_present"] == exists
+    assert exported_links == all_links and len(all_links) == 374
+    linked_groups = {x[1] for x in all_links}
+    expected_rows = {r[0]: r for r in db.execute("SELECT row_id,group_id,skill_level,name,evidence_id,raw_json "
+                                                  "FROM skill_levels WHERE skill_table='SkillConfig' AND group_id IN "
+                                                  "(SELECT DISTINCT skill_group_id FROM unit_skills)")}
+    rows = {s["skill_row_id"]: s for s in UNIT["skill_level_rows"]}
+    assert len(rows) == len(UNIT["skill_level_rows"]) == len(expected_rows) == 633
+    raw_fields = {"configured_actived_code":"Actived", "configured_act_logic_code":"Act_Logic",
+                  "effect_type_raw":"EffectType", "effect_type2_raw":"EffectType2",
+                  "configured_target_code":"Target", "target_type_raw":"TargetType", "target_element_raw":"TargetElement",
+                  "trigger_condition_raw":"TriggerCondition", "condition_param_raw":"ConditionParam", "cooldown_raw":"CD",
+                  "initial_cooldown_raw":"InitCD", "mana_cost_raw":"CostMp", "mana_cost_percent_raw":"CostMpPercent",
+                  "radius_raw":"Radius", "summon_num_raw":"SummonNum", "summon_id_raw":"SummonerId",
+                  "bullet_id_raw":"BulletIId"}
+    for row_id, skill in rows.items():
+        source = expected_rows[row_id]
+        assert (skill["skill_group_id"],skill["level"],skill["name"],skill["database_evidence_id"]) == source[1:5]
+        file_name,pointer = skill["config_pointer"].split("#",1)
+        assert file_name == "research/config-tables.json"
+        tokens = pointer.strip("/").split("/")
+        assert tokens[:2] == ["tables","SkillConfig"]
+        original = config["SkillConfig"][int(tokens[2])]
+        assert (int(original["Id"]),original["GroupId"],original["SkillLevel"]) == (row_id,source[1],source[2])
+        assert (skill["configured_name"],skill["description_config_only"]) == (original["Name"],original["Desc"])
+        raw = json.loads(source[5])
+        for field,config_field in raw_fields.items():
+            assert skill[field] == raw[config_field]
+        assert skill["configured_kind_hint"] == {0:"normal_attack_like",1:"active_like",2:"passive_like",3:"special_like"}.get(raw["Actived"],"unknown")
+        assert skill["other_effect_types_raw"] == [raw[k] for k in ("OtherEffectType","OtherEffectType2","OtherEffectType3","OtherEffectType4")]
+        parameters = [dict(field=p[0],raw=p[1],unit=p[2],normalized_value=p[3],normalized_unit=p[4])
+                      for p in db.execute("SELECT field,raw_value,unit_raw,normalized_value,normalized_unit "
+                                          "FROM skill_parameters WHERE skill_table='SkillConfig' AND row_id=? ORDER BY field",(row_id,))
+                      if p[1] not in ("",None)]
+        assert skill["parameters"] == parameters
+    groups = {g["skill_group_id"]: g for g in UNIT["linked_skill_groups"]}
+    assert len(groups) == len(UNIT["linked_skill_groups"]) == len(linked_groups) == 189
+    assert groups.keys() == linked_groups
+    native_count = 0
+    for group_id,group in groups.items():
+        group_rows = [r for r in rows.values() if r["skill_group_id"]==group_id]
+        assert group["level_row_ids"] == [r["skill_row_id"] for r in sorted(group_rows,key=lambda r:(r["level"],r["skill_row_id"]))]
+        assert group["unit_ids"] == sorted({u for u,g,_ in all_links if g==group_id})
+        assert group["unknowns"]
+        expected_changes = []
+        ordered = sorted(group_rows,key=lambda r:(r["level"],r["skill_row_id"]))
+        comparison_fields = ("description_config_only","configured_actived_code","configured_act_logic_code",
+                             "effect_type_raw","effect_type2_raw","other_effect_types_raw",
+                             "configured_target_code","target_type_raw","target_element_raw","trigger_condition_raw",
+                             "condition_param_raw","cooldown_raw","initial_cooldown_raw","mana_cost_raw",
+                             "mana_cost_percent_raw","radius_raw","summon_num_raw","summon_id_raw","bullet_id_raw")
+        for before,after in zip(ordered,ordered[1:]):
+            changes = {field:[before[field],after[field]] for field in comparison_fields if before[field]!=after[field]}
+            before_params = {p["field"]:p["raw"] for p in before["parameters"]}
+            after_params = {p["field"]:p["raw"] for p in after["parameters"]}
+            for field in sorted(before_params.keys() | after_params.keys()):
+                if before_params.get(field,"") != after_params.get(field,""):
+                    changes[field] = [before_params.get(field,""),after_params.get(field,"")]
+            if changes:
+                expected_changes.append(dict(from_level=before["level"],to_level=after["level"],raw_changes=changes))
+        assert group["configured_level_changes"] == expected_changes
+        route = group["bounded_native_route"]
+        if route:
+            native_count += 1
+            assert group_rows and route["event_kind"] and route["bounded_rule"] and route["evidence"]
+            assert len(route["evidence"]) == len(route["conditions"]) == len(route["limitations"])
+            for ref in route["evidence"]:
+                check_mechanic_reference(db,ref)
+                assert ref["confidence"] == 1
+                ids = json.loads(db.execute("SELECT game_ids_json FROM mechanics WHERE slug=?",(ref["mechanic_slug"],)).fetchone()[0])
+                assert group_id in ids.get("skillGroups",[])
+        incomplete = {r[0] for r in db.execute("SELECT slug,game_ids_json FROM mechanics WHERE confidence IN (4,5)")
+                      if isinstance((ids:=json.loads(r[1] or "{}")),dict) and group_id in ids.get("skillGroups",[])}
+        assert {r["mechanic_slug"] for r in group["related_incomplete_findings"]} == incomplete
+        for ref in group["related_incomplete_findings"]:check_mechanic_reference(db,ref)
+    table_counts = dict(db.execute("SELECT skill_table,count(*) FROM skill_levels GROUP BY skill_table"))
+    assert UNIT["global_skill_level_counts"] == dict(skill_config=table_counts["SkillConfig"],
+        linked_skill_config=len(rows),unlinked_skill_config=table_counts["SkillConfig"]-len(rows),
+        other_skill_config=table_counts["OtherSkillConfig"],total=sum(table_counts.values()))
+    unit_classes = Counter()
+    seen = set()
+    for relation in UNIT_SYNERGIES["relationships"]:
+        assert relation["id"] not in seen
+        seen.add(relation["id"])
+        assert relation["source_unit_id"] in units and relation["recipient_unit_id"] in units
+        assert (relation["source_unit_id"],relation["source_skill_group_id"]) in {(u,g) for u,g,_ in all_links}
+        assert (relation["recipient_unit_id"],relation["recipient_skill_group_id"]) in {(u,g) for u,g,_ in all_links}
+        assert relation["activation_conditions"] and relation["scope"] and relation["stacking_behavior"] and relation["limitations"]
+        for ref in relation["evidence"]:check_mechanic_reference(db,ref)
+        unit_classes[relation["classification"]] += 1
+    source_relations = {r["id"]:r for r in MATRIX["relationships"] if r["partner_kind"]=="hero_skill"}
+    assert len(source_relations) == len(UNIT_ORANGE["relationships"])
+    orange_classes = Counter()
+    for item in UNIT_ORANGE["relationships"]:
+        source = source_relations.pop(item["orange_matrix_relation_id"])
+        assert (item["orange_effect_id"],item["skill_group_id"],item["classification"]) == (
+            source["effect_id"],source["partner_id"],source["classification"])
+        assert (item["unit_id"],item["skill_group_id"]) in {(u,g) for u,g,_ in all_links}
+        for field in ("activation_conditions","scope","stacking_behavior","evidence","confidence_level","limitations","unresolved_questions"):
+            assert item[field] == source[field]
+        orange_classes[item["classification"]] += 1
+    assert not source_relations
+    return len(units),len(all_links),native_count,unit_classes,orange_classes
+
+
+def check_mechanic_reference(db: sqlite3.Connection, ref: dict) -> None:
+    row = db.execute("SELECT m.confidence,m.evidence_id,e.source_pointer,s.sha256 FROM mechanics m "
+                     "JOIN evidence e ON e.evidence_id=m.evidence_id JOIN source_files s USING(source_file_id) "
+                     "WHERE m.slug=?",(ref["mechanic_slug"],)).fetchone()
+    assert row == (ref["confidence"],ref["evidence_id"],ref["source_pointer"],ref["source_sha256"])
+    assert sha256(ROOT/ref["source_file"]) == ref["source_sha256"]
+    finding = resolve_json_pointer(ROOT/ref["source_file"],ref["source_pointer"])
+    assert finding["id"] == ref["mechanic_slug"]
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -358,11 +504,13 @@ def main() -> None:
     attack_count = check_attack_rules(db, known)
     equipment_count = check_equipment_rules(db, known)
     orange_count, orange_classes = check_orange_research(db)
+    unit_count, link_count, unit_native_count, unit_classes, unit_orange_classes = check_unit_research(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {equipment_count} bounded equipment rules, archived method sites and category counts; installed game bytes were not checked in Cloud.")
     print(f"Validated {orange_count} orange effect records and {sum(orange_classes.values())} targeted relations: {dict(orange_classes)}; installed game bytes were not checked in Cloud.")
+    print(f"Validated {unit_count} units, {link_count} links, 633 linked skill-level rows, {unit_native_count} bounded skill routes, {dict(unit_classes)} unit relations and {dict(unit_orange_classes)} unit-orange relations; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
