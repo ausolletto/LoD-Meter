@@ -16,8 +16,17 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
       - run: npm ci --ignore-scripts
       - run: npm run test:diagnostics
+      - name: Validate published knowledgebase
+        run: python -X utf8 research/knowledgebase-tools/validate_knowledgebase.py research/game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite --public
+      - name: Validate Mechanics Atlas evidence
+        run: python -X utf8 research/mechanics-atlas/validate.py
+      - name: Validate enemy and wave calculations
+        run: node research/mechanics-atlas/validate_enemy_wave_scaling.mjs
       # Explicit inert paths only. Full raw-archive validation remains a local,
       # hash-gated check; no game adapter or live observer is run by this job.
       - run: node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs research/hr02-investigation/telemetry-proposal/tests/hr02-telemetry.test.mjs

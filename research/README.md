@@ -11,8 +11,12 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Versioned SQLite knowledgebase](game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite)
 - [Mechanics Atlas](mechanics-atlas/ATLAS.md)
 - [Cross-system evidence ledger](mechanics-atlas/INTERACTIONS.json)
+- [Enemy and wave scaling, with scope and unresolved inputs](mechanics-atlas/ENEMY_WAVE_SCALING.md)
+- [Enemy and wave evidence ledger](mechanics-atlas/ENEMY_WAVE_EVIDENCE.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
+
+In Codex Cloud, validate the published database, Atlas pointers and enemy/wave calculations with the existing read-only validators. The enemy/wave validator checks 29 native instruction sites only when the matching local GameAssembly is supplied with `--assembly`; its cloud run does not establish a new installed-build check. See [the knowledgebase guide](KNOWLEDGEBASE_GUIDE.md) for query examples and preserve numerical game IDs, formula text and evidence labels when continuing research.
 
 This is a read-only research package. It adds no application code, launches no game process, attaches no observer, and changes no game or save files.
 
