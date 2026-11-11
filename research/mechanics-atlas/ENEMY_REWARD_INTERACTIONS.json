@@ -1,0 +1,475 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "classification_policy": "Compositions are guarded; unknown and supported-incomplete routes are not promoted to verified awards.",
+  "relationships": [
+    {
+      "id": "ENEMY-REL-01",
+      "classification": "conditional_verified",
+      "left": "configured_boss_flag",
+      "right": "runtime_rarity",
+      "statement": "Rarity-1 boss-flagged rows are promoted to runtime rarity 3 by ResolveFromConfig; a valid instance with that resolved rarity meets the elite/boss damage predicate.",
+      "activation_conditions": [
+        "Resolver uses this MonsterConfig and the enemy remains valid."
+      ],
+      "limitations": [
+        "A config flag does not establish that this row spawned or retained its initial runtime state."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "mitigation.elite-predicate",
+          "confidence": 1,
+          "evidence_id": 1052318539941763923,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/58",
+          "published_source_available": true
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-02",
+      "classification": "conditional_verified",
+      "left": "parent_enhancement",
+      "right": "castle_elite_defense",
+      "statement": "A valid rarity-below-2 enemy with a valid enhanced parent still selects the elite/boss Castle special-defense pool, ahead of the ranged pool.",
+      "activation_conditions": [
+        "Parent MonsterEnhancementRuntime._isEnhanced is true; Castle target route uses this attacker."
+      ],
+      "limitations": [
+        "No universal enhancement HP coefficient or spawn frequency is established."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "mitigation.elite-predicate",
+          "confidence": 1,
+          "evidence_id": 1052318539941763923,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/58",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "mitigation.runtime-ranged-flag",
+          "confidence": 1,
+          "evidence_id": 263226126479227578,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/55",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "mitigation.categories",
+          "confidence": 1,
+          "evidence_id": 857743972203273279,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/5",
+          "published_source_available": true
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-03",
+      "classification": "conditional_verified",
+      "left": "monster_type_6",
+      "right": "flying_damage_scale",
+      "statement": "MonsterTypeCode 6 is among 4/5/6 accepted by the inspected flying incoming-damage scaling branch.",
+      "activation_conditions": [
+        "Positive raw incoming amount; non-transfer path; runtime type code is 6."
+      ],
+      "limitations": [
+        "This is not a target-selection, movement or immunity rule."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "HR02-02",
+          "confidence": 1,
+          "evidence_id": 363556718545170977,
+          "source_file": "research/hr02-investigation/evidence-ledger.json",
+          "source_sha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+          "source_pointer": "/entries/1",
+          "published_source_available": true
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-04",
+      "classification": "conditional_independent",
+      "left": "boss_type_6",
+      "right": "castle_defense_and_incoming_damage",
+      "statement": "For a valid boss-flagged type-6 row resolved to rare 3, Castle defense uses elite precedence on its attack while the separate incoming-damage resolver may apply flying scaling when its own guards hold.",
+      "activation_conditions": [
+        "Configured row is instantiated; runtime rarity/type remain as resolved; both distinct damage directions occur."
+      ],
+      "limitations": [
+        "No combined multiplier or guaranteed participation in either route is inferred."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "mitigation.elite-predicate",
+          "confidence": 1,
+          "evidence_id": 1052318539941763923,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/58",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "mitigation.categories",
+          "confidence": 1,
+          "evidence_id": 857743972203273279,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/5",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "HR02-02",
+          "confidence": 1,
+          "evidence_id": 363556718545170977,
+          "source_file": "research/hr02-investigation/evidence-ledger.json",
+          "source_sha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+          "source_pointer": "/entries/1",
+          "published_source_available": true
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-05",
+      "classification": "conditional_independent",
+      "left": "cowstage_core_stats",
+      "right": "cowstage_drop_config",
+      "statement": "CowStage runtime stats zero core Gold/EXP fields while its configuration retains MonsterDrop; zero base Gold/EXP cannot establish zero special drop rewards.",
+      "activation_conditions": [
+        "CowStage stats branch is selected."
+      ],
+      "limitations": [
+        "MonsterDrop is configured only; actual drop grant and accepted amount remain unknown."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "exp.pool",
+          "confidence": 4,
+          "evidence_id": 281967702074073829,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/7",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-06",
+      "classification": "supported_incomplete",
+      "left": "base_gold_formula",
+      "right": "gold_terminal_commits",
+      "statement": "Base Gold precedes immediate Backpack.Add or deferred CoinDrop flush; accepted Gold must be established at the terminal path after transforms and caps.",
+      "activation_conditions": [
+        "A concrete enemy dies and a corresponding reward route executes."
+      ],
+      "limitations": [
+        "Deferred pending amount and drop provenance are not fully published; do not sum wrapper and terminal amounts."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "gold.deferred",
+          "confidence": 4,
+          "evidence_id": 452455585218174567,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/5",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "currency.acceptance",
+          "confidence": 4,
+          "evidence_id": 902280199435629506,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/3",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-07",
+      "classification": "supported_incomplete",
+      "left": "base_exp_formula",
+      "right": "castle_exp_commit",
+      "statement": "Base EXP is not hero EXP: the inspected grant route writes Castle EXP through AllowedGain and requests deferred save.",
+      "activation_conditions": [
+        "GrantExpRewards executes on the relevant enemy route."
+      ],
+      "limitations": [
+        "Accepted amount and configured EXP-aura interaction are not fully traced."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "exp.pool",
+          "confidence": 4,
+          "evidence_id": 281967702074073829,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/7",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-08",
+      "classification": "unknown",
+      "left": "gold_siphon_100801",
+      "right": "goldgain_buffs_and_rewards",
+      "statement": "Configured Gold Siphon and GoldGain buff values do not establish their runtime registration, multiplier ordering or accepted Gold per kill.",
+      "activation_conditions": [
+        "Matching skill/buff actually activates."
+      ],
+      "limitations": [
+        "No inferred income increase from descriptions."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "gold.deferred",
+          "confidence": 4,
+          "evidence_id": 452455585218174567,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/5",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-09",
+      "classification": "unknown",
+      "left": "exp_aura_100901",
+      "right": "castle_exp",
+      "statement": "Configured EXP Aura has no verified join to the terminal Castle EXP award in these sources.",
+      "activation_conditions": [
+        "Skill is available and cast."
+      ],
+      "limitations": [
+        "Configured parameters are not accepted EXP amounts."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "exp.pool",
+          "confidence": 4,
+          "evidence_id": 281967702074073829,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/7",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-10",
+      "classification": "unknown",
+      "left": "orange_on_kill_effects",
+      "right": "gold_or_exp_awards",
+      "statement": "Configured on-kill orange effects can depend on a kill event but no extra Gold/EXP award route or owner is established for them.",
+      "activation_conditions": [
+        "Eligible effect holder and qualifying kill."
+      ],
+      "limitations": [
+        "A kill-triggered damage/buff effect is not a currency credit."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "summon.owner",
+          "confidence": 4,
+          "evidence_id": 1008520805690075758,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/27",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-11",
+      "classification": "unknown",
+      "left": "summon_damage_owner",
+      "right": "reward_owner",
+      "statement": "Explicit summon damage source does not establish lethal or reward ownership.",
+      "activation_conditions": [
+        "Summon or status damage contributes to a lethal event."
+      ],
+      "limitations": [
+        "Do not assign Gold/EXP to the producer from DPS ownership alone."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "summon.owner",
+          "confidence": 4,
+          "evidence_id": 1008520805690075758,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/27",
+          "published_source_available": true
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-12",
+      "classification": "supported_incomplete",
+      "left": "otherverse_victory_drops",
+      "right": "diamond_terminal",
+      "statement": "Archived Otherverse victory drop path is victory-specific; Backpack.Add versus GetCount and AllowedGain separate requested count from accepted Diamonds.",
+      "activation_conditions": [
+        "Actual Otherverse mode and victory path are identified."
+      ],
+      "limitations": [
+        "Does not prove nonlethal Rift rewards, Treasure Realm attribution or accepted count."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "rift.nonlethal-diamonds",
+          "confidence": 5,
+          "evidence_id": 834264253186183182,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/44",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "diamond.add-identity",
+          "confidence": 4,
+          "evidence_id": 693221950473979511,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/0",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "currency.acceptance",
+          "confidence": 4,
+          "evidence_id": 902280199435629506,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/3",
+          "published_source_available": false
+        },
+        {
+          "mechanic_slug": "balance-read-is-income",
+          "confidence": 5,
+          "evidence_id": 759612779946196487,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/10",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-13",
+      "classification": "conditional_independent",
+      "left": "status_or_crit_damage",
+      "right": "reward_commit",
+      "statement": "Status, critical-hit and boss-cap routes can alter damage or lethal timing, but reward credit remains a distinct terminal transaction.",
+      "activation_conditions": [
+        "A positive hit traverses its specific branch and a later reward is committed."
+      ],
+      "limitations": [
+        "No reward-on-hit or proportional income rule follows."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "HR02-03",
+          "confidence": 1,
+          "evidence_id": 655676025925680531,
+          "source_file": "research/hr02-investigation/evidence-ledger.json",
+          "source_sha256": "a93ecfb12f877cb277cb072e5889413a1029b081aad02db377651cee91ffccea",
+          "source_pointer": "/entries/2",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "summon.owner",
+          "confidence": 4,
+          "evidence_id": 1008520805690075758,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/27",
+          "published_source_available": true
+        },
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        }
+      ]
+    },
+    {
+      "id": "ENEMY-REL-14",
+      "classification": "supported_incomplete",
+      "left": "hero_on_kill_gold_bonus_state",
+      "right": "terminal_gold_award",
+      "statement": "Archived hero stat methods expose and cache an on-kill Gold bonus field, but no cited edge applies that field to an accepted Gold transaction.",
+      "activation_conditions": [
+        "A valid enabled HeroStatSystem reaches SyncOnKillGoldBonus and resolves its stat data."
+      ],
+      "limitations": [
+        "The cached value is not an earned amount; kill ownership, reward transform and terminal acceptance remain untraced."
+      ],
+      "evidence": [
+        {
+          "mechanic_slug": "gold.immediate",
+          "confidence": 4,
+          "evidence_id": 467120265192828504,
+          "source_file": "research/reward-terminal-20261110/findings.json",
+          "source_sha256": "d136362785e5461895e6528e833e5be114aa1bdb9835b82f14a8257589881ecb",
+          "source_pointer": "/findings/4",
+          "published_source_available": false
+        }
+      ],
+      "archived_native_method_pointers": [
+        "/183",
+        "/310",
+        "/372"
+      ]
+    }
+  ]
+}
