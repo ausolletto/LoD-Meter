@@ -13,6 +13,7 @@ BUILD = json.loads((ROOT / "research/CURRENT_BUILD.json").read_text(encoding="ut
 ATLAS = json.loads((Path(__file__).parent / "INTERACTIONS.json").read_text(encoding="utf-8"))
 DB = ROOT / "research" / BUILD["database_relative_to_research"]
 STATS = json.loads((Path(__file__).parent / "STAT_RULES.json").read_text(encoding="utf-8"))
+ATTACKS = json.loads((Path(__file__).parent / "ATTACK_EVENT_RULES.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -98,6 +99,66 @@ def check_stat_rules(db: sqlite3.Connection, known: set[str]) -> int:
     return len(STATS["verified_rules"])
 
 
+def check_attack_rules(db: sqlite3.Connection, known: set[str]) -> int:
+    """Check attack-event citations against the published archive, not game bytes."""
+    assert ATTACKS["build_id"] == BUILD["build_id"]
+    assert ATTACKS["database_sha256"] == BUILD["database_sha256"]
+    assert ATTACKS["installed_game_rechecked_in_cloud"] is False
+    native_file = ROOT / "research/native-functions.json"
+    assert sha256(native_file) == ATTACKS["archived_native_sha256"]
+    native = json.loads(native_file.read_text(encoding="utf-8"))
+    catalog = json.loads((ROOT / "research/native-catalog.json").read_text(encoding="utf-8"))
+    classes = {c["name"]: c for c in catalog["classes"]}
+    ids = set()
+    for rule in ATTACKS["verified_rules"]:
+        assert rule["id"] not in ids
+        ids.add(rule["id"])
+        assert rule["confidence"] == "archived_native_narrow"
+        assert rule["scope"] and rule["rule"] and rule["conditions"]
+        assert rule["unit_categories"] and rule["limitations"] and rule["evidence"]
+        for evidence in rule["evidence"]:
+            if "knowledgebase_slugs" in evidence:
+                assert set(evidence["knowledgebase_slugs"]) <= known
+            elif "pointer" in evidence:
+                assert evidence["source"] == "research/native-functions.json"
+                method = native[int(evidence["pointer"].lstrip("/"))]
+                assert (method["class"] + "." + method["name"], method["rva"]) == (evidence["method"], evidence["rva"])
+                assert set(evidence["sites"]) <= {i["rva"] for i in method["instructions"]}
+                indexed = db.execute(
+                    "SELECT source_pointer,checked_instruction_count,mismatched_instruction_count "
+                    "FROM native_methods WHERE qualified_name=? AND rva=?",
+                    (evidence["method"], evidence["rva"]),
+                ).fetchone()
+                assert indexed == (evidence["pointer"], len(method["instructions"]), 0), evidence["method"]
+            else:
+                assert evidence["source"] == "research/native-catalog.json"
+                fields = {f["name"]: f["offset"] for f in classes[evidence["class"]]["fields"]}
+                assert fields[evidence["field"]] == evidence["offset"]
+    for deduction in ATTACKS["deductions"]:
+        assert deduction["id"] not in ids
+        assert set(deduction["from"]) <= ids | known
+        ids.add(deduction["id"])
+    for example in ATTACKS["configuration_examples"]:
+        def config(table: str, number: int) -> dict:
+            row = db.execute(
+                "SELECT raw_json FROM config_rows WHERE table_name=? AND numeric_id=?",
+                (table, number),
+            ).fetchone()
+            assert row is not None, (table, number)
+            return json.loads(row[0])
+
+        summon = config("SummonerConfig", example["summoner_id"])
+        skill = config("SkillConfig", example["skill_row_id"])
+        assert int(summon["Skill"]) == example["skill_group_id"]
+        assert skill["GroupId"] == example["skill_group_id"]
+        assert skill["BulletIId"] == example["bullet_id"]
+        assert bool(example["bullet_id"]) == example["bullet_row_present"]
+        if example["bullet_row_present"]:
+            assert config("BulletConfig", int(example["bullet_id"]))["Id"] == example["bullet_id"]
+        assert example["runtime_spawn_claimed"] is False
+    return len(ATTACKS["verified_rules"])
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -115,8 +176,10 @@ def main() -> None:
         for reference in item["source_references"]:
             check_pointer(reference, slugs)
     stat_count = check_stat_rules(db, known)
+    attack_count = check_attack_rules(db, known)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
+    print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":

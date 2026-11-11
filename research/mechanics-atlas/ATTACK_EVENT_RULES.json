@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "archived_native_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "installed_game_rechecked_in_cloud": false,
+  "verified_rules": [
+    {
+      "id": "ATTACK-001",
+      "scope": "CombatSummonSkillBridge.UsesProjectile on a SkillConfigRow",
+      "confidence": "archived_native_narrow",
+      "rule": "A null row or empty BulletIId fails the projectile predicate; a nonempty BulletIId proceeds to a lookup, and the result depends on a nonnull resolved object.",
+      "unit_categories": "Summon skill bridge only; no general hero, captain, tower or turret classification is inferred",
+      "conditions": ["A runtime SkillConfigRow is supplied", "The referenced bullet resolves in the runtime lookup"],
+      "game_ids": [7003, 700301, 607, 62, 7011, 701101, 614],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/452", "method": "CombatSummonSkillBridge.UsesProjectile", "rva": "0x5c5bc0", "sites": ["0x5c5bea", "0x5c5bef", "0x5c5bfd", "0x5c5c10", "0x5c5c39"]},
+        {"source": "research/native-catalog.json", "class": "SkillConfigRow", "field": "BulletIId", "offset": 208}
+      ],
+      "limitations": ["This predicate does not prove a shot spawned, reached a target, or caused damage.", "The exact runtime lookup availability is not established by packaged configuration alone."]
+    },
+    {
+      "id": "ATTACK-002",
+      "scope": "CombatSummonSkillBridge.ApplyNormalAttackHit primary and optional area path",
+      "confidence": "archived_native_narrow",
+      "rule": "The eligible primary target is passed to ApplySingleNormalAttackHit. When the positive area-radius branch runs, CollectRulerBandTargets supplies a list whose entries are each passed to ApplySingleNormalAttackHit.",
+      "unit_categories": "Summons executing this bridge path; not all summon attacks or other unit classes",
+      "conditions": ["The bridge reaches its eligible primary-hit path", "The area loop requires the positive-radius branch and a returned target list"],
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/456", "method": "CombatSummonSkillBridge.ApplyNormalAttackHit", "rva": "0x5c36b0", "sites": ["0x5c3a48", "0x5c3a4d", "0x5c3b6e", "0x5c3b81", "0x5c3c5c", "0x5c3c61"]},
+        {"source": "research/native-functions.json", "pointer": "/457", "method": "CombatSummonSkillBridge.ApplySingleNormalAttackHit", "rva": "0x5c4360", "sites": ["0x5c4360"]}
+      ],
+      "limitations": ["The archive does not prove that the area list excludes the primary target or how many targets are returned.", "One fired callback must not be equated with one damage hit."]
+    },
+    {
+      "id": "ATTACK-003",
+      "scope": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile selected normal-hit path",
+      "confidence": "archived_native_narrow",
+      "rule": "On branches reaching these sites, BeginNormalAttack and PreparedHit construction precede CombatDamagePipeline.Commit; subsequent optional work includes on-hit buff, after-damage passive, restore-piece collection, resolved callback, carry-buff application and Ice Rift additional-hit attempt in that site order.",
+      "unit_categories": "HeroStatSystem normal projectile damage route; caller eligibility for every configured unit category is unresolved",
+      "conditions": ["A projectile and target pass this method's early guards", "Each follow-up call has its own surrounding branch and eligibility conditions"],
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/222", "method": "HeroStatSystem.ApplyNormalAttackDamageFromProjectile", "rva": "0x540560", "sites": ["0x541564", "0x5416b5", "0x541749", "0x541d50", "0x542010", "0x5421c0", "0x542657", "0x5427a8", "0x542863"]},
+        {"knowledgebase_slugs": ["damage.complete-order", "restore.basic-mana", "restore.crit-event"]}
+      ],
+      "limitations": ["Site order is a partial order, not a promise that every callback runs or succeeds for each hit.", "Commit does not by itself prove positive final damage or establish a universal damage formula.", "A DPS owner override does not establish lethal or reward ownership."]
+    },
+    {
+      "id": "ATTACK-004",
+      "scope": "SimpleEnemy.ProcessIncomingDamageHit selected lethal branch",
+      "confidence": "archived_native_narrow",
+      "rule": "The selected branch calls SimpleEnemy.Die, then jumps to a common block that calls PassiveSkillDispatcher.NotifyEnemyDamaged; later direct-hit and critical-restore calls are separately conditional.",
+      "unit_categories": "Incoming damage at SimpleEnemy, independent of the attacker's configured category",
+      "conditions": ["Execution takes the inspected lethal branch and continues to the common notification block"],
+      "game_ids": [],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/410", "method": "SimpleEnemy.ProcessIncomingDamageHit", "rva": "0x583950", "sites": ["0x584971", "0x584988", "0x584bb4", "0x584c2f", "0x584ce4", "0x584d1d", "0x584d77"]}
+      ],
+      "limitations": ["The body of Die and its reward path are not established here.", "The later conditional calls cannot be treated as occurring on every lethal hit."]
+    },
+    {
+      "id": "ATTACK-005",
+      "scope": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired selected unmuted path",
+      "confidence": "archived_native_narrow",
+      "rule": "BeginWeaponAttack is invoked before the inspected TryProcStreamlight and TryProcRapidFire attempt sites; Streamlight's attempt site precedes Rapid Fire's.",
+      "unit_categories": "WeaponSkillSpecialRuntime normal-attack-fired route, subject to source and holder eligibility",
+      "conditions": ["The action is not muted", "Each proc has its own guard and may decline"],
+      "game_ids": [20000428],
+      "evidence": [
+        {"source": "research/native-functions.json", "pointer": "/353", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired", "rva": "0x96be80", "sites": ["0x96bf41", "0x96bf83", "0x96c807", "0x96c815"]},
+        {"knowledgebase_slugs": ["retrigger.rapidfire-fired", "restore.shared-volley-state"]}
+      ],
+      "limitations": ["Attempt order is not activation order across all effects or proof of a proc.", "The Rapid Fire nested callback has its own recursion guard and other effects retain independent checks."]
+    }
+  ],
+  "deductions": [
+    {"id": "ATTACK-D1", "from": ["ATTACK-002", "ATTACK-003", "restore.crit-event"], "claim": "Attack-fired events, projectile hit deliveries and per-target damage callbacks are distinct counting units; a one-to-one conversion between them is unsupported."},
+    {"id": "ATTACK-D2", "from": ["ATTACK-004", "summon.owner"], "claim": "Call order in a damage handler cannot identify the recipient of kill credit, DPS attribution or rewards without the producer-specific ownership and Die paths."}
+  ],
+  "configuration_examples": [
+    {"summoner_id": 7003, "skill_group_id": 700301, "skill_row_id": 607, "bullet_id": "62", "bullet_row_present": true, "runtime_spawn_claimed": false},
+    {"summoner_id": 7011, "skill_group_id": 701101, "skill_row_id": 614, "bullet_id": "", "bullet_row_present": false, "runtime_spawn_claimed": false}
+  ]
+}
