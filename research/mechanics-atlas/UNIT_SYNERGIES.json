@@ -1,0 +1,266 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "pairing_policy": "Targeted relationships only; absent pairs are unknown.",
+  "relationships": [
+    {
+      "id": "UNIT-REL-01",
+      "source_unit_id": 1006,
+      "source_skill_group_id": 100601,
+      "recipient_unit_id": 1018,
+      "recipient_skill_group_id": 101801,
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Time Bard active executes and Hen Gen is an occupied valid type-0 hero slot with a reducible initialized timer."
+      ],
+      "scope": "Bard source to Hen Gen remaining timer",
+      "stacking_behavior": "Flat seconds are removed from an eligible timer; this does not itself cast 101801 or credit Mana.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-006",
+          "confidence": 1,
+          "evidence_id": 679923218562751018,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "limitations": [
+        "No combined cast rate or reciprocal effect is established."
+      ],
+      "confidence_level": "composed_archived_native_routes"
+    },
+    {
+      "id": "UNIT-REL-02",
+      "source_unit_id": 1006,
+      "source_skill_group_id": 100602,
+      "recipient_unit_id": 1006,
+      "recipient_skill_group_id": 100602,
+      "classification": "redundant_nonstacking",
+      "activation_conditions": [
+        "Multiple eligible Time Bards with final passive 100602 are present in occupied type-0 slots."
+      ],
+      "scope": "selected row source",
+      "stacking_behavior": "Highest passive level wins; equal-level candidates replace the previous selection, so the last encountered eligible source wins. Sources do not sum.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-035",
+          "confidence": 1,
+          "evidence_id": 1146357687810216814,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/17"
+        }
+      ],
+      "limitations": [
+        "Selection is row-scoped; actual level-3 availability is unverified."
+      ],
+      "confidence_level": "archived_native_narrow"
+    },
+    {
+      "id": "UNIT-REL-03",
+      "source_unit_id": 1018,
+      "source_skill_group_id": 101802,
+      "recipient_unit_id": 1018,
+      "recipient_skill_group_id": 101802,
+      "classification": "redundant_nonstacking",
+      "activation_conditions": [
+        "Multiple eligible Hen Gen passive owners are present during a wave."
+      ],
+      "scope": "single selected passive accumulator",
+      "stacking_behavior": "Highest passive level wins; equal level keeps the first encountered source. Selected-owner replacement resets the accumulator.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-032",
+          "confidence": 1,
+          "evidence_id": 73369028682715164,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/14"
+        }
+      ],
+      "limitations": [
+        "Changing an unselected owner need not reset the ramp."
+      ],
+      "confidence_level": "archived_native_narrow"
+    },
+    {
+      "id": "UNIT-REL-04",
+      "source_unit_id": 1004,
+      "source_skill_group_id": 100402,
+      "recipient_unit_id": 1004,
+      "recipient_skill_group_id": 100401,
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "100401 produces summon 7003 and that summon follows SetupSummonUnit.",
+        "An eligible highest-level 100402 passive is active at setup."
+      ],
+      "scope": "summon setup HP/ATK pool",
+      "stacking_behavior": "Selected 100402 points enter one setup factor; summon request count and survival are separate.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-039",
+          "confidence": 1,
+          "evidence_id": 596118706281242366,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/30"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "The published producer evidence does not prove every 100401 helper invocation reaches setup or survives."
+      ],
+      "confidence_level": "composed_archived_native_routes"
+    },
+    {
+      "id": "UNIT-REL-05",
+      "source_unit_id": 3005,
+      "source_skill_group_id": 300502,
+      "recipient_unit_id": 1004,
+      "recipient_skill_group_id": 100401,
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "An active valid unexpired Archangel flag is within the produced summon’s horizontal radius.",
+        "The 100401-produced entity is a qualifying summon when the flag helper samples it."
+      ],
+      "scope": "flag to summon position",
+      "stacking_behavior": "Eligible flags add damage points into one multiplier, not permanent global stacking.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-015",
+          "confidence": 1,
+          "evidence_id": 73197388918548971,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/7"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "The published traces do not establish a specific spawn position or flag uptime for 100401."
+      ],
+      "confidence_level": "composed_archived_native_routes"
+    },
+    {
+      "id": "UNIT-REL-06",
+      "source_unit_id": 1006,
+      "source_skill_group_id": 100602,
+      "recipient_unit_id": 1018,
+      "recipient_skill_group_id": 101801,
+      "classification": "unknown",
+      "activation_conditions": [
+        "Hen Gen is another occupied type-0 hero in a selected Bard row."
+      ],
+      "scope": "ordinary cooldown duration candidate",
+      "stacking_behavior": "Bard points enter an ordinary ultimate reduction getter, but a direct 101801 consumer path was not pinned in these findings.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-035",
+          "confidence": 1,
+          "evidence_id": 1146357687810216814,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/17"
+        },
+        {
+          "mechanic_slug": "SYN-036",
+          "confidence": 1,
+          "evidence_id": 420642228839109964,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/27"
+        }
+      ],
+      "limitations": [
+        "Do not infer that every active skill consumes the ultimate reduction getter."
+      ],
+      "confidence_level": "insufficient_combined_evidence"
+    },
+    {
+      "id": "UNIT-REL-07",
+      "source_unit_id": 1018,
+      "source_skill_group_id": 101801,
+      "recipient_unit_id": 1018,
+      "recipient_skill_group_id": 101802,
+      "classification": "unknown",
+      "activation_conditions": [
+        "An eligible 101801 active buff and selected 101802 passive are present."
+      ],
+      "scope": "converted target versus selected passive getter",
+      "stacking_behavior": "Element override and credited-Mana accumulator are separately established; universal consumption by converted attacks is not.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        }
+      ],
+      "limitations": [
+        "Do not infer a universal Lightning multiplier or a guaranteed credit from a requested cast."
+      ],
+      "confidence_level": "insufficient_combined_evidence"
+    },
+    {
+      "id": "UNIT-REL-08",
+      "source_unit_id": 1003,
+      "source_skill_group_id": 100301,
+      "recipient_unit_id": 1025,
+      "recipient_skill_group_id": 102501,
+      "classification": "unknown",
+      "activation_conditions": [
+        "Both configured Poison-related skills execute against a common target."
+      ],
+      "scope": "target Poison state candidate",
+      "stacking_behavior": "Published status interaction is supported but incomplete; no shared-stack or synergy rule is proven.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        }
+      ],
+      "limitations": [
+        "Do not infer Poison stacking from descriptions."
+      ],
+      "confidence_level": "insufficient_combined_evidence"
+    }
+  ]
+}
