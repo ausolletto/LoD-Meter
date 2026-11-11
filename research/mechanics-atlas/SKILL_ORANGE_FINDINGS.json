@@ -1,0 +1,176 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "installed_game_rechecked_in_cloud": false,
+  "new_conditional_conclusions": [
+    {
+      "id": "SO-FIND-01",
+      "chain_id": "CHAIN-01",
+      "classification": "conditional_synergy",
+      "title": "Rapid Fire extra shot to Radiant timer attempt",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000465
+      ],
+      "previous_relation_id": "ORANGE-REL-22",
+      "mechanic_slugs": [
+        "SYN-021",
+        "SYN-003",
+        "SYN-030"
+      ],
+      "limits": [
+        "Extra fired callback is before shot execution and does not prove a projectile or hit.",
+        "Whether two legal orange rolls coexist on a given active holder is not established by configured pools.",
+        "No live proc frequency or guaranteed cast follows."
+      ]
+    },
+    {
+      "id": "SO-FIND-02",
+      "chain_id": "CHAIN-02",
+      "classification": "conditional_synergy",
+      "title": "Rapid Fire extra callback to Automaton Core cast opportunity",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000430
+      ],
+      "previous_relation_id": "ORANGE-REL-23",
+      "mechanic_slugs": [
+        "SYN-021",
+        "SYN-025"
+      ],
+      "limits": [
+        "An additional callback creates an opportunity, not a confirmed extra cast.",
+        "Busy state, time, proc chance, holder and passive-cast success may reject it.",
+        "The AutoCore route is distinct from ordinary cooldown reduction."
+      ]
+    },
+    {
+      "id": "SO-FIND-03",
+      "chain_id": "CHAIN-03",
+      "classification": "conditional_synergy",
+      "title": "King Shield summon request with Advanced Summoning",
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000514
+      ],
+      "previous_relation_id": null,
+      "mechanic_slugs": [
+        "SYN-037",
+        "SYN-038",
+        "SYN-042"
+      ],
+      "limits": [
+        "One eligible copy changes a 3-request input to 4, not a guaranteed 4 surviving summons.",
+        "Shared getter carriers can differ from the producer; actual equipment legality and occupancy still apply."
+      ]
+    },
+    {
+      "id": "SO-FIND-04",
+      "chain_id": "CHAIN-04",
+      "classification": "conditional_synergy",
+      "title": "King Shield summons with Summon Boost and Frenzy setup",
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000485,
+        20000513
+      ],
+      "previous_relation_id": null,
+      "mechanic_slugs": [
+        "SYN-037",
+        "SYN-039",
+        "SYN-042"
+      ],
+      "limits": [
+        "The setup branch must execute for an actual spawned unit.",
+        "30 points per eligible gear copy is not a second per-hit multiplier; actual passive level and later source damage modifiers are separate."
+      ]
+    },
+    {
+      "id": "SO-FIND-05",
+      "chain_id": "CHAIN-05",
+      "classification": "conditional_synergy",
+      "title": "Dragon Mom summon with Summon Frenzy movement",
+      "unit_id": 1014,
+      "skill_group_id": 101402,
+      "orange_effect_ids": [
+        20000513
+      ],
+      "previous_relation_id": null,
+      "mechanic_slugs": [
+        "SYN-037",
+        "SYN-041",
+        "SYN-042"
+      ],
+      "limits": [
+        "Requires an actual controller-initialized 7011 spawn and eligible occupied carrier.",
+        "Movement points do not prove travel distance, target access or attack rate."
+      ]
+    }
+  ],
+  "new_conclusion_count": 5,
+  "candidate_count": 14,
+  "after_coverage": {
+    "orange_effects_catalogued": 98,
+    "orange_effects_with_bounded_route": 16,
+    "defined_linked_unit_skill_groups": 187,
+    "linked_groups_with_bounded_route": 9,
+    "prior_orange_relations_preserved": 26,
+    "prior_unit_orange_relations_preserved": 13,
+    "new_targeted_conditional_compositions": 5
+  },
+  "unknown_or_prior_only_candidate_ids": [
+    "CAND-03",
+    "CAND-04",
+    "CAND-05",
+    "CAND-06",
+    "CAND-07",
+    "CAND-08",
+    "CAND-09",
+    "CAND-13",
+    "CAND-14"
+  ],
+  "ordering_policy": "Previous ORANGE-REL-22/23 remain historical unknowns in their original ledger; CHAIN-01/02 resolve only the explicitly cited nested fired-callback path, not all runtime contexts.",
+  "numerical_examples": [
+    {
+      "id": "SO-EX-01",
+      "rule": "Radiant configured 1-second removal times uncapped crit-rate getter",
+      "input_seconds": 1,
+      "uncapped_crit_rate_01": 0.35,
+      "conditional_removed_seconds": 0.35,
+      "limitation": "Eligible fired callback and reducible timer required; illustrative input, not an observed rate."
+    },
+    {
+      "id": "SO-EX-02",
+      "rule": "King Shield configured SummonNum plus one eligible Advanced Summoning copy",
+      "configured_summon_num": 3,
+      "eligible_bonus": 1,
+      "requested_count": 4,
+      "limitation": "Request count, not spawned or surviving population."
+    },
+    {
+      "id": "SO-EX-03",
+      "rule": "Single setup factor for one eligible Summon Boost plus one eligible Summon Frenzy copy, with no 100402 bonus",
+      "boost_points": 30,
+      "frenzy_points": 30,
+      "conditional_factor": 1.6,
+      "limitation": "Only a qualifying SetupSummonUnit snapshot; source and later hit terms separate."
+    },
+    {
+      "id": "SO-EX-04",
+      "rule": "Successful AutoCore passive cast advances lockout by 0.5 seconds",
+      "success_time_seconds": 10,
+      "internal_lockout_seconds": 0.5,
+      "next_allowed_seconds": 10.5,
+      "limitation": "Failed attempt leaves lockout unchanged; illustrative time."
+    }
+  ]
+}

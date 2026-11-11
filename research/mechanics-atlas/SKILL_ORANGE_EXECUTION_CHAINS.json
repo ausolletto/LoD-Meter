@@ -1,0 +1,770 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "installed_game_rechecked_in_cloud": false,
+  "evidence_policy": "A callback is not a successful proc; all five new conclusions are conditional compositions of archived, build-matched native routes, not fresh byte checks or live observations.",
+  "before_coverage": {
+    "orange_effects_catalogued": 98,
+    "orange_effects_with_bounded_route": 16,
+    "defined_linked_unit_skill_groups": 187,
+    "linked_groups_with_bounded_route": 9,
+    "prior_orange_relations": 26,
+    "prior_unit_orange_relations": 13
+  },
+  "candidates": [
+    {
+      "id": "CAND-01",
+      "title": "Rapid Fire / Radiant Combat",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000465
+      ],
+      "result_chain_id": "CHAIN-01",
+      "classification": "conditional_synergy",
+      "missing_condition": null
+    },
+    {
+      "id": "CAND-02",
+      "title": "Rapid Fire / Automaton Core",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000430
+      ],
+      "result_chain_id": "CHAIN-02",
+      "classification": "conditional_synergy",
+      "missing_condition": null
+    },
+    {
+      "id": "CAND-03",
+      "title": "Rapid Fire / Lightning Chain",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000481
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Nested fired dispatcher reaches a Lightning Chain call site, but its holder, chance and successful extra-projectile route were not closed."
+    },
+    {
+      "id": "CAND-04",
+      "title": "Time Bard active / Automaton Core",
+      "unit_id": 1006,
+      "skill_group_id": 100601,
+      "orange_effect_ids": [
+        20000430
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Flat timer subtraction and passive cast have different gates; no demonstrated shared timer or cast scheduler edge."
+    },
+    {
+      "id": "CAND-05",
+      "title": "Time Bard passive / Automaton Core",
+      "unit_id": 1006,
+      "skill_group_id": 100602,
+      "orange_effect_ids": [
+        20000430
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Duration points and success-based AutoCore lockout are separate; combined cast frequency is unverified."
+    },
+    {
+      "id": "CAND-06",
+      "title": "Hen Gen conversion / Thunder Spirit Link",
+      "unit_id": 1018,
+      "skill_group_id": 101801,
+      "orange_effect_ids": [
+        20000457
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Effective character and attack element routes differ; target mark and converted hit have no proven combined execution."
+    },
+    {
+      "id": "CAND-07",
+      "title": "Hen Gen passive / Frost Blessing and Infinite Arcana",
+      "unit_id": 1018,
+      "skill_group_id": 101802,
+      "orange_effect_ids": [
+        20000443,
+        20000451
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Previously established configured-cost credit under eligible waivers; no new recursive cast conclusion."
+    },
+    {
+      "id": "CAND-08",
+      "title": "Shock / Paralyzing Strike",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000418
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Previously established Shock prerequisite and probability roll; successful status application still needs target immunity evidence."
+    },
+    {
+      "id": "CAND-09",
+      "title": "Poison unit skill / Toxic Mire and Hex",
+      "unit_id": 1003,
+      "skill_group_id": 100301,
+      "orange_effect_ids": [
+        20000505,
+        20000508
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Poison application, detonation and stack retention are not joined to a verified common callback."
+    },
+    {
+      "id": "CAND-10",
+      "title": "King Shield / Advanced Summoning",
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000514
+      ],
+      "result_chain_id": "CHAIN-03",
+      "classification": "conditional_synergy",
+      "missing_condition": null
+    },
+    {
+      "id": "CAND-11",
+      "title": "King Shield / Summon Boost and Frenzy",
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000485,
+        20000513
+      ],
+      "result_chain_id": "CHAIN-04",
+      "classification": "conditional_synergy",
+      "missing_condition": null
+    },
+    {
+      "id": "CAND-12",
+      "title": "Dragon Mom / Summon Frenzy",
+      "unit_id": 1014,
+      "skill_group_id": 101402,
+      "orange_effect_ids": [
+        20000513
+      ],
+      "result_chain_id": "CHAIN-05",
+      "classification": "conditional_synergy",
+      "missing_condition": null
+    },
+    {
+      "id": "CAND-13",
+      "title": "Molten Core / Freeze or Chill status skill",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000450
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "Previously established status-removal conflict; no new unit-specific cast chain."
+    },
+    {
+      "id": "CAND-14",
+      "title": "Burn and Rend unit skills / on-kill orange effects",
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000431,
+        20000491
+      ],
+      "result_chain_id": null,
+      "classification": "unknown_or_prior_only",
+      "missing_condition": "A configured kill trigger does not identify the damage source, lethal owner or successful proc."
+    }
+  ],
+  "chains": [
+    {
+      "id": "CHAIN-01",
+      "title": "Rapid Fire extra shot to Radiant timer attempt",
+      "classification": "conditional_synergy",
+      "new_conclusion": true,
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000465
+      ],
+      "previous_relation_id": "ORANGE-REL-22",
+      "sequence": [
+        "Rapid Fire coroutine enters an extra-shot branch and dispatches PassiveSkillDispatcher.TryOnNormalAttackFired before FireWeaponRapidFireShot.",
+        "Dispatcher forwards to WeaponSkillSpecialRuntime.TryOnNormalAttackFired with sameVolley=false.",
+        "The sameVolley guard does not skip TryProcStreamlight; it is called before TryProcRapidFire.",
+        "TryProcRapidFire rejects recursion while s_inRapidFire is set.",
+        "Radiant subtracts configuredSeconds × uncappedNormalCritRate01 only if holder, SkillCaster and reducible timer guards pass."
+      ],
+      "native": [
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/541",
+          "method": "<CoRapidFire>d__322.MoveNext",
+          "rva": "0x987850",
+          "sites": [
+            {
+              "rva": "0x987c8e",
+              "asm": "call 0x7fff94f109d0",
+              "target": "0x9009d0"
+            },
+            {
+              "rva": "0x987cb2",
+              "asm": "call 0x7fff94b17000",
+              "target": "0x507000"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/345",
+          "method": "PassiveSkillDispatcher.TryOnNormalAttackFired",
+          "rva": "0x9009d0",
+          "sites": [
+            {
+              "rva": "0x900a3f",
+              "asm": "mov byte ptr [rsp + 0x28], 0",
+              "target": null
+            },
+            {
+              "rva": "0x900a54",
+              "asm": "call 0x7fff94f7be80",
+              "target": "0x96be80"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/353",
+          "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired",
+          "rva": "0x96be80",
+          "sites": [
+            {
+              "rva": "0x96c7dd",
+              "asm": "jne 0x7fff94f7c81a",
+              "target": "0x96c81a"
+            },
+            {
+              "rva": "0x96c807",
+              "asm": "call 0x7fff94f82d60",
+              "target": "0x972d60"
+            },
+            {
+              "rva": "0x96c815",
+              "asm": "call 0x7fff94f81bf0",
+              "target": "0x971bf0"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/6",
+          "method": "WeaponSkillSpecialRuntime.TryProcStreamlight",
+          "rva": "0x972d60",
+          "sites": [
+            {
+              "rva": "0x972d60",
+              "asm": "push rbx",
+              "target": null
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "mechanic_slug": "SYN-021",
+          "confidence": 1,
+          "evidence_id": 520893527637954581,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "limits": [
+        "Extra fired callback is before shot execution and does not prove a projectile or hit.",
+        "Whether two legal orange rolls coexist on a given active holder is not established by configured pools.",
+        "No live proc frequency or guaranteed cast follows."
+      ]
+    },
+    {
+      "id": "CHAIN-02",
+      "title": "Rapid Fire extra callback to Automaton Core cast opportunity",
+      "classification": "conditional_synergy",
+      "new_conclusion": true,
+      "unit_id": null,
+      "skill_group_id": null,
+      "orange_effect_ids": [
+        20000428,
+        20000430
+      ],
+      "previous_relation_id": "ORANGE-REL-23",
+      "sequence": [
+        "Rapid Fire coroutine sends the extra-shot fired callback.",
+        "The fired dispatcher calls TryProcAutoCore before the sameVolley branch that contains Rapid Fire and Radiant.",
+        "TryProcAutoCore checks holder group, nextAllowedTime and ultimate cast-busy state, then configured proc conditions.",
+        "Only a successful SkillCaster.TryCastUltimateFromPassive advances the 0.5-second nextAllowedTime."
+      ],
+      "native": [
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/541",
+          "method": "<CoRapidFire>d__322.MoveNext",
+          "rva": "0x987850",
+          "sites": [
+            {
+              "rva": "0x987c8e",
+              "asm": "call 0x7fff94f109d0",
+              "target": "0x9009d0"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/345",
+          "method": "PassiveSkillDispatcher.TryOnNormalAttackFired",
+          "rva": "0x9009d0",
+          "sites": [
+            {
+              "rva": "0x900a54",
+              "asm": "call 0x7fff94f7be80",
+              "target": "0x96be80"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/353",
+          "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired",
+          "rva": "0x96be80",
+          "sites": [
+            {
+              "rva": "0x96bfac",
+              "asm": "call 0x7fff94f7d160",
+              "target": "0x96d160"
+            },
+            {
+              "rva": "0x96c7dd",
+              "asm": "jne 0x7fff94f7c81a",
+              "target": "0x96c81a"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/362",
+          "method": "WeaponSkillSpecialRuntime.TryProcAutoCore",
+          "rva": "0x96d160",
+          "sites": [
+            {
+              "rva": "0x96d249",
+              "asm": "call 0x7fff94fba1a0",
+              "target": "0x9aa1a0"
+            },
+            {
+              "rva": "0x96d28d",
+              "asm": "comiss xmm1, xmm0",
+              "target": null
+            },
+            {
+              "rva": "0x96d29b",
+              "asm": "call 0x7fff94b37c30",
+              "target": "0x527c30"
+            },
+            {
+              "rva": "0x96d3bd",
+              "asm": "call 0x7fff94b6fe60",
+              "target": "0x55fe60"
+            },
+            {
+              "rva": "0x96d3c2",
+              "asm": "test al, al",
+              "target": null
+            },
+            {
+              "rva": "0x96d3d5",
+              "asm": "movss dword ptr [rdi + 0x5c], xmm0",
+              "target": null
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "mechanic_slug": "SYN-021",
+          "confidence": 1,
+          "evidence_id": 520893527637954581,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-025",
+          "confidence": 1,
+          "evidence_id": 437824039338785783,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/20"
+        }
+      ],
+      "limits": [
+        "An additional callback creates an opportunity, not a confirmed extra cast.",
+        "Busy state, time, proc chance, holder and passive-cast success may reject it.",
+        "The AutoCore route is distinct from ordinary cooldown reduction."
+      ]
+    },
+    {
+      "id": "CHAIN-03",
+      "title": "King Shield summon request with Advanced Summoning",
+      "classification": "conditional_synergy",
+      "new_conclusion": true,
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000514
+      ],
+      "previous_relation_id": null,
+      "sequence": [
+        "SkillGroup_102801.Fire samples PassiveSkillDispatcher.GetGlobalSummonCountBonus.",
+        "The shared equipment getter includes +1 per eligible Advanced Summoning 20000514 occurrence when the GM override is inactive.",
+        "The skill uses configured positive SummonNum (3 in this build), then adds the sampled bonus to its request.",
+        "SpawnCombatSummonAt receives eligible requests; successful spawn, population and survival remain separate."
+      ],
+      "native": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/87",
+          "method": "SkillGroup_102801.Fire",
+          "rva": "0x87f2c0",
+          "sites": [
+            {
+              "rva": "0x87f63b",
+              "asm": "call 0x8fd880",
+              "target": "0x8fd880"
+            },
+            {
+              "rva": "0x87f7eb",
+              "asm": "call 0x5c73a0",
+              "target": "0x5c73a0"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/63",
+          "method": "PassiveSkillDispatcher.GetGlobalSummonCountBonus",
+          "rva": "0x8fd880",
+          "sites": [
+            {
+              "rva": "0x8fd8f4",
+              "asm": "call 0x959e20",
+              "target": "0x959e20"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/40",
+          "method": "WeaponSkillSpecialRuntime.GetGlobalSummonCountBonus",
+          "rva": "0x959e20",
+          "sites": [
+            {
+              "rva": "0x959e20",
+              "asm": "push rbx",
+              "target": null
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "mechanic_slug": "SYN-037",
+          "confidence": 1,
+          "evidence_id": 374423392063327997,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/28"
+        },
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limits": [
+        "One eligible copy changes a 3-request input to 4, not a guaranteed 4 surviving summons.",
+        "Shared getter carriers can differ from the producer; actual equipment legality and occupancy still apply."
+      ]
+    },
+    {
+      "id": "CHAIN-04",
+      "title": "King Shield summons with Summon Boost and Frenzy setup",
+      "classification": "conditional_synergy",
+      "new_conclusion": true,
+      "unit_id": 1028,
+      "skill_group_id": 102801,
+      "orange_effect_ids": [
+        20000485,
+        20000513
+      ],
+      "previous_relation_id": null,
+      "sequence": [
+        "Eligible SkillGroup_102801.Fire invokes ElementalSummonSpawnUtility.SpawnCombatSummonAt.",
+        "The spawn utility calls SummonerStatResolver.SetupSummonUnit.",
+        "SetupSummonUnit adds eligible 20000485 and 20000513 global equipment points to the selected 100402 passive points in one HP/ATK setup pool.",
+        "The initialized summon receives one factor; the gear pool is not reapplied per hit."
+      ],
+      "native": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/87",
+          "method": "SkillGroup_102801.Fire",
+          "rva": "0x87f2c0",
+          "sites": [
+            {
+              "rva": "0x87f7eb",
+              "asm": "call 0x5c73a0",
+              "target": "0x5c73a0"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/82",
+          "method": "ElementalSummonSpawnUtility.SpawnCombatSummonAt",
+          "rva": "0x5c73a0",
+          "sites": [
+            {
+              "rva": "0x5c7804",
+              "asm": "call 0x5d6bb0",
+              "target": "0x5d6bb0"
+            }
+          ]
+        },
+        {
+          "file": "research/native-functions.json",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+          "pointer": "/482",
+          "method": "SummonerStatResolver.SetupSummonUnit",
+          "rva": "0x5d6bb0",
+          "sites": [
+            {
+              "rva": "0x5d6bb0",
+              "asm": "mov qword ptr [rsp + 0x10], rbx",
+              "target": null
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "mechanic_slug": "SYN-037",
+          "confidence": 1,
+          "evidence_id": 374423392063327997,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/28"
+        },
+        {
+          "mechanic_slug": "SYN-039",
+          "confidence": 1,
+          "evidence_id": 596118706281242366,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/30"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limits": [
+        "The setup branch must execute for an actual spawned unit.",
+        "30 points per eligible gear copy is not a second per-hit multiplier; actual passive level and later source damage modifiers are separate."
+      ]
+    },
+    {
+      "id": "CHAIN-05",
+      "title": "Dragon Mom summon with Summon Frenzy movement",
+      "classification": "conditional_synergy",
+      "new_conclusion": true,
+      "unit_id": 1014,
+      "skill_group_id": 101402,
+      "orange_effect_ids": [
+        20000513
+      ],
+      "previous_relation_id": null,
+      "sequence": [
+        "SkillGroup_101402.TrySpawn samples the shared summon count getter and invokes SpawnCombatSummonAt for eligible summon 7011.",
+        "SpawnCombatSummonAt calls CombatSummonController.Init.",
+        "That controller reads PassiveSkillDispatcher.GetSummonMoveSpeedPercentPoints.",
+        "The getter adds 50 movement-speed points per eligible Summon Frenzy 20000513 copy; it does not set attack speed."
+      ],
+      "native": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/94",
+          "method": "SkillGroup_101402.TrySpawn",
+          "rva": "0x87c7c0",
+          "sites": [
+            {
+              "rva": "0x87c93d",
+              "asm": "call 0x8fd880",
+              "target": "0x8fd880"
+            },
+            {
+              "rva": "0x87cb0b",
+              "asm": "call 0x5c73a0",
+              "target": "0x5c73a0"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/82",
+          "method": "ElementalSummonSpawnUtility.SpawnCombatSummonAt",
+          "rva": "0x5c73a0",
+          "sites": [
+            {
+              "rva": "0x5c7842",
+              "asm": "call 0x5bfb90",
+              "target": "0x5bfb90"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/92",
+          "method": "CombatSummonController.Init",
+          "rva": "0x5bfb90",
+          "sites": [
+            {
+              "rva": "0x5c0067",
+              "asm": "call 0x8fde90",
+              "target": "0x8fde90"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/77",
+          "method": "PassiveSkillDispatcher.GetSummonMoveSpeedPercentPoints",
+          "rva": "0x8fde90",
+          "sites": [
+            {
+              "rva": "0x8fdecb",
+              "asm": "jmp 0x95d150",
+              "target": "0x95d150"
+            }
+          ]
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f",
+          "pointer": "/methods/64",
+          "method": "WeaponSkillSpecialRuntime.GetSummonMoveSpeedPercentPoints",
+          "rva": "0x95d150",
+          "sites": [
+            {
+              "rva": "0x95d1aa",
+              "asm": "call 0x9557a0",
+              "target": "0x9557a0"
+            }
+          ]
+        }
+      ],
+      "mechanics": [
+        {
+          "mechanic_slug": "SYN-037",
+          "confidence": 1,
+          "evidence_id": 374423392063327997,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/28"
+        },
+        {
+          "mechanic_slug": "SYN-041",
+          "confidence": 1,
+          "evidence_id": 420794132148939737,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/32"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limits": [
+        "Requires an actual controller-initialized 7011 spawn and eligible occupied carrier.",
+        "Movement points do not prove travel distance, target access or attack rate."
+      ]
+    }
+  ]
+}

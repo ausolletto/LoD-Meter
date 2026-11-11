@@ -30,6 +30,8 @@ CASTING_INTERACTIONS = json.loads((Path(__file__).parent / "COOLDOWN_MANA_INTERA
 ENEMY_REWARDS = json.loads((Path(__file__).parent / "ENEMY_REWARD_RULES.json").read_text(encoding="utf-8"))
 ENEMY_INTERACTIONS = json.loads((Path(__file__).parent / "ENEMY_REWARD_INTERACTIONS.json").read_text(encoding="utf-8"))
 WAVE_EVIDENCE = json.loads((Path(__file__).parent / "ENEMY_WAVE_EVIDENCE.json").read_text(encoding="utf-8"))
+SKILL_ORANGE_CHAINS = json.loads((Path(__file__).parent / "SKILL_ORANGE_EXECUTION_CHAINS.json").read_text(encoding="utf-8"))
+SKILL_ORANGE_FINDINGS = json.loads((Path(__file__).parent / "SKILL_ORANGE_FINDINGS.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -811,6 +813,108 @@ def check_enemy_reward_research(db: sqlite3.Connection) -> tuple[int,int,int,Cou
     return len(catalogue),len(rules),len(relations),classes
 
 
+def check_skill_orange_deep_dive(db: sqlite3.Connection) -> tuple[int,int,Counter]:
+    """Verify newly joined routes without promoting old unknowns globally."""
+    for document in (SKILL_ORANGE_CHAINS,SKILL_ORANGE_FINDINGS):
+        assert document["build_id"]==BUILD["build_id"]
+        assert document["database_sha256"]==BUILD["database_sha256"]
+        assert document["assembly_sha256"]==BUILD["critical_hashes"]["GameAssembly.dll"]
+        assert document["metadata_sha256"]==BUILD["critical_hashes"]["Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat"]
+        assert document["installed_game_rechecked_in_cloud"] is False
+    before=SKILL_ORANGE_CHAINS["before_coverage"]
+    assert before==dict(orange_effects_catalogued=len(ORANGE["effects"]),
+                        orange_effects_with_bounded_route=sum(bool(e["runtime_verified"]) for e in ORANGE["effects"]),
+                        defined_linked_unit_skill_groups=sum(bool(g["level_row_ids"]) for g in UNIT["linked_skill_groups"]),
+                        linked_groups_with_bounded_route=sum(bool(g["bounded_native_route"]) for g in UNIT["linked_skill_groups"]),
+                        prior_orange_relations=len(MATRIX["relationships"]),prior_unit_orange_relations=len(UNIT_ORANGE["relationships"]))
+    effects={e["effect_id"] for e in ORANGE["effects"]}
+    units={u["unit_id"]:u for u in UNIT["units"]}
+    groups={g["skill_group_id"]:g for g in UNIT["linked_skill_groups"]}
+    candidates=SKILL_ORANGE_CHAINS["candidates"]
+    chains=SKILL_ORANGE_CHAINS["chains"]
+    assert len(candidates)==len({c["id"] for c in candidates})==14
+    assert len(chains)==len({c["id"] for c in chains})==5
+    by_id={c["id"]:c for c in chains}
+    for candidate in candidates:
+        assert candidate["orange_effect_ids"] and set(candidate["orange_effect_ids"])<=effects
+        if candidate["unit_id"] is not None:
+            assert candidate["unit_id"] in units
+        if candidate["skill_group_id"] is not None:
+            assert candidate["skill_group_id"] in groups
+            assert candidate["unit_id"] in groups[candidate["skill_group_id"]]["unit_ids"]
+        if candidate["result_chain_id"] is not None:
+            assert candidate["result_chain_id"] in by_id and candidate["missing_condition"] is None
+        else:assert candidate["missing_condition"] and candidate["classification"]=="unknown_or_prior_only"
+    cited_sites={}
+    classes=Counter()
+    for chain in chains:
+        assert chain["new_conclusion"] is True and chain["classification"]=="conditional_synergy"
+        assert chain["sequence"] and chain["limits"] and chain["native"] and chain["mechanics"]
+        assert set(chain["orange_effect_ids"])<=effects
+        if chain["skill_group_id"] is not None:
+            assert chain["unit_id"] in groups[chain["skill_group_id"]]["unit_ids"]
+        if chain["previous_relation_id"]:
+            prior=next(r for r in MATRIX["relationships"] if r["id"]==chain["previous_relation_id"])
+            assert prior["classification"]=="unknown"
+            assert {prior["effect_id"],prior["partner_id"]}==set(chain["orange_effect_ids"])
+        for ref in chain["mechanics"]:
+            assert ref["confidence"]==1
+            check_mechanic_reference(db,ref)
+        for ref in chain["native"]:
+            path=ROOT/ref["file"]
+            assert ref["file"] in ("research/native-functions.json","research/skills-synergies/native-offline.json")
+            assert sha256(path)==ref["source_sha256"]
+            method=resolve_json_pointer(path,ref["pointer"])
+            assert (ref["method"],ref["rva"])==(method["class"]+"."+method["name"],method["rva"])
+            lookup={site["rva"]:site for site in method["instructions"]}
+            assert ref["sites"]
+            for site in ref["sites"]:
+                original=lookup[site["rva"]]
+                assert (site["asm"],site["target"])==(original["asm"],original.get("target"))
+                cited_sites[site["rva"]]=site
+            if ref["file"]=="research/native-functions.json":
+                assert db.execute("SELECT source_pointer,checked_instruction_count,mismatched_instruction_count FROM native_methods "
+                                  "WHERE qualified_name=? AND rva=?",(ref["method"],ref["rva"])).fetchone()==(
+                                      ref["pointer"],len(method["instructions"]),0)
+        classes[chain["classification"]]+=1
+    expected_calls={"0x987c8e":"0x9009d0","0x987cb2":"0x507000","0x900a54":"0x96be80",
+                    "0x96bfac":"0x96d160","0x96c807":"0x972d60","0x96c815":"0x971bf0",
+                    "0x96d3bd":"0x55fe60","0x87f63b":"0x8fd880","0x87f7eb":"0x5c73a0",
+                    "0x5c7804":"0x5d6bb0","0x87cb0b":"0x5c73a0","0x5c7842":"0x5bfb90","0x5c0067":"0x8fde90"}
+    assert all(cited_sites[site]["target"]==target for site,target in expected_calls.items())
+    assert cited_sites["0x900a3f"]["asm"]=="mov byte ptr [rsp + 0x28], 0"
+    assert cited_sites["0x96c7dd"]["target"]=="0x96c81a"
+    findings=SKILL_ORANGE_FINDINGS
+    assert findings["new_conclusion_count"]==len(chains)==len(findings["new_conditional_conclusions"])
+    assert findings["candidate_count"]==len(candidates)
+    assert findings["unknown_or_prior_only_candidate_ids"]==[c["id"] for c in candidates if c["result_chain_id"] is None]
+    assert findings["after_coverage"]==dict(orange_effects_catalogued=98,orange_effects_with_bounded_route=16,
+        defined_linked_unit_skill_groups=187,linked_groups_with_bounded_route=9,
+        prior_orange_relations_preserved=26,prior_unit_orange_relations_preserved=13,new_targeted_conditional_compositions=5)
+    for finding in findings["new_conditional_conclusions"]:
+        chain=by_id[finding["chain_id"]]
+        for key in ("classification","title","unit_id","skill_group_id","orange_effect_ids","previous_relation_id"):
+            assert finding[key]==chain[key]
+        assert finding["mechanic_slugs"]==[r["mechanic_slug"] for r in chain["mechanics"]]
+        assert finding["limits"]==chain["limits"]
+    examples={e["id"]:e for e in findings["numerical_examples"]}
+    assert len(examples)==4
+    def config_skill(table: str, group_id: int) -> list[dict]:
+        return [json.loads(r[0]) for r in db.execute(
+            "SELECT raw_json FROM config_rows WHERE table_name=? AND json_extract(raw_json,'$.GroupId')=?",(table,group_id))]
+    assert all(r["SummonNum"]==3 for r in config_skill("SkillConfig",102801))
+    assert len(config_skill("SkillConfig",102801))==3
+    assert [(g,config_skill("OtherSkillConfig",g)[0]["EffectParam"]) for g in (20000465,20000485,20000513,20000514)]==[
+        (20000465,"1000"),(20000485,"300"),(20000513,"300"),(20000514,"1")]
+    assert config_skill("OtherSkillConfig",20000513)[0]["EffectParam2"]=="500"
+    assert math.isclose(examples["SO-EX-01"]["conditional_removed_seconds"],examples["SO-EX-01"]["input_seconds"]*examples["SO-EX-01"]["uncapped_crit_rate_01"])
+    assert examples["SO-EX-02"]["requested_count"]==examples["SO-EX-02"]["configured_summon_num"]+examples["SO-EX-02"]["eligible_bonus"]
+    assert math.isclose(examples["SO-EX-03"]["conditional_factor"],1+(examples["SO-EX-03"]["boost_points"]+examples["SO-EX-03"]["frenzy_points"])/100)
+    assert math.isclose(examples["SO-EX-04"]["next_allowed_seconds"],examples["SO-EX-04"]["success_time_seconds"]+examples["SO-EX-04"]["internal_lockout_seconds"])
+    assert all(e["limitation"] for e in examples.values())
+    return len(candidates),len(chains),classes
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -835,6 +939,7 @@ def main() -> None:
     status_count, runtime_status_count, status_rule_count, status_classes = check_status_research(db)
     casting_rows, casting_native, casting_incomplete, casting_classes = check_casting_research(db)
     enemy_count, enemy_boundaries, enemy_relations, enemy_classes = check_enemy_reward_research(db)
+    skill_orange_candidates, skill_orange_new, skill_orange_classes = check_skill_orange_deep_dive(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
@@ -844,6 +949,7 @@ def main() -> None:
     print(f"Validated {status_count} configured buff rows, {runtime_status_count} distinct runtime-generated IDs, {status_rule_count} bounded findings and {sum(status_classes.values())} targeted status relations: {dict(status_classes)}; installed game bytes were not checked in Cloud.")
     print(f"Validated {casting_rows} linked skill rows, {casting_native} bounded casting/cooldown/Mana findings, {casting_incomplete} unresolved boundaries and {sum(casting_classes.values())} targeted relations: {dict(casting_classes)}; installed game bytes were not checked in Cloud.")
     print(f"Validated {enemy_count} configured enemies, {enemy_boundaries} published enemy/reward boundaries and {enemy_relations} targeted relationships: {dict(enemy_classes)}; installed game bytes were not checked in Cloud.")
+    print(f"Validated {skill_orange_candidates} targeted execution candidates and {skill_orange_new} new guarded skill-orange compositions: {dict(skill_orange_classes)}; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
