@@ -1,4 +1,6 @@
-# Current game research knowledgebase
+# General Knowledge
+
+The canonical Codex Cloud reference for Legend of Defenders game mechanics is the `general-knowledge` branch. This contains the current-game knowledgebase, Mechanics Atlas, and enemy/wave scaling research. The earlier `integration/current-game-research` branch is retained as a historical integration reference.
 
 Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Research revision 1.3.
 
