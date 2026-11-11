@@ -1,0 +1,1369 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "installed_game_rechecked_in_cloud": false,
+  "evidence_policy": "Configured SkillConfig costs/cooldowns do not prove runtime execution. Confidence-1 findings are bounded native routes; confidence-4/5 boundaries remain incomplete. No individual hero Mana pool is inferred.",
+  "configured_coverage": {
+    "units": 71,
+    "unit_skill_links": 374,
+    "distinct_linked_groups": 189,
+    "defined_linked_groups": 187,
+    "linked_skill_level_rows": 633,
+    "all_skill_level_rows": 996,
+    "positive_cooldown_raw": {
+      "level_rows": 150,
+      "distinct_linked_groups": 50
+    },
+    "positive_initial_cooldown_raw": {
+      "level_rows": 150,
+      "distinct_linked_groups": 50
+    },
+    "positive_mana_cost_raw": {
+      "level_rows": 75,
+      "distinct_linked_groups": 25
+    },
+    "positive_mana_cost_percent_raw": {
+      "level_rows": 24,
+      "distinct_linked_groups": 8
+    },
+    "configured_kind_hint_rows": {
+      "normal_attack_like": 109,
+      "active_like": 99,
+      "passive_like": 374,
+      "special_like": 51
+    },
+    "linked_skill_groups_with_bounded_cast_or_cooldown_boundary": [
+      100601,
+      100602,
+      101801,
+      101802,
+      300501
+    ],
+    "fixed_guard_only_group_ids": [
+      300501
+    ]
+  },
+  "bounded_native_rules": [
+    {
+      "id": "CAST-RULE-01",
+      "mechanic_slug": "cooldown.helper",
+      "stage": "ordinary_duration_scaling",
+      "confidence": "archived_native_narrow",
+      "rule": "Ordinary reduction helper clamps cooldown reduction to a minimum 20% of base duration; negative reduction increases duration.",
+      "formula": "base<=0 ? 0 : base*max(0.2,1-reductionPoints/100)",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "cooldown.helper",
+        "confidence": 1,
+        "evidence_id": 916048750254579968,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/15"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/277",
+          "function": "ApplyCooldownReducePercentPoints",
+          "rva": "0x53fc50",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-02",
+      "mechanic_slug": "cooldown.core-overload",
+      "stage": "defense_tower_special_duration",
+      "confidence": "archived_native_narrow",
+      "rule": "For an eligible defense tower carrying group 20000461, the special cooldown helper applies max(0,1-p/100) to its input cooldown. It does not divide by (1+p/100).",
+      "formula": "out = inputCooldown * max(0,1-max(0,parsedPercentPoints)/100)",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "cooldown.core-overload",
+        "confidence": 1,
+        "evidence_id": 1034978588235180064,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/17"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/51",
+          "function": "ApplySkillCooldownSpeedBonus",
+          "rva": "0x953be0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-03",
+      "mechanic_slug": "castle.mana",
+      "stage": "shared_maximum_mana",
+      "confidence": "archived_native_narrow",
+      "rule": "Castle maximum MP uses a different order from HP: percentage applies to base MP, then flat MP is added. No numeric gear MP attribute ID was found; this is a global manager field rule.",
+      "formula": "maxMP = max(1, baseMaxMP * (1 + total.mpPctPoints/100) + total.mpFlat)",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "castle.mana",
+        "confidence": 1,
+        "evidence_id": 382001357877121687,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/2"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/89",
+          "function": "ApplyCastleMpBonusNow",
+          "rva": "0x4db800",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-04",
+      "mechanic_slug": "restore.passive-mana",
+      "stage": "shared_passive_regeneration",
+      "confidence": "archived_native_narrow",
+      "rule": "Passive mana regeneration adds a base 1 MP/s, the speed term and a clamped maximum-mana term. It does not multiply the whole result by speed.",
+      "formula": "max(0, 1 + speedBonusPercent/100 + max(0,maximumMana)*clamp(maximumManaPercent,0,10)/100)",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "restore.passive-mana",
+        "confidence": 1,
+        "evidence_id": 171861461636982194,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/11"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/79",
+          "function": "CalculateManaRegenPerSecond",
+          "rva": "0x4dbc30",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-05",
+      "mechanic_slug": "restore.actual-vs-requested",
+      "stage": "terminal_resource_delta",
+      "confidence": "archived_native_narrow",
+      "rule": "Castle recovery code distinguishes requested amounts from the resulting resource delta; capped resources cannot be counted as full requested recovery.",
+      "formula": null,
+      "conditions": [],
+      "limitations": [
+        "Historical captures did not emit recovery; no historical sustain estimate can validate these triggers."
+      ],
+      "evidence": {
+        "mechanic_slug": "restore.actual-vs-requested",
+        "confidence": 1,
+        "evidence_id": 260016490380627523,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/10"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/100",
+          "function": "Heal",
+          "rva": "0x4dc1a0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/95",
+          "function": "RestoreMP",
+          "rva": "0x4dda60",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-06",
+      "mechanic_slug": "restore.shared-volley-state",
+      "stage": "same_volley_restore_state",
+      "confidence": "archived_native_narrow",
+      "rule": "BeginWeaponAttack creates a new AttackState. When sameVolley is true, it copies forceCrit and damageMultiplier and shares the previous EquipmentRestoreState object, containing criticalHealApplied and percentManaApplied.",
+      "formula": "sameVolley => newAttack.equipmentRestore = previousAttack.equipmentRestore",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "restore.shared-volley-state",
+        "confidence": 1,
+        "evidence_id": 122335418752583677,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/51"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/546",
+          "function": "BeginWeaponAttack",
+          "rva": "0x9540b0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-07",
+      "mechanic_slug": "restore.crit-formula-latch",
+      "stage": "critical_heal_latch",
+      "confidence": "archived_native_narrow",
+      "rule": "Critical heal scans equipment slots 1..3 and each item main/sub rolls. Amount is flat plus a fraction of Castle max HP. A shared attack-context latch is set before scanning, preventing repeated healing within that context.",
+      "formula": "requestedHealPerItem = flat + max(0,castle.maxHP)*percentPoints/100; permille rolls convert to percentPoints by /10",
+      "conditions": [],
+      "limitations": [
+        "A critical-hit description alone does not establish skill, DoT or summon eligibility."
+      ],
+      "evidence": {
+        "mechanic_slug": "restore.crit-formula-latch",
+        "confidence": 1,
+        "evidence_id": 1119468140647517747,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/7"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/380",
+          "function": "RestoreCastleOnCriticalHit",
+          "rva": "0x534950",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/381",
+          "function": "AccumulateCriticalHeal",
+          "rva": "0x52f9b0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-08",
+      "mechanic_slug": "SYN-003",
+      "stage": "normal_attack_fired_timer_subtraction",
+      "confidence": "archived_native_narrow",
+      "rule": "Radiant Combat is deterministic cooldown subtraction using uncapped normal-attack crit rate, not a crit-chance roll.",
+      "formula": "secondsRemoved = max(0,configuredSeconds) * uncappedNormalCritRate01; current configuredSeconds=1",
+      "conditions": [
+        "Eligible normal-attack-fired callback reaches TryProcStreamlight.",
+        "Holder has group 20000465 and a SkillCaster.",
+        "Uncapped normal crit rate >0; target cooldown is reducible."
+      ],
+      "limitations": [
+        "EquipAttributeConfig rows 62 and 10016 describe a probability; current OtherSkillConfig and native code instead multiply crit ratio by seconds.",
+        "No CountSkillOccurrences in this helper: duplicate copies are not multiplied here.",
+        "Actual cast frequency still depends on mana, busy state and attack scheduling."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-003",
+        "confidence": 1,
+        "evidence_id": 575869199613663159,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/1"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/353",
+          "function": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired",
+          "rva": "0x96be80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/6",
+          "function": "WeaponSkillSpecialRuntime.TryProcStreamlight",
+          "rva": "0x972d60",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/282",
+          "function": "HeroStatSystem.GetUncappedNormalAttackCritRate01",
+          "rva": "0x54e9c0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/1",
+          "function": "SkillCaster.ReduceCooldownRemainBySeconds",
+          "rva": "0x55e1e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-09",
+      "mechanic_slug": "SYN-004",
+      "stage": "captain_attack_to_timer_bridge",
+      "confidence": "archived_native_narrow",
+      "rule": "Radiant Combat has a native Captain attack-to-timer route for Captains 3001–3004. Captain attacks call the fired dispatcher; the cooldown helper routes their timers through CaptainHeroStatBridge.",
+      "formula": null,
+      "conditions": [
+        "Valid Captain HeroUnit bridge and SkillCaster.",
+        "Eligible pending normal attack reaches fired dispatcher; holder is not action-muted.",
+        "Positive crit rate and remaining cooldown; gear skill enabled."
+      ],
+      "limitations": [
+        "Native-path confirmation, not a live per-Captain test.",
+        "Archangel 3005 is a fixed-cooldown exception."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-004",
+        "confidence": 1,
+        "evidence_id": 371047382146979062,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/2"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/34",
+          "function": "CaptainController.ApplyPendingAttackDamage",
+          "rva": "0xa07530",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/353",
+          "function": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired",
+          "rva": "0x96be80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/6",
+          "function": "WeaponSkillSpecialRuntime.TryProcStreamlight",
+          "rva": "0x972d60",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/1",
+          "function": "SkillCaster.ReduceCooldownRemainBySeconds",
+          "rva": "0x55e1e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/8",
+          "function": "CaptainHeroStatBridge.TryGetUltimateCooldown",
+          "rva": "0xb54dc0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/0",
+          "function": "CaptainHeroStatBridge.SetUltimateCooldownRemaining",
+          "rva": "0xb54970",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/28",
+          "function": "CaptainHeroStatBridge.TryGetCaptain",
+          "rva": "0xb54cf0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-10",
+      "mechanic_slug": "SYN-006",
+      "stage": "time_bard_active_flat_subtraction",
+      "confidence": "archived_native_narrow",
+      "rule": "Time Bard active 100601 reads OtherEffectParam as positive milliseconds, converts to seconds, and reduces only eligible occupied hero slots (contentType=0). Captain slots (type 2) are excluded before the shared cooldown helper.",
+      "formula": "At configured level 3: remove 6000/1000 = 6 seconds from each eligible hero timer; base CD=45000ms, InitCD=5000ms",
+      "conditions": [
+        "The native handler receives skill GroupId 100601.",
+        "Recipient slot contentType=0, occupied flag and valid unit/caster."
+      ],
+      "limitations": [
+        "Raw handler names are unresolved in the saved catalog; GroupId comparison 0x188f9 and call chain establish attribution.",
+        "Wiki CD=30000 differs from packaged/previously loaded CD=45000.",
+        "Passive 100602 has separate selected-row assignment rules, resolved in SYN-035/036."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-006",
+        "confidence": 1,
+        "evidence_id": 679923218562751018,
+        "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+        "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+        "source_pointer": "/findings/2"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/27",
+          "function": "Unresolved.Unresolved_0x88f5e0",
+          "rva": "0x88f5e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/16",
+          "function": "Unresolved.Unresolved_0x88f8a0",
+          "rva": "0x88f8a0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/28",
+          "function": "CaptainHeroStatBridge.TryGetCaptain",
+          "rva": "0xb54cf0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/33",
+          "function": "Unresolved.Unresolved_0x949250",
+          "rva": "0x949250",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-11",
+      "mechanic_slug": "SYN-025",
+      "stage": "automaton_core_success_lockout",
+      "confidence": "archived_native_narrow",
+      "rule": "Automaton Core has a success-based 0.5-second internal lockout and a cast-busy check, limiting attempts to trigger additional ultimates.",
+      "formula": null,
+      "conditions": [
+        "Equipped group and proc conditions pass.",
+        "nextAllowedTime<=now and ultimate not busy.",
+        "Passive ultimate cast succeeds before nextAllowedTime is advanced."
+      ],
+      "limitations": [
+        "The configured proc chance is not an unlimited cast rate.",
+        "Captain eligibility and free-mana/no-cooldown interactions need individual verification."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-025",
+        "confidence": 1,
+        "evidence_id": 437824039338785783,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/20"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/362",
+          "function": "WeaponSkillSpecialRuntime.TryProcAutoCore",
+          "rva": "0x96d160",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-12",
+      "mechanic_slug": "SYN-030",
+      "stage": "duration_vs_remaining_timer_and_fixed_guard",
+      "confidence": "archived_native_narrow",
+      "rule": "Ordinary percentage cooldown reduction floors computed duration at 20% of base, but flat remaining-time subtraction clamps the remaining timer at zero rather than at 20% of base. These are different operations.",
+      "formula": "ordinaryDuration=base*max(0.2,1-reductionPoints/100); mutableRemaining=max(0,remaining-secondsRemoved)",
+      "conditions": [
+        "Ordinary helper receives a finite base duration.",
+        "For timer subtraction, recipient passes fixed-cooldown guard and has an initialized/reducible timer."
+      ],
+      "limitations": [
+        "Reaching zero does not itself cast a skill; mana, cast-busy state and scheduling remain separate.",
+        "Fixed cooldown skill 300501 is rejected before subtraction."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-030",
+        "confidence": 1,
+        "evidence_id": 783436851088072389,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/25"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/277",
+          "function": "HeroStatSystem.ApplyCooldownReducePercentPoints",
+          "rva": "0x53fc50",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/1",
+          "function": "SkillCaster.ReduceCooldownRemainBySeconds",
+          "rva": "0x55e1e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/0",
+          "function": "CaptainHeroStatBridge.SetUltimateCooldownRemaining",
+          "rva": "0xb54970",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-13",
+      "mechanic_slug": "SYN-031",
+      "stage": "hen_gen_mana_credit_accumulator",
+      "confidence": "archived_native_narrow",
+      "rule": "Hen Gen passive 101802 accumulates credited mana divided by current Castle maximum mana. Every configured 25% threshold grants a step; level 3 grants 4 Lightning damage points per step capped at 60, and 10 crit points per step capped at 100.",
+      "formula": "A += creditedMana/currentMaxMP; steps=floor((A+0.000001)/0.25); level3: lightningPoints=min(60,4*steps), critPoints=min(100,10*steps)",
+      "conditions": [
+        "Wave is active; a valid active type-0 Hen Gen with passive 101802 is selected.",
+        "Credited amount and Castle maximum MP must be positive and valid.",
+        "Use the actual passive level; table maximum reachability remains unresolved.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "This is the passive getter contribution, not proof every attack or summon consumes it.",
+        "Level 1 has no configured crit step.",
+        "Maximum mana at each credit event is the denominator; this is not simply total nominal mana spent divided by a fixed baseline."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-031",
+        "confidence": 1,
+        "evidence_id": 42880281984904056,
+        "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+        "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+        "source_pointer": "/findings/13"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/19",
+          "function": "SkillGroup_101802.NotifyManaSpent",
+          "rva": "0x87ec00",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/35",
+          "function": "SkillGroup_101802.IsPassiveOwner",
+          "rva": "0x87eb30",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/43",
+          "function": "StormTotemBuffRuntime.IsActiveHeroSlot",
+          "rva": "0xa1bde0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/42",
+          "function": "SkillGroup_101802.GetLightningDamageBonusPercentPoints",
+          "rva": "0x87e960",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/13",
+          "function": "SkillGroup_101802.GetCritRatePercentPoints",
+          "rva": "0x87e7b0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/55",
+          "function": "Unresolved.Unresolved_0x4106f0",
+          "rva": "0x4106f0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/67",
+          "function": "Unresolved.Unresolved_0x428c00",
+          "rva": "0x428c00",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/68",
+          "function": "Unresolved.Unresolved_0x410710",
+          "rva": "0x410710",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-14",
+      "mechanic_slug": "SYN-032",
+      "stage": "hen_gen_owner_selection_reset",
+      "confidence": "archived_native_narrow",
+      "rule": "Hen Gen selects one eligible passive owner with the highest passive level. Wave start/end and selected-owner replacement reset the accumulator; multiple Hen Gen sources do not add independent ramps.",
+      "formula": null,
+      "conditions": [
+        "SyncAllTurretsFromField runs during an active wave and finds eligible hero 1018/passive 101802.",
+        "Only a change in selected owner identity triggers the replacement reset.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "Equal-level Hen Gen candidates keep the first encountered owner.",
+        "Disabling an unselected source need not reset the ramp if the chosen identity stays unchanged.",
+        "A passive-level change on the same identity is not the owner-replacement reset."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-032",
+        "confidence": 1,
+        "evidence_id": 73369028682715164,
+        "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+        "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+        "source_pointer": "/findings/14"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/58",
+          "function": "SkillGroup_101802.SyncAllTurretsFromField",
+          "rva": "0x87eef0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/56",
+          "function": "SkillGroup_101802.ClearAllSyncedTurrets",
+          "rva": "0x87e740",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/57",
+          "function": "SkillGroup_101802.OnWaveStarted",
+          "rva": "0x87ee80",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/48",
+          "function": "SkillGroup_101802.OnOwnerDisabled",
+          "rva": "0x87edc0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/73",
+          "function": "SkillGroup_101802.BootWaveHooks",
+          "rva": "0x87e640",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/35",
+          "function": "SkillGroup_101802.IsPassiveOwner",
+          "rva": "0x87eb30",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-15",
+      "mechanic_slug": "SYN-033",
+      "stage": "waived_and_paid_mana_credit",
+      "confidence": "archived_native_narrow",
+      "rule": "The ConsumeMpAndStartCd mana-waiver branch credits Hen Gen with configured skill cost even though it skips MP deduction. Infinite Arcane 20000451 and qualifying Frost Blessing 20000443 can activate that waiver.",
+      "formula": "waived branch: creditedMana=configuredMpCost; paid Castle branch: creditedMana=oldMP-newMP",
+      "conditions": [
+        "Cast reaches SkillCaster.ConsumeMpAndStartCd with ShouldIgnoreSkillMpCost=true.",
+        "A Castle exists; configured cost is positive; Hen Gen passive credit eligibility passes.",
+        "Frost Blessing requires IsHeroElement(Ice); Infinite Arcane requires its equipment group.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "Other free-cast mechanisms are not automatically credited by this branch.",
+        "No proof here for Infinite Arcane cooldown-reset probability or recursive casting.",
+        "Paid Castle consumption credits actual deducted MP; insufficient-MP failure does not count.",
+        "Hen Gen active mana waiver is restricted to eligible type-0 heroes with runtime buff 10180103."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-033",
+        "confidence": 1,
+        "evidence_id": 1072421585843147148,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/26"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/46",
+          "function": "SkillCaster.ConsumeMpAndStartCd",
+          "rva": "0x55c170",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/50",
+          "function": "PassiveSkillDispatcher.ShouldIgnoreSkillMpCost",
+          "rva": "0x900520",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/51",
+          "function": "WeaponSkillSpecialRuntime.ShouldIgnoreSkillMpCost",
+          "rva": "0x964b70",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/65",
+          "function": "StormTotemBuffRuntime.ShouldIgnoreSkillMpCost",
+          "rva": "0xa1c930",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/19",
+          "function": "SkillGroup_101802.NotifyManaSpent",
+          "rva": "0x87ec00",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/44",
+          "function": "CastleBase.OnRequestConsumeMP",
+          "rva": "0x4dd1b0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/45",
+          "function": "CastleBase.TryConsumeMP",
+          "rva": "0x4dea10",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-16",
+      "mechanic_slug": "SYN-035",
+      "stage": "time_bard_row_selection",
+      "confidence": "archived_native_narrow",
+      "rule": "Time Bard passive 100602 chooses one highest-level eligible Bard and assigns its cooldown-reduction points to the other occupied type-0 hero slots in that source's three-slot row. The source is excluded, so at most two other heroes receive this passive.",
+      "formula": "rowStart=3*floor((slotIndex-1)/3)+1; configured points level1/2/3=10/15/20",
+      "conditions": [
+        "Source slot contentType=0, occupied, valid hero 1006 and final passive group 100602.",
+        "Recipient is another occupied type-0 slot in the selected source row.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "Captains, towers, other rows and the selected Bard itself are excluded.",
+        "Equal-level candidates replace the previous candidate, so the last encountered source wins.",
+        "Different from Command Aura world-Y proximity; this uses slot-index row arithmetic.",
+        "Actual level-3 availability remains unresolved."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-035",
+        "confidence": 1,
+        "evidence_id": 1146357687810216814,
+        "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+        "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+        "source_pointer": "/findings/17"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/52",
+          "function": "SkillGroup_100602.TryResolveBestPassive",
+          "rva": "0x890680",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/47",
+          "function": "SkillGroup_100602.SyncAllFromField",
+          "rva": "0x890260",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/53",
+          "function": "HeroSlot.CollectSameRowHeroSlots",
+          "rva": "0xcfa190",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/17",
+          "function": "SkillGroup_100602.ApplyToHero",
+          "rva": "0x88fd40",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/15",
+          "function": "SkillGroup_100602.ClearAffected",
+          "rva": "0x88fe30",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/38",
+          "function": "HeroUnit.SetTempo100602CdReducePercentPoints",
+          "rva": "0x518420",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/66",
+          "function": "SkillGroup_100602.ParsePermilleToPercentPoints",
+          "rva": "0x8901a0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/95",
+          "function": "SkillGroup_100602.OnOwnerDisabled",
+          "rva": "0x8900f0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-17",
+      "mechanic_slug": "SYN-036",
+      "stage": "time_bard_passive_duration_points",
+      "confidence": "archived_native_narrow",
+      "rule": "Time Bard passive points enter the ordinary ultimate cooldown-reduction total additively. This is duration scaling, distinct from Time Bard active or Radiant Combat subtracting remaining time.",
+      "formula": "ordinaryDuration=base*max(0.2,1-(otherReductionPoints+tempoPoints)/100)",
+      "conditions": [
+        "Recipient qualifies for passive 100602 and its ordinary cooldown calculation consumes GetUltimateCooldownReducePercentPointsTotal.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "Ordinary duration is floored at 20% of base in the inspected helper.",
+        "No claim that passive reapplication instantly subtracts from an already running timer.",
+        "Bard cannot use its own passive as a self-cooldown loop; another selected Bard can affect it if eligible."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-036",
+        "confidence": 1,
+        "evidence_id": 420642228839109964,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/27"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/38",
+          "function": "HeroUnit.SetTempo100602CdReducePercentPoints",
+          "rva": "0x518420",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/17",
+          "function": "HeroStatSystem.GetUltimateCooldownReducePercentPointsTotal",
+          "rva": "0x54e5f0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/277",
+          "function": "HeroStatSystem.ApplyCooldownReducePercentPoints",
+          "rva": "0x53fc50",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/1",
+          "function": "SkillCaster.ReduceCooldownRemainBySeconds",
+          "rva": "0x55e1e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-18",
+      "mechanic_slug": "SYN-021",
+      "stage": "rapid_fire_extra_shot_guard",
+      "confidence": "archived_native_narrow",
+      "rule": "Rapid Fire extra shots invoke the normal-attack-fired dispatcher while s_inRapidFire is set; its own proc helper rejects recursion under that guard.",
+      "formula": null,
+      "conditions": [
+        "Rapid Fire coroutine extra-shot branch runs.",
+        "s_inRapidFire guards nested TryProcRapidFire."
+      ],
+      "limitations": [
+        "A callback or eligibility check is not proof another equipment effect activated.",
+        "No universal chain/copy retrigger permission."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-021",
+        "confidence": 1,
+        "evidence_id": 520893527637954581,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/16"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/359",
+          "function": "WeaponSkillSpecialRuntime.TryProcRapidFire",
+          "rva": "0x971bf0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/541",
+          "function": "<CoRapidFire>d__322.MoveNext",
+          "rva": "0x987850",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-19",
+      "mechanic_slug": "SYN-026",
+      "stage": "same_volley_percent_mana_latch",
+      "confidence": "archived_native_narrow",
+      "rule": "Critical-heal and percentage-mana restoration share an equipmentRestore object across sameVolley attacks; more projectiles do not imply one such restoration per projectile.",
+      "formula": null,
+      "conditions": [
+        "BeginWeaponAttack receives sameVolley=true and a previous attack state."
+      ],
+      "limitations": [
+        "Flat resource restoration may have different frequency.",
+        "Full carrier/copy eligibility and actual positive HP recovery are separate from the latch rule."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-026",
+        "confidence": 1,
+        "evidence_id": 808484889705233575,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/21"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/546",
+          "function": "WeaponSkillSpecialRuntime.BeginWeaponAttack",
+          "rva": "0x9540b0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/380",
+          "function": "HeroEquipStatResolver.RestoreCastleOnCriticalHit",
+          "rva": "0x534950",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-20",
+      "mechanic_slug": "SYN-043",
+      "stage": "frost_blessing_ice_fallback",
+      "confidence": "archived_native_narrow",
+      "rule": "Frost Blessing element eligibility checks the effective character element first, then falls back to the runtime base hero element on mismatch. An originally Ice hero converted to Lightning can therefore retain this mana-waiver eligibility.",
+      "formula": null,
+      "conditions": [
+        "Holder has Frost Blessing 20000443.",
+        "IsHeroElement(Ice) sees either matching effective character element or matching runtime base element.",
+        "Cast reaches the inspected mana-waiver path.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "Do not generalize this fallback to all native-element-restricted effects.",
+        "Runtime base element availability is required for the fallback."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-043",
+        "confidence": 1,
+        "evidence_id": 941225943684452607,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/34"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/96",
+          "function": "WeaponSkillSpecialRuntime.IsHeroElement",
+          "rva": "0x95ea30",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/51",
+          "function": "WeaponSkillSpecialRuntime.ShouldIgnoreSkillMpCost",
+          "rva": "0x964b70",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/91",
+          "function": "HeroUnit.GetEffectiveCharacterElement",
+          "rva": "0x5092f0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/46",
+          "function": "SkillCaster.ConsumeMpAndStartCd",
+          "rva": "0x55c170",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ]
+    },
+    {
+      "id": "CAST-RULE-21",
+      "mechanic_slug": "retrigger.rapidfire-fired",
+      "stage": "nested_normal_attack_fired_callback",
+      "confidence": "archived_native_narrow",
+      "rule": "Rapid Fire coroutine sets s_inRapidFire around the extra shot and calls the normal-attack-fired dispatcher before FireWeaponRapidFireShot. TryProcRapidFire immediately returns when s_inRapidFire is set. Other fired-dispatch effects therefore require individual checks; Rapid Fire cannot recursively start itself through that guarded call.",
+      "formula": "extraShot: set s_inRapidFire; TryOnNormalAttackFired(...); FireWeaponRapidFireShot(...); finally restore state",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "retrigger.rapidfire-fired",
+        "confidence": 1,
+        "evidence_id": 578151906009542366,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/52"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/541",
+          "function": "MoveNext",
+          "rva": "0x987850",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/359",
+          "function": "TryProcRapidFire",
+          "rva": "0x971bf0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ]
+    }
+  ],
+  "incomplete_or_unknown_boundaries": [
+    {
+      "mechanic_slug": "cooldown.complete-schedule",
+      "confidence": 4,
+      "rule": "ComputeFinalCooldownSeconds applies the ordinary floor then adds a separate duration from callee 0x845d50; HeroUnit can also pass through TwinStarChain shared cooldown. Initial CD, mana availability, cast busy state and gear overrides remain separate.",
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "cooldown.complete-schedule",
+        "confidence": 4,
+        "evidence_id": 53671448899327339,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/16"
+      }
+    },
+    {
+      "mechanic_slug": "restore.basic-mana",
+      "confidence": 4,
+      "rule": "The normal-attack damage path collects per-equipment recovery pieces, heals flat HP and restores flat MP plus a conditional max-MP percentage. Complete invocation frequency for AoE and copied hits is not yet verified.",
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "restore.basic-mana",
+        "confidence": 4,
+        "evidence_id": 786851203681445075,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/9"
+      }
+    },
+    {
+      "mechanic_slug": "cadence.scheduler",
+      "confidence": 5,
+      "rule": "CombatAttackCadence.Advance maintains cycle/event state, cancellation, next-start timing and an event budget. One interval is not sufficient to predict exact first-hit or backlog catch-up timing.",
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "cadence.scheduler",
+        "confidence": 5,
+        "evidence_id": 407603705091699298,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/14"
+      }
+    },
+    {
+      "mechanic_slug": "SYN-022",
+      "confidence": 4,
+      "rule": "Rapid Fire plus Radiant Combat is a plausible timer engine because extra shots reach the fired dispatcher containing Streamlight; actual accepted callbacks and timer/cast throughput require isolated validation.",
+      "limitations": [
+        "Do not multiply nominal attack rate by expected combo count without measuring scheduling.",
+        "Cooldown floor/clipping, ready skill, mana and cast busy state limit usefulness."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-022",
+        "confidence": 4,
+        "evidence_id": 518786977802506648,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/17"
+      }
+    },
+    {
+      "mechanic_slug": "SYN-005",
+      "confidence": 5,
+      "rule": "Hypothesis: Radiant Combat reduces Archangel 3005 ultimate 300501. The cooldown mutator returns on the fixed-cooldown guard; that guard identifies GroupId 300501.",
+      "limitations": [
+        "Does not establish every conceivable external timer-writing path."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-005",
+        "confidence": 5,
+        "evidence_id": 70583433345113983,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/3"
+      }
+    }
+  ],
+  "worked_examples": [
+    {
+      "id": "CAST-EX-01",
+      "name": "ordinary duration floor",
+      "inputs": {
+        "base_seconds": 45,
+        "reduction_points": 90
+      },
+      "result_seconds": 9,
+      "formula": "45*max(0.2,1-90/100)",
+      "evidence": [
+        {
+          "mechanic_slug": "cooldown.helper",
+          "confidence": 1,
+          "evidence_id": 916048750254579968,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "limitation": "This is the helper output, not the full final schedule or a cast."
+    },
+    {
+      "id": "CAST-EX-02",
+      "name": "flat timer subtraction",
+      "inputs": {
+        "remaining_seconds": 8,
+        "seconds_removed": 6
+      },
+      "result_seconds": 2,
+      "formula": "max(0,8-6)",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-006",
+          "confidence": 1,
+          "evidence_id": 679923218562751018,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "limitation": "Requires an eligible occupied type-0 hero and initialized reducible timer."
+    },
+    {
+      "id": "CAST-EX-03",
+      "name": "Radiant fired-callback subtraction",
+      "inputs": {
+        "configured_seconds": 1,
+        "uncapped_normal_crit_rate_01": 0.35
+      },
+      "result_seconds_removed": 0.35,
+      "formula": "max(0,1)*0.35",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        }
+      ],
+      "limitation": "Not a critical-hit roll; no claim about fired-callback or cast frequency."
+    },
+    {
+      "id": "CAST-EX-04",
+      "name": "defense tower Core Overload helper",
+      "inputs": {
+        "input_seconds": 20,
+        "parsed_percent_points": 30
+      },
+      "result_seconds": 14,
+      "formula": "20*max(0,1-max(0,30)/100)",
+      "evidence": [
+        {
+          "mechanic_slug": "cooldown.core-overload",
+          "confidence": 1,
+          "evidence_id": 1034978588235180064,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/17"
+        }
+      ],
+      "limitation": "Eligible defense tower only; this is not the ordinary 20% floor route."
+    },
+    {
+      "id": "CAST-EX-05",
+      "name": "shared Castle maximum Mana",
+      "inputs": {
+        "base_max_mp": 1000,
+        "mp_pct_points": 10,
+        "mp_flat": 50
+      },
+      "result_max_mp": 1150,
+      "formula": "max(1,1000*(1+10/100)+50)",
+      "evidence": [
+        {
+          "mechanic_slug": "castle.mana",
+          "confidence": 1,
+          "evidence_id": 382001357877121687,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/2"
+        }
+      ],
+      "limitation": "Illustrative runtime inputs, not a configured loadout."
+    },
+    {
+      "id": "CAST-EX-06",
+      "name": "shared passive Mana regeneration",
+      "inputs": {
+        "speed_bonus_percent": 20,
+        "maximum_mana": 1000,
+        "maximum_mana_percent": 0.5
+      },
+      "result_mp_per_second": 6.2,
+      "formula": "max(0,1+20/100+1000*clamp(0.5,0,10)/100)",
+      "evidence": [
+        {
+          "mechanic_slug": "restore.passive-mana",
+          "confidence": 1,
+          "evidence_id": 171861461636982194,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/11"
+        }
+      ],
+      "limitation": "Illustrative helper inputs; actual regeneration also depends on runtime update eligibility."
+    },
+    {
+      "id": "CAST-EX-07",
+      "name": "waived Hen Gen passive credit",
+      "inputs": {
+        "configured_cost": 250,
+        "current_castle_max_mp": 1000,
+        "mp_deducted": 0
+      },
+      "credited_mana": 250,
+      "accumulator_increment": 0.25,
+      "formula": "250/1000",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        }
+      ],
+      "limitation": "Requires the eligible waiver branch and selected active Hen Gen passive; credit is not proof of successful skill effect."
+    }
+  ],
+  "derived_cross_system_rules": [
+    {
+      "id": "CAST-D1",
+      "rule": "With fixed positive credited cost, increasing current Castle maxMP lowers each Hen Gen passive accumulator increment, while maxMP can raise the separately computed passive Mana-regeneration term when maximumManaPercent is positive.",
+      "conditions": [
+        "Eligible Hen Gen 101802 credit path and positive valid current maxMP.",
+        "Other runtime inputs held fixed; maximumManaPercent positive for the regeneration implication."
+      ],
+      "from_mechanic_slugs": [
+        "castle.mana",
+        "restore.passive-mana",
+        "SYN-031",
+        "SYN-033"
+      ],
+      "limitations": [
+        "A change in maxMP can also alter cast availability; no realized cast rate or performance conclusion follows."
+      ]
+    },
+    {
+      "id": "CAST-D2",
+      "rule": "An eligible flat subtraction can make a remaining timer zero even when the ordinary duration helper has a 20%-of-base floor; zero timer alone does not execute the skill.",
+      "conditions": [
+        "Positive finite base, initialized reducible remaining timer, fixed-cooldown guard passes."
+      ],
+      "from_mechanic_slugs": [
+        "cooldown.helper",
+        "SYN-030"
+      ],
+      "limitations": [
+        "Initial cooldown, additional schedule step, mana and busy state remain separate."
+      ]
+    },
+    {
+      "id": "CAST-D3",
+      "rule": "A percentage-of-maxMP restoration request can scale with Castle maxMP, but same-volley percent restoration shares a latch and the actual MP delta can be smaller at the resource cap.",
+      "conditions": [
+        "Selected basic-attack restoration route and eligible same-volley context."
+      ],
+      "from_mechanic_slugs": [
+        "castle.mana",
+        "restore.basic-mana",
+        "restore.actual-vs-requested",
+        "restore.shared-volley-state",
+        "SYN-026"
+      ],
+      "limitations": [
+        "restore.basic-mana is supported incomplete; no universal per-projectile frequency is established."
+      ]
+    }
+  ]
+}

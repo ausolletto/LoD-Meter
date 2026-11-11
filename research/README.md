@@ -31,6 +31,9 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Buff and debuff lifecycle evidence](mechanics-atlas/STATUS_EFFECTS.md)
 - [Configured status catalogue and bounded rules](mechanics-atlas/STATUS_RULES.json)
 - [Targeted status interactions](mechanics-atlas/STATUS_INTERACTIONS.json)
+- [Skill casting, cooldown and shared Mana evidence](mechanics-atlas/SKILL_CASTING.md)
+- [Bounded casting and Mana rules with worked examples](mechanics-atlas/SKILL_CASTING_RULES.json)
+- [Targeted cooldown and Mana interactions](mechanics-atlas/COOLDOWN_MANA_INTERACTIONS.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 

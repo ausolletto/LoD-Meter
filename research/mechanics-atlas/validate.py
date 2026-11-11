@@ -24,6 +24,8 @@ UNIT_SYNERGIES = json.loads((Path(__file__).parent / "UNIT_SYNERGIES.json").read
 UNIT_ORANGE = json.loads((Path(__file__).parent / "UNIT_ORANGE_COMPATIBILITY.json").read_text(encoding="utf-8"))
 STATUS = json.loads((Path(__file__).parent / "STATUS_RULES.json").read_text(encoding="utf-8"))
 STATUS_INTERACTIONS = json.loads((Path(__file__).parent / "STATUS_INTERACTIONS.json").read_text(encoding="utf-8"))
+CASTING = json.loads((Path(__file__).parent / "SKILL_CASTING_RULES.json").read_text(encoding="utf-8"))
+CASTING_INTERACTIONS = json.loads((Path(__file__).parent / "COOLDOWN_MANA_INTERACTIONS.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -596,6 +598,98 @@ def check_status_research(db: sqlite3.Connection) -> tuple[int,int,int,Counter]:
     return len(rows),len(runtime),len(slugs),categories
 
 
+def check_casting_research(db: sqlite3.Connection) -> tuple[int,int,int,Counter]:
+    """Check cast and Mana boundaries against existing published evidence."""
+    for document in (CASTING,CASTING_INTERACTIONS):
+        assert document["build_id"]==BUILD["build_id"]
+        assert document["database_sha256"]==BUILD["database_sha256"]
+    assert CASTING["installed_game_rechecked_in_cloud"] is False
+    coverage=CASTING["configured_coverage"]
+    skill_rows=UNIT["skill_level_rows"]
+    groups=UNIT["linked_skill_groups"]
+    assert (coverage["units"],coverage["unit_skill_links"],coverage["distinct_linked_groups"],
+            coverage["defined_linked_groups"],coverage["linked_skill_level_rows"],coverage["all_skill_level_rows"]) == (
+            len(UNIT["units"]),sum(len(u["skill_links"]) for u in UNIT["units"]),len(groups),
+            sum(bool(g["level_row_ids"]) for g in groups),len(skill_rows),
+            UNIT["global_skill_level_counts"]["total"])
+    for field,key in (("cooldown_raw","positive_cooldown_raw"),("initial_cooldown_raw","positive_initial_cooldown_raw"),
+                      ("mana_cost_raw","positive_mana_cost_raw"),("mana_cost_percent_raw","positive_mana_cost_percent_raw")):
+        positive=[r for r in skill_rows if isinstance(r[field],(int,float)) and r[field]>0]
+        assert coverage[key]==dict(level_rows=len(positive),distinct_linked_groups=len({r["skill_group_id"] for r in positive}))
+    assert coverage["configured_kind_hint_rows"]==dict(Counter(r["configured_kind_hint"] for r in skill_rows))
+    known_groups={g["skill_group_id"] for g in groups}
+    assert set(coverage["linked_skill_groups_with_bounded_cast_or_cooldown_boundary"]) <= known_groups
+    assert coverage["fixed_guard_only_group_ids"]==[300501]
+    assert "300501" in db.execute("SELECT limitations_json FROM mechanics WHERE slug='SYN-030'").fetchone()[0]
+    slugs=set()
+    for rule in CASTING["bounded_native_rules"]:
+        slug=rule["mechanic_slug"]
+        assert slug not in slugs
+        slugs.add(slug)
+        m=db.execute("SELECT confidence,rule,formula,conditions_json,limitations_json FROM mechanics WHERE slug=?",(slug,)).fetchone()
+        assert m and m[0]==1
+        assert (rule["rule"],rule["formula"],rule["conditions"],rule["limitations"]) == (
+            m[1],m[2],json.loads(m[3] or "[]"),json.loads(m[4] or "[]"))
+        assert rule["confidence"]=="archived_native_narrow" and rule["stage"] and rule["native_references"]
+        check_mechanic_reference(db,rule["evidence"])
+        for n in rule["native_references"]:
+            assert sha256(ROOT/n["file"])==n["source_sha256"]
+            method=resolve_json_pointer(ROOT/n["file"],n["pointer"])
+            assert method["rva"]==n["rva"]
+            assert n["function"] in {method["name"],method["class"]+"."+method["name"]}
+    assert len(slugs)==len(CASTING["bounded_native_rules"])==21
+    incomplete=set()
+    for item in CASTING["incomplete_or_unknown_boundaries"]:
+        slug=item["mechanic_slug"]
+        assert slug not in incomplete
+        incomplete.add(slug)
+        m=db.execute("SELECT confidence,rule,limitations_json FROM mechanics WHERE slug=?",(slug,)).fetchone()
+        assert m and m[0] in (4,5)
+        assert (item["confidence"],item["rule"],item["limitations"])==(m[0],m[1],json.loads(m[2] or "[]"))
+        check_mechanic_reference(db,item["evidence"])
+    assert len(incomplete)==5
+    examples={e["id"]:e for e in CASTING["worked_examples"]}
+    assert len(examples)==len(CASTING["worked_examples"])==7
+    assert math.isclose(examples["CAST-EX-01"]["result_seconds"],45*max(.2,1-90/100))
+    assert math.isclose(examples["CAST-EX-02"]["result_seconds"],max(0,8-6))
+    assert math.isclose(examples["CAST-EX-03"]["result_seconds_removed"],max(0,1)*.35)
+    assert math.isclose(examples["CAST-EX-04"]["result_seconds"],20*max(0,1-max(0,30)/100))
+    assert math.isclose(examples["CAST-EX-05"]["result_max_mp"],max(1,1000*(1+10/100)+50))
+    assert math.isclose(examples["CAST-EX-06"]["result_mp_per_second"],max(0,1+20/100+1000*min(max(.5,0),10)/100))
+    assert math.isclose(examples["CAST-EX-07"]["accumulator_increment"],250/1000)
+    for example in examples.values():
+        assert example["limitation"] and example["evidence"]
+        for e in example["evidence"]:check_mechanic_reference(db,e)
+    assert len({d["id"] for d in CASTING["derived_cross_system_rules"]})==3
+    for deduction in CASTING["derived_cross_system_rules"]:
+        assert deduction["rule"] and deduction["conditions"] and deduction["limitations"]
+        assert set(deduction["from_mechanic_slugs"]) <= slugs | incomplete
+    relations=CASTING_INTERACTIONS["relationships"]
+    assert len({r["id"] for r in relations})==len(relations)==15
+    orange_ids={r["effect_id"] for r in ORANGE["effects"]}
+    classifications=Counter()
+    for relation in relations:
+        assert relation["activation_conditions"] and relation["scope"] and relation["stacking_or_ordering"] and relation["limitations"]
+        for participant in (relation["left"],relation["right"]):
+            kind=participant["kind"]
+            if kind=="unit_skill":assert participant["id"] in known_groups
+            elif kind=="orange_effect":assert participant["id"] in orange_ids
+            else:assert kind in {"ordinary_ultimate_duration","ordinary_cooldown_helper","passive_ultimate_cast",
+                                 "castle_resource","passive_regen","same_volley_attack","equipment_restore","basic_attack_restoration"}
+        for e in relation["evidence"]:check_mechanic_reference(db,e)
+        if relation["classification"]=="supported_incomplete":
+            assert relation["confidence_level"]=="supported_incomplete"
+            assert any(e["confidence"]==4 for e in relation["evidence"])
+        elif relation["classification"]=="unknown":assert relation["confidence_level"]=="insufficient_combined_evidence"
+        else:assert all(e["confidence"]==1 for e in relation["evidence"])
+        if relation["prior_relation_id"]:
+            prior=next(r for r in MATRIX["relationships"] if r["id"]==relation["prior_relation_id"])
+            assert relation["classification"]==prior["classification"]
+            assert {relation["left"]["id"],relation["right"]["id"]}=={prior["effect_id"],prior["partner_id"]}
+        classifications[relation["classification"]]+=1
+    return len(skill_rows),len(slugs),len(incomplete),classifications
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -618,6 +712,7 @@ def main() -> None:
     orange_count, orange_classes = check_orange_research(db)
     unit_count, link_count, unit_native_count, unit_classes, unit_orange_classes = check_unit_research(db)
     status_count, runtime_status_count, status_rule_count, status_classes = check_status_research(db)
+    casting_rows, casting_native, casting_incomplete, casting_classes = check_casting_research(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
@@ -625,6 +720,7 @@ def main() -> None:
     print(f"Validated {orange_count} orange effect records and {sum(orange_classes.values())} targeted relations: {dict(orange_classes)}; installed game bytes were not checked in Cloud.")
     print(f"Validated {unit_count} units, {link_count} links, 633 linked skill-level rows, {unit_native_count} bounded skill routes, {dict(unit_classes)} unit relations and {dict(unit_orange_classes)} unit-orange relations; installed game bytes were not checked in Cloud.")
     print(f"Validated {status_count} configured buff rows, {runtime_status_count} distinct runtime-generated IDs, {status_rule_count} bounded findings and {sum(status_classes.values())} targeted status relations: {dict(status_classes)}; installed game bytes were not checked in Cloud.")
+    print(f"Validated {casting_rows} linked skill rows, {casting_native} bounded casting/cooldown/Mana findings, {casting_incomplete} unresolved boundaries and {sum(casting_classes.values())} targeted relations: {dict(casting_classes)}; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
