@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import sqlite3
+from collections import Counter
 from pathlib import Path
 
 
@@ -15,6 +16,8 @@ DB = ROOT / "research" / BUILD["database_relative_to_research"]
 STATS = json.loads((Path(__file__).parent / "STAT_RULES.json").read_text(encoding="utf-8"))
 ATTACKS = json.loads((Path(__file__).parent / "ATTACK_EVENT_RULES.json").read_text(encoding="utf-8"))
 EQUIPMENT = json.loads((Path(__file__).parent / "EQUIPMENT_RULES.json").read_text(encoding="utf-8"))
+ORANGE = json.loads((Path(__file__).parent / "ORANGE_SKILL_RULES.json").read_text(encoding="utf-8"))
+MATRIX = json.loads((Path(__file__).parent / "ORANGE_SYNERGY_MATRIX.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -212,6 +215,129 @@ def check_equipment_rules(db: sqlite3.Connection, known: set[str]) -> int:
     return len(EQUIPMENT["verified_rules"])
 
 
+def resolve_json_pointer(path: Path, pointer: str) -> object:
+    value = json.loads(path.read_text(encoding="utf-8"))
+    for token in pointer.lstrip("/").split("/"):
+        token = token.replace("~1", "/").replace("~0", "~")
+        value = value[int(token)] if isinstance(value, list) else value[token]
+    return value
+
+
+def check_orange_research(db: sqlite3.Connection) -> tuple[int, Counter]:
+    """Validate inventory and targeted relations against the published index."""
+    for document in (ORANGE, MATRIX):
+        assert document["build_id"] == BUILD["build_id"]
+        assert document["database_sha256"] == BUILD["database_sha256"]
+    assert ORANGE["installed_game_rechecked_in_cloud"] is False
+    assert "absent pairs are unknown" in MATRIX["pairing_policy"]
+    indexed = {row[0]: row for row in db.execute("SELECT group_id,name,evidence_id FROM orange_effects")}
+    assert len(indexed) == 98
+    effects = {effect["effect_id"]: effect for effect in ORANGE["effects"]}
+    assert len(effects) == len(ORANGE["effects"]) == len(indexed)
+    assert effects.keys() == indexed.keys()
+    for effect_id, effect in effects.items():
+        assert effect["name"] == indexed[effect_id][1]
+        assert effect["config"]["database_evidence_id"] == indexed[effect_id][2]
+        file_name, pointer = effect["config"]["pointer"].split("#", 1)
+        assert file_name == "research/config-tables.json"
+        config = resolve_json_pointer(ROOT / file_name, pointer)
+        assert int(config["GroupId"]) == effect_id
+        assert (int(config["Id"]), config["SkillLevel"], config["Desc"]) == (
+            effect["config"]["other_skill_row_id"], effect["config"]["level"], effect["config"]["description"]
+        )
+        for field, key in (("TriggerCondition", "trigger_condition_raw"), ("TargetType", "target_type_raw"),
+                           ("TargetElement", "target_element_raw"), ("SkillElement", "skill_element_raw"),
+                           ("CD", "cooldown_raw"), ("InitCD", "initial_cooldown_raw")):
+            assert effect["config"][key] == config.get(field, "" if key.endswith("_raw") else None)
+        for parameter in effect["config"]["parameters"]:
+            row = db.execute("SELECT raw_value,unit_raw,normalized_value,normalized_unit FROM skill_parameters "
+                             "WHERE skill_table='OtherSkillConfig' AND row_id=? AND field=?",
+                             (config["Id"], parameter["field"])).fetchone()
+            assert row == (parameter["raw"], parameter["unit"], parameter["normalized_value"], parameter["normalized_unit"])
+        pools = {}
+        affixes = set()
+        for item, category, affix in db.execute(
+            "SELECT e.equipment_id,e.category,l.affix_id FROM equipment_legality l "
+            "JOIN equipment e ON e.equipment_id=l.equipment_id "
+            "JOIN equipment_affixes a ON a.affix_id=l.affix_id "
+            "WHERE l.kind='orange' AND l.effect_group_id=? AND a.enabled=1 AND a.weight>0 "
+            "ORDER BY e.equipment_id,l.affix_id", (effect_id,)
+        ):
+            pools.setdefault(category, []).append(item)
+            affixes.add(affix)
+        assert effect["legal_item_pools"] == pools
+        assert effect["orange_affix_ids"] == sorted(affixes)
+        assert effect["configured_legal_item_count"] == sum(map(len, pools.values()))
+        assert effect["historical_orange_research_status"] == db.execute(
+            "SELECT status FROM orange_research WHERE group_id=?", (effect_id,)
+        ).fetchone()[0]
+        incomplete = set()
+        for slug, game_ids_json in db.execute("SELECT slug,game_ids_json FROM mechanics WHERE confidence IN (4,5)"):
+            game_ids = json.loads(game_ids_json or "{}")
+            if isinstance(game_ids, dict) and effect_id in game_ids.get("otherSkillGroups", []):
+                incomplete.add(slug)
+        assert set(effect["related_incomplete_findings"]) == incomplete
+        assert effect["unknowns"] and "live activation frequency" in effect["unknowns"][-1]
+        verified = effect["runtime_verified"]
+        if verified is not None:
+            assert verified["trigger"] and verified["application"] and verified["scope"]
+            assert verified["evidence"] and verified["mechanic_slugs"]
+            assert {entry["mechanic_slug"] for entry in verified["evidence"]} == set(verified["mechanic_slugs"])
+            for entry in verified["evidence"]:
+                assert db.execute("SELECT confidence FROM mechanics WHERE slug=?", (entry["mechanic_slug"],)).fetchone() == (1,)
+                for ref in entry["native_references"]:
+                    evidence = db.execute(
+                        "SELECT e.source_pointer,s.sha256,e.details_json FROM evidence e "
+                        "JOIN source_files s USING(source_file_id) WHERE e.evidence_id=?", (ref["evidence_id"],)
+                    ).fetchone()
+                    assert evidence and evidence[:2] == (ref["source_pointer"], ref["source_sha256"])
+                    assert db.execute("SELECT 1 FROM mechanic_evidence me JOIN mechanics m USING(mechanic_id) "
+                                      "WHERE m.slug=? AND me.evidence_id=?", (entry["mechanic_slug"], ref["evidence_id"])).fetchone()
+                    assert json.loads(evidence[2])["file"] == ref["original_file"]
+                    assert sha256(ROOT / ref["original_file"]) == ref["source_sha256"]
+                    native_method = resolve_json_pointer(ROOT / ref["original_file"], ref["original_pointer"])
+                    assert ref["function"] in {native_method["name"], native_method["class"] + "." + native_method["name"]}
+    classifications = Counter()
+    seen = set()
+    allowed = {"confirmed_synergy", "conditional_synergy", "compatible_independent", "conflicting", "redundant_nonstacking", "unknown"}
+    for relation in MATRIX["relationships"]:
+        assert relation["id"] not in seen
+        seen.add(relation["id"])
+        assert relation["effect_id"] in effects
+        assert relation["partner_kind"] in {"orange_effect", "hero_skill", "buff"}
+        if relation["partner_kind"] == "orange_effect":
+            assert relation["partner_id"] in effects
+        elif relation["partner_kind"] == "buff":
+            assert db.execute("SELECT 1 FROM buffs WHERE buff_id=?", (relation["partner_id"],)).fetchone()
+        else:
+            assert db.execute("SELECT 1 FROM skill_levels WHERE group_id=?", (relation["partner_id"],)).fetchone()
+        assert relation["classification"] in allowed
+        assert relation["activation_conditions"] and relation["scope"] and relation["stacking_behavior"] and relation["limitations"]
+        assert relation["confidence_level"] in {"insufficient_combined_evidence", "archived_native_narrow", "composed_archived_native_routes"}
+        assert relation["unresolved_questions"]
+        assert relation["evidence"]
+        if relation["classification"] == "unknown":
+            assert relation["confidence_level"] == "insufficient_combined_evidence"
+            assert relation["evidence_basis"] in {"incomplete_published_finding", "verified_individual_routes_only"}
+            if relation["evidence_basis"] == "incomplete_published_finding":
+                assert any(entry["confidence"] in (4, 5) for entry in relation["evidence"])
+        for entry in relation["evidence"]:
+            confidence = db.execute("SELECT confidence FROM mechanics WHERE slug=?", (entry["mechanic_slug"],)).fetchone()
+            assert confidence == (entry["confidence"],)
+            if relation["classification"] != "unknown":
+                assert entry["confidence"] == 1
+            evidence = db.execute("SELECT s.sha256 FROM evidence e JOIN source_files s USING(source_file_id) "
+                                  "WHERE e.evidence_id=?", (entry["evidence_id"],)).fetchone()
+            assert evidence == (entry["source_sha256"],)
+            assert db.execute("SELECT 1 FROM mechanic_evidence me JOIN mechanics m USING(mechanic_id) "
+                              "WHERE m.slug=? AND me.evidence_id=?", (entry["mechanic_slug"], entry["evidence_id"])).fetchone()
+            assert sha256(ROOT / entry["source_file"]) == entry["source_sha256"]
+            finding = resolve_json_pointer(ROOT / entry["source_file"], entry["source_pointer"])
+            assert finding["id"] == entry["mechanic_slug"]
+        classifications[relation["classification"]] += 1
+    return len(effects), classifications
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -231,10 +357,12 @@ def main() -> None:
     stat_count = check_stat_rules(db, known)
     attack_count = check_attack_rules(db, known)
     equipment_count = check_equipment_rules(db, known)
+    orange_count, orange_classes = check_orange_research(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {equipment_count} bounded equipment rules, archived method sites and category counts; installed game bytes were not checked in Cloud.")
+    print(f"Validated {orange_count} orange effect records and {sum(orange_classes.values())} targeted relations: {dict(orange_classes)}; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":

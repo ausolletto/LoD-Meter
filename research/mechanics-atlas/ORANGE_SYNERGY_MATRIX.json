@@ -1,0 +1,1000 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "pairing_policy": "Targeted evidence-backed relations only; absent pairs are unknown, never implicitly compatible. Same-ID relation represents multiple copies of one effect.",
+  "relationships": [
+    {
+      "id": "ORANGE-REL-01",
+      "effect_id": 20000441,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000465,
+      "classification": "conditional_synergy",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Source and Radiant recipient are occupied type-0 heroes in valid slots within 0.6 world-Y.",
+        "Recipient has Radiant, positive uncapped normal crit and a reducible timer; an eligible normal-attack-fired callback occurs."
+      ],
+      "scope": "Command Aura source to Radiant holder timer",
+      "stacking_behavior": "Aura adds 75 crit-rate points per eligible copy; Radiant uses the resulting uncapped crit rate once, without multiplying duplicate Radiant copies.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-002",
+          "confidence": 1,
+          "evidence_id": 577744555653028216,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-007",
+          "confidence": 1,
+          "evidence_id": 89244749202646078,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/4"
+        }
+      ],
+      "limitations": [
+        "Higher removal per eligible callback is supported; actual cast frequency and ordinary crit probability are not established."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How often do an eligible Aura recipient and Radiant fired callback coincide in a controlled run?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-02",
+      "effect_id": 20000441,
+      "partner_kind": "hero_skill",
+      "partner_id": 101802,
+      "classification": "compatible_independent",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Valid active Hen Gen 1018 passive 101802 and Command Aura recipient conditions pass."
+      ],
+      "scope": "same eligible hero uncapped normal-crit getter",
+      "stacking_behavior": "Hen Gen crit points (capped at 100) and Aura points enter separately; no extra ordinary crit probability above its cap is inferred.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-002",
+          "confidence": 1,
+          "evidence_id": 577744555653028216,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-007",
+          "confidence": 1,
+          "evidence_id": 89244749202646078,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/4"
+        },
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        }
+      ],
+      "limitations": [
+        "The passive accumulator, level and recipient availability remain conditional."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "Which Hen Gen passive levels and recipient placements are simultaneously active with Command Aura?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-03",
+      "effect_id": 20000465,
+      "partner_kind": "hero_skill",
+      "partner_id": 100602,
+      "classification": "compatible_independent",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "A recipient type-0 hero is in the selected Time Bard 100602 three-slot row.",
+        "The same recipient has Radiant and later fires an eligible normal attack while its timer is reducible."
+      ],
+      "scope": "recipient ultimate duration versus remaining timer",
+      "stacking_behavior": "Time Bard points scale ordinary duration; Radiant subtracts remaining seconds. These are separate operations, not two copies of one multiplier.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        },
+        {
+          "mechanic_slug": "SYN-035",
+          "confidence": 1,
+          "evidence_id": 1146357687810216814,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/17"
+        },
+        {
+          "mechanic_slug": "SYN-036",
+          "confidence": 1,
+          "evidence_id": 420642228839109964,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/27"
+        }
+      ],
+      "limitations": [
+        "No joint cast-rate or immediate timer-reset measurement is claimed."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How do the distinct duration and timer routes affect observed cast intervals when both are active?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-04",
+      "effect_id": 20000465,
+      "partner_kind": "hero_skill",
+      "partner_id": 100601,
+      "classification": "compatible_independent",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Time Bard active 100601 reaches an eligible occupied type-0 hero timer.",
+        "Radiant holder fires an eligible normal attack with a reducible timer."
+      ],
+      "scope": "same eligible remaining cooldown timer",
+      "stacking_behavior": "Both routes subtract remaining time and clamp at zero; neither reaching zero proves a cast.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-003",
+          "confidence": 1,
+          "evidence_id": 575869199613663159,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "SYN-006",
+          "confidence": 1,
+          "evidence_id": 679923218562751018,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "limitations": [
+        "Recipient and timing gates differ; no guaranteed combined cast frequency."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How often can an eligible Bard active and Radiant callback both reach the same timer?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-05",
+      "effect_id": 20000465,
+      "partner_kind": "hero_skill",
+      "partner_id": 300501,
+      "classification": "conflicting",
+      "evidence_basis": "native_guard",
+      "activation_conditions": [
+        "The target skill is fixed-cooldown Archangel 300501 and cooldown mutation goes through the inspected guard."
+      ],
+      "scope": "Archangel fixed ultimate timer",
+      "stacking_behavior": "The fixed-cooldown guard rejects this subtraction; it does not establish all conceivable external timer writes.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-030",
+          "confidence": 1,
+          "evidence_id": 783436851088072389,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/25"
+        }
+      ],
+      "limitations": [
+        "This is a route-specific ineligibility, not a conflict with every Archangel effect."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Are any nonfixed Archangel timers separately eligible for Radiant?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-06",
+      "effect_id": 20000418,
+      "partner_kind": "buff",
+      "partner_id": 100006,
+      "classification": "conditional_synergy",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "The resolved normal-attack callback has a valid carrier and target with Shock 100006.",
+        "The configured 10% roll succeeds and Paralysis application is accepted."
+      ],
+      "scope": "holder to current shocked enemy",
+      "stacking_behavior": "Shock is a prerequisite; this path requests Paralysis 100013 for two seconds, not an extra Shock stack.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-009",
+          "confidence": 1,
+          "evidence_id": 343327638090749507,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/6"
+        }
+      ],
+      "limitations": [
+        "ApplyBuff request does not prove uptime on immune or boss targets."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "How often does requested Paralysis actually land on immune or boss targets?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-07",
+      "effect_id": 20000418,
+      "partner_kind": "buff",
+      "partner_id": 100008,
+      "classification": "conditional_synergy",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Paralyzing Strike has a shocked target, succeeds and the target retains Paralysis 100013.",
+        "The same target also retains Rend 100008 and positive damage reaches the inspected incoming-damage dispatcher."
+      ],
+      "scope": "shared target incoming damage",
+      "stacking_behavior": "Rend and Paralysis vulnerability multipliers apply sequentially on the inspected route; later mitigation remains separate.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-001",
+          "confidence": 1,
+          "evidence_id": 1025680253000108462,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-009",
+          "confidence": 1,
+          "evidence_id": 343327638090749507,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/6"
+        }
+      ],
+      "limitations": [
+        "Rend is not supplied by Paralyzing Strike and both statuses must actually persist."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How often do Shock, successful Paralysis and Rend persist together on one damaged target?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-08",
+      "effect_id": 20000450,
+      "partner_kind": "buff",
+      "partner_id": 100011,
+      "classification": "conflicting",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "An eligible Molten Core proc reaches a valid enemy receiver with Freeze 100011."
+      ],
+      "scope": "same target status state",
+      "stacking_behavior": "Molten Core removes Freeze before its additional Fire hit; preservation for later Freeze-dependent routes is lost.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        }
+      ],
+      "limitations": [
+        "Ordering relative to other attackers and immunity remains encounter-dependent."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Can another attacker use Freeze before Molten Core removes it in a particular event order?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-09",
+      "effect_id": 20000450,
+      "partner_kind": "buff",
+      "partner_id": 100005,
+      "classification": "conflicting",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "An eligible Molten Core proc reaches a valid enemy receiver with Chill 100005."
+      ],
+      "scope": "same target status state",
+      "stacking_behavior": "Molten Core removes Chill before its additional Fire hit; preservation for later Chill-dependent routes is lost.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        }
+      ],
+      "limitations": [
+        "Other slow-like matches depend on tags/keywords and are not enumerated as exact IDs here."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Which exact slow-like buff IDs beyond Chill are matched by the removal helper?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-10",
+      "effect_id": 20000457,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000457,
+      "classification": "redundant_nonstacking",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "Multiple eligible Thunder Spirit Link marks reach the same target instance."
+      ],
+      "scope": "same target instance Lightning ratio",
+      "stacking_behavior": "Setter overwrites one ratio; it does not add carrier copies on that target. Distinct carriers may still affect coverage.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-010",
+          "confidence": 1,
+          "evidence_id": 603783083778375301,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/7"
+        }
+      ],
+      "limitations": [
+        "The helper must be used by the later Lightning damage route; target cleanup is not fully traced."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Which subsequent Lightning damage paths consume the stored mark, and when is it cleared?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-11",
+      "effect_id": 20000510,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000504,
+      "classification": "redundant_nonstacking",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Triple Hammer Frenzy blocks positive speed-point channels in the ordinary HeroUnit interval path.",
+        "Limit Break removes the 10 APS cap in the same inspected interval calculation.",
+        "Both effects apply to the same eligible holder and the post-filter, pre-cap normal APS is at most 10."
+      ],
+      "scope": "same holder ordinary normal-attack interval",
+      "stacking_behavior": "Under the stated at-most-10 APS condition, lifting the 10 APS cap changes nothing and does not restore blocked positive speed channels. Above 10 pre-cap APS, Limit Break can still matter.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-023",
+          "confidence": 1,
+          "evidence_id": 371498426068652526,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/18"
+        },
+        {
+          "mechanic_slug": "SYN-024",
+          "confidence": 1,
+          "evidence_id": 8973402951096607,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/19"
+        }
+      ],
+      "limitations": [
+        "No universal animation or summon-timer rule follows.",
+        "The redundancy classification applies only at or below the normal cap, not to every possible base APS."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "Does any other attack animation or summoned-unit timer bypass this narrow speed route?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-12",
+      "effect_id": 20000485,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000513,
+      "classification": "compatible_independent",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "Both eligible carrier occurrences are counted and the summon uses SetupSummonUnit."
+      ],
+      "scope": "shared summon HP/ATK setup snapshot",
+      "stacking_behavior": "Each adds 30 percentage points to one pool; together 60 points, not two separate 1.3 multipliers.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-012",
+          "confidence": 1,
+          "evidence_id": 369698501493418701,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/9"
+        },
+        {
+          "mechanic_slug": "SYN-039",
+          "confidence": 1,
+          "evidence_id": 596118706281242366,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/30"
+        }
+      ],
+      "limitations": [
+        "Summons already initialized need not update when gear changes."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "What happens to already initialized summon stats after a carrier equipment change?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-13",
+      "effect_id": 20000486,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000514,
+      "classification": "compatible_independent",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "Both eligible carrier occurrences are counted and a producer consumes the shared summon-count getter."
+      ],
+      "scope": "shared count getter; 20000514 has an additional lifetime route",
+      "stacking_behavior": "Each adds one count per copy; Advanced Summoning lifetime is separately sampled at init. A GM override can replace normal count composition.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-040",
+          "confidence": 1,
+          "evidence_id": 682707866141786183,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/31"
+        }
+      ],
+      "limitations": [
+        "Requested count is not surviving population or proof of every producer path."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Which producer and population limits reduce the requested count before living summons appear?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-14",
+      "effect_id": 20000485,
+      "partner_kind": "hero_skill",
+      "partner_id": 100402,
+      "classification": "compatible_independent",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "Highest eligible active 100402 passive and a counted Summon Boost carrier are present when SetupSummonUnit runs."
+      ],
+      "scope": "same summon setup HP/ATK pool",
+      "stacking_behavior": "Gear points and 100402 passive points add before one setup factor, not as separate multipliers.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-039",
+          "confidence": 1,
+          "evidence_id": 596118706281242366,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/30"
+        }
+      ],
+      "limitations": [
+        "Actual passive level and selection remain runtime conditions."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Which runtime 100402 level and owner selection feed the same setup pool?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-15",
+      "effect_id": 20000486,
+      "partner_kind": "hero_skill",
+      "partner_id": 100401,
+      "classification": "conditional_synergy",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "100401.SpawnFireElement executes and samples the shared count bonus with eligible 20000486 copies."
+      ],
+      "scope": "each 100401 helper invocation for summon 7003",
+      "stacking_behavior": "Per helper call request is 1+max(0,globalBonus); one counted gear copy adds one requested summon.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "Upstream helper invocation count and surviving-population cap are not established."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "How many times does 100401 invoke the shared getter per cast, and what caps surviving units?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-16",
+      "effect_id": 20000486,
+      "partner_kind": "hero_skill",
+      "partner_id": 101402,
+      "classification": "conditional_synergy",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "101402.TrySpawn resolves summon 7011 and samples the shared count bonus with eligible 20000486 copies."
+      ],
+      "scope": "101402 summon request",
+      "stacking_behavior": "Request is baseArgument+max(0,globalBonus), not a guaranteed live population.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "Carrier equip legality and subsequent spawn survival remain separate."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Does the selected 101402 route encounter further spawn or survival gates?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-17",
+      "effect_id": 20000486,
+      "partner_kind": "hero_skill",
+      "partner_id": 102801,
+      "classification": "conditional_synergy",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "102801.Fire samples the shared count bonus with eligible 20000486 copies."
+      ],
+      "scope": "102801 summon request",
+      "stacking_behavior": "Request uses positive configured SummonNum (currently 3), otherwise 3, then adds max(0,globalBonus).",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "Description parameters 2/3/4 do not replace the SummonNum input in this route."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Which 102801 requests reach spawn after the shared count input?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-18",
+      "effect_id": 20000514,
+      "partner_kind": "hero_skill",
+      "partner_id": 100401,
+      "classification": "conditional_synergy",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "100401.SpawnFireElement consumes the shared count bonus.",
+        "A produced summon follows Init with positive base lifetime for the separate extra-second branch."
+      ],
+      "scope": "per 100401 helper request and initialized summon lifetime",
+      "stacking_behavior": "Advanced Summoning adds one requested summon per counted copy and one initialized second per copy on qualifying lifetime route.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-013",
+          "confidence": 1,
+          "evidence_id": 1003919701883569589,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/10"
+        },
+        {
+          "mechanic_slug": "SYN-038",
+          "confidence": 1,
+          "evidence_id": 386447916298811111,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/29"
+        },
+        {
+          "mechanic_slug": "SYN-040",
+          "confidence": 1,
+          "evidence_id": 682707866141786183,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/31"
+        },
+        {
+          "mechanic_slug": "SYN-042",
+          "confidence": 1,
+          "evidence_id": 833187359370861080,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/33"
+        }
+      ],
+      "limitations": [
+        "The whole-cast number of helper calls, survival and death timing remain unknown."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How many helper calls and positive-base lifetime initializations occur per 100401 cast?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-19",
+      "effect_id": 20000443,
+      "partner_kind": "hero_skill",
+      "partner_id": 101801,
+      "classification": "compatible_independent",
+      "evidence_basis": "native_direct",
+      "activation_conditions": [
+        "Holder has Frost Blessing and an originally Ice runtime base element.",
+        "Hen Gen 101801 converts effective character element to Lightning and an eligible cast reaches IsHeroElement(Ice)."
+      ],
+      "scope": "same holder element eligibility for mana waiver",
+      "stacking_behavior": "IsHeroElement checks effective element then base Ice fallback; conversion does not by itself remove this waiver eligibility.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-043",
+          "confidence": 1,
+          "evidence_id": 941225943684452607,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/34"
+        }
+      ],
+      "limitations": [
+        "Fallback is specific to this helper, not every Ice-restricted orange effect."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "unresolved_questions": [
+        "Do any other Ice checks use the base-element fallback under 101801?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-20",
+      "effect_id": 20000443,
+      "partner_kind": "hero_skill",
+      "partner_id": 101802,
+      "classification": "conditional_synergy",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Frost Blessing qualifies for mana waiver on an eligible positive-cost cast.",
+        "Castle and selected active Hen Gen 101802 passive are valid during a wave."
+      ],
+      "scope": "credited mana to Hen Gen selected passive",
+      "stacking_behavior": "Waived cast credits configured positive MP cost even when actual MP deduction is zero; passive thresholds use current Castle maxMP.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        }
+      ],
+      "limitations": [
+        "No automatic extra cast or fixed rate is implied."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How often does an eligible Frost Blessing waiver credit 101802 in a controlled run?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-21",
+      "effect_id": 20000451,
+      "partner_kind": "hero_skill",
+      "partner_id": 101802,
+      "classification": "conditional_synergy",
+      "evidence_basis": "composed_verified_routes",
+      "activation_conditions": [
+        "Infinite Arcana qualifies for mana waiver on an eligible positive-cost cast.",
+        "Castle and selected active Hen Gen 101802 passive are valid during a wave."
+      ],
+      "scope": "credited mana to Hen Gen selected passive",
+      "stacking_behavior": "Waived cast credits configured positive MP cost even when actual MP deduction is zero; passive thresholds use current Castle maxMP.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-031",
+          "confidence": 1,
+          "evidence_id": 42880281984904056,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "SYN-033",
+          "confidence": 1,
+          "evidence_id": 1072421585843147148,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/26"
+        }
+      ],
+      "limitations": [
+        "No reset probability, recursive cast or fixed cast rate is inferred."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "unresolved_questions": [
+        "How often does an eligible Infinite Arcana waiver credit 101802 in a controlled run?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-22",
+      "effect_id": 20000428,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000465,
+      "classification": "unknown",
+      "evidence_basis": "incomplete_published_finding",
+      "activation_conditions": [
+        "Rapid Fire extra shot dispatches a nested fired callback; Radiant eligibility on that nested call is unresolved."
+      ],
+      "scope": "holder fired-callback chain",
+      "stacking_behavior": "No verified successful Radiant timer subtraction from a Rapid Fire extra shot.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-021",
+          "confidence": 1,
+          "evidence_id": 520893527637954581,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-022",
+          "confidence": 4,
+          "evidence_id": 518786977802506648,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/17"
+        }
+      ],
+      "limitations": [
+        "A callback is not a successful proc; preserve the published candidate status."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "unresolved_questions": [
+        "Can Rapid Fire nested fired callbacks satisfy Radiant eligibility and remove timer time?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-23",
+      "effect_id": 20000430,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000428,
+      "classification": "unknown",
+      "evidence_basis": "verified_individual_routes_only",
+      "activation_conditions": [
+        "Auto Core has a success-based lockout; Rapid Fire can add fired callbacks."
+      ],
+      "scope": "holder proc attempts",
+      "stacking_behavior": "No verified combined activation or restoration frequency.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-025",
+          "confidence": 1,
+          "evidence_id": 437824039338785783,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/20"
+        },
+        {
+          "mechanic_slug": "SYN-026",
+          "confidence": 1,
+          "evidence_id": 808484889705233575,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/21"
+        }
+      ],
+      "limitations": [
+        "Cast-busy state and same-volley latches prevent attack-count extrapolation."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "unresolved_questions": [
+        "Can a Rapid Fire callback reach Automaton Core while its busy and lockout guards pass?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-24",
+      "effect_id": 20000457,
+      "partner_kind": "hero_skill",
+      "partner_id": 101801,
+      "classification": "unknown",
+      "evidence_basis": "incomplete_published_finding",
+      "activation_conditions": [
+        "Hen Gen conversion can make a holder Lightning; target mark and damage-route consumption remain separate."
+      ],
+      "scope": "converted holder and marked target",
+      "stacking_behavior": "No universal proof that each converted hit consumes the link helper.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-010",
+          "confidence": 1,
+          "evidence_id": 603783083778375301,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/7"
+        },
+        {
+          "mechanic_slug": "SYN-011",
+          "confidence": 4,
+          "evidence_id": 633380827459197055,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/8"
+        }
+      ],
+      "limitations": [
+        "Do not assign a universal Lightning multiplier to all 101801 hits."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "unresolved_questions": [
+        "Does 101801 conversion affect the relevant Thunder Spirit Link holder and target checks?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-25",
+      "effect_id": 20000505,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000508,
+      "classification": "unknown",
+      "evidence_basis": "incomplete_published_finding",
+      "activation_conditions": [
+        "Both descriptions concern Poison, but their exact terminal interaction is not established."
+      ],
+      "scope": "target Poison state",
+      "stacking_behavior": "No verified shared proc, stack or detonation order.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        }
+      ],
+      "limitations": [
+        "Do not infer synergy from similar descriptions."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "unresolved_questions": [
+        "Do Toxic Mire and Hex share a Poison state or do they act on separate routes?"
+      ]
+    },
+    {
+      "id": "ORANGE-REL-26",
+      "effect_id": 20000511,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000507,
+      "classification": "unknown",
+      "evidence_basis": "incomplete_published_finding",
+      "activation_conditions": [
+        "Both descriptions concern Rend, but the joint route is not established."
+      ],
+      "scope": "target Rend state",
+      "stacking_behavior": "No verified joint cap or extra-hit order.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-018",
+          "confidence": 4,
+          "evidence_id": 1152013478178744914,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/13"
+        }
+      ],
+      "limitations": [
+        "Preserve the published candidate status."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "unresolved_questions": [
+        "Do Swordsong and Moonlit Reverie share or replace a Rend state in native execution?"
+      ]
+    }
+  ]
+}
