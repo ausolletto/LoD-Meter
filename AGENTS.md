@@ -1,4 +1,6 @@
-# Legend of Defenders research access
+# Legend of Defenders General Knowledge
+
+For Codex Cloud research, use repository branch `general-knowledge` as the canonical reference. The main application and Windows Beta remain separate.
 
 For game-mechanics work, start with [`research/CURRENT_BUILD.json`](research/CURRENT_BUILD.json). Verify the installed game's build and critical hashes before treating a finding as current. The JSON identifies the versioned `knowledgebase.sqlite` and its SHA-256; follow [`research/KNOWLEDGEBASE_GUIDE.md`](research/KNOWLEDGEBASE_GUIDE.md) to query it read-only.
 
