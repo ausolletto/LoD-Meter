@@ -1,0 +1,5346 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "installed_game_rechecked_in_cloud": false,
+  "evidence_policy": "All 138 records are configuration rows keyed by buff_row_key. Numeric buff IDs alone are not unique. Raw effect values, durations, intervals and stack types are not universal runtime formulas. Bounded native claims are listed separately.",
+  "configured_buffs": [
+    {
+      "buff_row_key": "100001:Buff_100001_BuffName",
+      "buff_id": 100001,
+      "name": "冰霜疾速",
+      "configured_name": "冰霜疾速",
+      "description_config_only": "我方冰属性角色获得{0}%的攻速提升",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/0",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100002:Buff_100002_BuffName",
+      "buff_id": 100002,
+      "name": "火焰抵抗",
+      "configured_name": "火焰抵抗",
+      "description_config_only": "我方对其造成的火属性伤害减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "火属性伤害减免",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/1",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100003:Buff_100003_BuffName",
+      "buff_id": 100003,
+      "name": "Burn",
+      "configured_name": "燃烧",
+      "description_config_only": "燃烧buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 10,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "200",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/12",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-016",
+          "confidence": 1,
+          "evidence_id": 931023252338256111,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/15"
+        },
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        },
+        {
+          "mechanic_slug": "status.burn-base",
+          "confidence": 1,
+          "evidence_id": 748770401934313677,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/34"
+        },
+        {
+          "mechanic_slug": "status.cap.100003",
+          "confidence": 1,
+          "evidence_id": 17758061200776222,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/30"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100005:Buff_100005_BuffName",
+      "buff_id": 100005,
+      "name": "Chill",
+      "configured_name": "寒冷",
+      "description_config_only": "寒冷buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "MoveSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/13",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        },
+        {
+          "mechanic_slug": "SYN-020",
+          "confidence": 5,
+          "evidence_id": 93257658622776191,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/15"
+        },
+        {
+          "mechanic_slug": "status.interactions.100005",
+          "confidence": 5,
+          "evidence_id": 1101891801395269794,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/36"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100006:Buff_100006_BuffName",
+      "buff_id": 100006,
+      "name": "Electrified",
+      "configured_name": "感电",
+      "description_config_only": "感电buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 10,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "700",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/14",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-009",
+          "confidence": 1,
+          "evidence_id": 343327638090749507,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/6"
+        },
+        {
+          "mechanic_slug": "SYN-011",
+          "confidence": 4,
+          "evidence_id": 633380827459197055,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/8"
+        },
+        {
+          "mechanic_slug": "SYN-020",
+          "confidence": 5,
+          "evidence_id": 93257658622776191,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/15"
+        },
+        {
+          "mechanic_slug": "status.cap.100006",
+          "confidence": 1,
+          "evidence_id": 273219084548062935,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/31"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100007:Buff_100007_BuffName",
+      "buff_id": 100007,
+      "name": "Poison",
+      "configured_name": "毒素",
+      "description_config_only": "毒素buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 20,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/15",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-016",
+          "confidence": 1,
+          "evidence_id": 931023252338256111,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/15"
+        },
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        },
+        {
+          "mechanic_slug": "poison.oversubscribed-native-partition",
+          "confidence": 4,
+          "evidence_id": 505793239904924131,
+          "source_file": "research/unknown-pass5-findings.json",
+          "source_sha256": "25e25940f7070fe86b0dfce517cb07c33a98a5550385dfea3ba2f1d14466a829",
+          "source_pointer": "/findings/1"
+        },
+        {
+          "mechanic_slug": "poison.raw-group-equality",
+          "confidence": 5,
+          "evidence_id": 1017044766532180260,
+          "source_file": "research/unknown-pass4-findings.json",
+          "source_sha256": "877d6a066beed3596e904f0e4e50a9625118ac920a0a8eb139640bd2e63c73b8",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "poison.remaining-unknown-partition",
+          "confidence": 4,
+          "evidence_id": 457489731351674259,
+          "source_file": "research/unknown-pass5-findings.json",
+          "source_sha256": "25e25940f7070fe86b0dfce517cb07c33a98a5550385dfea3ba2f1d14466a829",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "poison.rounding-residual-owner",
+          "confidence": 5,
+          "evidence_id": 818896416005126635,
+          "source_file": "research/unknown-pass5-findings.json",
+          "source_sha256": "25e25940f7070fe86b0dfce517cb07c33a98a5550385dfea3ba2f1d14466a829",
+          "source_pointer": "/findings/2"
+        },
+        {
+          "mechanic_slug": "status.cap.100007",
+          "confidence": 1,
+          "evidence_id": 45510799114494611,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/32"
+        },
+        {
+          "mechanic_slug": "status.poison-base",
+          "confidence": 1,
+          "evidence_id": 176247080659185095,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/39"
+        },
+        {
+          "mechanic_slug": "status.poison-damage",
+          "confidence": 5,
+          "evidence_id": 287457139075761172,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/40"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100008:Buff_100008_BuffName",
+      "buff_id": 100008,
+      "name": "Rend",
+      "configured_name": "撕裂",
+      "description_config_only": "撕裂buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 9999,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "200",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/16",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-001",
+          "confidence": 1,
+          "evidence_id": 1025680253000108462,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-018",
+          "confidence": 4,
+          "evidence_id": 1152013478178744914,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/13"
+        },
+        {
+          "mechanic_slug": "status.cap.100008",
+          "confidence": 1,
+          "evidence_id": 1050821064501729018,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/33"
+        },
+        {
+          "mechanic_slug": "status.rend-base",
+          "confidence": 1,
+          "evidence_id": 792409358113976537,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/35"
+        },
+        {
+          "mechanic_slug": "status.rend-vulnerability",
+          "confidence": 1,
+          "evidence_id": 338169414248331789,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/49"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100009:Buff_100009_BuffName",
+      "buff_id": 100009,
+      "name": "攻速提升max",
+      "configured_name": "攻速提升max",
+      "description_config_only": "攻速额外提升50%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/17",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100011:Buff_100011_BuffName",
+      "buff_id": 100011,
+      "name": "Freeze",
+      "configured_name": "冰冻",
+      "description_config_only": "冰冻buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "冰冻",
+        "buff_type_raw": "2",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/18",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        },
+        {
+          "mechanic_slug": "SYN-020",
+          "confidence": 5,
+          "evidence_id": 93257658622776191,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/15"
+        },
+        {
+          "mechanic_slug": "status.interactions.100011",
+          "confidence": 5,
+          "evidence_id": 814718401666843922,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/37"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100012:Buff_100012_BuffName",
+      "buff_id": 100012,
+      "name": "Stun",
+      "configured_name": "眩晕",
+      "description_config_only": "眩晕buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "眩晕",
+        "buff_type_raw": "2",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 8,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/19",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "100013:Buff_100013_BuffName",
+      "buff_id": 100013,
+      "name": "Paralysis",
+      "configured_name": "麻痹",
+      "description_config_only": "麻痹buff",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "麻痹",
+        "buff_type_raw": "2",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 2,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/20",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [
+        {
+          "mechanic_slug": "SYN-001",
+          "confidence": 1,
+          "evidence_id": 1025680253000108462,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "SYN-009",
+          "confidence": 1,
+          "evidence_id": 343327638090749507,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/6"
+        },
+        {
+          "mechanic_slug": "SYN-011",
+          "confidence": 4,
+          "evidence_id": 633380827459197055,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/8"
+        },
+        {
+          "mechanic_slug": "status.interactions.100013",
+          "confidence": 5,
+          "evidence_id": 437733810756771726,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/38"
+        },
+        {
+          "mechanic_slug": "status.paralysis-vulnerability",
+          "confidence": 1,
+          "evidence_id": 1146409572853291483,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/50"
+        }
+      ],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "101201:Buff_101201_BuffName",
+      "buff_id": 101201,
+      "name": "Attack UP",
+      "configured_name": "攻击力提升",
+      "description_config_only": "攻击力提升50%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/21",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "101202:Buff_101202_BuffName",
+      "buff_id": 101202,
+      "name": "Attack UP",
+      "configured_name": "攻击力提升",
+      "description_config_only": "攻击力提升100%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/22",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "101203:Buff_101203_BuffName",
+      "buff_id": 101203,
+      "name": "攻击力提升",
+      "configured_name": "攻击力提升",
+      "description_config_only": "攻击力提升150%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/23",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000201:Buff_10000201_BuffName",
+      "buff_id": 10000201,
+      "name": "冰火抗性降低I",
+      "configured_name": "冰火抗性降低I",
+      "description_config_only": "降低敌方冰属性和火属性抗性{0}%",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "冰属性抗性降低,火属性抗性降低",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "150,150",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/109",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000202:Buff_10000202_BuffName",
+      "buff_id": 10000202,
+      "name": "冰火抗性降低II",
+      "configured_name": "冰火抗性降低II",
+      "description_config_only": "降低敌方冰属性和火属性抗性{0}%",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "冰属性抗性降低,火属性抗性降低",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "250,250",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/110",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000203:Buff_10000203_BuffName",
+      "buff_id": 10000203,
+      "name": "冰火抗性降低II",
+      "configured_name": "冰火抗性降低II",
+      "description_config_only": "降低敌方冰属性和火属性抗性{0}%",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "冰属性抗性降低,火属性抗性降低",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "300,300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/111",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000401:Buff_10000401_BuffName",
+      "buff_id": 10000401,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "120",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/2",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000402:Buff_10000402_BuffName",
+      "buff_id": 10000402,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "140",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/3",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000403:Buff_10000403_BuffName",
+      "buff_id": 10000403,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "160",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/4",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000404:Buff_10000404_BuffName",
+      "buff_id": 10000404,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "180",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/5",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000405:Buff_10000405_BuffName",
+      "buff_id": 10000405,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/6",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000406:Buff_10000406_BuffName",
+      "buff_id": 10000406,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "220",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/7",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000407:Buff_10000407_BuffName",
+      "buff_id": 10000407,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "240",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/8",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000408:Buff_10000408_BuffName",
+      "buff_id": 10000408,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "260",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/9",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000409:Buff_10000409_BuffName",
+      "buff_id": 10000409,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "280",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/10",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10000410:Buff_10000410_BuffName",
+      "buff_id": 10000410,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/11",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10050101:Buff_10050101_BuffName",
+      "buff_id": 10050101,
+      "name": "狂热之魂I",
+      "configured_name": "狂热之魂I",
+      "description_config_only": "火焰系角色暴击率提升15%，暴击伤害提升30%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "暴击率,暴击伤害",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "150,300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/102",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10050102:Buff_10050102_BuffName",
+      "buff_id": 10050102,
+      "name": "狂热之魂II",
+      "configured_name": "狂热之魂II",
+      "description_config_only": "火焰系角色暴击率提升25%，暴击伤害提升50%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "暴击率,暴击伤害",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "250,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/103",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10050103:Buff_10050103_BuffName",
+      "buff_id": 10050103,
+      "name": "狂热之魂I（自身）",
+      "configured_name": "狂热之魂I（自身）",
+      "description_config_only": "爆燃狂人自身暴击率提升30%，暴击伤害提升60%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "暴击率,暴击伤害",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "300,600",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/104",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10050104:Buff_10050104_BuffName",
+      "buff_id": 10050104,
+      "name": "狂热之魂II（自身）",
+      "configured_name": "狂热之魂II（自身）",
+      "description_config_only": "爆燃狂人自身暴击率提升50%，暴击伤害提升100%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "暴击率,暴击伤害",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500,1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/105",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10070101:Buff_10070101_BuffName",
+      "buff_id": 10070101,
+      "name": "疾风乐章·攻速",
+      "configured_name": "疾风乐章·攻速",
+      "description_config_only": "全体单位攻击速度提升50%，持续5秒",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/106",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10070102:Buff_10070102_BuffName",
+      "buff_id": 10070102,
+      "name": "疾风乐章·攻速+",
+      "configured_name": "疾风乐章·攻速+",
+      "description_config_only": "全体单位攻击速度提升80%，持续5秒",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "800",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/107",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10150101:Buff_10150101_BuffName",
+      "buff_id": 10150101,
+      "name": "海妖之歌·攻速",
+      "configured_name": "海妖之歌·攻速",
+      "description_config_only": "防御塔攻速提升100%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/100",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10150102:Buff_10150102_BuffName",
+      "buff_id": 10150102,
+      "name": "海妖之歌·攻速+",
+      "configured_name": "海妖之歌·攻速+",
+      "description_config_only": "防御塔攻速提升150%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/101",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10170101:Buff_10170101_BuffName",
+      "buff_id": 10170101,
+      "name": "弱雷",
+      "configured_name": "弱雷",
+      "description_config_only": "受到雷属性伤害时，有5%概率无视50%雷属性抗性。",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "弱雷",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "1184",
+        "effect_mod_type_raw": "1184",
+        "effect_value_raw": "50,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/85",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10170102:Buff_10170102_BuffName",
+      "buff_id": 10170102,
+      "name": "弱冰",
+      "configured_name": "弱冰",
+      "description_config_only": "受到冰属性伤害时，有5%概率无视50%冰属性抗性。",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "弱冰",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "1184",
+        "effect_mod_type_raw": "1184",
+        "effect_value_raw": "50,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/86",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10170103:Buff_10170103_BuffName",
+      "buff_id": 10170103,
+      "name": "弱雷",
+      "configured_name": "弱雷",
+      "description_config_only": "受到雷属性伤害时，有5%概率无视50%雷属性抗性。",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "弱雷",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "1184",
+        "effect_mod_type_raw": "1184",
+        "effect_value_raw": "50,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/87",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10170104:Buff_10170104_BuffName",
+      "buff_id": 10170104,
+      "name": "弱冰",
+      "configured_name": "弱冰",
+      "description_config_only": "受到冰属性伤害时，有5%概率无视50%冰属性抗性。",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "弱冰",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "1184",
+        "effect_mod_type_raw": "1184",
+        "effect_value_raw": "50,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/88",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10180201:Buff_10180201_BuffName",
+      "buff_id": 10180201,
+      "name": "雷鸣祭坛I",
+      "configured_name": "雷鸣祭坛I",
+      "description_config_only": "主动炮台攻击视为雷属性，额外造成{0}%雷属性伤害",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "雷",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/89",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10180202:Buff_10180202_BuffName",
+      "buff_id": 10180202,
+      "name": "雷鸣祭坛II",
+      "configured_name": "雷鸣祭坛II",
+      "description_config_only": "主动炮台攻击视为雷属性，额外造成{0}%雷属性伤害",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "雷",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/90",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10200101:Buff_10200101_BuffName",
+      "buff_id": 10200101,
+      "name": "风暴熊攻速提升",
+      "configured_name": "风暴熊攻速提升",
+      "description_config_only": "攻速提升35%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "350",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/38",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10200102:Buff_10200102_BuffName",
+      "buff_id": 10200102,
+      "name": "风暴熊攻速提升",
+      "configured_name": "风暴熊攻速提升",
+      "description_config_only": "攻速提升55%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "550",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/39",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240101:Buff_10240101_BuffName",
+      "buff_id": 10240101,
+      "name": "全体攻速、攻击力、暴击提升",
+      "configured_name": "全体攻速、攻击力、暴击提升",
+      "description_config_only": "攻速提升35%，攻击力提升50%，暴击率提升25%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 10,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK,Crit",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "450,500,250",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "10240103",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/32",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240102:Buff_10240102_BuffName",
+      "buff_id": 10240102,
+      "name": "全体攻速、攻击力、暴击提升",
+      "configured_name": "全体攻速、攻击力、暴击提升",
+      "description_config_only": "攻速提升35%，攻击力提升50%，暴击率提升25%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 10,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK,Crit",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "450,500,250",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "10240104",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/33",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240103:Buff_10240103_BuffName",
+      "buff_id": 10240103,
+      "name": "Weakness",
+      "configured_name": "虚弱",
+      "description_config_only": "攻击力降低20%，攻速降低20%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 10,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-800,-200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/34",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240104:Buff_10240104_BuffName",
+      "buff_id": 10240104,
+      "name": "Weakness",
+      "configured_name": "虚弱",
+      "description_config_only": "攻击力降低20%，攻速降低20%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 10,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-800,-200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/35",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240105:Buff_10240105_BuffName",
+      "buff_id": 10240105,
+      "name": "全体攻速、攻击力、暴击提升",
+      "configured_name": "全体攻速、攻击力、暴击提升",
+      "description_config_only": "攻速提升35%，攻击力提升50%，暴击率提升25%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 20,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK,Crit",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "850,750,250",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/36",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10240106:Buff_10240106_BuffName",
+      "buff_id": 10240106,
+      "name": "虚弱",
+      "configured_name": "虚弱",
+      "description_config_only": "攻击力降低20%，攻速降低20%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,ATK",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-800,-200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/37",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10290201:Buff_10290201_BuffName",
+      "buff_id": 10290201,
+      "name": "英雄和队长攻速提升",
+      "configured_name": "英雄和队长攻速提升",
+      "description_config_only": "攻速提升35%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "350",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/29",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10290202:Buff_10290202_BuffName",
+      "buff_id": 10290202,
+      "name": "英雄和队长攻速提升",
+      "configured_name": "英雄和队长攻速提升",
+      "description_config_only": "攻速提升55%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "550",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/30",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10290203:Buff_10290203_BuffName",
+      "buff_id": 10290203,
+      "name": "英雄和队长攻速提升",
+      "configured_name": "英雄和队长攻速提升",
+      "description_config_only": "攻速提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/31",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320101:Buff_10320101_BuffName",
+      "buff_id": 10320101,
+      "name": "防御塔攻速提升",
+      "configured_name": "防御塔攻速提升",
+      "description_config_only": "攻速提升35%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "350",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/24",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320102:Buff_10320102_BuffName",
+      "buff_id": 10320102,
+      "name": "防御塔攻速提升+",
+      "configured_name": "防御塔攻速提升+",
+      "description_config_only": "攻速提升55%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "700",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/25",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320103:Buff_10320103_BuffName",
+      "buff_id": 10320103,
+      "name": "防御塔攻速提升+",
+      "configured_name": "防御塔攻速提升+",
+      "description_config_only": "攻速提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/26",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320103:Buff_10320103_BuffName_2",
+      "buff_id": 10320103,
+      "name": "普攻附带buff",
+      "configured_name": "普攻附带buff",
+      "description_config_only": "普攻附带buff",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 4,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "normalAttackBuff",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "100008",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/40",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320201:Buff_10320201_BuffName",
+      "buff_id": 10320201,
+      "name": "防御力提升",
+      "configured_name": "防御力提升",
+      "description_config_only": "伤害减免5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "Defense",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "50",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/27",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10320202:Buff_10320202_BuffName",
+      "buff_id": 10320202,
+      "name": "防御力提升+",
+      "configured_name": "防御力提升+",
+      "description_config_only": "伤害减免10%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "Defense",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "100",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/28",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10330201:Buff_10330201_BuffName",
+      "buff_id": 10330201,
+      "name": "蚀骨之环I",
+      "configured_name": "蚀骨之环I",
+      "description_config_only": "造成伤害时额外造成{0}%毒属性伤害",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "毒",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/91",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "10330202:Buff_10330202_BuffName",
+      "buff_id": 10330202,
+      "name": "蚀骨之环II",
+      "configured_name": "蚀骨之环II",
+      "description_config_only": "造成伤害时额外造成{0}%毒属性伤害",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "毒",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 9999,
+        "effect_type_raw": "0",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/92",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "20130101:Buff_20130101_BuffName",
+      "buff_id": 20130101,
+      "name": "光合寄生·I",
+      "configured_name": "光合寄生·I",
+      "description_config_only": "敌方攻击力和最大生命值提升{0}%",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "pstower",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 2,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK,MaxHP",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1500,1500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/112",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "20130102:Buff_20130102_BuffName",
+      "buff_id": 20130102,
+      "name": "光合寄生·II",
+      "configured_name": "光合寄生·II",
+      "description_config_only": "敌方攻击力和最大生命值提升{0}%",
+      "config": {
+        "is_debuff": true,
+        "buff_tag_raw": "pstower",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 2,
+        "base_duration_raw": 8,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK,MaxHP",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "2500,2500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/113",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000401:Buff_40000401_BuffName",
+      "buff_id": 40000401,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "120",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/65",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000402:Buff_40000402_BuffName",
+      "buff_id": 40000402,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "140",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/66",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000403:Buff_40000403_BuffName",
+      "buff_id": 40000403,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "160",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/67",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000404:Buff_40000404_BuffName",
+      "buff_id": 40000404,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "180",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/68",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000405:Buff_40000405_BuffName",
+      "buff_id": 40000405,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/69",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000406:Buff_40000406_BuffName",
+      "buff_id": 40000406,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "220",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/70",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000407:Buff_40000407_BuffName",
+      "buff_id": 40000407,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "240",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/71",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000408:Buff_40000408_BuffName",
+      "buff_id": 40000408,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "260",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/72",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000409:Buff_40000409_BuffName",
+      "buff_id": 40000409,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "280",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/73",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40000410:Buff_40000410_BuffName",
+      "buff_id": 40000410,
+      "name": "攻速提升",
+      "configured_name": "攻速提升",
+      "description_config_only": "攻速提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/74",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001001:Buff_40001001_BuffName",
+      "buff_id": 40001001,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升7.5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "75",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/75",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001002:Buff_40001002_BuffName",
+      "buff_id": 40001002,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升15%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "150",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/76",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001003:Buff_40001003_BuffName",
+      "buff_id": 40001003,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升22.5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "225",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/77",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001004:Buff_40001004_BuffName",
+      "buff_id": 40001004,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升30%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/78",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001005:Buff_40001005_BuffName",
+      "buff_id": 40001005,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升37.5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "375",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/79",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001006:Buff_40001006_BuffName",
+      "buff_id": 40001006,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升45%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "450",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/80",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001007:Buff_40001007_BuffName",
+      "buff_id": 40001007,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升52.5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "525",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/81",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001008:Buff_40001008_BuffName",
+      "buff_id": 40001008,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升60%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "600",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/82",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001009:Buff_40001009_BuffName",
+      "buff_id": 40001009,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升67.5%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "675",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/83",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001010:Buff_40001010_BuffName",
+      "buff_id": 40001010,
+      "name": "金币获取提升",
+      "configured_name": "金币获取提升",
+      "description_config_only": "金币获取提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "0",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 15,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "GoldGain",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/84",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001201:Buff_40001201_BuffName",
+      "buff_id": 40001201,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/41",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001202:Buff_40001202_BuffName",
+      "buff_id": 40001202,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "600",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/42",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001203:Buff_40001203_BuffName",
+      "buff_id": 40001203,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "700",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/43",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001204:Buff_40001204_BuffName",
+      "buff_id": 40001204,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "800",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/44",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001205:Buff_40001205_BuffName",
+      "buff_id": 40001205,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "900",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/45",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001206:Buff_40001206_BuffName",
+      "buff_id": 40001206,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/46",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001207:Buff_40001207_BuffName",
+      "buff_id": 40001207,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1100",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/47",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001208:Buff_40001208_BuffName",
+      "buff_id": 40001208,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1200",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/48",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001209:Buff_40001209_BuffName",
+      "buff_id": 40001209,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1300",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/49",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001210:Buff_40001210_BuffName",
+      "buff_id": 40001210,
+      "name": "伤害提升",
+      "configured_name": "伤害提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/50",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001211:Buff_40001211_BuffName",
+      "buff_id": 40001211,
+      "name": "伤害额外提升",
+      "configured_name": "伤害额外提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "5000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/51",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001212:Buff_40001212_BuffName",
+      "buff_id": 40001212,
+      "name": "伤害额外提升",
+      "configured_name": "伤害额外提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "5000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/52",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001213:Buff_40001213_BuffName",
+      "buff_id": 40001213,
+      "name": "伤害额外提升",
+      "configured_name": "伤害额外提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "5000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/53",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001214:Buff_40001214_BuffName",
+      "buff_id": 40001214,
+      "name": "伤害额外提升",
+      "configured_name": "伤害额外提升",
+      "description_config_only": "伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "5000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/54",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001301:Buff_40001301_BuffName",
+      "buff_id": 40001301,
+      "name": "额外结算",
+      "configured_name": "额外结算",
+      "description_config_only": "额外结算{0}次",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "额外结算次数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "10",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/93",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001302:Buff_40001302_BuffName",
+      "buff_id": 40001302,
+      "name": "心脏恢复I",
+      "configured_name": "心脏恢复I",
+      "description_config_only": "每秒恢复最大生命的{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "最大生命恢复",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "10",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/94",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001303:Buff_40001303_BuffName",
+      "buff_id": 40001303,
+      "name": "心脏恢复II",
+      "configured_name": "心脏恢复II",
+      "description_config_only": "每秒恢复最大生命的{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "最大生命恢复",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "20",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/95",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001304:Buff_40001304_BuffName",
+      "buff_id": 40001304,
+      "name": "头脑恢复I",
+      "configured_name": "头脑恢复I",
+      "description_config_only": "每秒恢复最大蓝量的{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "最大蓝量恢复",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "25",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/96",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001305:Buff_40001305_BuffName",
+      "buff_id": 40001305,
+      "name": "头脑恢复II",
+      "configured_name": "头脑恢复II",
+      "description_config_only": "每秒恢复最大蓝量的{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "2",
+        "effect_attr_raw": "最大蓝量恢复",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "50",
+        "effect_interval_raw": 1.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/97",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001306:Buff_40001306_BuffName",
+      "buff_id": 40001306,
+      "name": "技能蓝耗减免",
+      "configured_name": "技能蓝耗减免",
+      "description_config_only": "本次技能蓝耗降低{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "技能蓝耗减免",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "1000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/98",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40001307:Buff_40001307_BuffName",
+      "buff_id": 40001307,
+      "name": "升星伤害强化",
+      "configured_name": "升星伤害强化",
+      "description_config_only": "本次伤害提升{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "1184",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "伤害系数",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "5000",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/99",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010201:Buff_40010201_BuffName",
+      "buff_id": 40010201,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-100",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/55",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010202:Buff_40010202_BuffName",
+      "buff_id": 40010202,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-105",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/56",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010203:Buff_40010203_BuffName",
+      "buff_id": 40010203,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-110",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/57",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010204:Buff_40010204_BuffName",
+      "buff_id": 40010204,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-115",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/58",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010205:Buff_40010205_BuffName",
+      "buff_id": 40010205,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-120",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/59",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010206:Buff_40010206_BuffName",
+      "buff_id": 40010206,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-125",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/60",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010207:Buff_40010207_BuffName",
+      "buff_id": 40010207,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-130",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/61",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010208:Buff_40010208_BuffName",
+      "buff_id": 40010208,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-135",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/62",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010209:Buff_40010209_BuffName",
+      "buff_id": 40010209,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-140",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/63",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "40010210:Buff_40010210_BuffName",
+      "buff_id": 40010210,
+      "name": "冷却时间减少",
+      "configured_name": "冷却时间减少",
+      "description_config_only": "冷却时间减少{0}%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "CD",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "-150",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/64",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "90150101:Buff_90150101_BuffName",
+      "buff_id": 90150101,
+      "name": "狂战光环",
+      "configured_name": "狂战光环",
+      "description_config_only": "全体敌人攻击速度和移动速度提升50%，持续5秒",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "goblinemperor",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 5,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATKSpeed,MoveSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500,500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/108",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000001:Buff_91000001_BuffName",
+      "buff_id": 91000001,
+      "name": "怪物强化·变大变强",
+      "configured_name": "怪物强化·变大变强",
+      "description_config_only": "攻击力和最大生命值提升250%，体型放大2倍。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK,MaxHP",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "3500,5500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/114",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000002:Buff_91000002_BuffName",
+      "buff_id": 91000002,
+      "name": "怪物强化·物理抗性",
+      "configured_name": "怪物强化·物理抗性",
+      "description_config_only": "物理抗性提升50%。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "物理属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/115",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000003:Buff_91000003_BuffName",
+      "buff_id": 91000003,
+      "name": "怪物强化·火焰抗性",
+      "configured_name": "怪物强化·火焰抗性",
+      "description_config_only": "火属性抗性提升50%。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "火属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/116",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000004:Buff_91000004_BuffName",
+      "buff_id": 91000004,
+      "name": "怪物强化·冰霜抗性",
+      "configured_name": "怪物强化·冰霜抗性",
+      "description_config_only": "冰属性抗性提升50%。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "冰属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/117",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000005:Buff_91000005_BuffName",
+      "buff_id": 91000005,
+      "name": "怪物强化·雷电抗性",
+      "configured_name": "怪物强化·雷电抗性",
+      "description_config_only": "雷属性抗性提升50%。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "雷属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/118",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000006:Buff_91000006_BuffName",
+      "buff_id": 91000006,
+      "name": "怪物强化·毒素抗性",
+      "configured_name": "怪物强化·毒素抗性",
+      "description_config_only": "毒属性抗性提升50%。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "毒属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "500",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/119",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000007:Buff_91000007_BuffName",
+      "buff_id": 91000007,
+      "name": "怪物强化·闪烁",
+      "configured_name": "怪物强化·闪烁",
+      "description_config_only": "距离缩短一半",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "",
+        "stack_type_raw": "",
+        "max_stacks_raw": 0,
+        "base_duration_raw": 0,
+        "effect_type_raw": "",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/121",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000008:Buff_91000008_BuffName",
+      "buff_id": 91000008,
+      "name": "怪物强化·无法选中",
+      "configured_name": "怪物强化·无法选中",
+      "description_config_only": "无法直接选中作为目标，但仍可以被群体伤害或者持续伤害攻击",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "",
+        "stack_type_raw": "",
+        "max_stacks_raw": 0,
+        "base_duration_raw": 0,
+        "effect_type_raw": "",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/122",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000009:Buff_91000009_BuffName",
+      "buff_id": 91000009,
+      "name": "怪物强化·复活",
+      "configured_name": "怪物强化·复活",
+      "description_config_only": "死亡后原地复活1次",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "",
+        "stack_type_raw": "",
+        "max_stacks_raw": 0,
+        "base_duration_raw": 0,
+        "effect_type_raw": "",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/123",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000010:Buff_91000010_BuffName",
+      "buff_id": 91000010,
+      "name": "怪物强化·召唤",
+      "configured_name": "怪物强化·召唤",
+      "description_config_only": "持续召唤同类怪物，每秒5只。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "",
+        "stack_type_raw": "",
+        "max_stacks_raw": 0,
+        "base_duration_raw": 0,
+        "effect_type_raw": "",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/124",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000011:Buff_91000011_BuffName",
+      "buff_id": 91000011,
+      "name": "怪物强化·唯一弱点",
+      "configured_name": "怪物强化·唯一弱点",
+      "description_config_only": "直接伤害免疫，但受到的持续伤害提升至5倍",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "",
+        "buff_type_raw": "",
+        "stack_type_raw": "",
+        "max_stacks_raw": 0,
+        "base_duration_raw": 0,
+        "effect_type_raw": "",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/125",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000012:Buff_91000012_BuffName",
+      "buff_id": 91000012,
+      "name": "冰雪之地",
+      "configured_name": "冰雪之地",
+      "description_config_only": "所有怪物的冰属性抗性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "冰属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/126",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000013:Buff_91000013_BuffName",
+      "buff_id": 91000013,
+      "name": "炎热之地",
+      "configured_name": "炎热之地",
+      "description_config_only": "所有怪物的火属性抗性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "火属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/127",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000014:Buff_91000014_BuffName",
+      "buff_id": 91000014,
+      "name": "瘟疫之地",
+      "configured_name": "瘟疫之地",
+      "description_config_only": "所有怪物的毒属性抗性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "毒属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/128",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000015:Buff_91000015_BuffName",
+      "buff_id": 91000015,
+      "name": "雷鸣之地",
+      "configured_name": "雷鸣之地",
+      "description_config_only": "所有怪物的雷属性抗性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "雷属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/129",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000016:Buff_91000016_BuffName",
+      "buff_id": 91000016,
+      "name": "兵器之地",
+      "configured_name": "兵器之地",
+      "description_config_only": "所有怪物的物理抗性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "物理属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/130",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000017:Buff_91000017_BuffName",
+      "buff_id": 91000017,
+      "name": "古战场",
+      "configured_name": "古战场",
+      "description_config_only": "所有怪物的全属性抗性性提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物强化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "全属性抗性提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/131",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000018:Buff_91000018_BuffName",
+      "buff_id": 91000018,
+      "name": "炎热弱点",
+      "configured_name": "炎热弱点",
+      "description_config_only": "你找到了敌方的弱点，它们受到火属性伤害提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "受到火属性伤害提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/132",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000019:Buff_91000019_BuffName",
+      "buff_id": 91000019,
+      "name": "冰雪弱点",
+      "configured_name": "冰雪弱点",
+      "description_config_only": "你找到了敌方的弱点，它们受到冰属性伤害提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "受到冰属性伤害提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/133",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000020:Buff_91000020_BuffName",
+      "buff_id": 91000020,
+      "name": "瘟疫弱点",
+      "configured_name": "瘟疫弱点",
+      "description_config_only": "你找到了敌方的弱点，它们受到毒属性伤害提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "受到毒属性伤害提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/134",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000021:Buff_91000021_BuffName",
+      "buff_id": 91000021,
+      "name": "雷鸣弱点",
+      "configured_name": "雷鸣弱点",
+      "description_config_only": "你找到了敌方的弱点，它们受到雷属性伤害提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "受到雷属性伤害提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/135",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000022:Buff_91000022_BuffName",
+      "buff_id": 91000022,
+      "name": "兵器弱点",
+      "configured_name": "兵器弱点",
+      "description_config_only": "你找到了敌方的弱点，它们受到物理伤害提升75%",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "受到物理伤害提升",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "750",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/136",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "91000023:Buff_91000023_BuffName",
+      "buff_id": 91000023,
+      "name": "魔王没有弱点！",
+      "configured_name": "魔王没有弱点！",
+      "description_config_only": "魔王太强了，你无法获知任何弱点。",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "怪物弱化",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": -1,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "",
+        "effect_mod_type_raw": "",
+        "effect_value_raw": "",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/137",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    },
+    {
+      "buff_row_key": "980100101:Buff_980100101_BuffName",
+      "buff_id": 980100101,
+      "name": "异教国王·赞歌光环",
+      "configured_name": "异教国王·赞歌光环",
+      "description_config_only": "攻击力、攻击速度和移动速度提升25%，持续3秒",
+      "config": {
+        "is_debuff": false,
+        "buff_tag_raw": "humanking",
+        "buff_type_raw": "0",
+        "stack_type_raw": "2",
+        "max_stacks_raw": 1,
+        "base_duration_raw": 3,
+        "effect_type_raw": "1",
+        "effect_attr_raw": "ATK,ATKSpeed,MoveSpeed",
+        "effect_mod_type_raw": "1",
+        "effect_value_raw": "250,250,250",
+        "effect_interval_raw": 0.0,
+        "end_buff_raw": "",
+        "buffstring_raw": ""
+      },
+      "config_pointer": "research/config-tables.json#/tables/BuffConfig/120",
+      "database_evidence_id": 215562423942443432,
+      "related_findings": [],
+      "runtime_status": "configuration_only_unless_bounded_finding_cited",
+      "unknowns": [
+        "application success and immunity",
+        "refresh, expiration and reapplication",
+        "actual ownership and tick attribution unless a narrow finding applies"
+      ]
+    }
+  ],
+  "runtime_generated_buffs": [
+    {
+      "buff_id": 10180101,
+      "producer_unit_id": 1018,
+      "producer_skill_group_id": 101801,
+      "skill_level": 1,
+      "configured_duration_seconds": 3,
+      "config_row_present": false,
+      "rule": "Active unexpired runtime buff can override effective character element to Lightning; level 3 has a separate active type-0 hero Mana-waiver guard.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        }
+      ],
+      "unknowns": [
+        "actual application time after arrival coroutine",
+        "higher-priority character element override"
+      ]
+    },
+    {
+      "buff_id": 10180102,
+      "producer_unit_id": 1018,
+      "producer_skill_group_id": 101801,
+      "skill_level": 2,
+      "configured_duration_seconds": 5,
+      "config_row_present": false,
+      "rule": "Active unexpired runtime buff can override effective character element to Lightning; level 3 has a separate active type-0 hero Mana-waiver guard.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        }
+      ],
+      "unknowns": [
+        "actual application time after arrival coroutine",
+        "higher-priority character element override"
+      ]
+    },
+    {
+      "buff_id": 10180103,
+      "producer_unit_id": 1018,
+      "producer_skill_group_id": 101801,
+      "skill_level": 3,
+      "configured_duration_seconds": 5,
+      "config_row_present": false,
+      "rule": "Active unexpired runtime buff can override effective character element to Lightning; level 3 has a separate active type-0 hero Mana-waiver guard.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        }
+      ],
+      "unknowns": [
+        "actual application time after arrival coroutine",
+        "higher-priority character element override"
+      ]
+    }
+  ],
+  "verified_lifecycle_rules": [
+    {
+      "id": "STATUS-RULE-01",
+      "mechanic_slug": "status.cap.100003",
+      "stage": "effective_stack_cap",
+      "buff_ids": [
+        100003
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed status cap uses hard-coded base and default-table baselines; the raw table maximum is not the effective cap.",
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "conditions": [],
+      "limitations": [
+        "Native default-table baseline for 100003 is 10; serialized MaxStacks is 10; hard-coded base is 10. Dynamic bonus provider at 0xa05f20 is not fully resolved."
+      ],
+      "evidence": {
+        "mechanic_slug": "status.cap.100003",
+        "confidence": 1,
+        "evidence_id": 17758061200776222,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/30"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/2",
+          "function": "ClampMaxStacksForBuff",
+          "rva": "0xa11a80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/364",
+          "function": "GetManagedBuffDefaultTableMaxStacks",
+          "rva": "0xa12730",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-02",
+      "mechanic_slug": "status.cap.100006",
+      "stage": "effective_stack_cap",
+      "buff_ids": [
+        100006
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed status cap uses hard-coded base and default-table baselines; the raw table maximum is not the effective cap.",
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "conditions": [],
+      "limitations": [
+        "Native default-table baseline for 100006 is 15; serialized MaxStacks is 10; hard-coded base is 10. Dynamic bonus provider at 0xa05f20 is not fully resolved."
+      ],
+      "evidence": {
+        "mechanic_slug": "status.cap.100006",
+        "confidence": 1,
+        "evidence_id": 273219084548062935,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/31"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/2",
+          "function": "ClampMaxStacksForBuff",
+          "rva": "0xa11a80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/364",
+          "function": "GetManagedBuffDefaultTableMaxStacks",
+          "rva": "0xa12730",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-03",
+      "mechanic_slug": "status.cap.100007",
+      "stage": "effective_stack_cap",
+      "buff_ids": [
+        100007
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed status cap uses hard-coded base and default-table baselines; the raw table maximum is not the effective cap.",
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "conditions": [],
+      "limitations": [
+        "Native default-table baseline for 100007 is 20; serialized MaxStacks is 20; hard-coded base is 15. Dynamic bonus provider at 0xa05f20 is not fully resolved."
+      ],
+      "evidence": {
+        "mechanic_slug": "status.cap.100007",
+        "confidence": 1,
+        "evidence_id": 45510799114494611,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/32"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/2",
+          "function": "ClampMaxStacksForBuff",
+          "rva": "0xa11a80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/364",
+          "function": "GetManagedBuffDefaultTableMaxStacks",
+          "rva": "0xa12730",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-04",
+      "mechanic_slug": "status.cap.100008",
+      "stage": "effective_stack_cap",
+      "buff_ids": [
+        100008
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed status cap uses hard-coded base and default-table baselines; the raw table maximum is not the effective cap.",
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "conditions": [],
+      "limitations": [
+        "Native default-table baseline for 100008 is 9999; serialized MaxStacks is 9999; hard-coded base is 15. Dynamic bonus provider at 0xa05f20 is not fully resolved."
+      ],
+      "evidence": {
+        "mechanic_slug": "status.cap.100008",
+        "confidence": 1,
+        "evidence_id": 1050821064501729018,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/33"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/2",
+          "function": "ClampMaxStacksForBuff",
+          "rva": "0xa11a80",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/364",
+          "function": "GetManagedBuffDefaultTableMaxStacks",
+          "rva": "0xa12730",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-05",
+      "mechanic_slug": "status.burn-base",
+      "stage": "managed_tick_base",
+      "buff_ids": [
+        100003
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed Burn tick base uses target maxHP floored at1 times0.002 before per-stack/source bonuses, rather than directly trusting the table coefficient.",
+      "formula": "basePerStack = max(1,target.maxHP)*0.002",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "status.burn-base",
+        "confidence": 1,
+        "evidence_id": 748770401934313677,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/34"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/5",
+          "function": "ComputeTickDamage",
+          "rva": "0xa12020",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-06",
+      "mechanic_slug": "status.poison-base",
+      "stage": "managed_tick_base",
+      "buff_ids": [
+        100007
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Before source bonuses and with talent148 absent, Poison uses missing HP capped at half maximum HP, multiplied by0.005. Talent148 replaces this term and talent178 can add another component.",
+      "formula": "basePerStack = min(max(0,max(1,maxHP)-max(0,currentHP)),0.5*max(1,maxHP))*0.005",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "status.poison-base",
+        "confidence": 1,
+        "evidence_id": 176247080659185095,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/39"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/7",
+          "function": "ComputePoisonStackDamage",
+          "rva": "0xa11d50",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-07",
+      "mechanic_slug": "status.rend-base",
+      "stage": "managed_tick_base",
+      "buff_ids": [
+        100008
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Managed Rend tick base uses target currentHP at field offset0x378, then applies source bonuses and a further multiplier. It is not the Burn max-HP base.",
+      "formula": "basePerStack = max(0,target.currentHP)*0.002",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "status.rend-base",
+        "confidence": 1,
+        "evidence_id": 792409358113976537,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/35"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/5",
+          "function": "ComputeTickDamage",
+          "rva": "0xa12020",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-08",
+      "mechanic_slug": "status.paralysis-vulnerability",
+      "stage": "incoming_damage_modifier",
+      "buff_ids": [
+        100013
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Positive incoming damage is multiplied by1.3 while the target has buff100013. This runtime multiplier is fixed in the inspected helper.",
+      "formula": "hasParalysis ? damage*1.3 : damage",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "status.paralysis-vulnerability",
+        "confidence": 1,
+        "evidence_id": 1146409572853291483,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/50"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/531",
+          "function": "ApplyParalysisVulnerability",
+          "rva": "0xa19f10",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-09",
+      "mechanic_slug": "status.rend-vulnerability",
+      "stage": "incoming_damage_modifier",
+      "buff_ids": [
+        100008
+      ],
+      "runtime_buff_ids": [],
+      "rule": "A positive incoming hit on a target with Rend is multiplied by1.3 plus the full-stack bonus ratio. At full stacks that bonus helper returns effective cap*0.01.",
+      "formula": "hasRend ? damage*(1.3+fullStackBonusRatio) : damage",
+      "conditions": [],
+      "limitations": [],
+      "evidence": {
+        "mechanic_slug": "status.rend-vulnerability",
+        "confidence": 1,
+        "evidence_id": 338169414248331789,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/49"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/528",
+          "function": "ApplyTearVulnerability",
+          "rva": "0xa10f70",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/4",
+          "function": "GetTearFullStackBonusRatio",
+          "rva": "0xa129c0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-10",
+      "mechanic_slug": "SYN-001",
+      "stage": "sequential_incoming_damage_modifiers",
+      "buff_ids": [
+        100008,
+        100013
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Rend and Paralysis compose sequentially in the inspected incoming-damage dispatcher. This is target-wide amplification for positive damage reaching this route.",
+      "formula": "D_after = D_before * (1.3 + fullRendBonusRatio) * 1.3; below full Rend cap: 1.69 * D_before",
+      "conditions": [
+        "Both buffs are active on the same valid enemy.",
+        "Positive damage traverses PassiveSkillDispatcher.ModifyIncomingDamage."
+      ],
+      "limitations": [
+        "Not a universal final-HP multiplier; later mitigation/clamps/bypasses, immunity and status uptime remain separate."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-001",
+        "confidence": 1,
+        "evidence_id": 1025680253000108462,
+        "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+        "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+        "source_pointer": "/findings/0"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/41",
+          "function": "PassiveSkillDispatcher.ModifyIncomingDamage",
+          "rva": "0x8fe590",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/528",
+          "function": "ElementDebuffDamageRuntime.ApplyTearVulnerability",
+          "rva": "0xa10f70",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/4",
+          "function": "ElementDebuffDamageRuntime.GetTearFullStackBonusRatio",
+          "rva": "0xa129c0",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/531",
+          "function": "ParalysisBuffRuntime.ApplyParalysisVulnerability",
+          "rva": "0xa19f10",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-11",
+      "mechanic_slug": "SYN-009",
+      "stage": "prerequisite_and_apply_request",
+      "buff_ids": [
+        100006,
+        100013
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Paralyzing Strike requires the target already to have Shock 100006; it then rolls the configured probability and applies Paralysis 100013 with a hard-coded two-second requested duration.",
+      "formula": null,
+      "conditions": [
+        "Valid carrier/target and equipped group 20000418.",
+        "Resolved normal-attack callback; target receiver has Shock 100006.",
+        "Random roll succeeds (current parameter 100 permille = 10%)."
+      ],
+      "limitations": [
+        "Successful ApplyBuff request does not prove control uptime on every immune/boss target.",
+        "Helper uses fixed duration 2 seconds; do not generalize table edits to runtime."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-009",
+        "confidence": 1,
+        "evidence_id": 343327638090749507,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/6"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/363",
+          "function": "WeaponSkillParalysisStrike20000418.TryProcOnNormalAttackResolved",
+          "rva": "0x991390",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/25",
+          "function": "ParalysisBuffRuntime.TryApplyToShockedTarget",
+          "rva": "0xa1a080",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-12",
+      "mechanic_slug": "SYN-016",
+      "stage": "distinct_managed_tick_bases",
+      "buff_ids": [
+        100003,
+        100007
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Burn and Poison use different target-HP bases in the inspected managed tick paths: Burn uses maximum HP; Poison without talent 148 uses missing HP capped at half maximum.",
+      "formula": "Burn base=max(1,targetMaxHP)*0.002; Poison baseline=min(targetMaxHP-targetHP,targetMaxHP*0.5)*0.005",
+      "conditions": [
+        "Managed tick path selected.",
+        "For the stated Poison base, talent 148 absent; talent 178 may add a separate component."
+      ],
+      "limitations": [
+        "These are pre-source-bonus bases, not complete DPS formulas.",
+        "Do not use caster ATK to scale every target-HP status tick."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-016",
+        "confidence": 1,
+        "evidence_id": 931023252338256111,
+        "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+        "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+        "source_pointer": "/findings/15"
+      },
+      "native_references": [
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/5",
+          "function": "ElementDebuffDamageRuntime.ComputeTickDamage",
+          "rva": "0xa12020",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        },
+        {
+          "file": "research/native-functions.json",
+          "pointer": "/7",
+          "function": "ElementDebuffDamageRuntime.ComputePoisonStackDamage",
+          "rva": "0xa11d50",
+          "source_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-13",
+      "mechanic_slug": "SYN-019",
+      "stage": "status_removal_before_added_hit",
+      "buff_ids": [
+        100005,
+        100011
+      ],
+      "runtime_buff_ids": [],
+      "rule": "Molten Core removes Freeze 100011, Chill 100005, and other buffs matched by the slow-like keywords before its additional fire hit. This directly conflicts with preserving those states for control and other state-dependent attacks.",
+      "formula": null,
+      "conditions": [
+        "Equipped group 20000450 and valid enemy receiver.",
+        "At least one existing buff passes IsSlowLikeBuff."
+      ],
+      "limitations": [
+        "The initialized exact-ID set is 100011/100005; additional name/description/tag keywords are 减速, 寒冷, 冰冻, slow, cold, freeze.",
+        "The native helper removes matching buff records; ordering relative to other attackers and immunity still requires observation."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-019",
+        "confidence": 1,
+        "evidence_id": 195315275290681140,
+        "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+        "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+        "source_pointer": "/findings/14"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/23",
+          "function": "WeaponSkillSpecialRuntime.TryProcMagmaCore",
+          "rva": "0x970be0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/26",
+          "function": "WeaponSkillSpecialRuntime.IsSlowLikeBuff",
+          "rva": "0x95ed90",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/37",
+          "function": "WeaponSkillSpecialRuntime..cctor",
+          "rva": "0x975970",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    },
+    {
+      "id": "STATUS-RULE-14",
+      "mechanic_slug": "SYN-034",
+      "stage": "runtime_generated_buff_and_element_override",
+      "buff_ids": [],
+      "runtime_buff_ids": [
+        10180101,
+        10180102,
+        10180103
+      ],
+      "rule": "Hen Gen active target eligibility accepts slot content types 0, 1 and 3, excluding Captain type 2. Native runtime buff IDs 10180101/10180102/10180103 select levels 1/2/3; active unexpired buffs enable the Lightning override.",
+      "formula": "configured duration: level1 3 seconds, level2/3 5 seconds; mana waiver only runtimeBuffId=10180103 and IsActiveHeroSlot",
+      "conditions": [
+        "Wave active; valid eligible unit; active unexpired runtime buff is present.",
+        "Application rechecks target eligibility after the arrival coroutine.",
+        "Native effective-element getter must reach this override.",
+        "Use matching GameAssembly/metadata hashes and the cited native path.",
+        "Use actual runtime skill levels; intersect equipment candidates with independently verified equip legality."
+      ],
+      "limitations": [
+        "These runtime buff IDs are synthesized/native IDs absent from BuffConfig; do not join them to unrelated table rows.",
+        "Character-element getter has an earlier override with higher precedence.",
+        "Do not assume all 17 units or free-roaming summons are converted.",
+        "Arrival animation/coroutine can delay recipient buff application; configured duration is not an instant common cast-time window.",
+        "Conversion eligibility does not grant mana waiver to type-1/type-3 units."
+      ],
+      "evidence": {
+        "mechanic_slug": "SYN-034",
+        "confidence": 1,
+        "evidence_id": 722489819391921953,
+        "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+        "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+        "source_pointer": "/findings/16"
+      },
+      "native_references": [
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/79",
+          "function": "StormTotemBuffRuntime.IsUltimateTarget",
+          "rva": "0xa1c2e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/80",
+          "function": "StormTotemBuffRuntime.CollectUltimateBuffTargets",
+          "rva": "0xa1b030",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/83",
+          "function": "StormTotemBuffRuntime.ResolveUltimateGrantBuffId",
+          "rva": "0xa1c7f0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/84",
+          "function": "StormTotemBuffRuntime.ResolveUltimateDurationSeconds",
+          "rva": "0xa1c6e0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/71",
+          "function": "SkillGroup_101801.Fire",
+          "rva": "0x87d320",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/72",
+          "function": "SkillGroup_101801.ApplyBuffToHero",
+          "rva": "0x87cc20",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/88",
+          "function": "<Co_ArrivalFxThenBuff>d__7.MoveNext",
+          "rva": "0x888d30",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/70",
+          "function": "StormTotemBuffRuntime.GetActiveUltimateBuffId",
+          "rva": "0xa1b590",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/85",
+          "function": "StormTotemBuffRuntime.TryGetThunderElementOverride",
+          "rva": "0xa1c9c0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/90",
+          "function": "HeroUnit.GetEffectiveAttackElement",
+          "rva": "0x509080",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/91",
+          "function": "HeroUnit.GetEffectiveCharacterElement",
+          "rva": "0x5092f0",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        },
+        {
+          "file": "research/skills-synergies/native-offline.json",
+          "pointer": "/methods/65",
+          "function": "StormTotemBuffRuntime.ShouldIgnoreSkillMpCost",
+          "rva": "0xa1c930",
+          "source_sha256": "d89a1c144cd0b4ad4d2e7ce9508cf2d9fbd818728803a5fd7cf7d393f6676e0f"
+        }
+      ],
+      "confidence": "archived_native_narrow"
+    }
+  ],
+  "managed_cap_examples": [
+    {
+      "buff_id": 100003,
+      "code_base": 10,
+      "default_table_baseline": 10,
+      "configured_max_stacks": 10,
+      "illustrative_cap_at_dynamic_bonus_zero": 10,
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "dynamic_bonus_unresolved": true,
+      "evidence": {
+        "mechanic_slug": "status.cap.100003",
+        "confidence": 1,
+        "evidence_id": 17758061200776222,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/30"
+      }
+    },
+    {
+      "buff_id": 100006,
+      "code_base": 10,
+      "default_table_baseline": 15,
+      "configured_max_stacks": 10,
+      "illustrative_cap_at_dynamic_bonus_zero": 10,
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "dynamic_bonus_unresolved": true,
+      "evidence": {
+        "mechanic_slug": "status.cap.100006",
+        "confidence": 1,
+        "evidence_id": 273219084548062935,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/31"
+      }
+    },
+    {
+      "buff_id": 100007,
+      "code_base": 15,
+      "default_table_baseline": 20,
+      "configured_max_stacks": 20,
+      "illustrative_cap_at_dynamic_bonus_zero": 15,
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "dynamic_bonus_unresolved": true,
+      "evidence": {
+        "mechanic_slug": "status.cap.100007",
+        "confidence": 1,
+        "evidence_id": 45510799114494611,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/32"
+      }
+    },
+    {
+      "buff_id": 100008,
+      "code_base": 15,
+      "default_table_baseline": 9999,
+      "configured_max_stacks": 9999,
+      "illustrative_cap_at_dynamic_bonus_zero": 15,
+      "formula": "effectiveMax = codeBase + dynamicBonus + max(0,baseMaxFromConfig-dynamicBonus-defaultTableBaseline)",
+      "dynamic_bonus_unresolved": true,
+      "evidence": {
+        "mechanic_slug": "status.cap.100008",
+        "confidence": 1,
+        "evidence_id": 1050821064501729018,
+        "source_file": "MECHANICS_EVIDENCE.json",
+        "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+        "source_pointer": "/findings/33"
+      }
+    }
+  ]
+}

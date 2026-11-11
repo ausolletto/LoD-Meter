@@ -28,6 +28,9 @@ Build `steam-26540892-0eacaceb3536-730594cd90ee`; Steam build `26540892`. Resear
 - [Unit-skill catalogue and configured level changes](mechanics-atlas/UNIT_SKILL_RULES.json)
 - [Targeted unit-to-unit relationships](mechanics-atlas/UNIT_SYNERGIES.json)
 - [Unit-skill and orange-effect compatibility](mechanics-atlas/UNIT_ORANGE_COMPATIBILITY.json)
+- [Buff and debuff lifecycle evidence](mechanics-atlas/STATUS_EFFECTS.md)
+- [Configured status catalogue and bounded rules](mechanics-atlas/STATUS_RULES.json)
+- [Targeted status interactions](mechanics-atlas/STATUS_INTERACTIONS.json)
 
 Check the build first, then query the database before extending a mechanic. Use the recorded conditions, limitations and source pointers; preserve historical versions. Do not start new research unless explicitly requested. Repository-wide guidance is in [AGENTS.md](../AGENTS.md).
 

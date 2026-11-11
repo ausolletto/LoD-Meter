@@ -1,0 +1,425 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "pairing_policy": "Targeted status routes only; absent pairs and matching descriptions remain unknown.",
+  "relationships": [
+    {
+      "id": "STATUS-REL-01",
+      "buff_id": 100003,
+      "partner_kind": "buff",
+      "partner_id": 100007,
+      "classification": "compatible_independent",
+      "activation_conditions": [
+        "Both managed tick paths execute on a valid target; Poison baseline assumes talent 148 absent."
+      ],
+      "scope": "same target separate periodic HP bases",
+      "stacking_behavior": "Burn reads floored maximum HP; Poison reads capped missing HP. The cited route establishes neither a shared stack pool nor a multiplicative tick formula.",
+      "evidence": [
+        {
+          "mechanic_slug": "status.burn-base",
+          "confidence": 1,
+          "evidence_id": 748770401934313677,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/34"
+        },
+        {
+          "mechanic_slug": "status.poison-base",
+          "confidence": 1,
+          "evidence_id": 176247080659185095,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/39"
+        },
+        {
+          "mechanic_slug": "SYN-016",
+          "confidence": 1,
+          "evidence_id": 931023252338256111,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "limitations": [
+        "Burn increasing missing HP can affect later Poison base, but ordering and actual combined output are not established."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-02",
+      "buff_id": 100003,
+      "partner_kind": "buff",
+      "partner_id": 100007,
+      "classification": "unknown",
+      "activation_conditions": [
+        "Burn reduces target HP before a later Poison tick on the same target."
+      ],
+      "scope": "cross-tick target HP state",
+      "stacking_behavior": "A potential indirect Poison-base change is described as supported incomplete; no observed or universal synergy is asserted.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        }
+      ],
+      "limitations": [
+        "Tick order, other damage, status uptime and talent 148 branch remain unresolved."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-03",
+      "buff_id": 100008,
+      "partner_kind": "buff",
+      "partner_id": 100013,
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Both statuses are active on one valid enemy and positive incoming damage traverses PassiveSkillDispatcher.ModifyIncomingDamage."
+      ],
+      "scope": "same target incoming damage",
+      "stacking_behavior": "Sequential factors: damage × (1.3 + fullRendBonusRatio) × 1.3; below full Rend cap the inspected factors yield 1.69× before later stages.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-001",
+          "confidence": 1,
+          "evidence_id": 1025680253000108462,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/0"
+        },
+        {
+          "mechanic_slug": "status.rend-vulnerability",
+          "confidence": 1,
+          "evidence_id": 338169414248331789,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/49"
+        },
+        {
+          "mechanic_slug": "status.paralysis-vulnerability",
+          "confidence": 1,
+          "evidence_id": 1146409572853291483,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/50"
+        }
+      ],
+      "limitations": [
+        "Later mitigation, immunity, uptime and complete HP loss are separate."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-04",
+      "buff_id": 100006,
+      "partner_kind": "buff",
+      "partner_id": 100013,
+      "classification": "conditional_synergy",
+      "activation_conditions": [
+        "Target already has Shock 100006; equipped Paralyzing Strike 20000418 gets a resolved normal-attack callback and succeeds its configured probability roll."
+      ],
+      "scope": "same target Shock prerequisite to Paralysis request",
+      "stacking_behavior": "Shock is prerequisite; the helper requests Paralysis for two seconds. Request does not prove control landed on immune or boss targets.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-009",
+          "confidence": 1,
+          "evidence_id": 343327638090749507,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/6"
+        }
+      ],
+      "limitations": [
+        "No claim that Shock alone converts to Paralysis or that every request succeeds."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "prior_relation_id": "ORANGE-REL-06"
+    },
+    {
+      "id": "STATUS-REL-05",
+      "buff_id": 100005,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000450,
+      "classification": "conflicting",
+      "activation_conditions": [
+        "Molten Core has an eligible target proc and Chill 100005 exists on that target."
+      ],
+      "scope": "target status before added Fire hit",
+      "stacking_behavior": "Molten Core removes Chill before its additional hit.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        }
+      ],
+      "limitations": [
+        "Other attackers and immunity determine whether the removed state could have been used first."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "prior_relation_id": "ORANGE-REL-09"
+    },
+    {
+      "id": "STATUS-REL-06",
+      "buff_id": 100011,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000450,
+      "classification": "conflicting",
+      "activation_conditions": [
+        "Molten Core has an eligible target proc and Freeze 100011 exists on that target."
+      ],
+      "scope": "target status before added Fire hit",
+      "stacking_behavior": "Molten Core removes Freeze before its additional hit.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-019",
+          "confidence": 1,
+          "evidence_id": 195315275290681140,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/14"
+        }
+      ],
+      "limitations": [
+        "Other attackers and immunity determine whether the removed state could have been used first."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "prior_relation_id": "ORANGE-REL-08"
+    },
+    {
+      "id": "STATUS-REL-07",
+      "buff_id": 100007,
+      "partner_kind": "talent",
+      "partner_id": 148,
+      "classification": "conditional_replacement",
+      "activation_conditions": [
+        "Poison managed tick path is selected and talent 148 branch is active."
+      ],
+      "scope": "Poison base component",
+      "stacking_behavior": "Talent 148 replaces the inspected missing-HP baseline; its replacement formula is not established by this narrow finding.",
+      "evidence": [
+        {
+          "mechanic_slug": "status.poison-base",
+          "confidence": 1,
+          "evidence_id": 176247080659185095,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/39"
+        },
+        {
+          "mechanic_slug": "SYN-016",
+          "confidence": 1,
+          "evidence_id": 931023252338256111,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "limitations": [
+        "Do not reuse the baseline formula when talent 148 is active."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-08",
+      "buff_id": 100007,
+      "partner_kind": "talent",
+      "partner_id": 178,
+      "classification": "conditional_addition",
+      "activation_conditions": [
+        "Poison managed tick path is selected and talent 178 contributes."
+      ],
+      "scope": "Poison tick component",
+      "stacking_behavior": "Talent 178 can add a separate component; no full tick formula is inferred.",
+      "evidence": [
+        {
+          "mechanic_slug": "status.poison-base",
+          "confidence": 1,
+          "evidence_id": 176247080659185095,
+          "source_file": "MECHANICS_EVIDENCE.json",
+          "source_sha256": "be70221d1655d9a0451b857e4e08161c0cfe0804dd8f147003b33f766ae8929a",
+          "source_pointer": "/findings/39"
+        },
+        {
+          "mechanic_slug": "SYN-016",
+          "confidence": 1,
+          "evidence_id": 931023252338256111,
+          "source_file": "research/skills-synergies/SYNERGY_MATRIX.json",
+          "source_sha256": "a031b747135130194d646214ca82a8da8ff989d0e4bc1cc4fa8c305b8e80cd96",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "limitations": [
+        "Source bonuses, stack count, and attribution remain separate."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-09",
+      "buff_id": 10180103,
+      "partner_kind": "orange_effect",
+      "partner_id": 20000443,
+      "classification": "compatible_independent",
+      "activation_conditions": [
+        "Active level-3 Hen Gen buff reaches an eligible type-0 hero; Frost Blessing holder is originally Ice and a cast reaches IsHeroElement(Ice)."
+      ],
+      "scope": "converted holder and Ice fallback helper",
+      "stacking_behavior": "Lightning override does not by itself eliminate Ice eligibility because this helper checks base Ice after effective element.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        },
+        {
+          "mechanic_slug": "SYN-043",
+          "confidence": 1,
+          "evidence_id": 941225943684452607,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/34"
+        }
+      ],
+      "limitations": [
+        "Base fallback is helper-specific, not a universal conversion rule."
+      ],
+      "confidence_level": "composed_archived_native_routes",
+      "prior_relation_id": "ORANGE-REL-19"
+    },
+    {
+      "id": "STATUS-REL-10",
+      "buff_id": 10180103,
+      "partner_kind": "unit_skill",
+      "partner_id": 101801,
+      "classification": "conditional_activation",
+      "activation_conditions": [
+        "Level-3 runtime buff 10180103 is active on a type-0 hero and its skill cost helper checks the waiver."
+      ],
+      "scope": "holder mana-cost route",
+      "stacking_behavior": "This native buff ID enables the inspected waiver; buffs 10180101/02 and type-1/type-3 recipients do not gain it.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-034",
+          "confidence": 1,
+          "evidence_id": 722489819391921953,
+          "source_file": "research/skills-synergies/HERO_SKILL_COMPATIBILITY.json",
+          "source_sha256": "d02c7dc1ecdd273dabca6cbe09a45f1eac15af9d23a1997cdabde69aa9821545",
+          "source_pointer": "/findings/16"
+        }
+      ],
+      "limitations": [
+        "Requested cast, successful cast and Hen Gen credit remain separate checks."
+      ],
+      "confidence_level": "archived_native_narrow",
+      "prior_relation_id": null
+    },
+    {
+      "id": "STATUS-REL-11",
+      "buff_id": 100007,
+      "partner_kind": "orange_effect_pair",
+      "partner_id": [
+        20000505,
+        20000508
+      ],
+      "classification": "unknown",
+      "activation_conditions": [
+        "Toxic Mire and Hex are considered against the same Poison target."
+      ],
+      "scope": "target Poison state candidate",
+      "stacking_behavior": "Published candidate is incomplete; similar descriptions do not prove shared stacks or detonation order.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-017",
+          "confidence": 4,
+          "evidence_id": 211200397511132470,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/12"
+        }
+      ],
+      "limitations": [
+        "No verified pairwise execution path."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "prior_relation_id": "ORANGE-REL-25"
+    },
+    {
+      "id": "STATUS-REL-12",
+      "buff_id": 100008,
+      "partner_kind": "orange_effect_pair",
+      "partner_id": [
+        20000511,
+        20000507
+      ],
+      "classification": "unknown",
+      "activation_conditions": [
+        "Swordsong and Moonlit Reverie are considered against the same Rend target."
+      ],
+      "scope": "target Rend state candidate",
+      "stacking_behavior": "Published candidate is incomplete; stack cap and consumption pairing are unresolved.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-018",
+          "confidence": 4,
+          "evidence_id": 1152013478178744914,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/13"
+        }
+      ],
+      "limitations": [
+        "No verified pairwise execution path."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "prior_relation_id": "ORANGE-REL-26"
+    },
+    {
+      "id": "STATUS-REL-13",
+      "buff_id": 100011,
+      "partner_kind": "unit_skill_group",
+      "partner_id": [
+        101001,
+        101101,
+        101401
+      ],
+      "classification": "unknown",
+      "activation_conditions": [
+        "One configured Ice skill and a Freeze target are considered with a consuming orange effect."
+      ],
+      "scope": "same target control state candidate",
+      "stacking_behavior": "The published Ice/Freeze compatibility candidate is unknown, so no skill-to-orange trigger is asserted.",
+      "evidence": [
+        {
+          "mechanic_slug": "SYN-020",
+          "confidence": 5,
+          "evidence_id": 93257658622776191,
+          "source_file": "research/skills-synergies/ORANGE_GEAR_INTERACTIONS.json",
+          "source_sha256": "2d9e3a4c1b519c6c1815989d18500ba8ea8bcf4463644396d0b19b8a8cfb2e0a",
+          "source_pointer": "/findings/15"
+        }
+      ],
+      "limitations": [
+        "Do not infer Freeze application or consumption from skill names."
+      ],
+      "confidence_level": "insufficient_combined_evidence",
+      "prior_relation_id": null
+    }
+  ]
+}

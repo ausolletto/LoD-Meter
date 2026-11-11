@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import sqlite3
+import math
 from collections import Counter
 from pathlib import Path
 
@@ -21,6 +22,8 @@ MATRIX = json.loads((Path(__file__).parent / "ORANGE_SYNERGY_MATRIX.json").read_
 UNIT = json.loads((Path(__file__).parent / "UNIT_SKILL_RULES.json").read_text(encoding="utf-8"))
 UNIT_SYNERGIES = json.loads((Path(__file__).parent / "UNIT_SYNERGIES.json").read_text(encoding="utf-8"))
 UNIT_ORANGE = json.loads((Path(__file__).parent / "UNIT_ORANGE_COMPATIBILITY.json").read_text(encoding="utf-8"))
+STATUS = json.loads((Path(__file__).parent / "STATUS_RULES.json").read_text(encoding="utf-8"))
+STATUS_INTERACTIONS = json.loads((Path(__file__).parent / "STATUS_INTERACTIONS.json").read_text(encoding="utf-8"))
 
 
 def sha256(path: Path) -> str:
@@ -484,6 +487,115 @@ def check_mechanic_reference(db: sqlite3.Connection, ref: dict) -> None:
     assert finding["id"] == ref["mechanic_slug"]
 
 
+def check_status_research(db: sqlite3.Connection) -> tuple[int,int,int,Counter]:
+    """Verify the 138-row status index, native pointers and bounded arithmetic."""
+    for document in (STATUS,STATUS_INTERACTIONS):
+        assert document["build_id"] == BUILD["build_id"]
+        assert document["database_sha256"] == BUILD["database_sha256"]
+    assert STATUS["installed_game_rechecked_in_cloud"] is False
+    config = json.loads((ROOT/"research/config-tables.json").read_text(encoding="utf-8"))["tables"]["BuffConfig"]
+    source_rows = {r[0]:r for r in db.execute("SELECT buff_row_key,buff_id,name,raw_json,evidence_id FROM buffs")}
+    rows = {r["buff_row_key"]:r for r in STATUS["configured_buffs"]}
+    assert len(rows)==len(STATUS["configured_buffs"])==len(source_rows)==len(config)==138
+    buff_ids = {r["buff_id"] for r in rows.values()}
+    assert len(buff_ids)==137
+    assert sum(r["buff_id"]==10320103 for r in rows.values())==2
+    assert sum(bool(r["config"]["is_debuff"]) for r in rows.values())==17
+    assert sum(any(e["confidence"]==1 for e in r["related_findings"]) for r in rows.values())==7
+    fields={"is_debuff":"IsDebuff","buff_tag_raw":"BuffTag","buff_type_raw":"BuffType",
+            "stack_type_raw":"StackType","max_stacks_raw":"MaxStacks","base_duration_raw":"BaseDuration",
+            "effect_type_raw":"Effect1_Type","effect_attr_raw":"Effect1_Attr",
+            "effect_mod_type_raw":"Effect1_ModType","effect_value_raw":"Effect1_Value",
+            "effect_interval_raw":"Effect1_Interval","end_buff_raw":"EndBuff","buffstring_raw":"Buffstring"}
+    for key,record in rows.items():
+        buff_id,name,raw_text,evidence_id=source_rows[key][1:]
+        assert (record["buff_id"],record["name"],record["database_evidence_id"])==(buff_id,name,evidence_id)
+        path,pointer=record["config_pointer"].split("#",1)
+        assert path=="research/config-tables.json" and pointer.startswith("/tables/BuffConfig/")
+        original=config[int(pointer.rsplit("/",1)[1])]
+        raw=json.loads(raw_text)
+        assert (int(original["BuffID"]),original["BuffNameLocKey"],original["BuffName"],original["BuffDesc"]) == (
+            buff_id,raw["BuffNameLocKey"],record["configured_name"],record["description_config_only"])
+        for field,source_field in fields.items():
+            assert record["config"][field]==raw[source_field]
+        expected=set()
+        for slug,ids_text in db.execute("SELECT slug,game_ids_json FROM mechanics"):
+            ids=json.loads(ids_text or "{}")
+            if isinstance(ids,dict) and buff_id in ids.get("buffIds",[]):expected.add(slug)
+            elif isinstance(ids,list) and slug.startswith(("status.","poison.")) and buff_id in ids:expected.add(slug)
+        assert {r["mechanic_slug"] for r in record["related_findings"]}==expected
+        for finding in record["related_findings"]:check_mechanic_reference(db,finding)
+        assert record["unknowns"] and record["runtime_status"]=="configuration_only_unless_bounded_finding_cited"
+    runtime={r["buff_id"]:r for r in STATUS["runtime_generated_buffs"]}
+    assert runtime.keys()=={10180101,10180102,10180103}
+    for buff_id,record in runtime.items():
+        assert not db.execute("SELECT 1 FROM buffs WHERE buff_id=?",(buff_id,)).fetchone()
+        assert record["skill_level"]==buff_id-10180100
+        assert record["configured_duration_seconds"]==(3 if buff_id==10180101 else 5)
+        assert record["config_row_present"] is False and record["producer_skill_group_id"]==101801
+        assert {e["mechanic_slug"] for e in record["evidence"]}=={"SYN-034"}
+        for e in record["evidence"]:check_mechanic_reference(db,e)
+    slugs=set()
+    for rule in STATUS["verified_lifecycle_rules"]:
+        slug=rule["mechanic_slug"]
+        assert slug not in slugs
+        slugs.add(slug)
+        m=db.execute("SELECT confidence,rule,formula,conditions_json,limitations_json FROM mechanics WHERE slug=?",(slug,)).fetchone()
+        assert m and m[0]==1
+        assert (rule["rule"],rule["formula"],rule["conditions"],rule["limitations"]) == (
+            m[1],m[2],json.loads(m[3] or "[]"),json.loads(m[4] or "[]"))
+        assert rule["confidence"]=="archived_native_narrow" and rule["stage"] and rule["native_references"]
+        check_mechanic_reference(db,rule["evidence"])
+        for n in rule["native_references"]:
+            assert sha256(ROOT/n["file"])==n["source_sha256"]
+            method=resolve_json_pointer(ROOT/n["file"],n["pointer"])
+            assert method["rva"]==n["rva"]
+            assert n["function"] in {method["name"],method["class"]+"."+method["name"]}
+    assert len(slugs)==14
+    expected_caps={100003:(10,10),100006:(10,15),100007:(15,20),100008:(15,9999)}
+    assert {r["buff_id"] for r in STATUS["managed_cap_examples"]}==expected_caps.keys()
+    for c in STATUS["managed_cap_examples"]:
+        bid=c["buff_id"]
+        base,baseline=expected_caps[bid]
+        maximum=next(r["config"]["max_stacks_raw"] for r in rows.values() if r["buff_id"]==bid)
+        assert (c["code_base"],c["default_table_baseline"],c["configured_max_stacks"])==(base,baseline,maximum)
+        assert c["illustrative_cap_at_dynamic_bonus_zero"]==base+max(0,maximum-baseline)
+        assert c["formula"]==db.execute("SELECT formula FROM mechanics WHERE slug=?",(f"status.cap.{bid}",)).fetchone()[0]
+        limits=db.execute("SELECT limitations_json FROM mechanics WHERE slug=?",(f"status.cap.{bid}",)).fetchone()[0]
+        assert f"baseline for {bid} is {baseline}" in limits and f"hard-coded base is {base}" in limits
+        check_mechanic_reference(db,c["evidence"])
+    # Check only the documented pre-source-bonus examples, not complete tick damage.
+    maximum,current=1000.0,400.0
+    assert math.isclose(max(1,maximum)*0.002,2)
+    assert math.isclose(min(max(0,max(1,maximum)-max(0,current)),0.5*max(1,maximum))*0.005,2.5)
+    assert math.isclose(max(0,current)*0.002,0.8)
+    assert math.isclose(1.3*1.3,1.69)
+    interactions=STATUS_INTERACTIONS["relationships"]
+    assert len({r["id"] for r in interactions})==len(interactions)==13
+    categories=Counter()
+    for r in interactions:
+        assert r["buff_id"] in buff_ids or r["buff_id"] in runtime
+        assert r["classification"] in {"compatible_independent","conditional_synergy","conditional_activation",
+                                        "conditional_replacement","conditional_addition","conflicting","unknown"}
+        kind=r["partner_kind"]
+        if kind=="buff":assert r["partner_id"] in buff_ids
+        elif kind=="orange_effect":assert r["partner_id"] in {x["effect_id"] for x in ORANGE["effects"]}
+        elif kind=="orange_effect_pair":assert set(r["partner_id"]) <= {x["effect_id"] for x in ORANGE["effects"]}
+        elif kind=="unit_skill":assert r["partner_id"] in {x["skill_group_id"] for x in UNIT["linked_skill_groups"]}
+        elif kind=="unit_skill_group":assert set(r["partner_id"]) <= {x["skill_group_id"] for x in UNIT["linked_skill_groups"]}
+        else:assert kind=="talent" and db.execute("SELECT 1 FROM talents WHERE talent_id=?",(r["partner_id"],)).fetchone()
+        assert r["activation_conditions"] and r["scope"] and r["stacking_behavior"] and r["limitations"]
+        assert r["evidence"]
+        if r["classification"]=="unknown":assert r["confidence_level"]=="insufficient_combined_evidence"
+        else:assert all(e["confidence"]==1 for e in r["evidence"])
+        for e in r["evidence"]:check_mechanic_reference(db,e)
+        if r["prior_relation_id"]:
+            prior=next(x for x in MATRIX["relationships"] if x["id"]==r["prior_relation_id"])
+            assert r["classification"]==prior["classification"]
+        categories[r["classification"]]+=1
+    return len(rows),len(runtime),len(slugs),categories
+
+
 def main() -> None:
     assert sha256(DB) == BUILD["database_sha256"] == ATLAS["knowledgebase_sha256"]
     assert ATLAS["build_id"] == BUILD["build_id"]
@@ -505,12 +617,14 @@ def main() -> None:
     equipment_count = check_equipment_rules(db, known)
     orange_count, orange_classes = check_orange_research(db)
     unit_count, link_count, unit_native_count, unit_classes, unit_orange_classes = check_unit_research(db)
+    status_count, runtime_status_count, status_rule_count, status_classes = check_status_research(db)
     print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
     print(f"Validated {stat_count} bounded stat rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {attack_count} bounded attack-event rules, archived method sites and configuration examples; installed game bytes were not checked in Cloud.")
     print(f"Validated {equipment_count} bounded equipment rules, archived method sites and category counts; installed game bytes were not checked in Cloud.")
     print(f"Validated {orange_count} orange effect records and {sum(orange_classes.values())} targeted relations: {dict(orange_classes)}; installed game bytes were not checked in Cloud.")
     print(f"Validated {unit_count} units, {link_count} links, 633 linked skill-level rows, {unit_native_count} bounded skill routes, {dict(unit_classes)} unit relations and {dict(unit_orange_classes)} unit-orange relations; installed game bytes were not checked in Cloud.")
+    print(f"Validated {status_count} configured buff rows, {runtime_status_count} distinct runtime-generated IDs, {status_rule_count} bounded findings and {sum(status_classes.values())} targeted status relations: {dict(status_classes)}; installed game bytes were not checked in Cloud.")
 
 
 if __name__ == "__main__":
