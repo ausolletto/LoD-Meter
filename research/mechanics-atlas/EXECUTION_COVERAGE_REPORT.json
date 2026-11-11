@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "baseline": {
+    "configured_orange_effects": 98,
+    "orange_effects_with_bounded_routes": 16,
+    "orange_effects_without_bounded_routes": 82,
+    "configured_units": 71,
+    "defined_linked_skill_groups": 187,
+    "linked_skill_groups_with_bounded_routes": 9,
+    "linked_skill_groups_without_bounded_routes": 178
+  },
+  "investigation": {
+    "orange_candidates": 11,
+    "unit_skill_candidates": 4,
+    "total_candidates": 15,
+    "new_orange_bounded_routes": 4,
+    "new_unit_bounded_routes": 0,
+    "newly_verified_activation_conditions": 4,
+    "newly_verified_holder_eligibility_rules": 0,
+    "newly_verified_stacking_rules": 0,
+    "prior_routes_recounted_as_new": 0
+  },
+  "after": {
+    "configured_orange_effects": 98,
+    "orange_effects_with_bounded_routes": 20,
+    "orange_effects_without_bounded_routes": 78,
+    "configured_units": 71,
+    "defined_linked_skill_groups": 187,
+    "linked_skill_groups_with_bounded_routes": 9,
+    "linked_skill_groups_without_bounded_routes": 178
+  },
+  "coverage_policy": "A route is counted only for an effect or linked skill group with a newly documented archived native callback, its guard and its bounded outcome. Configured descriptions, named methods, shared helpers, and Phase 8 compositions alone do not raise execution coverage.",
+  "cloud_limit": "Published archive instructions and immutable knowledgebase are checked in Cloud; matching installed GameAssembly.dll and metadata bytes are unavailable, so native byte or live gameplay validation is not claimed."
+}

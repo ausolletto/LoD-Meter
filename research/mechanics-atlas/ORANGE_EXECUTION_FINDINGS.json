@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "archived_native_file": "research/native-functions.json",
+  "archived_native_sha256": "2bdb7e8300a0ac24eec7f00be4e840f803e38412f1b5435253f7c6dfffb2e4ce",
+  "catalog_file": "research/native-catalog.json",
+  "catalog_sha256": "a2e51c89cb5f1c9120822397f2cd5a90f349011688ad33b90078352f9bd811d4",
+  "config_file": "research/config-tables.json",
+  "config_sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+  "installed_game_rechecked_in_cloud": false,
+  "new_bounded_routes": [
+    {
+      "id": "EX-OR-01",
+      "effect_id": 20000410,
+      "name": "Enchanting Melody",
+      "configured_item_families": ["剑", "弓", "锤", "杖"],
+      "configured_legal_item_count": 27,
+      "holder_boundary": "The handler checks the equipped skill group on its HeroUnit holder; configured weapon legality does not establish inventory ownership or category-wide equip permission.",
+      "confidence": "archived_native_narrow",
+      "event": "normal_attack_resolved",
+      "guarded_outcome": "The resolved dispatcher reaches the effect handler. The handler requires the holder's group 20000410, a usable target, a parsed and clamped chance, a successful chance test, and further enemy-state checks before it calls SimpleEnemy.ApplyWeaponCharm with parsed duration and end-damage points.",
+      "configuration_example": "EffectParam 50 per-mille gives chance 0.05; EffectParam2 4000 ms gives 4 s; EffectParam3 100 per-mille gives 10 percent points for the call. These are configured inputs, not a measured proc frequency or damage result.",
+      "guards": ["HasSkillGroup(20000410)", "target and enemy state accepted", "chance clamp [0,1] and roll succeeds"],
+      "outcome_boundary": "ApplyWeaponCharm is a void call. Its internal acceptance, refresh behavior, later target selection and actual end damage are not established by this caller alone.",
+      "native": [
+        {"pointer": "/352", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackResolved", "rva": "0x96c9c0", "sites": ["0x96cba4"]},
+        {"pointer": "/348", "method": "WeaponSkillCharmMelody20000410.TryProcOnNormalAttackResolved", "rva": "0x98bbf0", "sites": ["0x98bd14", "0x98bd1c", "0x98bd50", "0x98bd97", "0x98bdfb", "0x98bf40", "0x98bf9b", "0x98bfda"]}
+      ],
+      "catalog_targets": [{"class": "SimpleEnemy", "method": "ApplyWeaponCharm", "rva": "0x56f320"}],
+      "limitations": ["Only the inspected resolved callback and call boundary are verified.", "No universal holder category, status duration in live play, or actual end-damage claim follows."]
+    },
+    {
+      "id": "EX-OR-02",
+      "effect_id": 20000419,
+      "name": "Overcharged Core",
+      "configured_item_families": ["剑", "弓", "锤", "杖"],
+      "configured_legal_item_count": 27,
+      "holder_boundary": "The per-hero state and group check concern the HeroUnit passed to the handler; weapon-pool legality is not proof of an equipped copy.",
+      "confidence": "archived_native_narrow",
+      "event": "normal_attack_fired_and_resolved_forwarder",
+      "guarded_outcome": "The fired dispatcher reaches a per-hero counter handler for group 20000419. It parses a positive attack threshold with fallback 10. An uncharged callback increments the counter; reaching the threshold resets it and marks the state charged. A later callback clears the charged flag and, only if a seed enemy resolves, calls ProcLightningChain.",
+      "configuration_example": "EffectParam is 10 attacks in the published row. The threshold branch is not a guarantee that the next callback produces damage: the charged flag is cleared before seed resolution.",
+      "guards": ["HasSkillGroup(20000419)", "hero state available", "threshold reached on prior eligible callback", "seed enemy resolution succeeds for chain call"],
+      "outcome_boundary": "The separately archived resolved entry point forwards to the fired handler, but its caller was not established here; it is not evidence of an independent counter. ProcLightningChain and paralysis-area internals are not archived here, so actual chain hits and paralysis applications remain unverified.",
+      "native": [
+        {"pointer": "/353", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired", "rva": "0x96be80", "sites": ["0x96c971"]},
+        {"pointer": "/346", "method": "WeaponSkillChargeOverload20000419.TryProcOnNormalAttackResolved", "rva": "0x98bad0", "sites": ["0x98bb3f"]},
+        {"pointer": "/347", "method": "WeaponSkillChargeOverload20000419.TryProcOnNormalAttackFired", "rva": "0x98b750", "sites": ["0x98b83a", "0x98b886", "0x98b8ca", "0x98ba1d", "0x98ba65", "0x98ba98", "0x98baab", "0x98bab9"]}
+      ],
+      "catalog_targets": [{"class": "WeaponSkillChargeOverload20000419", "method": "ProcLightningChain", "rva": "0x98af20"}],
+      "limitations": ["Counter persistence and reset at battle boundaries need the unarchived ClearBattle path.", "No claim about Rapid Fire nested callbacks or per-hit charge count is made."]
+    },
+    {
+      "id": "EX-OR-03",
+      "effect_id": 20000481,
+      "name": "Chain Thunder",
+      "configured_item_families": ["剑", "弓", "锤", "杖"],
+      "configured_legal_item_count": 47,
+      "holder_boundary": "The fired handler requires the HeroUnit's group; configured weapon-pool membership alone does not prove holder runtime eligibility.",
+      "confidence": "archived_native_narrow",
+      "event": "normal_attack_fired",
+      "guarded_outcome": "The fired dispatcher calls the effect handler. It checks group 20000481 and a resolved seed enemy, reads the configured ratio with a fallback and clamps it to [0,1]. After a successful chance test it calls WeaponSkillLightningChainCombat.ProcChainFromHero.",
+      "configuration_example": "EffectParam 100 per-mille gives a configured chance of 0.1; the archived fallback is 0.05 if the row is unavailable. Neither value is an observed proc rate.",
+      "guards": ["HasSkillGroup(20000481)", "TryResolveSeedEnemy succeeds", "clamped chance is positive and roll succeeds"],
+      "outcome_boundary": "The chain-producer call is established; its unarchived body leaves actual target count, damage and chained hits outside this finding.",
+      "native": [
+        {"pointer": "/353", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired", "rva": "0x96be80", "sites": ["0x96c93b"]},
+        {"pointer": "/349", "method": "WeaponSkillLightningChain20000481.TryProcOnNormalAttackFired", "rva": "0x98efd0", "sites": ["0x98f166", "0x98f191", "0x98f1c6", "0x98f352", "0x98f3ad", "0x98f53d"]}
+      ],
+      "catalog_targets": [{"class": "WeaponSkillLightningChainCombat", "method": "ProcChainFromHero", "rva": "0x990110"}],
+      "limitations": ["The handler contains diagnostic formatting paths; those are not execution evidence.", "A fired event is not a per-target hit callback."]
+    },
+    {
+      "id": "EX-OR-04",
+      "effect_id": 20000452,
+      "name": "Fortress Strike",
+      "configured_item_families": ["饰品"],
+      "configured_legal_item_count": 6,
+      "holder_boundary": "The handler checks the group on its HeroUnit holder; accessory-pool legality does not establish that every unit category can equip accessories.",
+      "confidence": "archived_native_narrow",
+      "event": "normal_attack_fired",
+      "guarded_outcome": "The fired dispatcher calls the handler for group 20000452. For a usable target and positive computed amount, the handler multiplies the nonnegative parsed EffectParam2 ratio by CastleBase.maxHP and calls ApplyDirectWeaponDamage with the holder as owner.",
+      "configuration_example": "EffectParam2 is 15 per-mille (0.015). If runtime Castle maxHP were 1,000, the pre-pipeline requested amount would be 15. This does not establish accepted damage or a full damage formula.",
+      "guards": ["HasSkillGroup(20000452)", "target accepted", "Castle instance and positive maxHP", "computed requested amount > 0"],
+      "outcome_boundary": "The direct-damage call is a requested damage path; mitigation, immunity, and final HP loss are outside this handler.",
+      "native": [
+        {"pointer": "/353", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired", "rva": "0x96be80", "sites": ["0x96c57d"]},
+        {"pointer": "/361", "method": "WeaponSkillSpecialRuntime.TryProcFortressStrike", "rva": "0x96e6f0", "sites": ["0x96e7ea", "0x96e821", "0x96e872", "0x96e896", "0x96e8e3", "0x96e8f4", "0x96e901", "0x96e90a", "0x96e960"]},
+        {"pointer": "/495", "method": "<CoOtherverseReplayAfterDefeat>d__204.MoveNext", "rva": "0x606a20", "sites": ["0x606bd6", "0x606c16"]}
+      ],
+      "catalog_targets": [{"class": "CastleBase", "field": "maxHP", "offset": 36}, {"class": "CastleBase", "method": "get_IsDefeatSettlementPending", "rva": "0x4dfe70"}, {"class": "WeaponSkillSpecialRuntime", "method": "ApplyDirectWeaponDamage", "rva": "0x9524a0"}],
+      "limitations": ["The maxHP example is conditional; no private Castle state is used.", "EffectParam's separate maxHP bonus is not re-derived here."]
+    }
+  ],
+  "investigated_not_promoted": [
+    {"effect_id": 20000454, "name": "Frost Nova", "native_pointer": "/354", "reason": "Counter and area/status downstream behavior were not fully traced in this pass."},
+    {"effect_id": 20000421, "name": "High Voltage Field", "native_pointer": "/355", "reason": "The multi-target damage and status sink needs a bounded follow-through."},
+    {"effect_id": 20000483, "name": "Meteor", "native_pointer": "/356", "reason": "Shared cast-trigger helper also references 20000484; separate ownership and final meteor production remain to be resolved."},
+    {"effect_id": 20000484, "name": "Meteor Boost", "native_pointer": "/356", "reason": "Shared helper reference alone does not establish an independent execution route."},
+    {"effect_id": 20000487, "name": "Dart", "native_pointer": "/357", "reason": "The guarded chance branch reaches an unindexed call target; its effect outcome was not established."},
+    {"effect_id": 20000489, "name": "Ice Burst", "native_pointer": "/358", "reason": "Area effect and frozen-target qualification need a complete sink trace."},
+    {"effect_id": 20000490, "name": "Ice Burst Boost", "native_pointer": "/358", "reason": "Shared helper reference does not establish a separate producer or accepted hit."}
+  ]
+}

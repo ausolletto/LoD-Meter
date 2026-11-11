@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "config_file": "research/config-tables.json",
+  "config_sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+  "installed_game_rechecked_in_cloud": false,
+  "new_bounded_routes": [],
+  "investigated_not_promoted": [
+    {
+      "skill_group_id": 100801,
+      "unit_id": 1008,
+      "name": "Gold Siphon",
+      "config_pointer": "research/config-tables.json#/tables/SkillConfig/182",
+      "classification": "configured_only",
+      "reason": "The configured death-in-area Gold bonus does not establish the kill owner, accepted Gold transaction, or native execution path. ENEMY_REWARD_RULES.json already leaves this runtime link unknown."
+    },
+    {
+      "skill_group_id": 100901,
+      "unit_id": 1009,
+      "name": "EXP Aura",
+      "config_pointer": "research/config-tables.json#/tables/SkillConfig/176",
+      "classification": "configured_only",
+      "reason": "The configured death-in-area EXP bonus does not establish an accepted Castle EXP change. ENEMY_REWARD_RULES.json already leaves this runtime link unknown."
+    },
+    {
+      "skill_group_id": 101301,
+      "unit_id": 1013,
+      "name": "Frost Arrow Volley",
+      "config_pointer": "research/config-tables.json#/tables/SkillConfig/216",
+      "classification": "configured_only",
+      "reason": "Configuration describes a timed extra-projectile window, but no archived group execution body proves whether its arrows raise normal-attack-fired or per-target resolved callbacks."
+    },
+    {
+      "skill_group_id": 102901,
+      "unit_id": 1029,
+      "name": "Bullseye",
+      "config_pointer": "research/config-tables.json#/tables/SkillConfig/313",
+      "classification": "configured_only",
+      "reason": "The configured ten-arrow and Rend description does not prove projectile count, accepted status stacks, or orange on-hit eligibility without the native cast and hit callbacks."
+    }
+  ],
+  "evidence_limit": "The published native-functions.json and native-offline.json archives contain no complete execution body for these four skill groups. Absence from these selected archives is not evidence that the game lacks the skills."
+}
