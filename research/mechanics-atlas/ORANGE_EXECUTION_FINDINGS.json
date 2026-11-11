@@ -88,9 +88,10 @@
       "outcome_boundary": "The direct-damage call is a requested damage path; mitigation, immunity, and final HP loss are outside this handler.",
       "native": [
         {"pointer": "/353", "method": "WeaponSkillSpecialRuntime.TryOnNormalAttackFired", "rva": "0x96be80", "sites": ["0x96c57d"]},
-        {"pointer": "/361", "method": "WeaponSkillSpecialRuntime.TryProcFortressStrike", "rva": "0x96e6f0", "sites": ["0x96e7ea", "0x96e821", "0x96e872", "0x96e8f4", "0x96e901", "0x96e90a", "0x96e960"]}
+        {"pointer": "/361", "method": "WeaponSkillSpecialRuntime.TryProcFortressStrike", "rva": "0x96e6f0", "sites": ["0x96e7ea", "0x96e821", "0x96e872", "0x96e896", "0x96e8e3", "0x96e8f4", "0x96e901", "0x96e90a", "0x96e960"]},
+        {"pointer": "/495", "method": "<CoOtherverseReplayAfterDefeat>d__204.MoveNext", "rva": "0x606a20", "sites": ["0x606bd6", "0x606c16"]}
       ],
-      "catalog_targets": [{"class": "CastleBase", "field": "maxHP", "offset": 36}, {"class": "WeaponSkillSpecialRuntime", "method": "ApplyDirectWeaponDamage", "rva": "0x9524a0"}],
+      "catalog_targets": [{"class": "CastleBase", "field": "maxHP", "offset": 36}, {"class": "CastleBase", "method": "get_IsDefeatSettlementPending", "rva": "0x4dfe70"}, {"class": "WeaponSkillSpecialRuntime", "method": "ApplyDirectWeaponDamage", "rva": "0x9524a0"}],
       "limitations": ["The maxHP example is conditional; no private Castle state is used.", "EffectParam's separate maxHP bonus is not re-derived here."]
     }
   ],

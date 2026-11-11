@@ -980,6 +980,8 @@ def check_execution_coverage(db: sqlite3.Connection) -> tuple[int, int]:
         "0x96c971": "0x98b750", "0x98bb3f": "0x98b750", "0x98ba65": "0x98af20",
         "0x96c93b": "0x98efd0", "0x98f53d": "0x990110",
         "0x96c57d": "0x96e6f0", "0x96e960": "0x9524a0",
+        "0x96e896": "0x527fe0", "0x96e8e3": "0x527fe0",
+        "0x606bd6": "0x527fe0", "0x606c16": "0x4dfe70",
     }
     assert all(method_sites[site]["target"] == target for site, target in expected_calls.items())
     assert method_sites["0x98ba98"]["asm"] == "inc ecx"
