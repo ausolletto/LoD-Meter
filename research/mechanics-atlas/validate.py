@@ -35,11 +35,7 @@ def check_pointer(reference: str, slug_set: set[str]) -> None:
     for token in pointer.lstrip("/").split("/"):
         token = token.replace("~1", "/").replace("~0", "~")
         data = data[int(token)] if isinstance(data, list) else data[token]
-    if isinstance(data, dict) and data.get("id") in slug_set:
-        return
-    # A source may prove a different part of a composed claim. A pointer must
-    # still resolve to an identified source finding.
-    assert isinstance(data, dict) and isinstance(data.get("id"), str), reference
+    assert isinstance(data, dict) and data.get("id") in slug_set, reference
 
 
 def main() -> None:
@@ -58,7 +54,7 @@ def main() -> None:
         assert item["source_references"]
         for reference in item["source_references"]:
             check_pointer(reference, slugs)
-    print(f"Validated {len(seen)} cross-system claims, all cited mechanic IDs and source pointers; database hash matches.")
+    print(f"Validated {len(seen)} cross-system claims, cited mechanic IDs and published source pointers; private archive locators carry hashes; database hash matches.")
 
 
 if __name__ == "__main__":
