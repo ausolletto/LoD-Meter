@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "steam_build_id": "26540892",
+  "assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "method_identity": "Names and RVAs resolved from build-matched IL2CPP metadata; instructions decoded from installed disk bytes in an isolated helper, without attaching to the game.",
+  "configuration_rows": [
+    "FomulaConfig/MonsterHP",
+    "FomulaConfig/GoldDrop",
+    "FomulaConfig/ExpDrop",
+    "FomulaConfig/MonsterCount",
+    "FomulaConfig/StrongMonsterNum",
+    "FomulaConfig/WaveTime",
+    "MonsterConfig/99001",
+    "MonsterConfig/99004",
+    "MonsterConfig/99006",
+    "MonsterConfig/97004",
+    "MonsterConfig/99009",
+    "MonsterConfig/97010",
+    "MainLevelConfig",
+    "MonsterGroupConfig",
+    "OtherverseDungeonConfig",
+    "CowStageConfig"
+  ],
+  "native_sites": [
+    {
+      "method": "MonsterManager.GetRuntimeStats",
+      "method_rva": "0x6ecc80",
+      "rva": "0x6ece9d",
+      "bytes": "e81ee2fcff",
+      "instruction": "call 0x23b02379130",
+      "target_rva": "0x6bb0c0"
+    },
+    {
+      "method": "MonsterManager.GetRuntimeStats",
+      "method_rva": "0x6ecc80",
+      "rva": "0x6ecf2a",
+      "bytes": "e861d7fcff",
+      "instruction": "call 0x23b02378700",
+      "target_rva": "0x6ba690"
+    },
+    {
+      "method": "MonsterManager.GetRuntimeStats",
+      "method_rva": "0x6ecc80",
+      "rva": "0x6ecf5e",
+      "bytes": "e88dd5fcff",
+      "instruction": "call 0x23b02378560",
+      "target_rva": "0x6ba4f0"
+    },
+    {
+      "method": "FomulaManager.GetMonsterHp",
+      "method_rva": "0x6bb0c0",
+      "rva": "0x6bb164",
+      "bytes": "f20f11442450",
+      "instruction": "movsd qword ptr [rsp + 0x50], xmm0"
+    },
+    {
+      "method": "FomulaManager.GetMonsterHp",
+      "method_rva": "0x6bb0c0",
+      "rva": "0x6bb1ff",
+      "bytes": "e8cc110000",
+      "instruction": "call 0x11b9bb6df90",
+      "target_rva": "0x6bc3d0"
+    },
+    {
+      "method": "FomulaManager.GetMonsterHp",
+      "method_rva": "0x6bb0c0",
+      "rva": "0x6bb2a1",
+      "bytes": "660f5ad2",
+      "instruction": "cvtpd2ps xmm2, xmm2"
+    },
+    {
+      "method": "FomulaManager.GetMonsterHp",
+      "method_rva": "0x6bb0c0",
+      "rva": "0x6bb315",
+      "bytes": "f20f5ac0",
+      "instruction": "cvtsd2ss xmm0, xmm0"
+    },
+    {
+      "method": "FomulaManager.GetGoldDrop",
+      "method_rva": "0x6ba690",
+      "rva": "0x6ba730",
+      "bytes": "e8cb1d0000",
+      "instruction": "call 0x11b9bb63520",
+      "target_rva": "0x6bc500"
+    },
+    {
+      "method": "FomulaManager.GetGoldDrop",
+      "method_rva": "0x6ba690",
+      "rva": "0x6ba7d7",
+      "bytes": "f20f5af7",
+      "instruction": "cvtsd2ss xmm6, xmm7"
+    },
+    {
+      "method": "FomulaManager.GetGoldDrop",
+      "method_rva": "0x6ba690",
+      "rva": "0x6ba7eb",
+      "bytes": "e8005fd5ff",
+      "instruction": "call 0x11b9b8b7710",
+      "target_rva": "0x4106f0"
+    },
+    {
+      "method": "FomulaManager.GetGoldDrop",
+      "method_rva": "0x6ba690",
+      "rva": "0x6ba7f4",
+      "bytes": "85c9",
+      "instruction": "test ecx, ecx"
+    },
+    {
+      "method": "FomulaManager.GetExpDrop",
+      "method_rva": "0x6ba4f0",
+      "rva": "0x6ba590",
+      "bytes": "e86b1f0000",
+      "instruction": "call 0x11b9bb63c10",
+      "target_rva": "0x6bc500"
+    },
+    {
+      "method": "FomulaManager.GetExpDrop",
+      "method_rva": "0x6ba4f0",
+      "rva": "0x6ba637",
+      "bytes": "f20f5af7",
+      "instruction": "cvtsd2ss xmm6, xmm7"
+    },
+    {
+      "method": "FomulaManager.GetExpDrop",
+      "method_rva": "0x6ba4f0",
+      "rva": "0x6ba64b",
+      "bytes": "e8a060d5ff",
+      "instruction": "call 0x11b9b8b7e00",
+      "target_rva": "0x4106f0"
+    },
+    {
+      "method": "FomulaManager.GetExpDrop",
+      "method_rva": "0x6ba4f0",
+      "rva": "0x6ba650",
+      "bytes": "f20f2cc8",
+      "instruction": "cvttsd2si ecx, xmm0"
+    },
+    {
+      "method": "WaveSpawner.GetRuntimeStatsWithCurrentLevelModifiers",
+      "method_rva": "0x5ed910",
+      "rva": "0x5ed9a3",
+      "bytes": "e8d8f20f00",
+      "instruction": "call 0x23bbba2d700",
+      "target_rva": "0x6ecc80"
+    },
+    {
+      "method": "WaveSpawner.GetRuntimeStatsWithCurrentLevelModifiers",
+      "method_rva": "0x5ed910",
+      "rva": "0x5eda06",
+      "bytes": "f30f594308",
+      "instruction": "mulss xmm0, dword ptr [rbx + 8]"
+    },
+    {
+      "method": "WaveSpawner.GetRuntimeStatsWithCurrentLevelModifiers",
+      "method_rva": "0x5ed910",
+      "rva": "0x5eda3c",
+      "bytes": "48897314",
+      "instruction": "mov qword ptr [rbx + 0x14], rsi"
+    },
+    {
+      "method": "WaveSpawner.GetRuntimeStatsWithCurrentLevelModifiers",
+      "method_rva": "0x5ed910",
+      "rva": "0x5edad0",
+      "bytes": "f30f59ce",
+      "instruction": "mulss xmm1, xmm6"
+    },
+    {
+      "method": "MonsterRareUtility.ResolveFromConfig",
+      "method_rva": "0x5a2580",
+      "rva": "0x5a2591",
+      "bytes": "83b98c00000000",
+      "instruction": "cmp dword ptr [rcx + 0x8c], 0"
+    },
+    {
+      "method": "MonsterRareUtility.ResolveFromConfig",
+      "method_rva": "0x5a2580",
+      "rva": "0x5a2598",
+      "bytes": "b803000000",
+      "instruction": "mov eax, 3"
+    },
+    {
+      "method": "MonsterRareUtility.IsBoss",
+      "method_rva": "0x5a2160",
+      "rva": "0x5a2160",
+      "bytes": "83f903",
+      "instruction": "cmp ecx, 3"
+    },
+    {
+      "method": "WaveSpawner.TryGetLoopStageId",
+      "method_rva": "0x5f79b0",
+      "rva": "0x5f7aaf",
+      "bytes": "f7f9",
+      "instruction": "idiv ecx"
+    },
+    {
+      "method": "WaveSpawner.TryGetLoopStageId",
+      "method_rva": "0x5f79b0",
+      "rva": "0x5f7acb",
+      "bytes": "99",
+      "instruction": "cdq"
+    },
+    {
+      "method": "OtherverseManager.GetPowerStage",
+      "method_rva": "0x6f1280",
+      "rva": "0x6f1294",
+      "bytes": "e80753e0ff",
+      "instruction": "call 0x23bbb70d060",
+      "target_rva": "0x4f65a0"
+    },
+    {
+      "method": "OtherverseManager.GetPowerStage",
+      "method_rva": "0x6f1280",
+      "rva": "0x6f12ad",
+      "bytes": "4803c1",
+      "instruction": "add rax, rcx"
+    },
+    {
+      "method": "OtherverseManager.GetPowerStage",
+      "method_rva": "0x6f1280",
+      "rva": "0x6f12b8",
+      "bytes": "0f4dc1",
+      "instruction": "cmovge eax, ecx"
+    },
+    {
+      "method": "OtherverseManager.TryGetBossRuntimeStats",
+      "method_rva": "0x6f19f0",
+      "rva": "0x6f1d52",
+      "bytes": "e84948e0ff",
+      "instruction": "call 0x23bbb732f40",
+      "target_rva": "0x4f65a0"
+    },
+    {
+      "method": "OtherverseManager.TryGetBossRuntimeStats",
+      "method_rva": "0x6f19f0",
+      "rva": "0x6f1d94",
+      "bytes": "e8e7aeffff",
+      "instruction": "call 0x23bbb929620",
+      "target_rva": "0x6ecc80"
+    }
+  ]
+}
