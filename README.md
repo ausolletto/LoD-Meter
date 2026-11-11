@@ -1,3 +1,7 @@
+# Approved Windows updater implementation (review candidate)
+
+The existing WinForms/Node/Frida app now includes managed Stable/Beta updates. See [updater setup, safety and migration](docs/UPDATER.md) and [PR baseline reconciliation](docs/UPDATER_BASELINE.md). This branch is not an approved release; no installed application is changed. Windows tests and the preview test kit are built by `updater-windows.yml`.
+
 # DPS meter 0.6.1
 
 See [0.6.1 release notes](RELEASE_NOTES_0.6.1.md) for verified mechanics and reconciliation reporting. The research snapshot is maintained on a separate research branch.

@@ -1,0 +1,59 @@
+name: Beta integration readiness
+on:
+  push:
+    branches: [release/integration-beta-2026-11-11]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm test
+      - run: npm run test:diagnostics
+      - run: node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs research/hr02-investigation/telemetry-proposal/tests/hr02-telemetry.test.mjs
+      - run: node scripts/audit-beta-release.mjs --source
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - shell: pwsh
+        run: ./Desktop/build-desktop.ps1 -OutputDirectory dist/beta-preview -Production -NoArchive
+      - shell: pwsh
+        run: ./scripts/test-updater.ps1 -OutputDirectory dist/beta-updater-tests -ApplicationDirectory dist/beta-preview
+      - shell: pwsh
+        run: ./scripts/test-update-signing.ps1 -OutputDirectory dist/beta-test-signing
+      - run: node scripts/audit-beta-release.mjs --production dist/beta-preview
+      - shell: pwsh
+        run: ./scripts/make-updater-test-kit.ps1 -ApplicationDirectory dist/beta-preview -TestDirectory dist/beta-updater-tests -OutputDirectory dist/Beta-Integration-Windows-Test-Kit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Beta-Integration-Windows-Test-Kit-Node-${{ matrix.node }}
+          path: dist/Beta-Integration-Windows-Test-Kit.zip
+          if-no-files-found: error

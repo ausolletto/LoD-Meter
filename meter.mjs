@@ -1,11 +1,16 @@
+import {CombatAnalysis,finalizeCombat} from './combat-analysis.mjs';
+import {RiftProfit,validateRift} from './rift-profit.mjs';
 import {validateReward,farmingSnapshot} from './farming.mjs';
 import {Meter as OriginalMeter,damageParts} from './engine-base.mjs';
 import {damageReports,procReports,controlReports} from './reporting.mjs';
+import {newIdentity,validateIdentity,rememberIdentity,previewIdentity} from './event-identity.mjs';
+import {Telemetry,telemetryKinds,validateTelemetry,relevant} from './telemetry.mjs';
+import {diagnostics} from './diagnostics.mjs';
 
 export function validateEvent(e) {
  if (!e || typeof e !== 'object' || !Number.isFinite(e.t) || e.t < 0) throw Error('Event needs nonnegative monotonic seconds');
- if(!['damage','buff_attribution','death','proc','recovery','reward','capability','loss','pause','encounter','vitals','control','defense'].includes(e.kind)) throw Error('Unknown event kind');
- if(['damage','buff_attribution','recovery','reward'].includes(e.kind)&&(!Number.isFinite(e.amount)||e.amount<0))throw Error('Invalid amount');
+ if(!['damage','buff_attribution','death','proc','recovery','reward','capability','loss','pause','encounter','vitals','control','defense','diamond_transaction','rift_mission','rift_coverage',...telemetryKinds].includes(e.kind)) throw Error('Unknown event kind');
+ if(['damage','buff_attribution','recovery'].includes(e.kind)&&(!Number.isFinite(e.amount)||e.amount<0))throw Error('Invalid amount');
  if(e.kind==='damage'&&e.actual!==true)throw Error('Damage must be actual HP loss, not requested damage');
  if(e.allocations!==undefined){
   if(e.kind!=='damage'||e.ownerId||e.source!=='100007'||e.poisonCredit?.validated!==true||!Array.isArray(e.allocations)||!e.allocations.length||e.allocations.length>64)throw Error('Invalid poison allocations');
@@ -24,7 +29,7 @@ export function validateEvent(e) {
  if(e.kind==='death'&&!e.enemyLifeId)throw Error('Death needs enemy lifetime id');
  if(e.kind==='recovery'&&!['hp','mp'].includes(e.resource))throw Error('Unknown recovery resource');
  if(e.kind==='reward'&&!['gold','diamonds','exp'].includes(e.resource))throw Error('Unknown reward resource');
- validateReward(e);
+ validateReward(e);validateRift(e);validateTelemetry(e);
  if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)&&typeof e.available!=='boolean')throw Error('Reward capability needs boolean availability');
  if(e.kind==='loss'&&(!Number.isSafeInteger(e.count)||e.count<0))throw Error('Invalid loss count');
  if(e.kind==='pause'&&typeof e.paused!=='boolean')throw Error('Pause needs boolean paused');
@@ -39,15 +44,36 @@ export function validateEvent(e) {
 }
 
 export class Meter extends OriginalMeter {
- constructor(){super();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
+ constructor(){super();this.riftProfit=new RiftProfit();this.breakdown=new Map();this.unknownReasons={};this.poisonReconciliationRows=new Map();this.pauseStart=null;this.pauses=[];this.extraSeen=new Set();this.vitals={boss:null,castle:null};this.vitalStart={boss:null,castle:null};this.rewardObserved=new Set();this.farmingEvents=[];this.rewardAwardIds=new Set();this.rewardAvailability=new Map();this.rewardCoverageSince=new Map();this.rewardCoverageGaps=new Set();this.farmingSessionId=null;this.recoveryObserved=new Set();this.currentEncounter=null;this.encounters=new Map();this.controls=new Map();this.defense=null;}
+ identity=newIdentity();
+ telemetry=new Telemetry();
+ combat=new CombatAnalysis();
  ingest(e){
   validateEvent(e);
+  if(!validateIdentity(e,this.identity))return false;
+  const accepted=this.ingestRecord(e);
+  rememberIdentity(e,this.identity);
+  if(accepted)this.combat.accept(e);
+  return accepted;
+ }
+ ingestRecord(e){
+  validateEvent(e);
+  if(relevant(e))this.telemetry.check(e);
+  if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id))&&(telemetryKinds.includes(e.kind)!==this.telemetry.ids.has(e.id))&&(telemetryKinds.includes(e.kind)||this.telemetry.ids.has(e.id)))throw Error('Conflicting telemetry/global event ID');
+  if(!e.id||!this.seen.has(e.id)&&!this.extraSeen.has(e.id))this.riftProfit.validateRelated(e);
+  if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id))&&['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)&&!this.riftProfit.events.has(e.id))throw Error('Conflicting global event ID');
+  if(e.id&&this.riftProfit.events.has(e.id)&&!['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind))throw Error('Conflicting global event ID');
+  if(e.captureSequence!==undefined&&e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))throw Error('New sequence reused an event ID');
+  if(['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind)){const accepted=this.riftProfit.ingest(e);if(accepted){this.extraSeen.add(e.id);this.first=this.first===null?e.t:Math.min(this.first,e.t);this.last=this.last===null?e.t:Math.max(this.last,e.t);}return accepted;}
   const extra=['pause','encounter','vitals','control','defense'].includes(e.kind);
   if(e.id&&(this.seen.has(e.id)||this.extraSeen.has(e.id)))return false;
+  if(telemetryKinds.includes(e.kind)){this.telemetry.ingest(e);this.extraSeen.add(e.id);return true;}
   if(e.kind==='reward'){
    if(e.sessionId&&this.farmingSessionId&&e.sessionId!==this.farmingSessionId)throw Error('Reward session changed; start a new recording');
    if(e.awardId&&this.rewardAwardIds.has(JSON.stringify([e.resource,e.awardId])))return false;
   }
+  if(e.kind==='pause'&&this.controlTime!==undefined&&e.t<this.controlTime)throw Error('Control events must be ordered');
+  if(e.kind==='pause')this.riftProfit.ingest(e);
   if(extra){
    if(['pause','encounter','vitals'].includes(e.kind)){
     if(this.controlTime!==undefined&&e.t<this.controlTime)throw Error('Control events must be ordered');
@@ -69,6 +95,7 @@ export class Meter extends OriginalMeter {
    return true;
   }
   const accepted=super.ingest(e);if(!accepted)return false;
+  this.telemetry.ingest(e);
   if(e.kind==='capability'&&/^reward_(gold|diamonds|exp)$/.test(e.metric)){
    const resource=e.metric.slice(7);
    if(e.available&&!this.rewardCoverageSince.has(resource))this.rewardCoverageSince.set(resource,this.rewardObserved.has(resource)?this.first:e.t);
@@ -81,12 +108,40 @@ export class Meter extends OriginalMeter {
    this.farmingEvents.push({resource:e.resource,amount:e.amount,t:e.t,source:e.sourceVerified===true?e.rewardSource:'unknown',encounterId:e.encounterId||this.currentEncounter||null});
   }if(e.kind==='recovery')this.recoveryObserved.add(e.resource);
   if(e.kind==='damage'&&e.poisonReconciliation){const r=e.poisonReconciliation;let row=this.poisonReconciliationRows.get(r.cause);if(!row){row={cause:r.cause,damage:0,hits:0,partitionDifference:0};this.poisonReconciliationRows.set(r.cause,row);}row.damage+=r.amount;row.hits++;row.partitionDifference+=r.partitionDifference;}
+  if(e.kind==='damage'||e.kind==='loss')this.riftProfit.ingest(e);
   if(e.kind==='damage'){for(const part of damageParts(e)){
    const fields={ownerId:part.ownerId||'unattributed',source:e.skillId||e.source||'unknown',element:e.element||'unknown',encounterId:e.encounterId||this.currentEncounter||'unspecified'};
    const key=JSON.stringify(Object.values(fields));if(!this.breakdown.has(key))this.breakdown.set(key,{...fields,damage:0,hits:0,critHits:0,critKnownHits:0});const row=this.breakdown.get(key);row.damage+=part.amount;row.hits++;if(typeof e.crit==='boolean'){row.critKnownHits++;if(e.crit)row.critHits++;}
    if(!part.ownerId){const why=e.attributionReason||'no validated owner captured';this.unknownReasons[why]=(this.unknownReasons[why]||0)+part.amount;}
   }}
   return true;
+ }
+ checkProfitBatch(batch){const events=batch.filter(e=>['diamond_transaction','rift_mission','rift_coverage'].includes(e?.kind));if(!events.length)return;const candidate=this.riftProfit.clone();for(const e of events){validateEvent(e);candidate.ingest(e);}}
+ checkBatch(batch){
+  const scope=previewIdentity(this.identity),ids=new Map();let controlTime=this.controlTime??-Infinity;
+  const relevant=batch.some(e=>['diamond_transaction','rift_mission','rift_coverage'].includes(e?.kind)||e?.riftMissionId);
+  const profit=relevant?this.riftProfit.clone():null;
+  const telemetry=this.telemetry.preview();
+  for(const e of batch){
+   validateEvent(e);if(!validateIdentity(e,scope))continue;
+   const rift=['diamond_transaction','rift_mission','rift_coverage'].includes(e.kind);
+   const duplicate=e.id&&(ids.has(e.id)||this.seen.has(e.id)||this.extraSeen.has(e.id));
+   if(duplicate&&(telemetryKinds.includes(e.kind)!==telemetry.ids.has(e.id))&&(telemetryKinds.includes(e.kind)||telemetry.ids.has(e.id)))throw Error('Conflicting telemetry/global event ID');
+   if(duplicate&&telemetryKinds.includes(e.kind))telemetry.ingest(e);
+   const wasRift=ids.has(e.id)?ids.get(e.id):this.riftProfit.events.has(e.id);
+   if(duplicate&&rift!==wasRift&&(rift||wasRift))throw Error('Conflicting global event ID');
+   if(duplicate&&e.captureSequence!==undefined)throw Error('New sequence reused an event ID');
+   if(!duplicate||rift){
+    telemetry.ingest(e);
+    (profit??this.riftProfit).validateRelated(e);
+    if(profit)profit.ingest(e);
+    if(['pause','encounter','vitals'].includes(e.kind)){
+     if(e.t<controlTime)throw Error('Control events must be ordered');controlTime=e.t;
+    }
+   }
+   if(e.id)ids.set(e.id,rift);
+   rememberIdentity(e,scope);
+  }
  }
  snapshot(end=this.last){
   const s=super.snapshot(end),until=end??this.last;
@@ -97,8 +152,8 @@ export class Meter extends OriginalMeter {
   s.killsPerMinute=this.supported.has('kills')&&s.duration?this.kills*60/s.duration:null;
   s.hpRestored=this.recoveryObserved.has('hp')?this.hp:null;s.mpRestored=this.recoveryObserved.has('mp')?this.mp:null;
   s.units=s.units.map(u=>({...u,dps:s.duration?u.damage/s.duration:0,hp:this.recoveryObserved.has('hp')?u.hp:null,mp:this.recoveryObserved.has('mp')?u.mp:null}));
-  s.rewardPerHour=Object.fromEntries(Object.entries(this.rewards).map(([k,v])=>[k,this.rewardObserved.has(k)&&s.duration?v*3600/s.duration:null]));
-  s.diamondsPerMinute=this.rewardObserved.has('diamonds')&&s.duration?this.rewards.diamonds*60/s.duration:null;
+  s.rewardPerHour=Object.fromEntries(Object.entries(this.rewards).map(([k,v])=>[k,this.rewardObserved.has(k)&&this.rewardAvailability.get(k)!==false&&s.duration&&v!==null?v*3600/s.duration:null]));
+  s.diamondsPerMinute=this.rewardObserved.has('diamonds')&&this.rewardAvailability.get('diamonds')!==false&&s.duration&&this.rewards.diamonds!==null?this.rewards.diamonds*60/s.duration:null;
   s.damageBreakdown=[...this.breakdown.values()].map(r=>({...r,dps:s.duration?r.damage/s.duration:0}));
   const mechanicNames={'poison-mist-defense':'Poison Mist Defense','lightning-barrier':'Lightning Barrier'};
   s.mechanics=s.units.filter(u=>String(u.id).startsWith('mechanic:')).map(u=>({id:String(u.id).slice(9),name:mechanicNames[String(u.id).slice(9)],damage:u.damage,dps:u.dps,hits:u.hits,share:s.totalDamage?u.damage/s.totalDamage:null,ownerId:null,verified:true}));
@@ -111,8 +166,11 @@ export class Meter extends OriginalMeter {
   if(castleFirst?.hp>0&&castleLast.t>castleFirst.t){const pausedWithin=intervals.reduce((n,[a,b])=>n+Math.max(0,Math.min(b,castleLast.t)-Math.max(a,castleFirst.t)),0);s.rift.survivalDuration=castleLast.t-castleFirst.t-pausedWithin;s.rift.survivalBasis=castleLast.hp===0?'observed Castle death':'observed alive through latest Castle sample; lower bound';}
   s.rift.bossTimeToKillSeconds=bossFirst&&bossLast.t>bossFirst.t&&bossFirst.hp>bossLast.hp?bossLast.hp/((bossFirst.hp-bossLast.hp)/(bossLast.t-bossFirst.t)):null;
   s.rift.bossTimeToKillBasis=s.rift.bossTimeToKillSeconds===null?null:'linear observed HP depletion; assumes same boss and unchanged damage/healing';
-  s.farming=farmingSnapshot(this,until,intervals);
+  s.farming=farmingSnapshot(this,until,intervals);s.riftProfit=this.riftProfit.snapshot();
   s.quality={droppedEvents:this.lost,complete:this.lost===0,critKnownHits:s.units.reduce((n,u)=>n+u.critKnownHits,0),predictionReady:false};
-  return s;
+  s.telemetry=this.telemetry.snapshot(this.first,until,s.duration);
+  s.combat=this.combat.snapshot(s,this.telemetry,this.first,until);
+  s.diagnostics=diagnostics(s);
+  return finalizeCombat(s);
  }
 }
