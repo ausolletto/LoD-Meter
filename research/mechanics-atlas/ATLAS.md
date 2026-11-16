@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Legend of Defenders mechanics atlas — foundational systems
 
 **Evidence boundary.** Steam build `26540892`; GameAssembly SHA-256 `0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069`; metadata SHA-256 `730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d`. The source is [CURRENT_BUILD.json](../CURRENT_BUILD.json) and its immutable SQLite database (SHA-256 `3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54`). Installation hashes were checked against these values on 11 November 2026. This atlas gives execution paths and cross-system implications; the database remains the record-level reference. IDs below are game IDs, not database row keys.

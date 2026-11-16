@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Stat system — Steam build 26540892
 
 Read [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md), and the [foundational Atlas](ATLAS.md) before applying these rules. The published database is the record-level source. This supplement uses its configuration rows and the already archived, build-matched native index; Codex Cloud has **not** rechecked the installed GameAssembly or metadata bytes. The machine-readable [stat rules](STAT_RULES.json) give exact method RVAs and source pointers. Here **N** means a narrow rule from the previously byte-validated native archive, **C** a packaged configuration value, and **D** a deduction from those rules. None is a live measurement of a particular equipped unit.

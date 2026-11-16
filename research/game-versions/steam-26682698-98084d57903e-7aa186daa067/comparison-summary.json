@@ -1,0 +1,64 @@
+{
+  "current_build": "steam-26682698-98084d57903e-7aa186daa067",
+  "comparisons": [
+    {
+      "source": "workspace/research/config-tables.json",
+      "source_sha256": "b296218fd64dcbf3e3b6300d2810ff4c1bce23258a1da34ee6316cd234c64a49",
+      "different_fields": 8956
+    },
+    {
+      "source": "wiki.heroes",
+      "different_shared_fields": 68
+    },
+    {
+      "source": "wiki.skills",
+      "different_shared_fields": 525
+    },
+    {
+      "source": "wiki.otherSkills",
+      "different_shared_fields": 43
+    },
+    {
+      "source": "wiki.monsters",
+      "different_shared_fields": 29
+    },
+    {
+      "source": "armory.equip",
+      "different_shared_fields": 13
+    },
+    {
+      "source": "armory.attrs",
+      "different_shared_fields": 211
+    },
+    {
+      "source": "armory.skillData",
+      "different_shared_fields": 458
+    }
+  ],
+  "current_native_image_matches_latest_research": false,
+  "method_signature_comparison": "Baseline assembly/metadata identities differ or are incomplete. Old-RVA byte comparisons are compatibility diagnostics only, not current method mappings or evidence of changed runtime behavior. Re-resolve signatures and callers before using native findings.",
+  "native_source_checks": [
+    {
+      "source": "workspace/research/native-functions.json",
+      "source_build_id": "historical-build-unspecified",
+      "current_build_compatible": false,
+      "method_count": 549,
+      "methods_with_mismatching_old_offsets": 549,
+      "compared_image_build_id": "steam-26682698-98084d57903e-7aa186daa067"
+    },
+    {
+      "source": "workspace/research/skills-synergies/native-offline.json",
+      "source_build_id": "historical-0eacaceb3536-730594cd90ee",
+      "current_build_compatible": false,
+      "method_count": 97,
+      "methods_with_mismatching_old_offsets": 97,
+      "compared_image_build_id": "steam-26682698-98084d57903e-7aa186daa067"
+    }
+  ],
+  "blank_config_rows": [
+    {
+      "table": "CharactorConfig",
+      "row": 71
+    }
+  ]
+}

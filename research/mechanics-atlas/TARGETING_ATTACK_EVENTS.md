@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Targeting and attack events — Steam build 26540892
 
 Start with [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md) and the [foundational Atlas](ATLAS.md). This supplement reuses the published database and archived, previously build-matched native instructions. The installed GameAssembly and metadata are unavailable in Codex Cloud, so their bytes were **not rechecked** for this work. [ATTACK_EVENT_RULES.json](ATTACK_EVENT_RULES.json) records exact method RVAs, instruction sites, source pointers, guards and limitations. **N** below is a narrow archived-native rule, **C** a packaged configuration value and **D** a deduction. No rule describes a live run.
