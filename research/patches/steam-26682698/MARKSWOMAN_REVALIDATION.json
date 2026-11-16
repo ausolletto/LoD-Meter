@@ -1,0 +1,48 @@
+{
+  "id": "PATCH26682698-MARKSWOMAN-REGISTRATION",
+  "classification": "native-bounded-current",
+  "sourceBuild": "26682698",
+  "assemblySha256": "98084d57903ee1980de17aee2d3a09adf1d3d803c58ad686e82882f1e5a38462",
+  "metadataSha256": "7aa186daa067c634920e57d1fcc149af9e1f3a84dc48bb062b65a23585bda032",
+  "method": "HeroUnit.SyncMarksman1029PassiveGlobalBuff",
+  "oldRva": "0x51d500",
+  "newRva": "0x55c430",
+  "rules": [
+    "Retains numeric checks for target 32 and skill group 102902.",
+    "After configured effect validation, a changed effect ID removes prior global buff then adds new global buff with selector 3.",
+    "No Limit Break group check or IsSkillCastBlocked call appears in the complete bounded method. This is a distinct registration path from native active-cast blocking."
+  ],
+  "config": {
+    "SkillConfig": 811,
+    "groupId": 102902,
+    "level": 3,
+    "BuffConfig": "10290203",
+    "rawATKSpeed": 750,
+    "normalizedPoints": 75
+  },
+  "limitations": [
+    "Current string literals are obtained through a runtime decoding helper; their text was not independently decoded. Numeric group gate provides the direct skill identity.",
+    "Caller scheduling, registration lifetime, recipient enum semantics outside this method, every Limit Break interaction and actual live effect are not established by this narrow check.",
+    "No gameplay attachment or observation performed."
+  ],
+  "evidence": [
+    {
+      "scope": "local-only bounded method disassembly; no raw game bytes published",
+      "method": "HeroUnit.SyncMarksman1029PassiveGlobalBuff",
+      "rva": "0x55c430",
+      "instructionCount": 125,
+      "assemblySha256": "98084d57903ee1980de17aee2d3a09adf1d3d803c58ad686e82882f1e5a38462",
+      "methodRangeSha256": "826229034d3cda4340de20a4687b6c5dedce5c9d5b49d5845ad7d74593fde17c"
+    },
+    {
+      "scope": "prior build comparison",
+      "method": "HeroUnit.SyncMarksman1029PassiveGlobalBuff",
+      "rva": "0x51d500",
+      "instructionCount": 100,
+      "assemblySha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069"
+    }
+  ],
+  "sourceMethodRangeSHA256": "826229034d3cda4340de20a4687b6c5dedce5c9d5b49d5845ad7d74593fde17c",
+  "sourceMethodInstructionCount": 125,
+  "publishable": true
+}

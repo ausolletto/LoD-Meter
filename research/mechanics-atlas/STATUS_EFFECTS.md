@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Buffs, debuffs and status effects — Steam 26540892
 
 Read [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md), the [Mechanics Atlas](ATLAS.md), [unit skills](UNIT_SKILLS.md) and [orange compatibility](ORANGE_SKILL_COMPATIBILITY.md) first. This pass uses the published immutable database, packaged `BuffConfig` and archived, build-matched findings. Codex Cloud did **not** recheck installed game bytes or perform a live capture. Configuration describes possible effects; it does not prove application, uptime, ownership or every damage consumer.

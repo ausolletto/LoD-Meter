@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import sqlite3
@@ -12,7 +13,11 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-BUILD = json.loads((ROOT / "research/CURRENT_BUILD.json").read_text(encoding="utf-8"))
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("--baseline-manifest", type=Path, help="Explicit archived CURRENT_BUILD-format manifest for historical atlas validation; does not reclassify findings as current.")
+args = parser.parse_args()
+BUILD_MANIFEST = args.baseline_manifest or ROOT / "research/CURRENT_BUILD.json"
+BUILD = json.loads(BUILD_MANIFEST.read_text(encoding="utf-8"))
 ATLAS = json.loads((Path(__file__).parent / "INTERACTIONS.json").read_text(encoding="utf-8"))
 DB = ROOT / "research" / BUILD["database_relative_to_research"]
 STATS = json.loads((Path(__file__).parent / "STAT_RULES.json").read_text(encoding="utf-8"))

@@ -24,13 +24,15 @@ def sanitize(v):
     return clean_text(v) if isinstance(v,str) else v
 def config_public(row):
     # Facts/IDs/coefficients/enumerations only. Keep game prose in local raw extraction.
-    return {k:v for k,v in row.items() if not any(x in k.lower() for x in ['desc','tip','picture','icon','prefab','fxpath','sound','locpath'])}
+    return {k:v for k,v in row.items() if not any(x in k.lower() for x in ['desc','tip','picture','icon','prefab','fxpath','sound','locpath','probabilitytext'])}
 def row_key(table,r,i):
+    if table in ['EquipDecomposeConfig','EquipFumo','EquipXilian']:return str(r['Rarity'])
+    if table=='ForgeUpgradeConfig':return str(r['Level'])
     if table=='CastleUpgradeContentConfig':return str(r.get('Id'))+':'+str(r.get('Level'))
     if table=='DropGroupConfig':return str(r.get('DropGroupId'))+':'+str(r.get('id'))
     if table=='MainLevelConfig':return str(r.get('Id'))+':'+hashlib.sha256(dumps(r).encode()).hexdigest()[:16]
     if table=='BuffConfig':return str(r.get('BuffID'))+':'+str(r.get('BuffNameLocKey'))
-    for k in ['Id','id','HeroId','BuffID']:
+    for k in ['Id','id','ID','HeroId','BuffID','lotteryId','AtrriId','ParamKey','唯一标识','TagName']:
         if k in r:return str(r[k]) if str(r[k]).strip() else '@blank:'+str(i)
     if 'StarUpGroupID' in r:return str(r['StarUpGroupID'])+':'+str(r.get('Star'))
     if 'LevelUpGroupID' in r:return str(r['LevelUpGroupID'])+':'+str(r.get('Level'))
@@ -40,6 +42,40 @@ def representation_only(a,b):
     if isinstance(a,bool) or isinstance(b,bool):return False
     try:return decimal.Decimal(str(a))==decimal.Decimal(str(b)) and type(a)!=type(b)
     except decimal.InvalidOperation:return False
+
+def hash_value(value):
+    if isinstance(value,dict):value=value.get('sha256')
+    return value.lower() if isinstance(value,str) and re.fullmatch('[0-9a-fA-F]{64}',value) else None
+
+def build_hashes(doc,f=None):
+    """Only an explicit assembly + metadata pair proves build compatibility."""
+    if not isinstance(doc,dict):return None,None
+    f=f if isinstance(f,dict) else {}
+    candidates=[]
+    for owner in [f,doc]:
+        for key in ['compatibility','build']:
+            nested=owner.get(key)
+            if isinstance(nested,dict):
+                candidates.extend([nested.get('buildHashes'),nested.get('hashes'),nested.get('critical_hashes'),nested])
+        candidates.extend([owner.get('critical_hashes'),owner.get('hashes'),owner.get('buildHashes'),owner])
+    for h in candidates:
+        if not isinstance(h,dict):continue
+        assembly=h.get('GameAssembly.dll') or h.get('GameAssembly') or h.get('binarySha256') or (h.get('sha256') if 'methods' in h else None)
+        metadata=h.get('Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat') or h.get('global-metadata.dat') or h.get('metadata') or h.get('metadataSha256')
+        assembly=hash_value(assembly);metadata=hash_value(metadata)
+        if assembly:return assembly,metadata
+    return None,None
+
+def validate_extraction(extracted,manifest):
+    if extracted.get('build_id')!=manifest['build_id']:raise ValueError('Extraction build does not match snapshot manifest')
+    tables=extracted.get('tables');sources=extracted.get('sources')
+    if not isinstance(tables,dict) or not tables or not isinstance(sources,dict):raise ValueError('Missing extraction tables/sources')
+    if set(tables)!=set(sources):raise ValueError('Extraction table/source coverage differs')
+    for table,rows in tables.items():
+        if not isinstance(rows,list) or any(not isinstance(r,dict) for r in rows):raise ValueError('Invalid config row list: '+table)
+        src=sources[table]
+        if not isinstance(src,dict) or not all(k in src for k in ['source','path_id','asset_sha256']):raise ValueError('Missing config provenance: '+table)
+        if not re.fullmatch('[0-9a-fA-F]{64}',str(src['asset_sha256'])):raise ValueError('Invalid config asset hash: '+table)
 
 SCHEMA='''
 PRAGMA foreign_keys=ON;
@@ -93,10 +129,10 @@ class Compiler:
     def __init__(self,root,out,public=False):
         self.root=root;self.out=out;self.public=public;out.mkdir(parents=True,exist_ok=True)
         self.manifest=load(root/'build-manifest.json');self.build=self.manifest['build_id'];self.index=load(root/'private/source-index.json');self.sources={x['logical_path']:x for x in self.index}
-        self.extracted=load(root/'extracted/config-tables.json');self.tables=self.extracted['tables'];self.armory=load(root/'extracted/armory-data.json')
+        self.extracted=load(root/'extracted/config-tables.json');validate_extraction(self.extracted,self.manifest);self.tables=self.extracted['tables'];self.armory=load(root/'extracted/armory-data.json')
         self.loc={r['key']:r.get('en') for r in self.armory.get('loc',[]) if isinstance(r,dict) and 'key' in r};self.db=out/'knowledgebase.sqlite'
         if self.db.exists():raise FileExistsError(self.db)
-        self.c=sqlite3.connect(self.db);self.c.executescript(SCHEMA);self.blank_rows=[];self.finding_candidates={};self.imported=0;self.missing_refs=[]
+        self.c=sqlite3.connect(self.db);self.c.executescript(SCHEMA);self.blank_rows=[];self.finding_candidates={};self.imported=0;self.missing_refs=[];self.native_source_checks=[]
         self.c.execute('INSERT INTO game_builds VALUES (?,?,?,?,?,?)',(self.build,self.manifest['steam_build_id'],self.manifest['critical_hashes']['GameAssembly.dll'],self.manifest['critical_hashes']['Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat'],self.manifest['extracted_utc'],'installed-files-verified'))
         self.c.execute('INSERT INTO game_builds VALUES (?,?,?,?,?,?)',('historical-build-unspecified',None,None,None,None,'source-build-not-pinned'))
         if not public:
@@ -125,7 +161,7 @@ class Compiler:
                 if key in seen:raise ValueError('Duplicate stable config ID '+table+':'+key)
                 seen.add(key)
                 if key.startswith('@blank:'):self.blank_rows.append(dict(table=table,row=i));continue
-                numeric=next((r[k] for k in ['Id','id','HeroId','BuffID'] if k in r and str(r[k]).isdigit()),None)
+                numeric=next((r[k] for k in ['Id','id','ID','HeroId','BuffID','lotteryId','AtrriId','ParamKey','唯一标识','TagName'] if k in r and str(r[k]).isdigit()),None)
                 self.c.execute('INSERT INTO config_rows VALUES (?,?,?,?,?,?)',(self.build,table,key,int(numeric) if numeric is not None else None,self.raw(r),sid))
         e=lambda t:eid_by_table[t]
         for r in self.tables['CharactorConfig']:
@@ -192,12 +228,9 @@ class Compiler:
             self.c.execute('INSERT INTO open_questions VALUES (?,?,?,?,?)',(stable(['config-gap',unit,group]),None,f'Unit {unit} references missing skill group {group}',note,e('CharactorConfig')))
         print('Configuration tables normalized',flush=True)
     def build_of(self,doc,f=None):
-        f=f or {};compat=f.get('compatibility') or {};build=doc.get('build') or {}
-        doccompat=doc.get('compatibility') or {}
-        h=(compat.get('buildHashes') or compat.get('hashes') if isinstance(compat,dict) else None) or (doccompat.get('buildHashes') or doccompat.get('hashes') if isinstance(doccompat,dict) else None) or (build.get('hashes') or build if isinstance(build,dict) else None) or doc.get('hashes') or doc.get('buildHashes')
-        if not isinstance(h,dict):return 'historical-build-unspecified'
-        assembly=h.get('GameAssembly.dll') or h.get('GameAssembly');metadata=h.get('Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat') or h.get('global-metadata.dat') or h.get('metadata')
-        if assembly==self.manifest['critical_hashes']['GameAssembly.dll'] and metadata==self.manifest['critical_hashes']['Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat']:return self.build
+        assembly,metadata=build_hashes(doc,f)
+        current=self.manifest['critical_hashes']
+        if assembly and metadata and assembly==current['GameAssembly.dll'] and metadata==current['Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat']:return self.build
         if not assembly:return 'historical-build-unspecified'
         bid='historical-'+str(assembly)[:12]+'-'+str(metadata or 'unknown')[:12]
         self.c.execute('INSERT OR IGNORE INTO game_builds VALUES (?,?,?,?,?,?)',(bid,None,assembly,metadata,None,'historical-source-manifest'));return bid
@@ -241,13 +274,17 @@ class Compiler:
             def priority(v):
                 p=v['source'];return (v['build']==self.build,p.startswith('workspace/research/') or p=='workspace/MECHANICS_EVIDENCE.json',not any(x in p for x in ['backup','history','archive','prior-evidence']),self.sources[p]['modified_utc'],len(dumps(v['record'])))
             winner=max(variants,key=priority);f=winner['record'];sid=self.source(winner['source']);mid=stable(slug);eid=self.evidence(sid,winner['pointer'],'research-finding',{'original_status':f.get('status')})
-            refs=seq(f.get('evidence'))+seq(f.get('sourceReferences'))+seq(f.get('nativeFunctions'));eids=[];kinds=[]
+            refs=seq(f.get('evidence'))+seq(f.get('sourceReferences'))+seq(f.get('nativeFunctions'));eids=[];kinds=[];native_reference_builds=[]
             for ref in refs:
                 if not isinstance(ref,dict):continue
                 requested=ref.get('file') or ref.get('source');resolved=self.resolve(requested,winner['source']);rsid=self.source(resolved) if resolved else sid
                 status='resolved' if resolved else 'unresolved-reference';kind=ref.get('kind','unspecified')
                 reid=self.evidence(rsid,ref.get('jsonPointer') or ref.get('pointer'),kind,ref,status);eids.append(reid)
-                if resolved:kinds.append(kind.lower())
+                if resolved:
+                    kinds.append(kind.lower())
+                    if 'native' in kind.lower():
+                        try:native_reference_builds.append(self.build_of(self.read(resolved)))
+                        except (ValueError,UnicodeError,TypeError):native_reference_builds.append('historical-build-unspecified')
                 elif requested:self.missing_refs.append({'mechanic':slug,'reference':clean_text(requested)})
             status=str(f.get('status','unverified')).lower();confidence=5
             if status=='confirmed':
@@ -258,10 +295,16 @@ class Compiler:
             elif status in ['inferred','supported']:confidence=4
             conditions=seq(f.get('condition'))+seq(f.get('activationRequirements'))+seq(f.get('compatibilityRequirements'))+seq(f.get('triggerConditions'))
             limits=seq(f.get('conflicts'))+seq(f.get('knownConflicts'))+seq(f.get('unknowns'))
-            if winner['build']!=self.build:limits.append('Source build is not verified against the current installation.')
-            if any(r['mechanic']==slug for r in self.missing_refs):limits.append('Some source references were not resolved; inspect evidence.reference_status.')
+            compatible=winner['build']==self.build
+            if native_reference_builds and any(b!=self.build for b in native_reference_builds):
+                compatible=False
+                limits.append('One or more native evidence sources lack a matching assembly and metadata pair; historical offsets are not current mappings.')
+            if not compatible:limits.append('Source build or native reference identity is not verified against the current installation.')
+            if any(r['mechanic']==slug for r in self.missing_refs):
+                compatible=False
+                limits.append('Some source references were not resolved; inspect evidence.reference_status.')
             rule=f.get('statement') or f.get('claim') or f.get('rule');formula=f.get('formula');name=f.get('name') or f.get('title') or slug
-            self.c.execute('INSERT INTO mechanics VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(mid,slug,name,winner['build'],confidence,f.get('status'),rule,formula if isinstance(formula,str) else dumps(formula) if formula is not None else None,dumps(conditions),dumps(limits),dumps(f.get('gameIds',[])),eid,dumps(f),int(winner['build']==self.build)))
+            self.c.execute('INSERT INTO mechanics VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)',(mid,slug,name,winner['build'],confidence,f.get('status'),rule,formula if isinstance(formula,str) else dumps(formula) if formula is not None else None,dumps(conditions),dumps(limits),dumps(f.get('gameIds',[])),eid,dumps(f),int(compatible)))
             for reid in set(eids+[eid]):self.c.execute('INSERT INTO mechanic_evidence VALUES (?,?)',(mid,reid))
             for condition in conditions:self.c.execute('INSERT OR IGNORE INTO mechanic_conditions VALUES (?,?,?)',(stable([mid,condition]),mid,dumps(condition) if not isinstance(condition,str) else condition))
             for conflict in limits:self.c.execute('INSERT OR IGNORE INTO mechanic_conflicts VALUES (?,?,?,?)',(stable([mid,conflict]),mid,dumps(conflict) if not isinstance(conflict,str) else conflict,eid))
@@ -284,6 +327,8 @@ class Compiler:
             return b''
         for logical in ['workspace/research/native-functions.json','workspace/research/skills-synergies/native-offline.json']:
             doc=self.read(logical);methods=doc if isinstance(doc,list) else doc.get('methods',[]);sid=self.source(logical)
+            source_build=self.build_of(doc);source_counts={'source':logical,'source_build_id':source_build,'current_build_compatible':source_build==self.build,'method_count':len(methods),'methods_with_mismatching_old_offsets':0,'compared_image_build_id':self.build}
+            if not isinstance(methods,list):raise ValueError('Native method archive is not a list: '+logical)
             for i,m in enumerate(methods):
                 count=bad=0;digest=hashlib.sha256()
                 for ins in m.get('instructions',[]):
@@ -291,9 +336,11 @@ class Compiler:
                     if not isinstance(raw,list) or not rva:continue
                     raw=bytes(raw);digest.update(raw);count+=1
                     if disk(int(rva,16),len(raw))!=raw:bad+=1
-                name=m.get('class','')+'.'+m.get('name','');key=stable([self.build,name,m.get('rva')]);sig={k:m.get(k) for k in ['parameters','returns','truncated','boundaryNextKnownRva'] if k in m}
-                self.c.execute('INSERT OR IGNORE INTO native_methods VALUES (?,?,?,?,?,?,?,?,?,?)',(key,self.build,name,m.get('rva'),dumps(sig),sid,('/' if isinstance(doc,list) else '/methods/')+str(i),count,bad,digest.hexdigest()))
-        print('Existing native byte evidence checked against current image',flush=True)
+                source_counts['methods_with_mismatching_old_offsets']+=int(bad>0)
+                name=m.get('class','')+'.'+m.get('name','');key=stable([source_build,logical,name,m.get('rva')]);sig={k:m.get(k) for k in ['parameters','returns','truncated','boundaryNextKnownRva'] if k in m}
+                self.c.execute('INSERT OR IGNORE INTO native_methods VALUES (?,?,?,?,?,?,?,?,?,?)',(key,source_build,name,m.get('rva'),dumps(sig),sid,('/' if isinstance(doc,list) else '/methods/')+str(i),count,bad,digest.hexdigest()))
+            self.native_source_checks.append(source_counts)
+        print('Archived native bytes compared at historical offsets; not a current method remap',flush=True)
     def comparison(self):
         changes=[];comparisons=[];seen=set()
         def add(kind,sid,table,key,field,old,new,assessment):
@@ -338,7 +385,10 @@ class Compiler:
             if name=='GameAssembly.dll':
                 oldmeta=next((a['sha256'] for a in archived.get('archives',[]) if pathlib.PureWindowsPath(a['file']).name=='global-metadata.dat'),None)
                 self.c.execute('INSERT OR IGNORE INTO game_builds VALUES (?,?,?,?,?,?)',('historical-'+r['sha256'][:12],None,r['sha256'],oldmeta,None,'prior-audit-reported; archive not rehashed'))
-        output(self.out/'comparison-summary.json',{'current_build':self.build,'comparisons':comparisons,'current_native_image_matches_latest_research':True,'method_signature_comparison':'Latest researched assembly and metadata are byte-identical. Older archived image/metadata differ; no complete matched old signature set was located, so individual changed signatures/formulas are unknown.','blank_config_rows':self.blank_rows})
+        baseline=self.read('workspace/research/CURRENT_BUILD.json') if 'workspace/research/CURRENT_BUILD.json' in self.sources else self.read('workspace/MECHANICS_EVIDENCE.json')
+        old_hashes=build_hashes(baseline);current_hashes=build_hashes(self.manifest)
+        matches=all(old_hashes) and old_hashes==current_hashes
+        output(self.out/'comparison-summary.json',{'current_build':self.build,'comparisons':comparisons,'current_native_image_matches_latest_research':bool(matches),'method_signature_comparison':('Baseline assembly and metadata hashes match. Inspect each source-specific byte check and provenance before using a method.' if matches else 'Baseline assembly/metadata identities differ or are incomplete. Old-RVA byte comparisons are compatibility diagnostics only, not current method mappings or evidence of changed runtime behavior. Re-resolve signatures and callers before using native findings.'),'native_source_checks':self.native_source_checks,'blank_config_rows':self.blank_rows})
     def index_documents(self):
         if not self.public:
             seen=set()

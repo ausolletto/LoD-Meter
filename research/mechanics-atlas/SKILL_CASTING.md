@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Skill casting, cooldowns and shared Castle Mana — Steam 26540892
 
 Start with [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md), [unit skills](UNIT_SKILLS.md), [orange compatibility](ORANGE_SKILL_COMPATIBILITY.md), [status effects](STATUS_EFFECTS.md), and the [Mechanics Atlas](ATLAS.md). This supplement indexes published, build-matched archive findings; installed game bytes were **not** rechecked in Codex Cloud. A configured cooldown or cost is not proof that a skill was selected, available, cast or scheduled again. All Mana discussed here is the shared **Castle** resource; no individual hero Mana pool is inferred.

@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "current_build": "steam-26682698-98084d57903e-7aa186daa067",
+  "atlas_baseline_build": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "atlas_baseline_manifest": "research/mechanics-atlas/BASELINE_BUILD.json",
+  "config_diff": "research/patches/steam-26682698/CONFIG_DIFF.json",
+  "fresh_native_review": "research/patches/steam-26682698/NATIVE_REVALIDATION.json",
+  "archived_atlas_runtime_claims_current_by_default": false,
+  "policy": "Archived claims retain original hashes, RVAs, confidence and conditions. Matching IDs/configuration does not transfer a native or live claim. Consult explicit current review for the narrowly rechecked helpers."
+}

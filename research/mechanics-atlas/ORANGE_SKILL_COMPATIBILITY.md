@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Orange skill compatibility — Steam 26540892
 
 This supplement connects the published [equipment lifecycle](EQUIPMENT_SYSTEM.md), [stat routes](STAT_SYSTEM.md), [attack events](TARGETING_ATTACK_EVENTS.md), and [Mechanics Atlas](ATLAS.md). Start with [CURRENT_BUILD.json](../CURRENT_BUILD.json), then [the knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md). The immutable `knowledgebase.sqlite` is the record-level index. This pass uses its archived, build-matched native evidence and configuration. The installed game binary was **not** rechecked in Codex Cloud; no gameplay, save, or live hook was used.

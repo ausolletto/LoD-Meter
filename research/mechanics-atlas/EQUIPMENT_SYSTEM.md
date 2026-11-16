@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Equipment effects, activation and eligibility — Steam build 26540892
 
 Read [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md), [STAT_SYSTEM.md](STAT_SYSTEM.md), [TARGETING_ATTACK_EVENTS.md](TARGETING_ATTACK_EVENTS.md) and the [foundational Atlas](ATLAS.md) first. This supplement uses the immutable published SQLite knowledgebase and previously build-matched archived native evidence. Codex Cloud did **not** recheck installed GameAssembly or metadata bytes. [EQUIPMENT_RULES.json](EQUIPMENT_RULES.json) gives exact RVAs, source pointers, site checks and limits. **N** denotes a narrow archived-native rule, **C** packaged configuration, **O** a prior scoped observation, and **D** a deduction. None proves a particular player's inventory or deployment.
