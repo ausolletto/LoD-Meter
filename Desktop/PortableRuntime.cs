@@ -48,7 +48,7 @@ namespace LoDMeter {
      report["damageBreakdownUnitRows"]=window.damageReport.Nodes.Count;report["sourceAndElementViews"]=true;report["missingControlOutcomesUnavailable"]=true;report["compactModeSwitch"]=true;
      window.CheckExternalHistory(report);window.CheckFarmingReport(report);window.CheckUpdateReport(report);
      window.CheckDiagnosticsReport(report);
-     window.CheckCombatReport(report);window.CheckOfflineStartup(report);
+     window.CheckCombatReport(report);window.CheckOfflineStartup(report);window.CheckLiveReadiness(report);
      if(CaptureResultLabel(new Dictionary<string,object>{{"status","fatal"},{"complete",false}}).Contains("complete")||!CaptureResultLabel(new Dictionary<string,object>{{"status","incomplete"},{"complete",false}}).Contains("incomplete"))throw new InvalidOperationException("Failed capture status was displayed as successful.");
      report["captureFailureLabels"]=true;
      window.CheckOwnedProcessStop(report);
@@ -112,14 +112,18 @@ namespace LoDMeter {
    try{return ((IPEndPoint)socket.LocalEndpoint).Port;}finally{socket.Stop();}
   }
   Control BuildPortableControls() {
-   var row=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=5,Padding=new Padding(0,6,0,6) };
+   var row=new TableLayoutPanel { Dock=DockStyle.Fill,ColumnCount=6,RowCount=2,Padding=new Padding(0,6,0,6) };
+   row.RowStyles.Add(new RowStyle(SizeType.Absolute,40));row.RowStyles.Add(new RowStyle(SizeType.Percent,100));
    row.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
-   foreach(var width in new []{120,165,155,10})row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,width));
+   foreach(var width in new []{120,165,155,140,10})row.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,width));
    gamePath=new TextBox { Dock=DockStyle.Fill,ReadOnly=true,BackColor=panel,ForeColor=text,BorderStyle=BorderStyle.FixedSingle,AccessibleName="Game installation folder" };
    browseButton=Button("Game folder");browseButton.Width=110;browseButton.Click+=(s,e)=>ChooseGameFolder();
    replayButton=Button("Replay recording…");replayButton.Width=155;replayButton.Click+=async(s,e)=>await ChooseReplay();
    recordingsButton=Button("Open recordings");recordingsButton.Width=145;recordingsButton.Click+=(s,e)=>Process.Start(new ProcessStartInfo {FileName=dataRoot,UseShellExecute=true});
+   readinessButton=Button("Check capture");readinessButton.Width=130;readinessButton.Click+=async(s,e)=>await CheckCaptureReadiness();
+   readinessLabel=new Label {Dock=DockStyle.Fill,AutoEllipsis=true,ForeColor=muted,Text="Capture not checked · Check capture inspects compatibility without attaching.",Padding=new Padding(0,4,0,0)};
    row.Controls.Add(gamePath,0,0);row.Controls.Add(browseButton,1,0);row.Controls.Add(replayButton,2,0);row.Controls.Add(recordingsButton,3,0);
+   row.Controls.Add(readinessButton,4,0);row.Controls.Add(readinessLabel,0,1);row.SetColumnSpan(readinessLabel,6);
    return row;
   }
   void LoadDesktopSettings() {
@@ -131,28 +135,33 @@ namespace LoDMeter {
     if(dialog.ShowDialog(this)!=DialogResult.OK)return;
     if(!File.Exists(Path.Combine(dialog.SelectedPath,"GameAssembly.dll"))){MessageBox.Show(this,"GameAssembly.dll was not found in that folder.","Select the game folder");return;}
     gamePath.Text=dialog.SelectedPath;
+    InvalidateReadiness();
     File.WriteAllText(Path.Combine(dataRoot,"desktop-settings.json"),json.Serialize(new Dictionary<string,object>{{"gameFolder",gamePath.Text}}));
    }
   }
   bool OwnedCapture(){return captureProcess!=null&&!captureProcess.HasExited;}
   void UpdateManagedControls() {
-   var owned=OwnedCapture();startButton.Enabled=!owned&&!operationPending&&!closing;stopButton.Enabled=owned&&!operationPending&&!closing;
+   var owned=OwnedCapture();var blocked=readinessReport!=null&&readinessFolder==gamePath.Text&&!Yes(Get(readinessReport,"canStart"));startButton.Enabled=!owned&&!operationPending&&!closing&&!blocked;stopButton.Enabled=owned&&!operationPending&&!closing;
    browseButton.Enabled=!owned&&!operationPending;replayButton.Enabled=!owned&&!operationPending;
-   processLabel.Text=owned?"Recording to Data. Closing this app stops its collector.":lastCaptureError.Length>0?lastCaptureError:replayMode?"Recorded events · replay does not attach to the game.":"Ready · choose the game folder, open the game, then start capture.";
+   if(readinessButton!=null)readinessButton.Enabled=!owned&&!operationPending&&!closing;
+   if(importSaveButton!=null)importSaveButton.Enabled=!owned&&!operationPending&&!closing;
+   processLabel.Text=owned?"Recording to "+dataRoot+". Closing this app stops its collector.":lastCaptureError.Length>0?lastCaptureError:replayMode?"Recorded events · replay does not attach to the game.":"Check capture to verify the installed game before starting.";
   }
   async Task Poll() {
    if(polling||closing||replayMode||operationPending)return;polling=true;
    try{
     if(OwnedCapture()){
-     var raw=await http.GetStringAsync(baseUrl+"/api/state");state=json.Deserialize<Dictionary<string,object>>(raw);Render();
+     var requestedSession=ownedSessionId;var raw=await http.GetStringAsync(baseUrl+"/api/state");
+     if(!OwnedCapture()||operationPending||replayMode||requestedSession!=ownedSessionId)return;
+     AcceptLiveState(json.Deserialize<Dictionary<string,object>>(raw));
     }else{
      if(captureProcess!=null&&captureProcess.HasExited)await FinishOwnedCapture();
      if(state.Count>0){state["connected"]=false;Render();}
-     else{connection.Text="Ready · no capture running";summary.Text="Open Legend of Defenders, then click Start capture.\r\nReplay recording opens an existing NDJSON capture.";}
+     else{connection.Text="No capture running";summary.Text="Check capture verifies the installed game without attaching.\r\nReplay recording opens an existing NDJSON capture.";}
      UpdateManagedControls();
      if(!String.IsNullOrEmpty(ownedSessionId)&&Get(state,"capture") is Dictionary<string,object>)connection.Text=CaptureResultLabel((Dictionary<string,object>)Get(state,"capture"));
     }
-   }catch{connection.Text=OwnedCapture()?"Starting capture…":"Capture stopped";UpdateManagedControls();}
+   }catch(Exception ex){UpdateManagedControls();if(OwnedCapture())ShowLiveUnavailable(ex.Message);else connection.Text="Capture stopped";}
    finally{polling=false;}
   }
   string FindNode() {
@@ -170,6 +179,7 @@ namespace LoDMeter {
    psi.EnvironmentVariables["NODE_DISABLE_COMPILE_CACHE"]="1";
    psi.EnvironmentVariables["LOD_VIEWER_PORT"]=new Uri(baseUrl).Port.ToString();
    if(!String.IsNullOrEmpty(ownedSessionId))psi.EnvironmentVariables["LOD_CAPTURE_SESSION_ID"]=ownedSessionId;
+   if(script=="capture.mjs"&&!String.IsNullOrEmpty(ownedSessionId))psi.EnvironmentVariables["LOD_TEMP_DIR"]=Path.Combine(dataRoot,"temp-"+ownedSessionId);
    psi.EnvironmentVariables["LOD_PARENT_PID"]=Process.GetCurrentProcess().Id.ToString();
    return psi;
   }
@@ -185,15 +195,16 @@ namespace LoDMeter {
   async Task StartCapture() {
    if(OwnedCapture()||operationPending)return;operationPending=true;UpdateManagedControls();
    try{
-    if(!File.Exists(Path.Combine(gamePath.Text,"GameAssembly.dll")))throw new FileNotFoundException("Choose the game installation folder first.");
-    if(Process.GetProcessesByName("Legend of Defenders").Length==0)throw new InvalidOperationException("Open Legend of Defenders before starting capture.");
+    // Recheck immediately before every explicit start; cached readiness never authorizes attachment.
+    // Preserve replay and its accounting when any read-only check fails.
+    if(!await RefreshReadiness()){ShowReadiness();return;}
     if(captureProcess!=null){captureProcess.Dispose();captureProcess=null;}
-    ownedSessionId=Guid.NewGuid().ToString();
+    ownedSessionId=readinessSessionId;lastLiveResponse=null;
     lastCaptureError="";replayMode=false;state.Clear();connection.Text="Starting capture…";summary.Text="Connecting to the running game…";
     // capture.mjs creates its own authenticated server. Starting a second server
     // here would produce an unrelated token and break ingestion.
     captureProcess=Spawn("capture.mjs",true);await Task.Delay(1200);
-    if(captureProcess.HasExited)throw new InvalidOperationException(lastCaptureError.Length>0?lastCaptureError+"\r\nSee the session desktop-capture log in the recording folder. If the game runs elevated, run the meter with matching privileges.":"The collector stopped. See Data/desktop-capture.log for details.");
+    if(captureProcess.HasExited)throw new InvalidOperationException((lastCaptureError.Length>0?lastCaptureError:"The collector stopped.")+"\r\nSee "+Path.Combine(dataRoot,"desktop-capture-"+ownedSessionId+".log")+" for details.");
    }catch(Exception ex){lastCaptureError=ex.Message;MessageBox.Show(this,ex.Message,"Could not start capture",MessageBoxButtons.OK,MessageBoxIcon.Error);}
    finally{operationPending=false;UpdateManagedControls();}
    await Poll();

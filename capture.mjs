@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
 import {captureOptions} from './runtime-config.mjs';
+import {checkCaptureReadiness} from './capture-preflight.mjs';
 import {CaptureLifecycle} from './capture-lifecycle.mjs';
 import {StorageGuard,storagePolicy,configureProcessTemp} from './storage-guard.mjs';
 import {deliverEvents} from './server.mjs';
@@ -14,6 +15,10 @@ export async function main(){
   // Native binding is never imported by offline tests, replay or recovery.
   const tempDir=path.resolve(process.env.LOD_TEMP_DIR||path.join(options.dataDir,'temp-'+options.sessionId));
   const policy=storagePolicy({minFreeMiB:process.env.LOD_MIN_FREE_MIB,maxSessionMiB:process.env.LOD_MAX_SESSION_MIB,maxTempMiB:process.env.LOD_MAX_TEMP_MIB});
+  // Fail before importing the native binding or creating capture files. The
+  // lifecycle still repeats target/build checks and reserves its own leases.
+  const readiness=await checkCaptureReadiness({...options,root,tempDir,policy,systemRoot:process.platform==='win32'?process.env.SystemRoot:null});
+  if(!readiness.canStart)throw Error('Capture preflight blocked: '+readiness.checks.filter(c=>c.status==='fail').map(c=>c.message).join(' | '));
   const storage=new StorageGuard({...options,tempDir,policy});storage.preflight();configureProcessTemp(tempDir);
   let frida;
   const lifecycle=new CaptureLifecycle({...options,storage,hashes:catalog.hashes,agentFiles,agentSource:agentFiles.map(file=>fs.readFileSync(file,'utf8')).join('\n')},{

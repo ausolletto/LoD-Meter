@@ -1,0 +1,30 @@
+name: Current-build core DPS research
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  offline-windows:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    strategy:
+      matrix:
+        node: [22, 24]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run test:diagnostics
+      - name: Offline current-build contract and package
+        shell: pwsh
+        run: ./Desktop/build-desktop.ps1 -CoreResearch -OutputDirectory dist/core-dps-research
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Core-DPS-Research-Windows-x64-Node-${{ matrix.node }}
+          path: dist/core-dps-research.zip
+          if-no-files-found: error
