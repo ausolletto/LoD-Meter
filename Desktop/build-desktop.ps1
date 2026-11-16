@@ -4,7 +4,8 @@ param(
     [switch]$NoArchive,
     [string]$Version = '0.7.0-beta.1',
     [string]$UpdatePublicKeyFile,
-    [switch]$Production
+    [switch]$Production,
+    [switch]$CoreResearch
 )
 $ErrorActionPreference = 'Stop'
 $projectRoot = Split-Path $PSScriptRoot -Parent
@@ -12,6 +13,7 @@ $buildTemp=Join-Path $projectRoot ('.build-cache\temp-'+[guid]::NewGuid().ToStri
 New-Item -ItemType Directory -Path $buildTemp -Force | Out-Null
 $tempBefore=@{};foreach($key in @('TEMP','TMP','TMPDIR')){$tempBefore[$key]=[Environment]::GetEnvironmentVariable($key,'Process');[Environment]::SetEnvironmentVariable($key,$buildTemp,'Process')}
 try {
+if ($Production -and $CoreResearch) { throw 'Core research and production packaging are separate modes.' }
 if ($Production -and $env:LOD_RENDER_PREVIEW) { throw 'Production builds refuse private render-preview inputs' }
 $version = $Version
 if ($version -notmatch '^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)(-beta\.(0|[1-9][0-9]*))?$') { throw 'Invalid release version' }
@@ -38,7 +40,7 @@ $app = New-Item -ItemType Directory -Path (Join-Path $destination 'app')
 $runtime = New-Item -ItemType Directory -Path (Join-Path $destination 'runtime')
 $notices = New-Item -ItemType Directory -Path (Join-Path $destination 'licenses')
 $assets = @(
- 'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
+ 'attribution-hooks.js','defense-agent.js','recovery-hooks.js','live-agent.js','capture.mjs','capture-preflight.mjs','runtime-config.mjs','discover-agent.js','discover.mjs',
  'incoming-contract.mjs','capture-lifecycle.mjs','storage-guard.mjs','target-guard.mjs','event-identity.mjs','journal.mjs','recover.mjs','mark-interrupted.mjs','desktop-lifecycle-fixture.mjs',
  'engine-base.mjs','engine.mjs','engine-live.mjs','engine-v02.mjs','meter.mjs','reporting.mjs','farming.mjs','money.mjs','rift-profit.mjs',
  'telemetry.mjs','diagnostics.mjs','combat-analysis.mjs','combat-coverage.mjs','save-import.mjs','combat-reference-catalog.json',
@@ -47,7 +49,7 @@ $assets = @(
  'runtime-catalog.json','saved-history.json','unit-names.json','package.json','package-lock.json'
 )
 foreach ($asset in $assets) { Copy-Item -LiteralPath (Join-Path $projectRoot $asset) -Destination $app.FullName }
-if (-not $Production) {
+if (-not $Production -and -not $CoreResearch) {
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase51') -Force | Out-Null
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\phase5') -Force | Out-Null
 foreach ($researchFile in @('observe.mjs','adapter.mjs','agent.js','bundle.mjs','analyze.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\phase51\'+$researchFile)) -Destination (Join-Path $app.FullName 'research\phase51') }
@@ -60,6 +62,11 @@ Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md') 
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_RESEARCH_TEST.md'),(Join-Path $projectRoot 'docs\PHASE51_STORAGE_RESTART.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\PHASE51_FAILED_CAPTURE_022B99EB.md') -Destination $destination
 Copy-Item -LiteralPath (Join-Path $projectRoot 'research\phase51\run-research.ps1') -Destination (Join-Path $destination 'Run-Phase51.ps1')
+}
+if ($CoreResearch) {
+ New-Item -ItemType Directory -Path (Join-Path $app.FullName 'research\core-dps') -Force | Out-Null
+ foreach($file in @('accounting.mjs','agent.js','bundle.mjs','observe.mjs','native-contract.json')) { Copy-Item -LiteralPath (Join-Path $projectRoot ('research\core-dps\'+$file)) -Destination (Join-Path $app.FullName 'research\core-dps') }
+ Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\CORE_DPS_RESEARCH.md'),(Join-Path $projectRoot 'docs\CURRENT_DPS_ABI.md') -Destination $destination
 }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'node_modules') -Destination $app.FullName -Recurse
 New-Item -ItemType Directory -Path (Join-Path $app.FullName 'samples') | Out-Null
@@ -91,23 +98,27 @@ foreach ($tool in @('Helper','Launcher')) {
 }
 Copy-Item -LiteralPath (Join-Path $projectRoot 'docs\UPDATER.md') -Destination $destination
 $executable = Join-Path $destination 'LoD Meter.exe'
-& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll /reference:System.Management.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll @updateSources $assemblyVersion (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs') (Join-Path $PSScriptRoot 'FarmingReports.cs') (Join-Path $PSScriptRoot 'RiftProfitReports.cs') (Join-Path $PSScriptRoot 'DiagnosticsReports.cs') (Join-Path $PSScriptRoot 'CombatReports.cs') (Join-Path $PSScriptRoot 'OfflineStartup.cs') (Join-Path $PSScriptRoot 'UpdateControls.cs')
+& $csc /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 "/out:$executable" "/win32manifest:$(Join-Path $PSScriptRoot 'app.manifest')" /reference:System.dll /reference:System.Core.dll /reference:System.Drawing.dll /reference:System.Windows.Forms.dll /reference:System.Net.Http.dll /reference:System.Web.Extensions.dll /reference:System.Management.dll /reference:System.IO.Compression.dll /reference:System.IO.Compression.FileSystem.dll @updateSources $assemblyVersion (Join-Path $PSScriptRoot 'LoDMeter.cs') (Join-Path $PSScriptRoot 'PortableRuntime.cs') (Join-Path $PSScriptRoot 'ReferenceReports.cs') (Join-Path $PSScriptRoot 'FarmingReports.cs') (Join-Path $PSScriptRoot 'RiftProfitReports.cs') (Join-Path $PSScriptRoot 'DiagnosticsReports.cs') (Join-Path $PSScriptRoot 'CombatReports.cs') (Join-Path $PSScriptRoot 'OfflineStartup.cs') (Join-Path $PSScriptRoot 'UpdateControls.cs') (Join-Path $PSScriptRoot 'LiveReadiness.cs')
 if ($LASTEXITCODE -ne 0) { throw 'Desktop compilation failed.' }
 Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'LoD Meter.exe.config') -Destination $destination
 # Run with PATH stripped to prove the bundled runtime resolves independently.
 $smoke = Start-Process -FilePath $executable -ArgumentList @('--self-test',('"'+(Join-Path $destination 'validation.json')+'"')) -WindowStyle Hidden -Wait -PassThru
 if ($smoke.ExitCode -ne 0) { throw 'Packaged application self-test failed; inspect validation.json.' }
 if ($Production) { $report=Get-Content -LiteralPath (Join-Path $destination 'validation.json') -Raw | ConvertFrom-Json; $report.runtime.PSObject.Properties.Remove('assetRoot'); $report | ConvertTo-Json -Depth 12 | Set-Content -LiteralPath (Join-Path $destination 'validation.json') -Encoding utf8 }
-if (-not $Production) {
+if (-not $Production -and -not $CoreResearch) {
 & (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\phase51\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'research-validation.json') -Encoding utf8
 if ($LASTEXITCODE -ne 0) { throw 'Packaged offline research-host self-test failed.' }
 & (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\phase52\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'phase52-validation.json') -Encoding utf8
 if ($LASTEXITCODE -ne 0) { throw 'Packaged Phase 5.2 offline self-test failed.' }
 }
+if ($CoreResearch) {
+ & (Join-Path $runtime.FullName 'node.exe') (Join-Path $app.FullName 'research\core-dps\observe.mjs') --self-test | Set-Content -LiteralPath (Join-Path $destination 'core-research-validation.json') -Encoding utf8
+ if ($LASTEXITCODE -ne 0) { throw 'Packaged current-build core research self-test failed.' }
+}
 $frida = Get-Content -LiteralPath (Join-Path $projectRoot 'node_modules\frida\package.json') -Raw | ConvertFrom-Json
 $trustHash = $null
 if ($UpdatePublicKeyFile) { $sha=[Security.Cryptography.SHA256]::Create();try {$trustHash=([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($publicKey.Trim())))).Replace('-','').ToLowerInvariant()} finally {$sha.Dispose()} }
-$build = @{version=$version;production=[bool]$Production;updatePublicKeySha256=$trustHash;updaterProtocol=1;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
+$build = @{version=$version;production=[bool]$Production;coreResearch=[bool]$CoreResearch;productionHooksChanged=$false;updatePublicKeySha256=$trustHash;updaterProtocol=1;platform='win-x64';node=$nodeVersion;frida=$frida.version;builtAt=[DateTime]::UtcNow.ToString('o');executableSha256=(Get-FileHash -LiteralPath $executable -Algorithm SHA256).Hash;nativeBindingSha256=(Get-FileHash -LiteralPath $binding -Algorithm SHA256).Hash}
 $build | ConvertTo-Json | Set-Content -LiteralPath (Join-Path $destination 'build-info.json') -Encoding utf8
 if (-not $NoArchive) { Compress-Archive -LiteralPath $destination -DestinationPath ($destination+'.zip') -CompressionLevel Optimal }
 Write-Output "Portable application: $executable"

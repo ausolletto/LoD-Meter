@@ -46,7 +46,7 @@ namespace LoDMeter {
    compactToggle=new CheckBox {Text="Compact",AutoSize=true,ForeColor=muted,Margin=new Padding(3,0,3,0)};compactToggle.CheckedChanged+=(s,e)=>{
     var compact=compactToggle.Checked;
     if(compact){expandedSize=Size;MinimumSize=new Size(560,520);Size=new Size(640,760);}else{MinimumSize=new Size(1050,700);Size=expandedSize;}
-    desktopShell.RowStyles[1].Height=compact?0:58;desktopShell.GetControlFromPosition(0,1).Visible=!compact;
+    desktopShell.RowStyles[1].Height=compact?0:88;desktopShell.GetControlFromPosition(0,1).Visible=!compact;
     desktopShell.Padding=new Padding(compact?10:18);damageGrid.RowTemplate.Height=compact?25:34;killsGrid.RowTemplate.Height=compact?25:34;
    };
    controls.Controls.Add(pinToggle);controls.Controls.Add(compactToggle);
