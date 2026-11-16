@@ -1,0 +1,275 @@
+{
+  "schema_version": 1,
+  "old_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "new_build_id": "steam-26682698-98084d57903e-7aa186daa067",
+  "old_assembly_sha256": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+  "old_metadata_sha256": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d",
+  "assembly_sha256": "98084d57903ee1980de17aee2d3a09adf1d3d803c58ad686e82882f1e5a38462",
+  "metadata_sha256": "7aa186daa067c634920e57d1fcc149af9e1f3a84dc48bb062b65a23585bda032",
+  "mode": "offline-read-only; no game attachment or execution",
+  "mapping_summary": {
+    "sampled_methods": 35,
+    "rvas_moved": 35,
+    "raw_native_ranges_identical": 1,
+    "raw_native_ranges_changed": 34,
+    "warning": "Relocations/layout changes can alter bytes. These counts do not establish34 behavior changes. The identical sample is only a RestoreMP wrapper."
+  },
+  "findings": [
+    {
+      "id": "REFRESH-DR-001",
+      "status": "native-verified-bounded",
+      "claim": "The current mitigation helper normalizes nonnegative general DR points p as p/(100+p), then applies the separately selected category reduction multiplicatively. Mathematically 70% general DR requires 233.33333333333334 points; registered contributor totals and floating-point rounding are separate.",
+      "methodReferences": [
+        {
+          "type": "CastleIncomingDamageMitigation",
+          "method": "ApplyFromStatBonus",
+          "rva": "0x4f3850"
+        }
+      ],
+      "limitations": [
+        "This is not proof that every saved item contributes, or a measurement of live Castle mitigation.",
+        "No aggregate final damage or survival multiplier claimed."
+      ]
+    },
+    {
+      "id": "REFRESH-LIMITBREAK-001",
+      "status": "native-verified-bounded",
+      "claim": "The current skill-block helper checks effect20000504. The speed-limit helper returns positive Infinity when that effect is present and 10 otherwise.",
+      "methodReferences": [
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "IsSkillCastBlocked",
+          "rva": "0xa55720"
+        },
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "GetNormalAttackSpeedLimit",
+          "rva": "0xa518f0"
+        }
+      ],
+      "limitations": [
+        "This does not prove observed attacks per second, all caller eligibility, or passive suppression/retention."
+      ]
+    },
+    {
+      "id": "REFRESH-SPELLWARDEN-001",
+      "status": "native-verified-bounded",
+      "claim": "The extra-shot helper requires effect20000512 and returns max(0, rounded configured total-shot count minus1). The unchanged configured count2 therefore yields1 extra in this helper. The cooldown helper parses a nonnegative configured duration. Direct calls were decoded from HeroUnit.GetBarrageExtraNormalAttackShots and both HeroStatSystem cooldown calculators.",
+      "methodReferences": [
+        {
+          "type": "PlannerTableCombatRuntime",
+          "method": "GetSpellwardenExtraShots",
+          "rva": "0x911ce0"
+        },
+        {
+          "type": "PlannerTableCombatRuntime",
+          "method": "GetSpellwardenCooldownSeconds",
+          "rva": "0x911be0"
+        },
+        {
+          "type": "HeroUnit",
+          "method": "GetBarrageExtraNormalAttackShots",
+          "rva": "0x5459b0"
+        },
+        {
+          "type": "HeroStatSystem",
+          "method": "ComputeFinalCooldownSeconds",
+          "rva": "0x586400"
+        },
+        {
+          "type": "HeroStatSystem",
+          "method": "ComputeFinalUltimateCooldownSeconds",
+          "rva": "0x586570"
+        }
+      ],
+      "limitations": [
+        "Not an activation or terminal-damage guarantee for every Zeus hit, route or target.",
+        "Do not equate extra projectiles with accepted Attack Gold, extra kills or restoration procs."
+      ]
+    },
+    {
+      "id": "REFRESH-ZEUS-001",
+      "status": "native-call-path-only",
+      "claim": "The current Zeus normal-attack function calls CaptainHeroStatBridge.ApplyCaptainAreaNormalAttack for selected targets.",
+      "methodReferences": [
+        {
+          "type": "ZeusNormalAttackFx_3003",
+          "method": "ApplyNormalAttack",
+          "rva": "0x95c7b0"
+        }
+      ],
+      "limitations": [
+        "Complete Spellwarden extra-volley execution, crit provenance and reward-eligible final-blow coverage remain unverified."
+      ]
+    },
+    {
+      "id": "REFRESH-CAPTAINHP-001",
+      "status": "native-verified-bounded",
+      "claim": "GetCaptainMaxHP attempts table-formula evaluation. Its fallback and CalculateCaptainMaxHP implement100+15000000*min(10000,L)+150000000*max(0,L-10000), after clamping L to at least1. ApplyCaptainMaxHp reaches the manager/fallback and then SummonUnit.SetPersistentMaxHp.",
+      "methodReferences": [
+        {
+          "type": "FomulaManager",
+          "method": "GetCaptainMaxHP",
+          "rva": "0x7304b0"
+        },
+        {
+          "type": "FomulaManager",
+          "method": "CalculateCaptainMaxHP",
+          "rva": "0x730250"
+        },
+        {
+          "type": "CaptainHeroStatBridge",
+          "method": "ApplyCaptainMaxHp",
+          "rva": "0xb499e0"
+        }
+      ],
+      "limitations": [
+        "This is Captain entity maxHP, not shared Castle HP.",
+        "The new configured coefficients match the current fallback; live entity values were not observed."
+      ]
+    },
+    {
+      "id": "REFRESH-MONSTERHP-001",
+      "status": "native-call-path-plus-configuration",
+      "claim": "GetMonsterHp routes through TryEvaluateTableFormula, which obtains the row expression and invokes StrongMonsterFormula.TryEvaluateWithVariables. The configured MonsterHP expression caps only the exponential baseHP term at2^14. The getter has a separate fallback if evaluation fails.",
+      "methodReferences": [
+        {
+          "type": "FomulaManager",
+          "method": "GetMonsterHp",
+          "rva": "0x731f20"
+        },
+        {
+          "type": "FomulaManager",
+          "method": "TryEvaluateTableFormula",
+          "rva": "0x733750"
+        },
+        {
+          "type": "StrongMonsterFormula",
+          "method": "TryEvaluateWithVariables",
+          "rva": "0x7831f0"
+        }
+      ],
+      "limitations": [
+        "Parser success and complete current live spawn composition were not executed or observed.",
+        "Do not claim total enemy HP or rewards cap at2^14, and do not apply the configured cap to the fallback path."
+      ]
+    },
+    {
+      "id": "REFRESH-SIREN-001",
+      "status": "mapping-verified-behavior-incomplete",
+      "claim": "Current Siren active/passive methods were independently remapped and their bounded bodies preserved. Their raw bytes differ from baseline; this alone does not establish changed mechanics.",
+      "methodReferences": [
+        {
+          "type": "SkillGroup_101501",
+          "method": "Fire",
+          "rva": "0x968960"
+        },
+        {
+          "type": "SkillGroup_101501",
+          "method": "ApplyIceBallCarryToAllDefenseTowers",
+          "rva": "0x968740"
+        },
+        {
+          "type": "SkillGroup_101502",
+          "method": "TryProcFreezeOnIceDamage",
+          "rva": "0x9692b0"
+        },
+        {
+          "type": "SkillGroup_101502",
+          "method": "TryResolveBestPassive",
+          "rva": "0x969570"
+        }
+      ],
+      "limitations": [
+        "Full recipient-category filtering, ice-hit eligibility, freeze probability and live uptime have NOT been revalidated in this review.",
+        "No current Siren gameplay behavior is promoted from unchanged config alone."
+      ]
+    },
+    {
+      "id": "REFRESH-ZERODOMAIN-001",
+      "status": "native-helper-verified-activation-incomplete",
+      "claim": "GetZeroDomainIntervalSeconds reads effect20000413, parses seconds, floors a valid interval at0.05s and falls back to5s. TryCastZeroDomain contains a call to ApplyFreezeAndMarkForceCrit.",
+      "methodReferences": [
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "GetZeroDomainIntervalSeconds",
+          "rva": "0xa54370"
+        },
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "TickZeroDomain",
+          "rva": "0xa5fc50"
+        },
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "TryCastZeroDomain",
+          "rva": "0xa62160"
+        }
+      ],
+      "limitations": [
+        "Carrier gating, target selection, boss immunity and actual activation/uptime have NOT been fully revalidated.",
+        "No complete freeze or critical-hit coverage claimed."
+      ]
+    },
+    {
+      "id": "REFRESH-GOLD-001",
+      "status": "mapping-only-accepted-accounting-unverified",
+      "claim": "Current Gold terminal functions and death/reward helpers are remapped; all their sampled native ranges differ from baseline. Old offsets and byte guards must remain unusable on this build.",
+      "methodReferences": [
+        {
+          "type": "SimpleEnemy",
+          "method": "GrantGoldRewards",
+          "rva": "0x5c6ae0"
+        },
+        {
+          "type": "BackpackManager",
+          "method": "AddStackableItem",
+          "rva": "0x7cfce0"
+        },
+        {
+          "type": "BackpackManager",
+          "method": "AddPreparedGold",
+          "rva": "0x7cfa40"
+        },
+        {
+          "type": "CoinGrantUtil",
+          "method": "FlushPendingCoinGoldInternal",
+          "rva": "0x8688b0"
+        },
+        {
+          "type": "WarehouseData",
+          "method": "AllowedGain",
+          "rva": "0x6f0a00"
+        }
+      ],
+      "limitations": [
+        "Accepted Gold amounts, deferred composition, ownership, Basic Attack Gold eligibility and Kill Gold final-blow routes require current-build contract validation.",
+        "No live attachment, hooks or automatic Rift deduction enabled."
+      ]
+    },
+    {
+      "id": "REFRESH-RESTORATION-001",
+      "status": "bounded-state-copy-not-activation-proof",
+      "claim": "BeginWeaponAttack takes the sameVolley branch and copies the prior attack restoration-context object reference at offset0x28 into the new attack state; no new resource event was observed.",
+      "methodReferences": [
+        {
+          "type": "WeaponSkillSpecialRuntime",
+          "method": "BeginWeaponAttack",
+          "rva": "0xa49430"
+        }
+      ],
+      "limitations": [
+        "This does not validate every restore getter, actual six-carrier healing frequency, Mana contribution or positive resource delta.",
+        "Historical carrier counts are not evidence that the latest save has those carriers."
+      ]
+    }
+  ],
+  "validation": {
+    "decoded_instruction_byte_checks": 10835,
+    "mismatches": 0,
+    "assembly_and_metadata_hash_checks": "PASS"
+  },
+  "runtime_observations_added": 0,
+  "old_guards_enabled": false,
+  "raw_binaries_or_saves_included": false
+}

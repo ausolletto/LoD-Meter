@@ -1,3 +1,5 @@
+> **Installed-build update (16 November 2026):** the active knowledgebase now describes Steam build 26682698. This page remains evidence for build 26540892; its native offsets and live observations must not be transferred automatically. See the [verified patch changes](../patches/steam-26682698/UPDATE.md) and [build compatibility map](BUILD_COMPATIBILITY.json).
+
 # Unit skills — Steam build 26540892
 
 Read [CURRENT_BUILD.json](../CURRENT_BUILD.json), the [knowledgebase guide](../KNOWLEDGEBASE_GUIDE.md), the [Mechanics Atlas](ATLAS.md), and the [orange compatibility atlas](ORANGE_SKILL_COMPATIBILITY.md) before extending a claim. This page indexes the published configuration and previously archived, build-matched native findings. Codex Cloud did not recheck installed GameAssembly bytes or execute the game. A configured skill, level or description does not prove that it is unlocked or executes through a particular callback.
