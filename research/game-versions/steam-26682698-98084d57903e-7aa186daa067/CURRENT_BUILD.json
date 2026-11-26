@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "research_revision": "1.4",
+  "build_id": "steam-26682698-98084d57903e-7aa186daa067",
+  "steam_app_id": 4740930,
+  "steam_build_id": "26682698",
+  "verified_utc": "2026-11-16T17:06:08.915926+00:00",
+  "database_relative_to_research": "game-versions/steam-26682698-98084d57903e-7aa186daa067/knowledgebase.sqlite",
+  "database_sha256": "85b79f8f6068384fabace2c87e7481138125eb4cf6c8d01b65a834377de1a241",
+  "manifest_relative_to_research": "game-versions/steam-26682698-98084d57903e-7aa186daa067/build-manifest.json",
+  "critical_hashes": {
+    "GameAssembly.dll": "98084d57903ee1980de17aee2d3a09adf1d3d803c58ad686e82882f1e5a38462",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "7aa186daa067c634920e57d1fcc149af9e1f3a84dc48bb062b65a23585bda032"
+  },
+  "required_before_game_specific_advice": "Verify this manifest, query current configuration, and inspect source-build compatibility. Archived native/live claims are not current by default; use the independent bounded native review.",
+  "private_save_data_published": false,
+  "baseline_commit": "11ba93f997a155f737d4ccc35480b280e11074b2",
+  "historical_baseline_manifest": "mechanics-atlas/BASELINE_BUILD.json",
+  "patch_report": "patches/steam-26682698/UPDATE.md",
+  "configuration_diff": "patches/steam-26682698/CONFIG_DIFF.json",
+  "current_native_review": "patches/steam-26682698/NATIVE_REVALIDATION.json",
+  "markswoman_native_review": "patches/steam-26682698/MARKSWOMAN_REVALIDATION.json",
+  "atlas_compatibility": "mechanics-atlas/BUILD_COMPATIBILITY.json",
+  "archived_mechanics_promoted_to_current": 0,
+  "archive_coverage": "game-versions/steam-26682698-98084d57903e-7aa186daa067/ARCHIVE_COVERAGE.json"
+}

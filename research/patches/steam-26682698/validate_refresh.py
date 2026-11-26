@@ -2,7 +2,7 @@
 import pathlib,json,sqlite3,hashlib,re,sys
 R=pathlib.Path(__file__).resolve().parents[3];P=pathlib.Path(__file__).parent
 load=lambda p:json.loads(p.read_text(encoding='utf8'));sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-b=load(R/'research/CURRENT_BUILD.json');old=load(R/'research/mechanics-atlas/BASELINE_BUILD.json');d=load(P/'CONFIG_DIFF.json');native=load(P/'NATIVE_REVALIDATION.json');mark=load(P/'MARKSWOMAN_REVALIDATION.json')
+b=load(R/'research/game-versions/steam-26682698-98084d57903e-7aa186daa067/CURRENT_BUILD.json');old=load(R/'research/mechanics-atlas/BASELINE_BUILD.json');d=load(P/'CONFIG_DIFF.json');native=load(P/'NATIVE_REVALIDATION.json');mark=load(P/'MARKSWOMAN_REVALIDATION.json')
 newdb=R/'research'/b['database_relative_to_research'];olddb=R/'research'/old['database_relative_to_research'];checks=[]
 def ck(name,condition):
  assert condition,name

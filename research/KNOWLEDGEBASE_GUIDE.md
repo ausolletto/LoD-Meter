@@ -1,5 +1,7 @@
 # Knowledgebase guide
 
+Current refresh: [Steam 26812576](patches/steam-26812576/UPDATE.md). Use the `current.*` findings for newly consolidated bounded evidence and inspect their confidence. The older atlas and prior-build observations remain historical. No new live test accompanied this refresh.
+
 Read CURRENT_BUILD.json first. Its database hash must match the file you query. Verify the installed files with the manifest before treating a finding as current. A matching game name or unchanged method name is insufficient.
 
 ## Build 26682698 refresh

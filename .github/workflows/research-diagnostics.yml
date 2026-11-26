@@ -23,10 +23,17 @@ jobs:
       - run: npm run test:diagnostics
       - name: Validate published knowledgebase
         run: python -X utf8 research/knowledgebase-tools/validate_knowledgebase.py research/game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite --public
+      - name: Validate current knowledgebase
+        run: python -X utf8 research/knowledgebase-tools/validate_knowledgebase.py research/game-versions/steam-26812576-9abe120e2ce9-e20d9b17e1ba/knowledgebase.sqlite --public
+      - name: Validate configuration refresh and provenance boundaries
+        run: |
+          python -X utf8 research/patches/steam-26682698/validate_refresh.py
+          python -X utf8 research/patches/steam-26812576/validate_refresh.py
+          python -X utf8 -m unittest discover -s research/knowledgebase-tools -p test_refresh_safety.py
       - name: Validate Mechanics Atlas evidence
-        run: python -X utf8 research/mechanics-atlas/validate.py
+        run: python -X utf8 research/mechanics-atlas/validate.py --baseline-manifest research/mechanics-atlas/BASELINE_BUILD.json
       - name: Validate enemy and wave calculations
-        run: node research/mechanics-atlas/validate_enemy_wave_scaling.mjs
+        run: node research/mechanics-atlas/validate_enemy_wave_scaling.mjs --baseline-manifest research/mechanics-atlas/BASELINE_BUILD.json
       # Explicit inert paths only. Full raw-archive validation remains a local,
       # hash-gated check; no game adapter or live observer is run by this job.
       - run: node --test research/hr01-session-20261110/validate-components.test.mjs research/hr01-session-20261110/validate-flame-success.test.mjs research/hr02-investigation/telemetry-proposal/tests/hr02-telemetry.test.mjs

@@ -1,3 +1,5 @@
+> Game research refreshed for **Steam 26812576** (26 November 2026). Start with [current game information](research/mechanics-atlas/CURRENT_RESEARCH.md) and the [knowledgebase guide](research/KNOWLEDGEBASE_GUIDE.md). Overlay downloads are separate GitHub Releases; this research does not enable capture or update an installed overlay.
+
 # DPS meter 0.6.1
 
 See [0.6.1 release notes](RELEASE_NOTES_0.6.1.md) for verified mechanics and reconciliation reporting. The research snapshot is maintained on a separate research branch.

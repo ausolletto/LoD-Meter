@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "build_id": "steam-26812576-9abe120e2ce9-e20d9b17e1ba",
+  "steam_app_id": 4740930,
+  "steam_build_id": "26812576",
+  "extracted_utc": "2026-11-26T00:46:51.280584+00:00",
+  "critical_hashes": {
+    "GameAssembly.dll": "9abe120e2ce9d3fc0c86e365e61a2bd82162b5b95fe363d84ce7c5b4ee98cbb4",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "e20d9b17e1ba58b052d18808c7dabc0ab65dad213951b783647f29ee049e1209"
+  },
+  "files": [
+    {
+      "logical_path": "installed/GameAssembly.dll",
+      "sha256": "9abe120e2ce9d3fc0c86e365e61a2bd82162b5b95fe363d84ce7c5b4ee98cbb4",
+      "bytes": 75453952,
+      "modified_utc": "2026-11-20T18:49:34.639146+00:00",
+      "acquired_utc": "2026-11-26T00:46:51.280584+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat",
+      "sha256": "e20d9b17e1ba58b052d18808c7dabc0ab65dad213951b783647f29ee049e1209",
+      "bytes": 17090492,
+      "modified_utc": "2026-11-20T18:49:34.640147+00:00",
+      "acquired_utc": "2026-11-26T00:46:51.280584+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/data.unity3d",
+      "sha256": "1ccaed92daba06c37728df352f591faab81079095849494569fa8fb713698410",
+      "bytes": 245328018,
+      "modified_utc": "2026-11-20T18:49:34.639146+00:00",
+      "acquired_utc": "2026-11-26T00:46:51.280584+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/CastleWiki/Content/index.html",
+      "sha256": "61bb171162f5c2fafec7aa43aaaad60b50b35389b5ee972412e39217197b73ad",
+      "bytes": 25582146,
+      "modified_utc": "2026-11-17T14:40:52.375835+00:00",
+      "acquired_utc": "2026-11-26T00:46:51.280584+00:00"
+    },
+    {
+      "logical_path": "installed/Legend of Defenders_Data/StreamingAssets/aa/StandaloneWindows64/defaultlocalgroup_assets_all_14167386708d780662393842587acac7.bundle",
+      "sha256": "0b7efdd7f13ef217ca25992dc05e993e40afcd4e3b9ebd75637f3b74ac612888",
+      "bytes": 158310223,
+      "modified_utc": "2026-11-20T18:49:34.642147+00:00",
+      "acquired_utc": "2026-11-26T00:46:51.280584+00:00"
+    }
+  ],
+  "access": "Read-only file acquisition; no process access",
+  "scope": "Extractor inputs only; no saves, mods, captures or account Steam manifest acquired"
+}

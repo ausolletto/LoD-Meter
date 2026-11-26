@@ -1,0 +1,288 @@
+{
+  "integrity_check": "ok",
+  "foreign_key_violations": [],
+  "counts": {
+    "game_builds": 4,
+    "source_files": 63,
+    "source_occurrences": 63,
+    "evidence": 755,
+    "config_tables": 55,
+    "config_rows": 16293,
+    "units": 71,
+    "unit_skills": 374,
+    "unit_progression": 1814,
+    "config_reference_gaps": 2,
+    "skill_levels": 1002,
+    "skill_parameters": 5334,
+    "equipment": 110,
+    "equipment_affixes": 841,
+    "orange_effects": 104,
+    "orange_research": 98,
+    "equipment_legality": 6803,
+    "talents": 596,
+    "treasures": 47,
+    "enemies": 101,
+    "buffs": 154,
+    "summons": 13,
+    "native_methods": 646,
+    "mechanics": 154,
+    "mechanic_revisions": 157,
+    "mechanic_evidence": 741,
+    "mechanic_conditions": 147,
+    "mechanic_conflicts": 492,
+    "mechanic_synergies": 15,
+    "open_questions": 154,
+    "build_changes": 11617,
+    "research_documents": 0,
+    "search_index": 436
+  },
+  "native_methods_with_mismatching_bytes": 646,
+  "unresolved_source_references": [
+    {
+      "mechanic": "poison.remaining-unknown-partition",
+      "reference": "research/unknown-pass5-1794276010032.ndjson"
+    },
+    {
+      "mechanic": "poison.oversubscribed-native-partition",
+      "reference": "research/unknown-pass5-1794276010032.ndjson"
+    },
+    {
+      "mechanic": "castle.hr01-flame-gem-test-source",
+      "reference": "research/hr01-session-20261110/summon-inventory.json"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-05",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-07",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-07",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-07",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/hr02-investigation/normal-fire-audit.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-08",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/hr02-investigation/normal-fire-audit.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-09",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-11",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-11",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-11",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-11",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-11",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-13",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-13",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-13",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-14",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-14",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/hr02-investigation/unpaired-audit.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-15",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    },
+    {
+      "mechanic": "HR02-19",
+      "reference": "research/combat-probe-2026-11-10T00-23-51-476Z.ndjson"
+    }
+  ],
+  "public_sanitized": true,
+  "schema_version": 1
+}
