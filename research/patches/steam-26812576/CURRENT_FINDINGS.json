@@ -1,0 +1,210 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "GameAssembly.dll": "9abe120e2ce9d3fc0c86e365e61a2bd82162b5b95fe363d84ce7c5b4ee98cbb4",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "e20d9b17e1ba58b052d18808c7dabc0ab65dad213951b783647f29ee049e1209"
+  },
+  "findings": [
+    {
+      "id": "current.dt900.timer",
+      "name": "DT900 configured timer",
+      "statement": "TowerConfig ID 900 has Time=30 and TowerID=6. This is the unmodified configured game-time timer, not a wall-clock survival limit.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [],
+      "unknowns": [],
+      "gameIds": [
+        900,
+        6
+      ],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "configuration",
+          "jsonPointer": "/evidence_sources/tower-config"
+        }
+      ]
+    },
+    {
+      "id": "current.dt.enrage-trigger",
+      "name": "DT enrage activation",
+      "statement": "WaveOnceCore activates enrage after elapsed wave time reaches the effective wave timer, in a tower run with enrage enabled and not already active. These bounded checks do not test kill count or Castle HP percentage.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [
+        "StartTowerFloor 0x61bae0 reads Time at 0x61bfa7..0x61bfbf. WaveOnceCore MoveNext 0x62fb20 activates at 0x6303f4 and 0x63047a."
+      ],
+      "unknowns": [
+        "Polling and frame timing can delay activation. Dead tower objective terminates the loop."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "native-code",
+          "jsonPointer": "/evidence_sources/dt-native"
+        }
+      ]
+    },
+    {
+      "id": "current.dt.enrage-rate",
+      "name": "DT attack and speed escalation",
+      "statement": "Activation immediately applies one enrage step; subsequent steps are scheduled every five scaled seconds with catch-up. Shipped defaults add 0.1 to attack and attack-speed factors per step. The step calculation has no explicit upper cap.",
+      "status": "confirmed",
+      "formula": "attack_factor = 1 + N * max(0, attackStep); speed_factor = 1 + N * max(0, attackSpeedStep)",
+      "condition": [
+        "ActivateTowerEnrage 0x60c520; ApplyTowerEnrageStep 0x60cab0; TickTowerEnrage 0x61c530; constructor 0x61f9f0."
+      ],
+      "unknowns": [
+        "Defaults and static code are not live instance measurements. Minimum attack interval and other modifiers affect delivered attack rate. No fixed-time forced one-shot is established."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "native-code",
+          "jsonPointer": "/evidence_sources/dt-native"
+        }
+      ]
+    },
+    {
+      "id": "current.dt.enrage-clock",
+      "name": "DT uses scaled game time",
+      "statement": "Wave elapsed time uses Unity deltaTime; enrage scheduling uses Unity Time.time. Pause, game-speed settings and coroutine polling affect the relationship to wall-clock attempt duration.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [
+        "Clock getters 0x30bea10 and 0x30bec40; elapsed counter advances in 1.2-second chunks."
+      ],
+      "unknowns": [
+        "Saved wall-clock duration alone cannot establish enrage level at death."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "native-code",
+          "jsonPointer": "/evidence_sources/dt-native"
+        }
+      ]
+    },
+    {
+      "id": "current.dt.enrage-reset",
+      "name": "DT enrage reset per run",
+      "statement": "ForceStartImmediately contains an inlined reset of active state, level, multipliers and next tick before a new run; completion also calls ResetTowerEnrageState. Enrage does not intentionally accumulate across a whole Farm session.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [
+        "StartTowerFloor call 0x61c130; reset writes 0x610a7a..0x610a91; completion call 0x631bc3."
+      ],
+      "unknowns": [],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "native-code",
+          "jsonPointer": "/evidence_sources/dt-native"
+        }
+      ]
+    },
+    {
+      "id": "current.dt.horn-time",
+      "name": "Monster Horn changes enrage threshold",
+      "statement": "The wave coroutine calls Monster Horn ApplyWaveTimeReduction before using the wave-time threshold. Therefore the unmodified DT900 timer cannot be assumed when Horn is active.",
+      "status": "confirmed",
+      "formula": "effective_time = max(1, original_time * max(0.01, 1 - reductionPercent/100))",
+      "condition": [
+        "Call at 0x62ff22."
+      ],
+      "unknowns": [
+        "This does not measure Gold/EXP per hour or establish whether Horn improves a particular build."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "native-code",
+          "jsonPointer": "/evidence_sources/dt-native"
+        }
+      ]
+    },
+    {
+      "id": "current.resources.observed-terminals",
+      "name": "Validated resource paths",
+      "statement": "The approved build-26812576 resource test observed accepted Diamonds through AddStackableItem and AutoGainManager.AddToWarehouse, and Castle EXP through SimpleEnemy.GrantExpRewards. Accepted deltas, replay and cleanup passed for that bounded test.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [
+        "Historical 60-second diagnostic on 2026-11-20; no new test in this refresh."
+      ],
+      "unknowns": [
+        "Selected income paths only. No complete income, spending, refunds, Cow settlement or Rift coverage is implied. That resource diagnostic did not record exact Gold totals."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "live-game",
+          "jsonPointer": "/evidence_sources/resource-validation"
+        }
+      ]
+    },
+    {
+      "id": "current.uptime.measurement",
+      "name": "Sampled buff presence is not recipient uptime",
+      "statement": "Cat DJ/Cat Caster area and Solar state sampling measures presence during sampled in-wave game time, not exact cast counts, exact transitions or per-recipient reward coverage. Mirror Solar identity was unavailable in the bounded observation.",
+      "status": "confirmed",
+      "formula": null,
+      "condition": [],
+      "unknowns": [
+        "Missing Mirror identity is unknown, not zero uptime. UI-only sample cannot prove full transition history or zone overlap with every death."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "live-game",
+          "jsonPointer": "/evidence_sources/uptime-observation"
+        }
+      ]
+    },
+    {
+      "id": "current.telemetry.dr-classification",
+      "name": "DR classification limits",
+      "statement": "The current adapter records elite/boss, ranged and flying evidence separately. It labels General plus Elite/Boss for elite attackers, otherwise General plus Ranged or Melee when known. Flying alone never establishes ranged classification.",
+      "status": "supported",
+      "formula": null,
+      "condition": [],
+      "unknowns": [
+        "This is adapter behavior, not a new full native mitigation proof. Per-hit applied DR amounts and pre-mitigation damage remain unavailable. Unknown classification is retained."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "adapter-implementation",
+          "jsonPointer": "/evidence_sources/dr-adapter"
+        }
+      ]
+    },
+    {
+      "id": "current.telemetry.lethal-limit",
+      "name": "Lethal attribution limits",
+      "statement": "Damage amounts and an enemy hit shortly before defeat do not independently prove the lethal attacker. Preserve unknown lethal enemy/type when an exact enclosing lethal scope is absent.",
+      "status": "supported",
+      "formula": null,
+      "condition": [],
+      "unknowns": [
+        "Historical captures cannot be repaired through temporal proximity. Castle damage totals do not prove complete death coverage."
+      ],
+      "gameIds": [],
+      "evidence": [
+        {
+          "file": "workspace/research/patches/steam-26812576/EVIDENCE.json",
+          "kind": "adapter-implementation",
+          "jsonPointer": "/evidence_sources/dr-results"
+        }
+      ]
+    }
+  ]
+}

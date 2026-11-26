@@ -1,0 +1,149 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "SQLite integrity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Foreign keys",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Database SHA-256",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Stable mechanics IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Historical revisions retained",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No assumptions promoted",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Current native byte identities",
+      "passed": true,
+      "details": {
+        "current_failures": 0,
+        "historical_incompatible_or_unchecked_methods_retained": 646
+      }
+    },
+    {
+      "name": "Historical native claims not marked current",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Current-claim references resolved; historical gaps retained",
+      "passed": true,
+      "details": {
+        "current_unresolved": 0,
+        "historical_unresolved_evidence_retained": 45
+      }
+    },
+    {
+      "name": "Current config table coverage",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Nonblank unit IDs",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All source-level missing references explicitly recorded",
+      "passed": true,
+      "details": {
+        "known_source_gaps": [
+          [
+            2011,
+            201101
+          ],
+          [
+            2011,
+            201102
+          ]
+        ]
+      }
+    },
+    {
+      "name": "No missing skills for enabled units",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All configured buff variants retained",
+      "passed": true,
+      "details": {
+        "configured_variants": 2
+      }
+    },
+    {
+      "name": "All configured orange effects including disabled entries cataloged",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Disabled affixes not inferred legal",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "All legal combinations derived from exact pools",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "Explicit unit conversions",
+      "passed": true,
+      "details": {
+        "checked": 944,
+        "mismatches": 0
+      }
+    },
+    {
+      "name": "Per-mille scale identity",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Thunder Spirit Link parameter available",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "FTS search works",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No private document bodies",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "No save source files",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Database privacy and credential scan",
+      "passed": true,
+      "details": []
+    }
+  ],
+  "check_count": 24,
+  "database_sha256": "9858ec1b41c1952c48ba1d7ecff205a4bdad894064bd934981d24dbcf2482de4"
+}

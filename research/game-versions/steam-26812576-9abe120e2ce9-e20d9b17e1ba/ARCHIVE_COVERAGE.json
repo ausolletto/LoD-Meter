@@ -1,0 +1,20 @@
+{
+  "current_build": "steam-26812576-9abe120e2ce9-e20d9b17e1ba",
+  "missing_baseline_slugs": [
+    "balance-read-is-income",
+    "currency.acceptance",
+    "currency.ids",
+    "currency.stackable-commit",
+    "diamond.add-identity",
+    "exp.pool",
+    "gold.deferred",
+    "gold.deferred-runtime",
+    "gold.immediate",
+    "spending.exclusions",
+    "transaction.identity"
+  ],
+  "missing_count": 11,
+  "historical_query": "query.py --baseline",
+  "policy": "All prior databases retained. Unavailable original source references are recorded, not fabricated.",
+  "unresolved_reference_count": 61
+}

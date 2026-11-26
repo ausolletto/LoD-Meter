@@ -1,17 +1,27 @@
 {
   "schema_version": 1,
-  "research_revision": "1.3",
-  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "research_revision": "1.5",
+  "build_id": "steam-26812576-9abe120e2ce9-e20d9b17e1ba",
   "steam_app_id": 4740930,
-  "steam_build_id": "26540892",
-  "verified_utc": "2026-11-10T23:38:58.496736+00:00",
-  "database_relative_to_research": "game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite",
-  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
-  "manifest_relative_to_research": "game-versions/steam-26540892-0eacaceb3536-730594cd90ee/build-manifest.json",
+  "steam_build_id": "26812576",
+  "verified_utc": "2026-11-26T00:46:51.280584+00:00",
+  "database_relative_to_research": "game-versions/steam-26812576-9abe120e2ce9-e20d9b17e1ba/knowledgebase.sqlite",
+  "database_sha256": "9858ec1b41c1952c48ba1d7ecff205a4bdad894064bd934981d24dbcf2482de4",
+  "manifest_relative_to_research": "game-versions/steam-26812576-9abe120e2ce9-e20d9b17e1ba/build-manifest.json",
   "critical_hashes": {
-    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
-    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+    "GameAssembly.dll": "9abe120e2ce9d3fc0c86e365e61a2bd82162b5b95fe363d84ce7c5b4ee98cbb4",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "e20d9b17e1ba58b052d18808c7dabc0ab65dad213951b783647f29ee049e1209"
   },
-  "required_before_game_specific_advice": "Read this file, verify installed build hashes, then inspect each finding confidence, conditions and limitations.",
-  "private_save_data_published": false
+  "private_save_data_published": false,
+  "baseline_commit": "11ba93f997a155f737d4ccc35480b280e11074b2",
+  "historical_baseline_manifest": "mechanics-atlas/BASELINE_BUILD.json",
+  "previous_build_manifest": "game-versions/steam-26682698-98084d57903e-7aa186daa067/CURRENT_BUILD.json",
+  "patch_report": "patches/steam-26812576/UPDATE.md",
+  "configuration_diff": "patches/steam-26812576/CONFIG_DIFF.json",
+  "current_native_review": "patches/steam-26812576/CURRENT_FINDINGS.json",
+  "evidence_ledger": "patches/steam-26812576/EVIDENCE.json",
+  "atlas_compatibility": "mechanics-atlas/BUILD_COMPATIBILITY.json",
+  "archived_mechanics_promoted_to_current": 0,
+  "archive_coverage": "game-versions/steam-26812576-9abe120e2ce9-e20d9b17e1ba/ARCHIVE_COVERAGE.json",
+  "required_before_game_specific_advice": "Verify installed hashes and the database hash, inspect each finding confidence, source-build identity, conditions and limits. Configuration and adapter behavior are not full live-mechanics validation."
 }

@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "research_revision": "1.3",
+  "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+  "steam_app_id": 4740930,
+  "steam_build_id": "26540892",
+  "verified_utc": "2026-11-10T23:38:58.496736+00:00",
+  "database_relative_to_research": "game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite",
+  "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+  "manifest_relative_to_research": "game-versions/steam-26540892-0eacaceb3536-730594cd90ee/build-manifest.json",
+  "critical_hashes": {
+    "GameAssembly.dll": "0eacaceb353604831872e4a45f41d16438303bc4599469abbb6cddd2c814e069",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "730594cd90eebb6d3aefbadcf57b72a995851db74ddd340a0efce9717d64b38d"
+  },
+  "required_before_game_specific_advice": "Read this file, verify installed build hashes, then inspect each finding confidence, conditions and limitations.",
+  "private_save_data_published": false
+}

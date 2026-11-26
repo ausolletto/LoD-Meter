@@ -7,7 +7,10 @@ import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const build = JSON.parse(fs.readFileSync(path.join(root, 'research/CURRENT_BUILD.json'), 'utf8'));
+const args = process.argv.slice(2);
+assert.ok(args.length === 0 || (args.length === 2 && args[0] === '--baseline-manifest'), 'Usage: node validate_enemy_wave_scaling.mjs [--baseline-manifest archived-CURRENT_BUILD.json]');
+const baselinePath = args.length ? path.resolve(args[1]) : path.join(root, 'research/CURRENT_BUILD.json');
+const build = JSON.parse(fs.readFileSync(baselinePath, 'utf8'));
 const evidence = JSON.parse(fs.readFileSync(path.join(root, 'research/mechanics-atlas/ENEMY_WAVE_EVIDENCE.json'), 'utf8'));
 const dbPath = path.join(root, 'research', build.database_relative_to_research);
 const sha256 = p => crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');

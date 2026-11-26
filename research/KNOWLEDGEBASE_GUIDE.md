@@ -1,6 +1,14 @@
 # Knowledgebase guide
 
+Current refresh: [Steam 26812576](patches/steam-26812576/UPDATE.md). Use the `current.*` findings for newly consolidated bounded evidence and inspect their confidence. The older atlas and prior-build observations remain historical. No new live test accompanied this refresh.
+
 Read CURRENT_BUILD.json first. Its database hash must match the file you query. Verify the installed files with the manifest before treating a finding as current. A matching game name or unchanged method name is insufficient.
+
+## Build 26682698 refresh
+
+Current configuration is rebuilt from the installed update. Archived mechanics, native methods and observations retain their source-build scope; do not interpret their preserved confidence as current-build verification. Read mechanics-atlas/BUILD_COMPATIBILITY.json and patches/steam-26682698/NATIVE_REVALIDATION.json for the independent narrow checks. Historical reference gaps remain listed in validation reports. Eleven reward/accounting slugs exist only in the preserved baseline index; use query.py --baseline --mechanic SLUG or query.py --baseline --search Gold. ARCHIVE_COVERAGE.json lists them explicitly. The baseline flag still verifies the original database hash and labels its results historical.
+
+The historical atlas is validated explicitly with: python research/mechanics-atlas/validate.py --baseline-manifest research/mechanics-atlas/BASELINE_BUILD.json. Use the same flag for node research/mechanics-atlas/validate_enemy_wave_scaling.mjs. Current config/diff validation is separate.
 
 ## Read-only queries
 

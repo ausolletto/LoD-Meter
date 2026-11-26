@@ -1,0 +1,51 @@
+{
+  "passed": true,
+  "checks": [
+    "Current build identity",
+    "Evidence binds both current binary hashes",
+    "Pinned database 26682698",
+    "Pinned database 26812576",
+    "Every published change matches both databases",
+    "Diff totals reconciled",
+    "All 55 table row counts reconcile",
+    "Stable base units and affixes",
+    "DT900 config evidence exact",
+    "All bounded current findings searchable",
+    "DR implementation not promoted to native proof",
+    "All historical mechanics retained as historical",
+    "Source recheck record matches preserved native hash",
+    "Older observations explicitly excluded from current verification",
+    "No orphaned finding pointers"
+  ],
+  "check_count": 15,
+  "totals": {
+    "oldRows": 16180,
+    "newRows": 16294,
+    "addedRows": 114,
+    "removedRows": 0,
+    "changedRows": 5,
+    "changedFields": 12,
+    "ambiguousGroups": 0
+  },
+  "database_checks": 24,
+  "refresh_safety_tests": 9,
+  "prior_refresh_checks": 13,
+  "application_tests": 90,
+  "diagnostic_tests": 31,
+  "node_version": "22.21.0",
+  "historical_atlas_validator": "passed against pinned baseline",
+  "historical_enemy_wave_validator": "passed against pinned baseline",
+  "installation_files_checked": 5,
+  "installation_hashes_match": true,
+  "source_validation": {
+    "passed": true,
+    "source_hashes_checked": 59,
+    "json_pointers_resolved": 466,
+    "publication_text_files_scanned": 63,
+    "no_game_binaries_or_saves_added": true
+  },
+  "native_disassembly_recheck_lines": 3350,
+  "native_disassembly_identical": true,
+  "live_test_performed": false,
+  "game_process_access": false
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "hashes": {
+    "GameAssembly.dll": "9abe120e2ce9d3fc0c86e365e61a2bd82162b5b95fe363d84ce7c5b4ee98cbb4",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "e20d9b17e1ba58b052d18808c7dabc0ab65dad213951b783647f29ee049e1209"
+  },
+  "evidence_sources": {
+    "dt-native": {
+      "logical_id": "dt-native",
+      "sha256": "d4958c7c34d6460e8ab87614bf3227022c913ece0cedfe06826a889b600cd0fd",
+      "bytes": 124742,
+      "scope": "Read-only native disassembly; independently regenerated identically on 2026-11-26"
+    },
+    "dt-contract": {
+      "logical_id": "dt-contract",
+      "sha256": "80c3828ede44d956620c0fb899506279c326da9ff54043cb72c7d410bc736824",
+      "bytes": 4521443,
+      "scope": "Native symbol/field mapping, matching assembly and metadata hashes"
+    },
+    "dt-report": {
+      "logical_id": "dt-report",
+      "sha256": "b1e901b9835d15fcca4ec789d380d3e467cec3fff6b9fdb18baf660f9ed00e0c",
+      "bytes": 6959,
+      "scope": "Existing bounded mechanics report; private run details not published"
+    },
+    "resource-validation": {
+      "logical_id": "resource-validation",
+      "sha256": "a744cde95eda95f2df74c6dcb8639cf66e889f4db5466e9dd5eb489536178f94",
+      "bytes": 3497,
+      "scope": "Historical approved 60-second test on build 26812576; original journal remains private"
+    },
+    "uptime-observation": {
+      "logical_id": "uptime-observation",
+      "sha256": "d54b22dfa62e92c3319593ff473adb7418f38e0358a17651dddbd3a3a353f6ab",
+      "bytes": 824,
+      "scope": "Sampled UI observation on build 26812576; no raw transition journal"
+    },
+    "dr-adapter": {
+      "logical_id": "dr-adapter",
+      "sha256": "c0a378d1289a8b1ad1d92e292b69b9a88ebe63abd419cf6a4402f0e95788020e",
+      "bytes": 1805,
+      "scope": "Adapter classification logic; not independent proof of full native mitigation"
+    },
+    "dr-results": {
+      "logical_id": "dr-results",
+      "sha256": "c8de985cf783860dc52da1d9cbe6b6fe7c3180c98c1c94b1f96a33ca8604c0b4",
+      "bytes": 1132,
+      "scope": "Offline checks and recording-compatibility report"
+    },
+    "gold-ordering": {
+      "logical_id": "gold-ordering",
+      "sha256": "8c24cbd6552673991695bee436cdf8c7dd635c1a8668a0aa0972ea81db01527b",
+      "bytes": 6067,
+      "scope": "Prior assembly a271fba7282d / metadata b4ded2275c4d; not revalidated as current native flow"
+    },
+    "rift-success": {
+      "logical_id": "rift-success",
+      "sha256": "2fe69e317a0d05fd1df53e0cb0a6d579616145e309539cdcab1cdfc7264fa203",
+      "bytes": 2893,
+      "scope": "Prior-build Hard Prime Demon success test; current behavior not inferred"
+    },
+    "rift-failure": {
+      "logical_id": "rift-failure",
+      "sha256": "edc3fb2c298e1c3525b517301a3b771d86f1d04805ded8eac84d0161bd34a787",
+      "bytes": 3552,
+      "scope": "Prior-build Hard Prime Demon natural-defeat test; no absolute balance boundary"
+    },
+    "tower-config": {
+      "logical_id": "tower-config",
+      "source_sha256": "1ccaed92daba06c37728df352f591faab81079095849494569fa8fb713698410",
+      "asset_sha256": "ff46cfe62d725a9fdb9f4fd46cba00796673f4a500c5dc12c8c08c8686ba3f39",
+      "path_id": "339",
+      "scope": "Fresh TowerConfig extraction",
+      "row": {
+        "Id": "900",
+        "TowerID": "6",
+        "preLevel": "899",
+        "BuffID": "91000023",
+        "DebuffID": "91000037",
+        "CastleId": "10045",
+        "MonsterGroupID": "91,92,93,94,95,96",
+        "WaveCount": 8054950,
+        "WaveCountShow": 8054950,
+        "GoldGain": 100000000000,
+        "ItemGain": "",
+        "Time": 30,
+        "GoldMine": 0,
+        "isDemo": 0,
+        "isRepeat": 1
+      }
+    }
+  },
+  "recheck": {
+    "date": "2026-11-26",
+    "disassembly_lines": 3350,
+    "sha256": "d4958c7c34d6460e8ab87614bf3227022c913ece0cedfe06826a889b600cd0fd",
+    "matches_preserved": true,
+    "game_process_access": false
+  }
+}

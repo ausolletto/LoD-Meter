@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "scope": "Index coverage comparison; absent from the new index is not deleted from the preserved archival database. No historical rule becomes current by being retained.",
+  "baseline": {
+    "build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+    "manifest_relative_to_research": "mechanics-atlas/BASELINE_BUILD.json",
+    "database_relative_to_research": "game-versions/steam-26540892-0eacaceb3536-730594cd90ee/knowledgebase.sqlite",
+    "database_sha256": "3459a8c7b34a31b2951ddf5ffbc69be30407abfbf6abf6ee59d93780f06dbc54",
+    "counts": {
+      "mechanics": 155,
+      "mechanic_revisions": 164,
+      "native_methods": 639
+    },
+    "unchanged": true
+  },
+  "current_index": {
+    "build_id": "steam-26682698-98084d57903e-7aa186daa067",
+    "database_relative_to_research": "game-versions/steam-26682698-98084d57903e-7aa186daa067/knowledgebase.sqlite",
+    "database_sha256": "85b79f8f6068384fabace2c87e7481138125eb4cf6c8d01b65a834377de1a241",
+    "counts": {
+      "mechanics": 144,
+      "mechanic_revisions": 147,
+      "native_methods": 646
+    }
+  },
+  "baseline_slugs_absent_from_current_index": [
+    {
+      "slug": "balance-read-is-income",
+      "name": "balance-read-is-income",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 5,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "currency.acceptance",
+      "name": "currency.acceptance",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "currency.ids",
+      "name": "currency.ids",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "currency.stackable-commit",
+      "name": "currency.stackable-commit",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "diamond.add-identity",
+      "name": "diamond.add-identity",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "exp.pool",
+      "name": "exp.pool",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "gold.deferred",
+      "name": "gold.deferred",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "gold.deferred-runtime",
+      "name": "gold.deferred-runtime",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 5,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "gold.immediate",
+      "name": "gold.immediate",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "spending.exclusions",
+      "name": "spending.exclusions",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 5,
+      "current_build_compatible": 1
+    },
+    {
+      "slug": "transaction.identity",
+      "name": "transaction.identity",
+      "source_build_id": "steam-26540892-0eacaceb3536-730594cd90ee",
+      "confidence": 4,
+      "current_build_compatible": 1
+    }
+  ],
+  "slugs_new_to_current_index": [],
+  "shared_slug_count": 144,
+  "baseline_native_name_rva_pairs_absent_from_current_index": [],
+  "fallback": "python research/knowledgebase-tools/query.py --baseline --mechanic SLUG",
+  "cause": "The refresh compiler indexes selected JSON finding collections from the frozen checkout. Those inputs did not reconstruct the 11 listed baseline records. This is an indexing coverage gap, not evidence that these mechanics were removed by the game update. Their authoritative records, revisions, evidence pointers and native methods remain in the immutable baseline database.",
+  "limitations": [
+    "Current index is not a lossless replacement of the historical mechanics index.",
+    "Native counts refer to archived method records; new image compatibility requires independent revalidation.",
+    "Use the baseline fallback for an absent slug; its current_build_compatible flag describes its pinned old build, not the installed update."
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "current_build_compatible": false,
+  "observations": [
+    {
+      "id": "historical.gold.notification-order",
+      "source": "gold-ordering",
+      "finding": "A prior-build investigation found cached next-frame Gold notifications and direct notifications could arrive out of balance order. Notification arguments alone are not accepted transactions.",
+      "limits": "Specific historical dips were not individually proven stale. Do not use this as a current-build native mapping or universal cause of a decrease."
+    },
+    {
+      "id": "historical.rift.hard-cost",
+      "source": "rift-success",
+      "finding": "Three tested Hard Prime Demon victories each committed a 250-Diamond debit inside victory settlement.",
+      "limits": "Prior build and tested difficulty only; not a fixed fee for all Rifts."
+    },
+    {
+      "id": "historical.rift.failure",
+      "source": "rift-failure",
+      "finding": "Six tested natural defeats had no monitored debit or refund; evidence supported no charge rather than charge-and-refund.",
+      "limits": "No absolute balance boundaries; no claim about unobserved writes, other difficulties or manual abandonment. Do not synthesize a debit/refund."
+    }
+  ]
+}
