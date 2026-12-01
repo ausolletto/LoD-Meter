@@ -1,0 +1,5 @@
+Castle capacity update 2026-11-30, build27011828.
+Current ApplyCastleHpBonusNow: base floor1 at0x4edcbd..4edcd8; adds flat at0x4edd6b and multiplies1+percent/100 at0x4edd55..4edd7c. Nightmare91000056 halves at0x4eddd2..4edde0; final floor1 at0x4eddf6.
+ApplyCastleMpBonusNow: base*percentage multiplier at0x4edf55..4edf61, flat added0x4edf6a, then multiplies by1+CastleBase field+0xfc at0x4edf70..4edf7c; final floor1 at0x4edf81. Source of+0xfc remains untraced. Earlier historical atlas simple MP formula is incomplete for this current path. UI exposes a resolved multiplier; default1 explicitly neutral, not established for active build.
+Card models nonnegative bonus scenarios with resolved upstream values. Does not predict save levels, contributor eligibility, current HP/MP adjustments, nor overwrite existing cards. Percentage restoration can use resulting capacities manually; no automatic live measurement.
+57 offline tests passed; page script executed under mock DOM, no browser visual review. No attachment, saves or installed meter changes.

@@ -1,0 +1,14 @@
+Gold balance capacity, 2026-11-30
+Build 27011828 GameAssembly SHA256 rechecked: 20fad798b04498b5b18f3154a580c88ab195ce9b8cab8d8698706e27a1b03758.
+Offline native inspection only.
+
+WarehouseData.AllowedGain at 0x6c12f0:
+negative existing count or nonpositive requested gain returns zero (0x6c131c..0x6c1324).
+Otherwise subtract existing count from signed Int64 maximum 9223372036854775807 at 0x6c133b..0x6c1348, then return minimum(requested, remaining capacity).
+The raw helper at 0x24ad9d0..0x24ad9da is verified signed minimum: cmp rcx,rdx; cmovle rdx,rcx; mov rax,rdx; ret.
+This confirms the capacity rule in the preceding inbound investigation. It is not a recurring percentage deduction or evidence that the user's balance is near the ceiling.
+Example using exact integers: existing max-5 and requested 10 accepts 5; existing max accepts 0. Ordinary amounts comfortably below the ceiling pass unchanged through THIS helper, not necessarily every reward-processing layer.
+
+DemoDiamondLimit has overloads. The non-address-suffixed decoder output was overwritten by the second overload; it must not be cited as the exact 0x6a7080 caller target. Demo item classification is not resolved in this finding.
+ResourceAmount.ApplyPercent decimal rounding helpers remain partially identified. Do not claim an exact rounding rule or calculate complete gold awards yet. No reward-calculator behavior changed.
+No attachment, game execution, save/settings changes, installed overlay changes or recording deletion.

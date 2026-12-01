@@ -1,0 +1,7 @@
+Poison build mechanics, offline native review, build 27011828, 2026-11-30.
+ConsumeAfterDetonation checks the supplied owner through RetainsPoisonAfterDetonation at 0xb64ed8. That function checks HasSkillGroup(20000515) on that owner at 0x9ad4e5..0x9ad4f2. It is not a team-wide retention check and does not count copies.
+Without retention, requested retained stacks are zero. With retention and a valid poison buff, GetStackCount at 0xb64f5b is clamped nonnegative and shifted right one bit at 0xb64f6c. RetainBuffStacks receives floor(current stacks/2) at 0xb64f88. Thus 15->7, 30->15. Multiple copies do not increase the fraction in this checked helper.
+GetWeightedStacks clamps input nonnegative. With its special weighting flag set and stacks>15 it returns 2*stacks-15; otherwise unchanged. Examples: 15->15,20->25,30->45. This is a damage weighting, not a stored-stack increase.
+Witch Doctor SkillGroup_102501.ApplyPoisonDetonateHit calls GetPoisonStacks and GetWeightedStacks at 0x8f5538/0x8f554d, and ConsumeAfterDetonation at 0x8f5621 or 0x8f57e5 after the respective damage route. Precise flag-setting/cast snapshot conditions need follow-through before generalizing the weighting to every cast or other detonators.
+Practical implication: put retention orange skill 20000515 on the actual detonator, not only a support. Stack generation must replenish consumption; faster detonation alone need not maximize damage.
+Nightmare modifier interaction and full damage formula not newly verified by this review. No saves/settings/overlay changes, hooks or live testing.

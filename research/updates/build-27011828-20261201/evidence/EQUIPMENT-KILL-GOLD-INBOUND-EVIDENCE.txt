@@ -1,0 +1,15 @@
+Equipment Kill Gold: inbound balance processing
+Date: 2026-11-30. Native evidence scope: build 27011828.
+Offline disassembly; no game attachment or native execution.
+
+The preceding EQUIPMENT-KILL-GOLD-PAYMENT-EVIDENCE.txt establishes the separate newly-lethal normal-attack payment and its BackpackManager.Add call at 0x568c76, after the cow-staging branch.
+BackpackManager.Add (0x76ebd0) sets the processing flag true at 0x76ebe2 and forwards to AddInternal at 0x76ebeb.
+AddInternal checks that flag at 0x76dd02. For the gold item it calls GoldRush.ApplyAllGoldLong at 0x76dd1e, then TalentRewardBonusRuntime.ApplyInboundGold at 0x76dd41. These are additional inbound transformations, not modifiers already present in the reward-preview calculation.
+TalentRewardBonusRuntime.ApplyInboundGold reads global Gold gain percentage points at 0xd50f70, applies ResourceAmount.ApplyPercent at 0xd50f9c when applicable, and tailcalls Toad.ApplyInboundGold at 0xd50fc5.
+Toad.ApplyInboundGold reads its passive percentage points at 0x94feb4 and applies ResourceAmount.ApplyPercent at 0x94fecf for a positive applicable bonus.
+Thus the checked direct-deposit route applies Gold Rush, then global Gold talent, then Toad. Do not add their percentages into one combined percentage or assume the user has these effects active.
+ResourceAmount.ApplyPercent forms 1 + points/100 at 0x68a0fe..0x68a10a. Complete decimal conversion/rounding and saturation are not resolved here. No exact automatic payout calculator has been added.
+AddInternal calls DemoDiamondLimit.AllowedGain at 0x76dd63 and AddStackableItem at 0x76dd7d. This call alone does not establish a diamond limit on Gold.
+AddStackableItem calls WarehouseData.AllowedGain at 0x76eb7d, then stores old count plus accepted amount at 0x76eb99..0x76eb9f and returns the accepted amount. Requested award and accepted balance increase are distinct. The checked path does not subtract an ordinary spending amount.
+
+Limits: cow staging, full skill/summon eligibility, precise rounding, cap values and runtime effect availability remain unresolved. No current save, settings, installed overlay, Deck package or recordings changed. Existing hypothetical encounter rewards remain user-supplied.

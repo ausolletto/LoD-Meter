@@ -1,0 +1,13 @@
+Crusade with Spirit Form - offline native verification, 2026-11-30
+Installed GameAssembly SHA256: 20fad798b04498b5b18f3154a580c88ab195ce9b8cab8d8698706e27a1b03758 (matches build27011828 research).
+
+SimpleEnemy.CommitOtherverseDamage RVA0x59bf00 copies basedOnTargetHealth from r8b into r12b.
+0x59c1a5 tests that flag. For health-based damage, HasBuff Spirit Form (metadata literal0xa00011f9 -> 91000050) at0x59c1bb; true branches0x59c27f, returns zero immediately. This precedes health commitment and Crusade.
+For other damage the flag bypasses that block, but also bypasses Crusade at0x59c3ae..0x59c3b1.
+Crusade additionally requires positive committed health damage (0x59c31a..0x59c327), basedOnTargetHealth=true, and HasBuff literal0xa00011f5 -> 91000043 at0x59c3c0.
+Only direct relative call/jump xref to WaveSpawner.TrySpawnNightmareCrusaderSummons found in executable PE sections:0x59c428, inside CommitOtherverseDamage. Indirect/reflection invocations not exhaustively ruled out.
+Spawner RVA0x626230 checks selected91000043 (immediate0x56c8ceb) and spawn availability/reentry, then loops five candidate spawn attempts0x6263c2..0x6264e2. Not guaranteed five successful spawns if gating fails.
+
+Conclusion: with Spirit Form applied, the checked normal enemy damage pipeline cannot reach Crusade summoning: target-health-based damage returns zero earlier; attack-based damage fails Crusade's classification gate. This applies irrespective of hero, summon, turret or equipment origin when routed through this pipeline. Witch Doctor direct detonation was separately verified basedOnTargetHealth=false, so it remains outside Crusade even without Spirit Form. Percentage of caster Attack or Castle HP is not automatically percentage of enemy health.
+Keep Crusade alongside Spirit Form in proposed14. If Spirit Form is removed, repeat source audit; do not generalize this result to Crusade alone or other game builds. This is native-code verification, not a live spawn-count experiment. Existing overrun may still result from normal spawning, Dawn Glow and slow clearing.
+No save/settings/build changes or game attachment performed.
