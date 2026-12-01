@@ -1,0 +1,17 @@
+Gold percentage rounding — 2026-11-30, build 27011828
+Offline metadata/native inspection. No attachment or native execution.
+
+Resolved previously unnamed System.Decimal calls by matching mscorlib.dll metadata method tokens to its PE code-generation module method pointer table. See gold-decimal-symbols.json and map-gold-decimal.mjs in the native evidence directory.
+ResourceAmount.ApplyPercent at 0x68a080:
+- float percentage converted to double, divided by 100, then adds 1 (0x68a0fe..0x68a10a).
+- factor converted to Decimal using op_Explicit at 0x2520610, call 0x68a1b7.
+- amount converted via Decimal.op_Implicit at 0x2520830.
+- saturation comparison uses Decimal division and greater-than-or-equal (0x68a203, 0x68a21f).
+- Decimal.op_Multiply at 0x2520bf0, called 0x68a267.
+- Decimal.Floor at 0x251dc20, called 0x68a27e.
+- Decimal.op_Explicit at 0x2520240, called 0x68a290, returns integral result.
+
+For valid ordinary positive amounts/factors below saturation, this helper floors the Decimal product. It does not round to nearest. Global Gold talent and Toad invoke this helper sequentially on the previously accepted intermediate amount, so each invocation floors separately. Do not silently replace those steps with one final multiplication/floor.
+Illustration only: 3 units with two successive 50% steps gives floor(3*1.5)=4 then floor(4*1.5)=6; one combined multiplication would floor(3*2.25)=6. A distinguishing case is 1 unit: successive floors give 1 then 1, versus combined floor 2. These are arithmetic examples, not configured game bonus values.
+
+Limits: exact float-to-double-to-Decimal conversion edge cases have not been reproduced in the JavaScript calculator. Gold Rush implementation and special deposits are outside this rounding finding. Therefore no complete automatic reward calculator is enabled. Names are metadata-verified; no live payout validation claimed.

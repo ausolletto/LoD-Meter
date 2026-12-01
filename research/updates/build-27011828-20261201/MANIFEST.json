@@ -1,0 +1,227 @@
+{
+  "build": 27011828,
+  "date": "2026-12-01",
+  "criticalHashes": {
+    "GameAssembly.dll": "20fad798b04498b5b18f3154a580c88ab195ce9b8cab8d8698706e27a1b03758",
+    "Legend of Defenders_Data/il2cpp_data/Metadata/global-metadata.dat": "c8ba1dd7721b84417b8c0e0ce250ebee02df7fa085fa2bdcae3f318e41ec3f04"
+  },
+  "privateDataIncluded": false,
+  "liveValidationPerformed": false,
+  "files": [
+    {
+      "file": "evidence/AETHER-CYCLE-EVIDENCE.txt",
+      "sha256": "afd9dcacdce48b57c88061ba9c2b246848106e02be01f20699e036fc1731792a",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/ATTACK-MANA-EVIDENCE.txt",
+      "sha256": "5609123d9cafb3c5b282f0b2df88909c1bd7ca1d89598d04ee5a212cd353c2cd",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/ATTACK-SPEED-EVIDENCE.txt",
+      "sha256": "14f1b7c1f8c0367ade03be8486b6be8807fe77898dcb75659e40837488d90701",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/AUTOMATON-CORE-EVIDENCE.txt",
+      "sha256": "37c141a4b8fb54a2603ba204357ba127326b8cbadd2afcf2356939d9630bff7b",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/AUTOMATON-RAPID-FIRE-EVIDENCE.txt",
+      "sha256": "c8c1973f50b6a0d97b1bb8bd5e3829030cf319a6a11b6cf78733ba7c23d36678",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/BLUE-CHAPTER-DT-RESET-EVIDENCE.txt",
+      "sha256": "f2991d0c33c6a7d9cfe15848d6d0c99cca1270e812d86c98d58a0bd0cdd2d2e2",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/BLUE-CHAPTER-EVIDENCE.txt",
+      "sha256": "cc1cf7caf38d5c35d2df749daa4e32fab8e8ddb249bf90b414a7e783ced956e5",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/BLUE-CHAPTER-PAYMENT-EVIDENCE.txt",
+      "sha256": "714102f199bc2f5869562331504497ec4309bb3de2edd83bdc4de026ca5cd69e",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/BLUE-CHAPTER-RESET-BALANCE-EVIDENCE.txt",
+      "sha256": "d30c93a8ec95962e1f88f6ba7101ba03ec755641b391e56829d2a2c2ca22d912",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/CAPACITY-EVIDENCE.txt",
+      "sha256": "81f0d61b62d55d0527343c94a77c40b6bcd3b50a3f2c70f216e207b61f5b8635",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/CASTLE-RESTORE-EVENT-EVIDENCE.txt",
+      "sha256": "348f0fd25f1eb7a740a4d36f595f4590c5a4671736add40461efaab3b8bac14d",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/CRIT-HP-EVIDENCE.txt",
+      "sha256": "7033dd2db558fa207889be1625d8df29c1f59d0ff52fe286bdeb33c438e81825",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/CRUSADE-SPIRIT-FORM-EVIDENCE.txt",
+      "sha256": "9f9be0088d9749f743fda493d46f2d537aad74cb5cbb80635952c03db3a9eaad",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/DT-HEN-GEN-RESET-EVIDENCE.txt",
+      "sha256": "8ded6b1fb19955a5745d06e782be0ec51ae04731f64e6bcd7b90c9a8c08df5e8",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/ENCOUNTER-COMPARISON-EVIDENCE.txt",
+      "sha256": "41bb5f2685539f74ad3f101b67d79c91773621dcb7e7f3205315b1cdfde62913",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/ENCOUNTER-TARGET-REWARD-EVIDENCE.txt",
+      "sha256": "55404a6d409527f3b6e064275ee7189f799638bbcc6c537196aae226b4402c71",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/ENCOUNTER-TIMELINE-EVIDENCE.txt",
+      "sha256": "5ce6f5a4b4a01a31762d92759f0d9a2e0bc063a9f450b80f13740d0d7eb6722e",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/EQUIPMENT-KILL-GOLD-INBOUND-EVIDENCE.txt",
+      "sha256": "4ec58908fe502f7bdbc1cbb5146ff2af64f4fe2d58436416b69ab300952178b9",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/EQUIPMENT-KILL-GOLD-PAYMENT-EVIDENCE.txt",
+      "sha256": "9bc6648a02bebd94b92892950217c0927d1ab35d561e04026c7e804ae3ab01a9",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/GOLD-BALANCE-CAP-EVIDENCE.txt",
+      "sha256": "58ec341e7439514a836e18fcd1d5da83b30555fcc9eec69de5f51d89be4eba9a",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/GOLD-PERCENT-FLOOR-EVIDENCE.txt",
+      "sha256": "7e29ef85fcd1aa89141c0b497995a793a3b0d0edfa681e134f1b57e1d443db4c",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/GOLD-REWARD-LAYERS-EVIDENCE.txt",
+      "sha256": "73c3a067cf1a88f513c45f7de884af5e2ba48c204615307c84784ea0932c18fa",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/GOLD-RUSH-INBOUND-EVIDENCE.txt",
+      "sha256": "65347d442bcdb7d852c02fbe0da1ba13a54d964f82d121ed1e0f950a0c143f22",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/HEN-GEN-FREE-CAST-EVIDENCE.txt",
+      "sha256": "c68053f065e74204c02a0b3fd0c5267a2129b46124adc5b46cb5a7cb095f8389",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/HEN-GEN-MANA-EVIDENCE.txt",
+      "sha256": "9e77321716c97d0fdf41836c58e2776fdc14de611aae9adda695bd790683312a",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/HEN-GEN-RESET-EVIDENCE.txt",
+      "sha256": "c4f47b1e49d4b75c54012aca7346c552e9ef03f590af4a210d18a5a9767f4d3f",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/PASSIVE-MANA-EVIDENCE.txt",
+      "sha256": "1d26e51f0d8760cc5bc0aacc7a55dc25b156b1a9d3297f9cd8d0fbc49e40b41d",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/POISON-CAP-GENERATION-EVIDENCE.txt",
+      "sha256": "351cbeb75422e8c49887dc17ed58d8fe9127864db6ad153cb9d2e2b40d050634",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/POISON-DETONATION-BUILD-EVIDENCE.txt",
+      "sha256": "6a0c9b9782d9fa9e113361c4ca6209b15bbba843da000c7a5b933af7dbd947ba",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/POISON-MARK-CAST-TRIGGERS-EVIDENCE.txt",
+      "sha256": "82ddc9b4ed73ddf1506e2716f4c99453e0713955c6141fdbb475ce85f4c4f282",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/POISON-SKILL-MARK-EVIDENCE.txt",
+      "sha256": "05826bb4d99cb6452a000934f96df5d7021188d67f54bc0581954859db1937de",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RADIANT-EVIDENCE.txt",
+      "sha256": "bc0cd9cff3cc55871d69b1573544037a7684a67aab7f15ea7dd6bd58fb88087e",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RADIANT-RAPID-FIRE-EVIDENCE.txt",
+      "sha256": "3c5473ad9d8b5817e9a0780487814e5e38436394e8ec01954d122fc810de949a",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-ATTACK-MANA-EVIDENCE.txt",
+      "sha256": "79a62f3335fb4b96cc3b4e52913fe07c9695608619559991d3c3cd11eef4999b",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-BLUE-CHAPTER-EVIDENCE.txt",
+      "sha256": "061dafb22d8d1282611c99df0926714bc75ccd9a063431fc7fc886a67b1c0753",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-CHAIN-EVIDENCE.txt",
+      "sha256": "97b53fc807046cdc0aeb8daf958a59b982bc8eff1f25595045bda1e012fb390f",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-DAMAGE-HEAL-EVIDENCE.txt",
+      "sha256": "f8972683808a1758ecf2ba66c9981b057a00ae2acde09c35ff694166646b3438",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-RESTORE-STATE-EVIDENCE.txt",
+      "sha256": "fe13b135f9d6c8f5f3cadfcc40fd1d4f7f5c58011e1c8c6d0afbf662ce131585",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/RAPID-FIRE-ZERO-DECAY-EVIDENCE.txt",
+      "sha256": "51ec7659921c361f31389c61851e09b386e982313ee1fa1a92e876ab350b1329",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/TOAD-GOLD-PERCENT-EVIDENCE.txt",
+      "sha256": "2931b7793df8ca29b02ae9a7b60b37ffdc9ae76a5297526fde0428e18fe33d42",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/TRUE-POISON-DETONATION-EVIDENCE.txt",
+      "sha256": "ee8123e9a7db8a4f9ed317ad7add44b67eab9ceb1e8e84f92c5c9f9a60d0f249",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "evidence/WITCH-DOCTOR-NIGHTMARE-EVIDENCE.txt",
+      "sha256": "0d8a1819a0bc57c6bc9111a598bdfadd52350d6d39c50e16d60b98f934827eb7",
+      "scope": "Historical research note from build 27011828; retain its conditions and limitations. Test counts describe checks at time of writing, not rerun here."
+    },
+    {
+      "file": "LATEST.md",
+      "sha256": "1df2ecbe65c850506171a07fe0264b5fb3bbd3da125e45b06f9fd5df4f71ccc9",
+      "scope": "Native branch observations, configuration, corrections and explicitly unresolved questions"
+    }
+  ]
+}

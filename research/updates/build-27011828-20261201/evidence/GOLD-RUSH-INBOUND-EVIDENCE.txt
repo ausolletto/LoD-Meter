@@ -1,0 +1,11 @@
+Gold Rush inbound amount — 2026-11-30, build 27011828
+Offline native/config inspection; no attachment.
+
+TreasureSkillGoldRush30000050.ApplyAllGoldLong returns the incoming amount unchanged for nonpositive amounts or when IsEquipped is false (0x9caf59..0x9caf67).
+IsEquipped checks the available/enabled TreasureManager and TryGetEquippedSlot for treasure ID 50 at 0x9cb2b7..0x9cb2bf. This finding does not establish that the user's current preset equips it.
+The active path requests group 30000050 with fallback 30 percentage points (0x9caf69..0x9caf79), clamps nonnegative, constructs 1+points/100, then tailcalls ResourceAmount.Multiply at 0x9cafa3.
+PassiveSkillOtherSkillParams.GetPermilleAsPercentPoints reads level 1 of the group, parses its first effect parameter and divides by 10 (0x95fc12..0x95fc24). Fallback is returned when configuration lookup/parsing fails.
+Extracted build-config.json has group 30000050, level 1, EffectType=千分比, EffectParam=300: 30 percentage points. Its second parameter is 1000, but this routine reads the first parameter only. Do not apply the separate mining parameter to equipment Kill Gold.
+ResourceAmount.Multiply uses the already identified Decimal conversion/multiply/floor path: Decimal.op_Multiply call 0x68a768, Decimal.Floor call 0x68a77f, integral conversion call 0x68a791. Normal positive amounts therefore receive a floored x1.30 at this step when equipped, before the previously verified talent and Toad steps.
+
+Scope: this is the checked direct equipment Kill Gold deposit route, not proof that every currency source traverses every modifier exactly once. Cow staging, special prepared deposits and precise conversion edge cases remain incomplete. No complete automatic reward calculator enabled.

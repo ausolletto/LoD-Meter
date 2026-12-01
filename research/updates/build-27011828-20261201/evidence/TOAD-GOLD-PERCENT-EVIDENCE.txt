@@ -1,0 +1,8 @@
+Toad / Gold support gem percentage — 2026-11-30, build 27011828
+Offline only; no attachment or save read/edit.
+ApplyInboundGold loads literal key 4006 at 0x94feab and calls GetPercentPoints at 0x94feb4. Metadata literal usage at RVA 0x41f1ae0 contains encoded 0xa0001123; literal index 2193 resolves to 4006.
+GetPercentPoints calls EnsureFresh (0x951782), looks up one cached row by that key (0x9517b0), reads OtherEffectParam at row+0xe0, parses it and divides by 10 at 0x951879, clamping nonnegative. Missing/invalid entries return zero.
+Configuration hero 4006 is the Gold support gem (historical item name Toad), with base skill group 400602. That group's levels 1..10 have OtherEffectParam 100..1000 in steps of 100, corresponding to +10..+100 percentage points. These are skill levels, not hero levels.
+ApplyInboundGold uses ResourceAmount.ApplyPercent for positive percentages, preserving the preceding verified sequential floor behavior. At configured base skill level 10 this step would double a valid ordinary positive incoming award, subject to runtime activation and capacity constraints.
+Separate star passive group 400603 describes duplicate enemy Gold drops, with configured 5/10/15/20% values. It must not be merged into this base percentage. Its trigger and eligibility are not established in this report.
+Limits: RefreshCache/collector selection and duplicate support stacking remain unverified. The reader's single cached row is not proof duplicates cannot affect the cached choice. No claim about the user's currently equipped or active gem, nor a complete final reward formula.

@@ -1,0 +1,15 @@
+Witch Doctor detonation / Nightmare — 2026-11-30, build 27011828
+Offline native inspection; no game attachment or save modification.
+
+SkillGroup_102501.ApplyPoisonDetonateHit compares skill row+0x1c >=2 at 0x8f5540, passes flag to GetWeightedStacks. Configuration skill levels 2 and 3 both describe doubling the benefit of stacks above15.
+Weighted stacks: max(0,n) at level1; for level>=2, n<=15 unchanged, n>15 ->2*n-15. 16->17;20->25;30->45;50->85. Only excess stacks double, not the entire hit. These are damage-equivalent weights, not added poison stacks.
+Normal HeroStatSystem route builds ultimate snapshot at 0x8f5657; multiplier helper 0xb651d0 computes weightedStacks*perStackPercent/ultimateEffectPercent, fallback denominator100 when <=0.01. This prevents silently multiplying an already-scaled ultimate snapshot twice. Fallback no-stat-system route uses attacker attack*weightedStacks*percent/100 at 0x8f55d7..0x8f5613.
+Retain consumption follows damage handling. Do not equate damage weights to stacks retained.
+
+The HeroStatSystem route enters CombatSkillDamageDebug.BeginDirectAttack at 0x8f56f9. BeginDirectAttack initializes the Scope with isDirectAttack=true, isNormalAttack=false, basedOnTargetHealth=false, isPeriodic=false (0xd76215..0xd7625b; constructor metadata token0x6000cc1/RVA0xd83f90). This identifies the checked attack-based detonation as direct, nonperiodic, not target-health-based damage.
+ProcessIncomingDamageHit passes BasedOnTargetHealth and IsPeriodic separately to CommitIncomingDamage at 0x5aec2d..0x5aec51.
+CommitIncomingDamage tests isPeriodic and bloodShieldActive(+0x6a8) at 0x59b960..0x59b976. Metadata confirms field identity. Therefore that Blood Shield periodic rejection does not reject the checked direct detonation. Other damage restrictions still apply.
+CommitOtherverseDamage gates the Spirit Form(91000050) and Steady Advance(91000026) checks behind its basedOnTargetHealth flag at 0x59c1a5. Buff literals resolved from metadata: encoded0xa00011f9 ->91000050;0xa00011dd->91000026. Consequently these particular gates do not block/cap this attack-based detonation solely because it uses poison stacks. They can still affect other poison/talent damage components.
+
+Correction to earlier broad advice: Blood Shield and Spirit Form are not universal counters to Witch Doctor's direct detonation. Removing them may help poison tick/health-based components, but is not mandatory to make this checked detonation land.
+Quenching remains a bad poison-build choice based on configured poison immunity; its exact BuffReceiver rejection branch was not traced here. Undying/on-kill effects not traced here. No claim these are complete Nightmare modifier coverage or a full Prime Demon damage model. Shields, resistance/defense, other caps and timing remain relevant.
